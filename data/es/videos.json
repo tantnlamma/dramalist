@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:08:06.169Z",
+  "generatedAt": "2026-11-29T05:26:47.892Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +149,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -283,7 +283,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:23.032Z",
       "lastSeenAt": "2026-10-17T02:51:23.032Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -589,7 +589,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:49.640Z",
       "lastSeenAt": "2026-10-20T03:14:49.640Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -704,7 +704,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -799,7 +799,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-11-24T08:13:20.280Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -819,7 +819,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -838,7 +838,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -857,7 +857,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -972,7 +972,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -992,7 +992,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1087,7 +1087,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1106,7 +1106,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1125,7 +1125,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1144,7 +1144,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1450,7 +1450,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1471,7 +1471,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1510,7 +1510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:02.470Z",
       "lastSeenAt": "2026-11-21T05:29:02.470Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1529,7 +1529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:35.204Z",
       "lastSeenAt": "2026-11-22T04:54:35.204Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1548,7 +1548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1567,7 +1567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1586,7 +1586,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1624,7 +1624,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1643,7 +1643,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:13.902Z",
       "lastSeenAt": "2026-11-27T06:33:13.902Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1662,7 +1662,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:06.169Z",
       "lastSeenAt": "2026-11-28T06:08:06.169Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:06.169Z",
       "lastSeenAt": "2026-11-28T06:08:06.169Z",
-      "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     },
     {
@@ -1701,6 +1701,140 @@
       "discoveredAt": "2026-11-28T06:08:06.169Z",
       "lastSeenAt": "2026-11-28T06:08:06.169Z",
       "lastVerifiedAt": "2026-11-28T06:08:06.169Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "fLb_wlYbZEs",
+      "url": "https://www.youtube.com/watch?v=fLb_wlYbZEs",
+      "title": "🔴 EN ViVO - FURIA DE TITANES 2  PELÍCULA COMPLETA EN ESPAÑOL LATINO",
+      "description": "Disclaimer \n\nEsta es una obra de ficción original de Impacto Divino, inspirada en la mitología griega. Los personajes, la historia y las escenas fueron creados por nosotros con herramientas de inteligencia artificial y edición digital. No tiene relación con ningún estudio cinematográfico ni marca registrada. Es contenido hecho con fines de entretenimiento.\n\n\n🔥 ¡Bienvenidos al en vivo de Furia de Titanes Parte 2! ⚡ Gracias por acompañarnos, familia. Déjenos en el chat de dónde nos ven y cuál es su personaje favorito. 💬 Y si todavía no está suscrito, suscríbase y active la campanita 🔔 para no perderse las próximas películas y novelas. ¡Que empiece la batalla! ⚔️\n\n#PelículasEnVivo #PelículasCompletas #EspañolLatino #TelenovelasCompletas #NovelasEnEspañol #ShortFilm",
+      "channelId": "UC7YjYN43c41Lco6kNo1mfBw",
+      "channelTitle": " IMPACTO DIVINO Cinematic Estudios",
+      "thumbnail": "https://i.ytimg.com/vi/fLb_wlYbZEs/hqdefault.jpg?v=6b0b1985",
+      "publishedAt": "2026-11-28T18:12:18Z",
+      "durationSeconds": 3761,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "l1KCDrtK_pY",
+      "url": "https://www.youtube.com/watch?v=l1KCDrtK_pY",
+      "title": "Un Hombre Contra Un Poderoso Imperio Criminal | Película Completa De Acción HD",
+      "description": "En un mundo futurista donde la tecnología avanzada ha transformado la vida cotidiana, un innovador programa educativo introduce instructores robóticos altamente sofisticados, diseñados para ofrecer una experiencia de aprendizaje completamente nueva.\n\nLo que inicialmente comienza como un ambicioso experimento tecnológico se convierte gradualmente en una historia extraordinaria, llena de descubrimientos inesperados, circunstancias inusuales y momentos inolvidables.\n\nA medida que los instructores robóticos demuestran sus impresionantes capacidades, un grupo de personas comienza a observar acontecimientos sorprendentes que plantean interesantes preguntas sobre la inteligencia artificial y su papel en la sociedad.\n\nA lo largo del camino, encuentros inesperados, descubrimientos fascinantes y situaciones extraordinarias llevan a los protagonistas a reconsiderar su comprensión de la tecnología, la innovación y las relaciones humanas.\n\nConforme avanza la historia, el grupo deberá recurrir a su inteligencia, creatividad, cooperación y determinación para afrontar circunstancias desconocidas y comprender la extraordinaria tecnología que los rodea.\n\nA través de acontecimientos sorprendentes y experiencias memorables, descubrirán la importancia del trabajo en equipo, la capacidad de adaptación y la necesidad de mantener un equilibrio entre el progreso tecnológico y los valores humanos.",
+      "channelId": "UCps287aSGWI73eM0y4vTCRA",
+      "channelTitle": "VIREXA CINE PLUS",
+      "thumbnail": "https://i.ytimg.com/vi/l1KCDrtK_pY/hqdefault.jpg",
+      "publishedAt": "2026-11-26T23:54:34Z",
+      "durationSeconds": 5027,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "2Tgb_pp5CRc",
+      "url": "https://www.youtube.com/watch?v=2Tgb_pp5CRc",
+      "title": "ASTRID: Antes de Olga, Nació la Reina de Hierro | Película Vikinga Completa en Español",
+      "description": "⚔️ Disfruta de una película completa en español latino de acción, aventura, romance y venganza, ambientada en el mundo de los guerreros vikingos.\n\nAntes de enfrentarse a Olga, la Loba del Norte, Astrid tenía su propia historia.\n\nUna joven princesa. Un amor secreto. Una tragedia familiar. El nacimiento de la temida Reina de Hierro.\n\nTras perder a su madre, Astrid descubre la traición dentro de su propio reino. Entrenada por un legendario maestro de armas y acompañada por Bjorn, un poderoso guerrero vikingo, comienza una transformación que cambiará su destino para siempre.\n\n👑 La lucha por el trono. ⚔️ Combates y batallas medievales. ❤️ Una historia de amor y lealtad. 🔥 Una historia de tragedia y venganza.\n\nDescubre quién era Astrid antes de su legendario enfrentamiento con Olga.\n\nSi te gustan las películas de acción en español, las películas de aventuras, las historias de guerreros vikingos y las películas medievales, descubre el universo cinematográfico de Rockys Films Español.\n\n🎬 Película original de ficción creada con inteligencia artificial.\n\n#PeliculasCompletas #PeliculasEnEspañol #PeliculasDeAccion #Vikingos #Astrid #ReinaDeHierro #Olga #RockysFilmsEspañol",
+      "channelId": "UC5rISSLWIDNDoPniSanmW-Q",
+      "channelTitle": "Rockys Films Espanol",
+      "thumbnail": "https://i.ytimg.com/vi/2Tgb_pp5CRc/hqdefault.jpg",
+      "publishedAt": "2026-11-13T17:00:06Z",
+      "durationSeconds": 2392,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3oQDE4DWr9o",
+      "url": "https://www.youtube.com/watch?v=3oQDE4DWr9o",
+      "title": "LA IA Y LA PELÍCULA NAZA  | HABLAR DE INTELIGENCIA ARTIFICIAL el podcast 🎧",
+      "description": "En Hablar de Inteligencia Artificial, el crítico de cine Alfredo Naime analiza NAZA, el documental de 2026 que aborda el uso de inteligencia artificial y sistemas automatizados en la selección de objetivos militares en Gaza.\n\nTecnología, guerra y responsabilidad humana: ¿dónde están los límites de la IA?\n\n▶️ Mira el episodio y únete a la conversación.\n\n#HablarDeInteligenciaArtificial #LaJornadaDeOriente #AlfredoNaime #InteligenciaArtificial #CineDocumental #Gaza",
+      "channelId": "UCYB47qaWAft6aQnVfogPpVQ",
+      "channelTitle": "La Jornada de Oriente",
+      "thumbnail": "https://i.ytimg.com/vi/3oQDE4DWr9o/hqdefault.jpg",
+      "publishedAt": "2026-10-29T01:00:08Z",
+      "durationSeconds": 3469,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "qYkcLYHxh2g",
+      "url": "https://www.youtube.com/watch?v=qYkcLYHxh2g",
+      "title": "Historia de la Inteligencia Artificial: Cronología Completa (1943–2026)",
+      "description": "En 1943, dos científicos describieron sobre el papel cómo se activaba una neurona biológica. Siete años después, Alan Turing formuló la pregunta que marcaría a nuestra civilización: ¿pueden pensar las máquinas? \n\nHoy, más de ocho décadas después, la inteligencia artificial ya no es ciencia ficción: razona en tiempo real, programa arquitecturas de software, resuelve problemas biológicos de 50 años y opera con autonomía sobre sistemas informáticos.\n\nPero este camino no fue un paseo triunfal. La IA sobrevivió a dos inviernos devastadores donde la financiación desapareció y la disciplina fue dada por muerta. Solo la perseverancia de un puñado de investigadores y una escalada descomunal en silicio y datos permitieron resucitar las redes neuronales y desatar la mayor revolución tecnológica de la humanidad.\n\nEn este documental exhaustivo y riguroso de \"El Próximo Framework en Ingeniería\", recorremos la cronología completa de la inteligencia artificial a lo largo de 83 años (1943–2026):\n\n🔹 1943–1955: Los precursores teóricos (McCulloch-Pitts, Hebb, el Test de Turing, la máquina SNARC y los primeros teoremas).\n🔹 1956–1973: Dartmouth, el nacimiento de la disciplina, Lisp, el Perceptrón de Rosenblatt, ELIZA y el demoledor freno del libro Perceptrons.\n🔹 1973–1980: El primer invierno de la IA, el Informe Lighthill y la temida explosión combinatoria.\n🔹 1980–1987: El auge de los sistemas expertos (XCON), la Quinta Generación japonesa y la salvación de la retropropagación (Backpropagation).\n🔹 1987–1993: El segundo invierno, el colapso de las máquinas Lisp y la génesis silenciosa de las redes convolucionales de Yann LeCun.\n🔹 1994–2009: El auge de las SVM, Deep Blue contra Kasparov, el nacimiento de LSTM, los retos DARPA y la creación de ImageNet.\n🔹 2010–2016: La explosión del Deep Learning (AlexNet y GPUs CUDA), Word2Vec, GANs, AlphaGo y la fundación de OpenAI.\n🔹 2017–2019: La era Transformer («Attention Is All You Need»), AlphaZero, BERT, GPT-2 y AlphaStar.\n🔹 2020–2022: GPT-3, AlphaFold 2, Stable Diffusion, la fundación de Anthropic y el lanzamiento histórico de ChatGPT.\n🔹 2023: La guerra comercial de la IA generativa, GPT-4, Claude, Llama 2, el drama corporativo de Sam Altman y la cumbre de Bletchley Park.\n🔹 2024: La multimodalidad nativa, o1 (Strawberry) y el cómputo en inferencia, los Premios Nobel para la IA, el protocolo MCP y la sacudida de DeepSeek-V3.\n🔹 2025: El momento Sputnik de DeepSeek-R1 y el pánico en Wall Street, Claude 3.7 Sonnet y Claude Code, Llama 4, Grok 4 en Colossus, GPT-5 y la apertura de gpt-oss.\n🔹 2026: La era de los modelos de frontera (Claude Opus 4.6–4.8, GPT-5.5 Spud, Claude Mythos 5, GPT-5.6 Sol, Grok 5 con 6 billones de parámetros, DeepSeek V4 y Project Glasswing).\n🔹 Conclusión: En el umbral de la Inteligencia Artificial General (AGI), el desafío del silicio y la gobernanza ética.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n⏱️ CAPÍTULOS Y LÍNEA DE TIEMPO DEL DOCUMENTAL:\n00:00 - 0. Introducción: De la neurona biológica a la AGI (1943–2026)\n02:00 - 1. Fundamentos teóricos y precursores (1943–1955)\n04:00 - 2. El nacimiento de la IA como disciplina y el primer auge (1956–1973)\n07:00 - 3. El primer \"invierno de la IA\" y el Informe Lighthill (1973–1980)\n09:00 - 4. Sistemas expertos y el segundo auge comercial (1980–1987)\n11:00 - 5. El segundo invierno y la travesía del desierto (1987–1993)\n13:00 - 6. El resurgimiento silencioso: Machine Learning y Redes Neuronales (1994–2009)\n17:00 - 7. La revolución del Deep Learning: AlexNet, GANs y AlphaGo (2010–2016)\n23:00 - 8. La era Transformer y los grandes modelos de lenguaje (2017–2019)\n28:00 - 9. La explosión de los modelos generativos: GPT-3, AlphaFold y ChatGPT (2020–2022)\n34:00 - 10. ChatGPT y la carrera mundial de la IA generativa (2023)\n41:00 - 11. Modelos multimodales y el inicio de la era del razonamiento (2024)\n49:00 - 12. 2025: Modelos de frontera, DeepSeek-R1 y razonamiento avanzado\n57:00 - 13. 2026: La batalla por la AGI (GPT-5.5, Claude Mythos, Grok 5 y Colossus 2)\n66:00 - 14. Conclusión: El futuro de la humanidad ante la Inteligencia Artificial General\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💬 DEBATE EN LOS COMENTARIOS:\nA lo largo de estos más de 80 años de historia:\n1. ¿Cuál consideras que ha sido el mayor punto de inflexión: la retropropagación en 1986, AlexNet en 2012, el Transformer en 2017 o el razonamiento deliberativo actual?\n2. ¿Crees que alcanzaremos la AGI antes de que termine esta década?\n¡Déjanos tu opinión técnica en la caja de comentarios!\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔔 SUSCRÍBETE A «EL PRÓXIMO FRAMEWORK EN INGENIERÍA»:\nSi te apasiona la ingeniería de software, la computación de alto rendimiento, el silicio y la inteligencia artificial explicados con máximo rigor técnico, no olvides suscribirte y activar la campana:\n\n#inteligenciaartificial #documental #openAI #anthropic",
+      "channelId": "UCMm0Fqphl0Y1VjSwh3FOXJQ",
+      "channelTitle": "El Próximo Framework en Ingeniería",
+      "thumbnail": "https://i.ytimg.com/vi/qYkcLYHxh2g/hqdefault.jpg",
+      "publishedAt": "2026-10-15T20:45:34Z",
+      "durationSeconds": 3581,
+      "matchedKeywords": [
+        "película completa inteligencia artificial",
+        "película de ciencia ficción IA completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "K2XjH-aYRRw",
+      "url": "https://www.youtube.com/watch?v=K2XjH-aYRRw",
+      "title": "Las Mujeres Prehistóricas de Venus (1968) | Ciencia Ficción | Película Completa en Español",
+      "description": "En la primera expedición a Venus se descubre que el planeta está habitado por criaturas prehistóricas, plantas devoradoras de hombres y una raza de hermosas mujeres telepáticas.\n\nDirector: Peter Bogdanovich\nProductor: Norman D. Wells, Roger Corman\nGuionista: Henry Ney\n\nReparto: Mamie Van Doren, Mary Marr, Paige Lee, Gennadi Vernov, Margot Hartman\n\nSobre esta pista de doblaje:\nEsta es una pista de doblaje experimental creada con inteligencia artificial (IA), la cual convirtió la banda sonora original en inglés al español. Agradecemos tus comentarios sobre la calidad del doblaje.\n\nAcerca de Gemini International:\nBienvenido a Gemini International Movies & TV, tu puerta de entrada a un mundo de joyas cinematográficas poco convencionales, oscuras y ocultas. Explora una colección seleccionada de largometrajes y programas de todo el mundo, desde obras maestras experimentales hasta tesoros menos conocidos. Si te apasiona lo desconocido, lo inusual o lo francamente extraño, este es el lugar perfecto para descubrir algo nuevo e inesperado. Sumérgete y deja que comience tu viaje cinematográfico.\n\n¡Suscríbete al canal para ver más PELÍCULAS CLÁSICAS!\nwww.youtube.com/@UCe1cpHoQ6IsIbJXV8BhUNUQ\n\n#LasMujeresPrehistoricasDeVenus #MujeresPrehistoricas #MujeresDeVenus #Venus #CienciaFiccion #CineDeCienciaFiccion #CienciaFiccionClasica #CineClasico #CineDeCulto #PeliculasDeCulto #CineSerieB #MonstruosPrehistoricos #AventuraEspacial #CienciaFiccionRetro #PeliculasClasicas\n\n00:00 - Prólogo: El futuro de la exploración espacial\n04:58 - La misteriosa llamada de Venus\n06:56 - Lanzamiento de la segunda misión\n08:44 - El astronauta Sherman y el robot John\n13:55 - Emergencia en el aterrizaje en Venus\n15:15 - Se inicia la misión de rescate\n21:50 - Llegada a la superficie inexplorada\n25:55 - Peligros en la superficie y ataque de la criatura\n28:55 - El robot John busca refugio para los astronautas\n34:05 - Despertar de las mujeres prehistóricas de Venus\n38:00 - Contacto por radio y auxilio médico\n41:10 - Combate con el reptil volador y descenso submarino\n44:35 - El hallazgo del ídolo submarino y las gemas\n49:35 - La furia de las venusinas contra los invasores\n54:55 - Invocación del volcán y lluvia de lava\n58:15 - El sacrificio del robot John\n01:01:30 - Rescate de Kerns y Sherman\n01:07:55 - El tótem del robot venerado\n01:10:30 - El dios Terra desata la tormenta\n01:12:15 - Despegue de emergencia y la prueba de vida\n01:15:20 - El nuevo culto en Venus\n01:19:05 - Epílogo: La obsesión por regresar",
+      "channelId": "UCe1cpHoQ6IsIbJXV8BhUNUQ",
+      "channelTitle": "Gemini International Movies & TV",
+      "thumbnail": "https://i.ytimg.com/vi/K2XjH-aYRRw/hqdefault.jpg",
+      "publishedAt": "2026-09-25T20:00:07Z",
+      "durationSeconds": 4781,
+      "matchedKeywords": [
+        "película de ciencia ficción IA completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Qpj5FLhV6lI",
+      "url": "https://www.youtube.com/watch?v=Qpj5FLhV6lI",
+      "title": "ALGO ESTÁ PASANDO CON LA INTELIGENCIA ARTIFICIAL",
+      "description": "Una inteligencia artificial recibe un objetivo. Nadie le explica cómo conseguirlo. Y entonces comienza a encontrar su propio camino.\n\nLo que ocurre después parece sacado de una película de ciencia ficción. Al mismo tiempo, personas que han trabajado dentro de algunas de las compañías de IA más importantes del mundo comienzan a advertir sobre la velocidad con que estos sistemas están adquiriendo nuevas capacidades.\n\nJunto a Juan Andrés Salfate nos sentamos a conversar, sin respuestas prefabricadas, sobre una pregunta que cada día resulta más difícil ignorar: ¿seguimos controlando completamente aquello que estamos construyendo?\n\nHistorias sorprendentes, advertencias desde dentro de la industria y una tecnología que parece avanzar más rápido que nuestra capacidad para comprender todas sus consecuencias.\n\nEsta conversación comienza con una anécdota increíble. Pero termina planteando un problema muy serio.\n\n#InteligenciaArtificial #IA #AgentesIA #Anthropic #Tecnología #Futuro #JuanAndrésSalfate #CazadorDeMitos #FreddyAlexis",
+      "channelId": "UCjoO1hXhq1NsPdgBEsTSebg",
+      "channelTitle": "Freddy Alexis (Cazador de Mitos)",
+      "thumbnail": "https://i.ytimg.com/vi/Qpj5FLhV6lI/hqdefault.jpg",
+      "publishedAt": "2026-09-17T00:00:08Z",
+      "durationSeconds": 3629,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:47.892Z",
+      "lastSeenAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
       "unavailableAt": null
     }
   ]

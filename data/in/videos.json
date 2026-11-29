@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:07:47.379Z",
+  "generatedAt": "2026-11-29T05:26:30.089Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -1647,7 +1647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2563,7 +2563,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2926,7 +2926,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:20.530Z",
       "lastSeenAt": "2026-11-16T04:36:20.530Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -2985,7 +2985,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:20.530Z",
       "lastSeenAt": "2026-11-16T04:36:20.530Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3197,7 +3197,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:19.658Z",
       "lastSeenAt": "2026-11-19T05:46:19.658Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3236,7 +3236,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:14.496Z",
       "lastSeenAt": "2026-11-20T05:35:14.496Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3313,7 +3313,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-11-27T06:32:58.729Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3389,7 +3389,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3408,7 +3408,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-11-25T06:50:35.961Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3465,7 +3465,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3484,7 +3484,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3541,7 +3541,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:02.221Z",
       "lastSeenAt": "2026-11-24T08:13:02.221Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3561,7 +3561,7 @@
       "status": "available",
       "discoveredAt": "2026-11-25T06:50:35.961Z",
       "lastSeenAt": "2026-11-25T06:50:35.961Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3594,12 +3594,13 @@
       "publishedAt": "2026-11-14T12:45:22Z",
       "durationSeconds": 3603,
       "matchedKeywords": [
+        "AI drama movie hindi full",
         "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-11-26T06:41:47.111Z",
       "lastSeenAt": "2026-11-26T06:41:47.111Z",
-      "lastVerifiedAt": "2026-11-26T06:41:47.111Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3637,7 +3638,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:58.729Z",
       "lastSeenAt": "2026-11-27T06:32:58.729Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3676,7 +3677,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:58.729Z",
       "lastSeenAt": "2026-11-27T06:32:58.729Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     },
     {
@@ -3752,7 +3753,102 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:47.379Z",
       "lastSeenAt": "2026-11-28T06:07:47.379Z",
-      "lastVerifiedAt": "2026-11-28T06:07:47.379Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "mth0ruNT_CE",
+      "url": "https://www.youtube.com/watch?v=mth0ruNT_CE",
+      "title": "करोड़पति भिखारी | सौतेली मां ने भिखारी से करवाई शादी, फिर खुला राज़ | Hindi Emotional Story",
+      "description": "भिखारी बनकर 3 महीने बैठा हज़ारों करोड़ का मालिक... सच जानकर रो पड़ी पत्नी | Emotional Love Story\n\nभिखारी निकला 27 कंपनियों का मालिक! रोज़ खाना खिलाने वाली लड़की को मिला सबसे बड़ा सच | Hindi Kahani\n\nकरोड़पति भिखारी | सौतेली मां ने भिखारी से करवाई शादी, फिर खुला राज़ | Hindi Emotional Story\n\nकरोड़पति भिखारी, भिखारी की कहानी, hindi emotional story, hindi kahani, love story hindi, सच्चा प्यार, सौतेली मां की कहानी, amir ladka garib ladki, millionaire beggar story, rich man beggar disguise, hindi moral story, emotional kahani, prem kahani, AI story video\nsauteli man\n\narjun bhikhari\n\nbhikhari kahani\n\nbhikhari nikala karodpati\n\nsauteli man ki kahani\n\nsauteli maa ne bhikhari se shaadi kar di\n\ngarib amir\n\nsauteli maa ne ki bhikhari se shadi\n\nसौतेली मां\n\nbhikhari arjun\n\nkarodpati bhikhari\nkahani\n\nsauteli man wala kahani\n\narjun bhikhari wala\n\nbhikhari part 3\n\nbhikhari wala cartoon\n\ngarib love story \n\ngarib nikala karodpati\n\nkavya wala\n\nsauteli maa ne beti ki shaadi bhikhari se nikala karodpati \n\nsauteli man kahani\n\nsauteli man ki video\n3arjun aur kavya ki kahani\n\nbhikari se shadi\n\nbhikhari ladki\nbhikhari se shaadi\nbhikhari se shadi\nbhikhari wala\ngarib bhikhari\nkahani sauteli man ki\nsauteli beti ki kahani\nsauteli maa ki kahani story video\nsauteli man beti ki kahani\nsauteli man ka\nsauteli man ka video\nकहानी\nai video sauteli maa\narjun aur kavya\nbhikhari na video\nbhikhari nikala arabpati\nbhikhari pati nikla crorepati\nbhikhari wala film\nbhikhari wala serial\nbhikhari ai video\nbhikhari pati ka asli sach\nbhikhari wala film\nek bhikhari nikala karodpati\nkavya arjun ki prem kahini \nक्या सच्चा प्यार दौलत देखकर होता है, या दिल देखकर?\n\nमंदिर के बाहर बैठा एक भिखारी... और रोज़ उसे अपने हाथों से खाना खिलाने वाली राधिका। सौतेली मां कमला ने सोचा था कि वह राधिका की शादी एक गरीब भिखारी से करवाकर उसे घर से निकाल देगी। लेकिन उसे नहीं पता था कि वह भिखारी असल में 27 कंपनियों और हज़ारों करोड़ की संपत्ति का मालिक आरव सिंघानिया है।\n\nशादी के बाद आरव ने राधिका की दो बड़ी परीक्षाएं लीं। पहली में गरीबी में साथ निभाना, दूसरी में पिता के आखिरी गहने तक देने की बारी। फिर आया वह दिन जब आरव ने अपनी असली पहचान खोली। लेकिन राधिका के सवाल ने सबको सोचने पर मजबूर कर दिया: \"प्यार में परीक्षा नहीं ली जाती, भरोसा किया जाता है।\"\n\nआगे क्या हुआ? कमला और पायल की साज़िश का क्या अंजाम हुआ? और क्या राधिका ने आरव को माफ़ किया? पूरी कहानी वीडियो में देखें।\n\nइस कहानी से सीख: इंसान की असली पहचान उसके कपड़ों या दौलत से नहीं, बल्कि उसके दिल और व्यवहार से होती है।\n\nअगर कहानी पसंद आई हो तो वीडियो को LIKE करें, अपने दोस्तों और परिवार के साथ SHARE करें और चैनल को SUBSCRIBE करना न भूलें। कमेंट में बताएं कि आपको कहानी का सबसे अच्छा हिस्सा कौन सा लगा।\n\n#HindiKahani #EmotionalStory #LoveStory #करोड़पतिभिखारी #HindiMoralStory #SachchaPyaar #PremKahani\n\n⚠️ Disclaimer: इस वीडियो में दिखाई गई कहानी, पात्र, नाम, घटनाएं और स्थान पूरी तरह काल्पनिक हैं। किसी जीवित या मृत व्यक्ति, संस्था या घटना से इनका कोई संबंध नहीं है। अगर कोई समानता मिलती है तो वह मात्र एक संयोग है। यह वीडियो केवल मनोरंजन और नैतिक शिक्षा के उद्देश्य से बनाया गया है। वीडियो के विज़ुअल्स और आवाज़ें AI (आर्टिफिशियल इंटेलिजेंस) की मदद से बनाई गई हैं।\n\n\nकरोड़पति भिखारी, hindi kahani, emotional story, love story hindi, hindi moral story, भिखारी की कहानी, सच्चा प्यार, सौतेली मां, amir ladka garib ladki, millionaire beggar, hindi story, kahani, prem kahani, sad love story, heart touching story, new hindi story, AI story, hindi emotional kahani, राधिका आरव, सिंघानिया ग्रुप\n\nयह एक काल्पनिक कहानी है। सभी पात्र और घटनाएं काल्पनिक हैं। वीडियो AI की मदद से बनाया गया है।",
+      "channelId": "UC2Iv98ThHLpLwwCwS0ZTL9w",
+      "channelTitle": "BSK Story ",
+      "thumbnail": "https://i.ytimg.com/vi/mth0ruNT_CE/hqdefault.jpg",
+      "publishedAt": "2026-11-26T11:36:13Z",
+      "durationSeconds": 1930,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:30.089Z",
+      "lastSeenAt": "2026-11-29T05:26:30.089Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "EoDi69g-zYk",
+      "url": "https://www.youtube.com/watch?v=EoDi69g-zYk",
+      "title": "Artificial Intelligence Beats Real Ego || IISc Prof. Prathosh Spars with Acharya Prashant (2026)",
+      "description": "🧔🏻‍♂️ Want to meet Acharya Prashant?\nBe a part of the Live Sessions: https://acharyaprashant.org/en/enquiry?cmId=m00026 \n\n📚 Want to read Acharya Prashant's Books?\nGet Free Delivery: https://acharyaprashant.org/en/books?cmId=m00026 \n\n📝 Read 3 handpicked wisdom articles, just for you: https://acharyaprashant.org/en/articles?cmId=m00026 \n\n➖➖➖➖➖➖\n#AcharyaPrashant #आचार्यप्रशांत #BhagavadGita #ArtificialIntelligence #AIandEgo #Vedanta #Education\n\nVideo Information: 03.11.2026, Greater Noida \n\nTitle: Artificial Intelligence Beats Real Ego || IISc Prof. Prathosh Spars With Acharya Prashant (2026)\n\n📝Chapters\n00:00 - Intro\n04:15 - Is Vedanta Opposed to Materialism?\n15:46 - What Are the Foundations of Knowledge?\n28:10 - Can Self-Inquiry Guide Our Work?\n39:46 - Can Artificial Intelligence Develop Ego?\n49:01 - Does AI's Self-Preservation Prove Ego?\n57:04 - Why Does the Ego Refuse to Acknowledge?\n1:03:48 - Does the Ego Survive the Body?\n1:09:22 - What Should Education Teach in the AI Age?\n1:18:00 - What Makes a Teacher Truly Valuable?\n1:25:47 - Self-Knowledge Change Economics?\n1:31:38 - How Should We Value Material Things?\n1:39:18 - Who Is Your Real Family?\n1:44:36 - Is Brahman a Destination or Direction?\n1:52:12 - What Does a Dissolved Ego Look Like?\n1:58:30 - What Is the Teacher's Role?\n2:02:57 - Testimonial\n\nContext:- We have built our lives around money, possessions, intelligence, and success, believing they will make us happy. But what if the very idea of fulfilment driving us is flawed? And now that AI challenges our claim to being uniquely intelligent, what remains of the identity built around our intellect?\n\nIn this conversation, an IISc professor and Acharya Ji explore AI, education, and the relevance of Vedanta today. They question whether our universities, economies, and family structures are built around the wrong priorities. If machines can outperform us intellectually, should we worry about AI, or examine what human beings have already made of the world?\n\nThe discussion explores the difference between intellect and intelligence, biological conditioning and ego, and self-preservation and self-inquiry. Can a machine develop an ego? What does suffering have to do with it? And if society rewards domination and accumulation, what kind of world are we creating? Perhaps the real question is not what AI will do to humanity, but what we have done to ourselves.\n\nMain topics:\n- AI, ego, and human identity\n- Rethinking education and intelligence\n- Materialism, economics, and family structures\n➖➖➖➖➖➖\n🎧 Listen to #AcharyaPrashant on Spotify:\nhttps://open.spotify.com/show/3f0KFweIdHB0vfcoizFcET?si=c8f9a6ba31964a06 \n\nMusic Credits: Milind Date \n~\n~",
+      "channelId": "UCkuZJIhMYCnOa0dnWeHuN2w",
+      "channelTitle": "Acharya Prashant",
+      "thumbnail": "https://i.ytimg.com/vi/EoDi69g-zYk/hqdefault.jpg",
+      "publishedAt": "2026-11-06T14:54:36Z",
+      "durationSeconds": 7578,
+      "matchedKeywords": [
+        "artificial intelligence hindi movie full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:30.089Z",
+      "lastSeenAt": "2026-11-29T05:26:30.089Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "xJcmpyzMhWU",
+      "url": "https://www.youtube.com/watch?v=xJcmpyzMhWU",
+      "title": "Doremon Nobita robot kingdom full movie hindi dubbed ",
+      "description": "",
+      "channelId": "UCYJFRv6hopQhVUYdnHHTGUA",
+      "channelTitle": "not others type YT channel ",
+      "thumbnail": "https://i.ytimg.com/vi/xJcmpyzMhWU/hqdefault.jpg",
+      "publishedAt": "2026-11-14T16:30:32Z",
+      "durationSeconds": 4829,
+      "matchedKeywords": [
+        "रोबोट फिल्म पूरी हिंदी"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:30.089Z",
+      "lastSeenAt": "2026-11-29T05:26:30.089Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "qM7DBwsiUw8",
+      "url": "https://www.youtube.com/watch?v=qM7DBwsiUw8",
+      "title": "ROBOT (Hindi Dubbed) Full Movie | Ravi Teja | New South Indian Hindi Dubbed Action Full Movies",
+      "description": "ROBOT (Hindi Dubbed) Full Movie | Ravi Teja | New South Indian Hindi Dubbed Action Full Movies",
+      "channelId": "UCXwjd7GqG9ABZRlypSUMwwQ",
+      "channelTitle": "Ripped Cinema",
+      "thumbnail": "https://i.ytimg.com/vi/qM7DBwsiUw8/hqdefault.jpg",
+      "publishedAt": "2026-11-02T12:20:36Z",
+      "durationSeconds": 6788,
+      "matchedKeywords": [
+        "रोबोट फिल्म पूरी हिंदी"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:30.089Z",
+      "lastSeenAt": "2026-11-29T05:26:30.089Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "O0OFq_QeelU",
+      "url": "https://www.youtube.com/watch?v=O0OFq_QeelU",
+      "title": "शादी के दिन अपनों ने तोड़ा रिश्ता, क्या अब बदलेगी इस दुल्हन की किस्मत?💔Hindi Romantic Drama #AIVideo",
+      "description": "✨ TWISTED DESTINY | A Hindi Romantic Drama – AI Animated Series ✨\n\nक्या होता है जब मोहब्बत, रिश्ते और किस्मत एक-दूसरे के आमने-सामने आ जाते हैं? ❤️\n\nकुछ रिश्ते दिल से जुड़ते हैं, कुछ किस्मत से... लेकिन जब प्यार के रास्ते में छिपे हों राज़, धोखे और अनकहे एहसास, तो ज़िंदगी कौन-सा मोड़ लेगी?\n\nMeet Meher, Rudra, Aditya & Tara in TWISTED DESTINY – an intriguing Hindi romantic drama filled with love, emotions, unexpected twists and complicated relationships.\n\nएक ऐसी कहानी जहाँ हर चेहरा कुछ कहता है, हर रिश्ता एक सवाल खड़ा करता है और हर मोड़ पर छिपा है एक नया रहस्य। क्या किस्मत इन चारों की ज़िंदगी को एक ही कहानी में बाँध देगी?\n\nWatch, Feel & Discover the Twists! ❤️\n\nअगर आपको Romantic Drama, Hindi Love Stories, Emotional Family Drama और Suspenseful Stories पसंद हैं, तो Lovie Bites को Subscribe करें और इस नई कहानी का हिस्सा बनें।\n\n━━━━━━━━━━━━━━━━━━\n\n🎬 ABOUT THIS CONTENT\n\nThis is an AI-generated fictional animated story created for entertainment purposes. AI tools have been used in the creative production process, including visuals and animation. Story concept, creative direction and presentation are developed for the Lovie Bites channel.\n\n━━━━━━━━━━━━━━━━━━\n\n🔒 COPYRIGHT NOTICE\n\n© All Rights Reserved – Lovie Bites.\n\nAll original story content, creative concepts, character presentations, video edits and channel-produced materials are claimed by Lovie Bites.\n\nUnauthorized copying, reproduction, downloading, redistribution, re-uploading or reuse of this content, in whole or in part, on any platform is strictly prohibited without prior written permission from the channel owner.\n\nPlease do not copy or re-upload our videos. Respect original creativity and the effort behind every production.\n\n━━━━━━━━━━━━━━━━━━\n\n❤️ Thank you for watching and supporting LOVIE BITES!\n\n#TwistedDestiny #HindiRomanticDrama #AIAnimation #AIVideo #HindiLoveStory #RomanticDrama #FamilyDrama #AnimatedSeries #LoveStory #LovieBites\n\n\nTwisted Destiny, Twisted Destiny Hindi, Twisted Destiny AI Series, Hindi Romantic Drama, Hindi Love Story, AI Generated Story, AI Animated Series, AI Love Story, Indian Romantic Series, Hindi Family Drama, Emotional Love Story, Romantic Thriller, Suspense Love Story, Love and Betrayal, Complicated Relationships, Meher and Rudra, Aditya and Tara, Rudra Raichand, Meher Khanna, LovieBites, Hindi Animated Drama, AI Story Hindi, Indian AI Animation",
+      "channelId": "UCdaWbwHF8QSIJR4YJvgwd8Q",
+      "channelTitle": "LovieBites",
+      "thumbnail": "https://i.ytimg.com/vi/O0OFq_QeelU/hqdefault.jpg",
+      "publishedAt": "2026-11-22T11:00:06Z",
+      "durationSeconds": 1894,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:30.089Z",
+      "lastSeenAt": "2026-11-29T05:26:30.089Z",
+      "lastVerifiedAt": "2026-11-29T05:26:30.089Z",
       "unavailableAt": null
     }
   ]

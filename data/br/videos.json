@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:08:10.471Z",
+  "generatedAt": "2026-11-29T05:26:52.207Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -112,7 +112,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -398,11 +398,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-19T03:05:53.685Z",
       "lastSeenAt": "2026-10-19T03:05:53.685Z",
-      "lastVerifiedAt": "2026-10-25T03:02:57.098Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
+      "unavailableAt": "2026-11-29T05:26:52.207Z"
     },
     {
       "videoId": "JzEdatsxWc0",
@@ -420,7 +420,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -439,7 +439,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-11-26T06:42:07.588Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -496,7 +496,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -516,7 +516,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:52.587Z",
       "lastSeenAt": "2026-10-31T03:54:52.587Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -650,7 +650,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -669,7 +669,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -764,7 +764,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -784,7 +784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -841,7 +841,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1107,7 +1107,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:06.794Z",
       "lastSeenAt": "2026-11-21T05:29:06.794Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1145,7 +1145,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1164,7 +1164,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1240,7 +1240,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1259,7 +1259,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     },
     {
@@ -1278,7 +1278,26 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-11-28T06:08:10.471Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YZCaLrxzaPY",
+      "url": "https://www.youtube.com/watch?v=YZCaLrxzaPY",
+      "title": "Filme Completo - Da Luta ao Luxo",
+      "description": "DA LUTA AO LUXO — O FILME\n\nUma produção audiovisual de ficção criada com o auxílio de ferramentas de inteligência artificial (IA), desenvolvida exclusivamente para fins de entretenimento.\n\nTodos os personagens, nomes, imagens, diálogos, acontecimentos, organizações e situações apresentados nesta obra são fictícios ou foram concebidos artificialmente. Nenhuma representação visual deve ser interpretada como a identificação de uma pessoa real, ainda que possa apresentar semelhanças com indivíduos existentes.\n\nQualquer semelhança com pessoas reais, vivas ou falecidas, instituições, empresas, acontecimentos ou situações da vida real é mera coincidência, não havendo intenção de retratar, identificar, representar ou fazer referência direta a qualquer pessoa ou entidade específica.\n\nA obra não constitui documentário, reportagem ou reprodução fiel de fatos reais. Seu conteúdo é fruto de criação artística e narrativa ficcional.\n\nTODOS OS DIREITOS RESERVADOS.",
+      "channelId": "UC_e3Sz1QZoqsD1U6aii-E4Q",
+      "channelTitle": "Saúde & Progresso",
+      "thumbnail": "https://i.ytimg.com/vi/YZCaLrxzaPY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T01:37:28Z",
+      "durationSeconds": 4908,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:52.207Z",
+      "lastSeenAt": "2026-11-29T05:26:52.207Z",
+      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
       "unavailableAt": null
     }
   ]

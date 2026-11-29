@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:08:20.502Z",
+  "generatedAt": "2026-11-29T05:27:02.531Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -34,7 +34,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -53,7 +53,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -243,7 +243,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:36.832Z",
       "lastSeenAt": "2026-10-17T02:51:36.832Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -262,7 +262,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:28.750Z",
       "lastSeenAt": "2026-10-22T03:08:28.750Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -301,7 +301,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -320,7 +320,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:13:01.160Z",
       "lastSeenAt": "2026-10-30T04:13:01.160Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -339,7 +339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:11.514Z",
       "lastSeenAt": "2026-11-01T04:09:11.514Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -396,7 +396,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -415,7 +415,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -472,7 +472,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:22.962Z",
       "lastSeenAt": "2026-11-04T04:42:22.962Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -491,7 +491,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:46.471Z",
       "lastSeenAt": "2026-11-10T05:50:46.471Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -510,7 +510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -529,7 +529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -548,7 +548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -567,7 +567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -581,12 +581,13 @@
       "publishedAt": "2026-11-17T15:15:39Z",
       "durationSeconds": 5418,
       "matchedKeywords": [
-        "KI Science Fiction Film komplett"
+        "KI Science Fiction Film komplett",
+        "Roboter Film komplett deutsch"
       ],
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:52.524Z",
       "lastSeenAt": "2026-11-18T05:47:52.524Z",
-      "lastVerifiedAt": "2026-11-26T06:42:17.041Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -624,7 +625,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:45.838Z",
       "lastSeenAt": "2026-11-20T05:35:45.838Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -662,7 +663,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:16.595Z",
       "lastSeenAt": "2026-11-21T05:29:16.595Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     },
     {
@@ -681,7 +682,64 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:20.502Z",
       "lastSeenAt": "2026-11-28T06:08:20.502Z",
-      "lastVerifiedAt": "2026-11-28T06:08:20.502Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "W-HEno-mRY8",
+      "url": "https://www.youtube.com/watch?v=W-HEno-mRY8",
+      "title": "ENDZEIT Sci-Fi: Asteroid vs. Earth (2014) (HD)",
+      "description": "🌌 Jeden Tag neue Sci-Fi Filme auf Utopja - jetzt abonnieren: http://bit.ly/UtopjaAbo\n🎬 Als ein gewaltiger Meteoritenschauer die Erde zu vernichten droht, entwickeln die klügsten Köpfe der Welt einen riskanten Plan: Sie wollen den Planeten aus seiner Umlaufbahn bringen, um die Katastrophe abzuwenden.\n\n\nASTEROID VS EARTH (2014)\nOriginaltitel: Asteroid vs Earth\nMit: Tia Carrere, Jason Brooks, Tim Russ\nRegie: Christopher Ray\nFSK: Freigegeben ab 12 Jahren\n\nINHALTSANGABE:\nAls der junge Astronom Evan Kitsias zufällig einen riesigen Asteroiden auf Kollisionskurs mit der Erde entdeckt, ist es für herkömmliche Abfangversuche mittels einer Crew, die auf dem Asteroiden landen und ihn sprengen könnte, längst zu spät. Auch der gemeinsame Versuch aller Atommächte mittels Nuklearraketen den Asteroiden aus seiner Bahn zu sprengen, scheitern. Kitsias aber gibt nicht auf. Er hat einen aller letzten, sehr gefährlichen Plan zur Rettung des Planeten: Gewaltige Atomexplosionen in der Tiefe des Mariannengrabens sollen den Planeten erschüttern und so die Erde selbst entscheidend aus der Kollisionsbahn bringen. Dieses waghalsige Unternehmen steht unter der Leitung von General Masterson. Die Bomben platzieren und auslösen sollen Lt. Commander Chase Seward und die Geophysikerin Marisa Knox. Ein Himmelfahrtskommando und doch die letzte Hoffnung der Menschheit. \n#SciFi #ScienceFiction #ScienceFictionFilm\n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. \nBei Fragen wenden Sie sich bitte an:  copyright.berlin@plaion.com \nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact copyright.berlin@plaion.com\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+      "channelId": "UC5FelnKqltzYS3H1LPlC-Xg",
+      "channelTitle": "Utopja - Sci-Fi Filme",
+      "thumbnail": "https://i.ytimg.com/vi/W-HEno-mRY8/hqdefault.jpg",
+      "publishedAt": "2026-10-06T14:15:07Z",
+      "durationSeconds": 5479,
+      "matchedKeywords": [
+        "KI Science Fiction Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:27:02.531Z",
+      "lastSeenAt": "2026-11-29T05:27:02.531Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CCyYe8U9iY8",
+      "url": "https://www.youtube.com/watch?v=CCyYe8U9iY8",
+      "title": "Er fand einen Roboter, den ein mächtiger Konzern jagt | ABENTEUERFILM",
+      "description": "The Adventure of A.R.I.: My Robot Friend\n\nEin Teenager findet in A.R.I., einem freundlichen und intelligenten Roboter, einen außergewöhnlichen Freund. Als ein mächtiger Konzern dessen Technologie für eigene Pläne nutzen will, beschließt er, A.R.I. zu helfen. Ein spannendes Abenteuer über Freundschaft, Mut und Vertrauen. Abonniert den Kanal und genießt den Film mit uns!\n\n📽️ Abonniere CinemaHimmel und entdecke jeden Tag neue Filme, starke Geschichten und spannende Kino-Momente:\n[http://youtube.com/@CinemaHimmel?sub_confirmation=1](http://youtube.com/@CinemaHimmel?sub_confirmation=1)\n\nVielen Dank, dass du dieses Video angesehen hast! 🎬\nWenn dir der Film gefallen hat, freuen wir uns über dein Like 👍, deinen Kommentar 💬 und dein Abo, damit du keine neuen Filme auf unserem Kanal verpasst.\n\nDeine Unterstützung bedeutet uns viel und hilft CinemaHimmel, weiter zu wachsen ❤️\n\n#filme #kino #onlineFilme #ganzeFilme",
+      "channelId": "UCwyfsf1nsh0WC3ww1JTgwMg",
+      "channelTitle": "CinemaHimmel",
+      "thumbnail": "https://i.ytimg.com/vi/CCyYe8U9iY8/hqdefault.jpg",
+      "publishedAt": "2026-09-28T15:00:04Z",
+      "durationSeconds": 5128,
+      "matchedKeywords": [
+        "Roboter Film komplett deutsch"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:27:02.531Z",
+      "lastSeenAt": "2026-11-29T05:27:02.531Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "puxS2_OkreE",
+      "url": "https://www.youtube.com/watch?v=puxS2_OkreE",
+      "title": "Abenteuerfilm: The Hunters - Auf der Jagd nach dem verlorenen Spiegel (2013) (HD)",
+      "description": "🌌 Jeden Tag neue Sci-Fi Filme auf Utopja - jetzt abonnieren: http://bit.ly/UtopjaAbo\n🎬 The Hunters (2013): Auf der Suche nach ihren spurlos verschwundenen Eltern stoßen Paxton und Tripp Flynn auf ein unglaubliches Geheimnis. Ein sagenumwobener Spiegel, der angeblich jeden Wunsch erfüllen kann, wird zum Mittelpunkt eines gefährlichen Abenteuers. Doch schon bald müssen die Geschwister feststellen, dass mächtige Wünsche ihren Preis haben.\n\nAUF DER JAGD NACH DEM VERLORENEN SPIEGEL (2013)\nOriginaltitel: The Hunters\nRegie: Nisha Ganatra\nMit: Paxton Flynn, Dylan Savini, Jordyn Flynn\nFSK: Freigegeben ab 12 Jahren\n\nINHALTSANGABE:\nDie Eltern von Paxton und Tripp Flynn sind Mitglieder einer geheimnisvollen Jägergruppe, die mächtige Artefakte aus Märchen vor zwielichtigen Gestalten schützt. Als ihre Eltern plötzlich verschwinden, machen sich die Brüder auf die Suche nach ihnen. Zusammen mit Dylan, der Assistentin ihrer Eltern, finden sie heraus, dass ihre Eltern den magischen Spiegel aus \"Schneewittchen\" in Sicherheit bringen wollten, da er jeden Wunsch erfüllen kann. Paxton und Tripp versuchen den Spiegel zu finden, doch sie sind nicht die Einzigen, die ihn wollen. Vor allem Mason, ein ehemaliger Freund der Familie, hat eigene Pläne für den Spiegel. Ein Wettrennen beginnt, bei dem es um alles geht.\n#SciFi #ScienceFiction #ScienceFictionFilm\n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. \nBei Fragen wenden Sie sich bitte an:  copyright.berlin@plaion.com \nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact copyright.berlin@plaion.com .\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+      "channelId": "UC5FelnKqltzYS3H1LPlC-Xg",
+      "channelTitle": "Utopja - Sci-Fi Filme",
+      "thumbnail": "https://i.ytimg.com/vi/puxS2_OkreE/hqdefault.jpg",
+      "publishedAt": "2026-09-04T14:15:06Z",
+      "durationSeconds": 5133,
+      "matchedKeywords": [
+        "KI Science Fiction Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:27:02.531Z",
+      "lastSeenAt": "2026-11-29T05:27:02.531Z",
+      "lastVerifiedAt": "2026-11-29T05:27:02.531Z",
       "unavailableAt": null
     }
   ]

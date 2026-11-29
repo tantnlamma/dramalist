@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:07:40.500Z",
+  "generatedAt": "2026-11-29T05:26:22.470Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -168,7 +168,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -614,7 +614,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-16T04:36:14.086Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -712,7 +712,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -773,7 +773,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -1047,7 +1047,7 @@
       "status": "available",
       "discoveredAt": "2026-10-16T02:58:56.152Z",
       "lastSeenAt": "2026-10-16T02:58:56.152Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -1318,7 +1318,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -1625,7 +1625,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:27.685Z",
       "lastSeenAt": "2026-10-19T03:05:27.685Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -2792,7 +2792,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:36.755Z",
       "lastSeenAt": "2026-10-27T03:33:36.755Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3111,12 +3111,13 @@
       "publishedAt": "2026-10-30T22:19:16Z",
       "durationSeconds": 8881,
       "matchedKeywords": [
-        "artificial intelligence full movie"
+        "artificial intelligence full movie",
+        "artificial intelligence short drama full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-11-08T04:14:23.477Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3155,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-11-27T06:32:52.626Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3231,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3386,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3443,7 +3444,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-11-03T05:11:19.683Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3459,11 +3460,11 @@
       "matchedKeywords": [
         "AI future movie full film"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-11-01T04:08:30.891Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "unavailableAt": "2026-11-29T05:26:22.470Z"
     },
     {
       "videoId": "73XRXxHm26w",
@@ -3615,7 +3616,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3732,7 +3733,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3751,7 +3752,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -3809,7 +3810,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4094,7 +4095,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4170,7 +4171,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4227,7 +4228,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4324,7 +4325,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4400,7 +4401,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4534,7 +4535,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4574,7 +4575,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4650,7 +4651,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -4690,14 +4691,14 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
       "videoId": "1ghKKfKQys8",
       "url": "https://www.youtube.com/watch?v=1ghKKfKQys8",
       "title": "THE AMAZING STORY OF LANKA DAHAN | MIGHTY POWER |Lanka Dahan Full Movie| Hanuman Hanuman",
-      "description": "THE AMAZING STORY OF LANKA DAHAN | MIGHTY POWER |Lanka Dahan Full Movie| Hanuman Hanuman\n\nWitness the extraordinary and inspiring story of Lanka Dahan from the great Ramayana!\n\nWhen Ravana refused to return Mata Sita, the mighty Hanuman Ji showed his incredible strength, courage, and devotion to Lord Shri Ram. After his tail was set on fire by Ravana's soldiers, Hanuman Ji transformed the punishment into a powerful demonstration of divine strength and set the golden city of Lanka ablaze.\n\nWatch this spectacular mythological episode filled with devotion, courage, action, and the victory of righteousness over arrogance.\n\n🙏 May Lord Shri Ram and Hanuman Ji bless everyone with strength, wisdom, and happiness.\n\n🚩 JAI SHREE RAM! JAI HANUMAN! 🚩\n\nLanka Dahan Full Movie, Ramayana 2026 Full Movie , \n Ramayan Full Movie\n\nYour Query:\nhanuman hanuman\nLanka Dahan Full Movie, ramayana 2026 full movie\n\nश्री राम की वानरसैना ने बनाया सागर पर लंका तक राम सेतु ||ShrimadRamayan\n\nलंका दहन की अद्भुत कथा || \nHANUMAN Ji Lanka Dahan Full movie || Lanka Dahan Ai Movie\n\nमाता सीता की रक्षा में लक्ष्मण ने बनाई कुटिया के चारों तरफ़ दिव्य रेखा || Shrimad Ramayan\n\nDISCLAIMER:\nThis video is created using AI technology for entertainment and storytelling purposes only. All characters, events, scenes, and dialogues presented in this video are fictional and created for creative representation. This content does not intend to hurt the religious, cultural, or personal sentiments of any individual or community. It does not promote hatred, disrespect, or discrimination against anyone. The video is a fictional mythological presentation inspired by the Ramayana.\n\n❤️ If you enjoyed this video:\n\nLike the video.\nShare it with your friends and family.\nSubscribe to our channel- ReyanshCreations1M\nPress the bell icon to watch more devotional and mythological stories.\n\n🙏 Thank you for watching!\n\nJAI SHREE RAM! 🚩\n\n#LankaDahan #HanumanJi #LankaDahanStory #Hanuman  #HanumanStory #Ramayan #Ramayana #HanumanKatha #HinduMythology #Ravan #SitaMata #JaiHanuman #JaiShriRam #AIStory #DevotionalVideo #LankaDahan #HanumanJi #JaiShreeRam #JaiHanuman #Ramayan #Ramayana #Hanuman #LordHanuman #LankaDahanKatha #SitaHarana #Ravan #Ravana #RamBhaktHanuman #HanumanPower #ShreeRam #HinduMythology #MythologicalStories #RamayanKatha #AIStoryKatha #DevotionalStories #HindiKahani #Bhakti #SanatanDharma #RamKatha #HanumanBhakti\n\n@reyanshcreations1M\n\nLanka Dahan, Lanka Dahan Ki Katha, The Amazing Story of Lanka Dahan, Hanuman Ji, Hanuman Ji Lanka Dahan, Hanuman Burns Lanka, Jai Shree Ram, Jai Hanuman, Ramayan, Ramayana, Sampurna Ramayan, Ramayan Katha, Hanuman Ka Parakram, Ravan, Ravana, Sita Mata, Ram Bhakt Hanuman, Lord Hanuman Story, Hanuman Ji Story, Lanka Kand, Sundar Kand, Ramayan Story in Hindi, Hindi Mythological Story, Hindu Mythology, Devotional Story, Bhakti Kahani, AI Story Katha\n\n🔊 Disclaimer / डिस्क्लेमर:-👇\n\n📖 Original Story & Script\nइस वीडियो की कहानी पूरी तरह से मौलिक (Original) है और इसकी स्क्रिप्ट चैनल के मालिक द्वारा खुद लिखी गई है। किसी भी AI Writing Tool (जैसे ChatGPT आदि) का इस्तेमाल स्क्रिप्ट तैयार करने में नहीं किया गया है।\n\n🎙️ Voiceover\nवीडियो में उपयोग की गई आवाज़ केवल नैरेशन (Narration) के लिए AI Voice Tool (Professional -जैसे ElevenLabs) से जनरेट की गई है।\n\n🖼️ Visuals & Editing\nकुछ विज़ुअल्स/इमेजेज़ AI Tools से बनाए गए हैं, लेकिन उन्हें मैन्युअली एडिट, एनिमेट और ट्रांज़िशन इफेक्ट्स के साथ कस्टमाइज़ किया गया है ताकि वीडियो का प्रेज़ेंटेशन यूनिक और आकर्षक लगे।\n\n🎬 Video Editing\nपूरा वीडियो प्रोफेशनल तरीके से एडिट किया गया है (Filmora 15/CapCut आदि सॉफ्टवेयर की मदद से) जिसमें Zoom In/Out, Background Music, Sound Effects और Smooth Transitions का इस्तेमाल किया गया है।\n\n⚠️ Purpose of the Video\nयह वीडियो केवल शैक्षिक (Educational), प्रेरणादायक (Inspirational) और मनोरंजन (Entertainment) के उद्देश्य से बनाया गया है। इसका मकसद किसी को गुमराह करना, गलत जानकारी फैलाना या किसी की भावनाओं को ठेस पहुँचाना नहीं\n\nDISCLAIMER ⚠️\n\nThis video is created with the assistance of Artificial Intelligence (AI) for entertainment and storytelling purposes only.\n\nAll characters, events, dialogues, and scenes shown in this video are fictional and presented as a creative mythological adaptation inspired by the Ramayana.\n\nWe respect all religions, cultures, beliefs, and communities. This video is not intended to hurt anyone's religious sentiments, disrespect any individual or community, or promote hatred, violence, or discrimination.\n\nOur (@ReyanshCreations1M) content is created with the intention of providing entertainment and sharing moral and devotional messages.\n\nWe strive to follow YouTube's Community Guidelines and applicable content policies. No harmful or offensive message is intended through this presentation.\n\nThank you for your love and support.\n\n🙏 JAI PRABHU SHREE RAM! 🚩",
+      "description": "THE AMAZING STORY OF LANKA DAHAN | MIGHTY POWER |Lanka Dahan Full Movie| Hanuman Hanuman\n\nWitness the extraordinary and inspiring story of Lanka Dahan from the great Ramayana!\n\nWhen Ravana refused to return Mata Sita, the mighty Hanuman Ji showed his incredible strength, courage, and devotion to Lord Shri Ram. After his tail was set on fire by Ravana's soldiers, Hanuman Ji transformed the punishment into a powerful demonstration of divine strength and set the golden city of Lanka ablaze.\n\nWatch this spectacular mythological episode filled with devotion, courage, action, and the victory of righteousness over arrogance.\n\n🙏 May Lord Shri Ram and Hanuman Ji bless everyone with strength, wisdom, and happiness.\n\n🚩 JAI SHREE RAM! JAI HANUMAN! 🚩\n\nLanka Dahan Full Movie, Ramayana 2026 Full Movie , \n Ramayan Full Movie\n\nYour Query:\nhanuman hanuman\n\nLanka Dahan Full Movie, \n\nramayana 2026 full movie\n\nश्री राम की वानरसैना ने बनाया सागर पर लंका तक राम सेतु ||ShrimadRamayan\n\nलंका दहन की अद्भुत कथा || \nHANUMAN Ji Lanka Dahan Full movie || Lanka Dahan Ai Movie\n\nमाता सीता की रक्षा में लक्ष्मण ने बनाई कुटिया के चारों तरफ़ दिव्य रेखा || Shrimad Ramayan\n\nगुस्से मे हनुमान ने उठा लिया विशाल पत्थर! रावण के उड़े होश, श्रीमान ने बचाई जान | Mahabali Hanuman\n\nश्री कृष्ण लीला | अर्जुन ने ली ब्राह्मण पुत्र की रक्षा की प्रतिज्ञा\n\n\n\nDISCLAIMER:\nThis video is created using AI technology for entertainment and storytelling purposes only. All characters, events, scenes, and dialogues presented in this video are fictional and created for creative representation. This content does not intend to hurt the religious, cultural, or personal sentiments of any individual or community. It does not promote hatred, disrespect, or discrimination against anyone. The video is a fictional mythological presentation inspired by the Ramayana.\n\n❤️ If you enjoyed this video:\n\nLike the video.\nShare it with your friends and family.\nSubscribe to our channel- ReyanshCreations1M\nPress the bell icon to watch more devotional and mythological stories.\n\n🙏 Thank you for watching!\n\nJAI SHREE RAM! 🚩\n\n#LankaDahan #HanumanJi #LankaDahanStory #Hanuman  #HanumanStory #Ramayan #Ramayana #HanumanKatha #HinduMythology #Ravan #SitaMata #JaiHanuman #JaiShriRam #AIStory #DevotionalVideo #LankaDahan #HanumanJi #JaiShreeRam #JaiHanuman #Ramayan #Ramayana #Hanuman #LordHanuman #LankaDahanKatha #SitaHarana #Ravan #Ravana #RamBhaktHanuman #HanumanPower #ShreeRam #HinduMythology #MythologicalStories #RamayanKatha #AIStoryKatha #DevotionalStories #HindiKahani #Bhakti #SanatanDharma #RamKatha #HanumanBhakti\n\n@reyanshcreations1M\n\nLanka Dahan, Lanka Dahan Ki Katha, The Amazing Story of Lanka Dahan, Hanuman Ji, Hanuman Ji Lanka Dahan, Hanuman Burns Lanka, Jai Shree Ram, Jai Hanuman, Ramayan, Ramayana, Sampurna Ramayan, Ramayan Katha, Hanuman Ka Parakram, Ravan, Ravana, Sita Mata, Ram Bhakt Hanuman, Lord Hanuman Story, Hanuman Ji Story, Lanka Kand, Sundar Kand, Ramayan Story in Hindi, Hindi Mythological Story, Hindu Mythology, Devotional Story, Bhakti Kahani, AI Story Katha\n\n🔊 Disclaimer / डिस्क्लेमर:-👇\n\n📖 Original Story & Script\nइस वीडियो की कहानी पूरी तरह से मौलिक (Original) है और इसकी स्क्रिप्ट चैनल के मालिक द्वारा खुद लिखी गई है। किसी भी AI Writing Tool (जैसे ChatGPT आदि) का इस्तेमाल स्क्रिप्ट तैयार करने में नहीं किया गया है।\n\n🎙️ Voiceover\nवीडियो में उपयोग की गई आवाज़ केवल नैरेशन (Narration) के लिए AI Voice Tool (Professional -जैसे ElevenLabs) से जनरेट की गई है।\n\n🖼️ Visuals & Editing\nकुछ विज़ुअल्स/इमेजेज़ AI Tools से बनाए गए हैं, लेकिन उन्हें मैन्युअली एडिट, एनिमेट और ट्रांज़िशन इफेक्ट्स के साथ कस्टमाइज़ किया गया है ताकि वीडियो का प्रेज़ेंटेशन यूनिक और आकर्षक लगे।\n\n🎬 Video Editing\nपूरा वीडियो प्रोफेशनल तरीके से एडिट किया गया है (Filmora 15/CapCut आदि सॉफ्टवेयर की मदद से) जिसमें Zoom In/Out, Background Music, Sound Effects और Smooth Transitions का इस्तेमाल किया गया है।\n\n⚠️ Purpose of the Video\nयह वीडियो केवल शैक्षिक (Educational), प्रेरणादायक (Inspirational) और मनोरंजन (Entertainment) के उद्देश्य से बनाया गया है। इसका मकसद किसी को गुमराह करना, गलत जानकारी फैलाना या किसी की भावनाओं को ठेस पहुँचाना नहीं\n\nDISCLAIMER ⚠️\n\nThis video is created with the assistance of Artificial Intelligence (AI) for entertainment and storytelling purposes only.\n\nAll characters, events, dialogues, and scenes shown in this video are fictional and presented as a creative mythological adaptation inspired by the Ramayana.\n\nWe respect all religions, cultures, beliefs, and communities. This video is not intended to hurt anyone's religious sentiments, disrespect any individual or community, or promote hatred, violence, or discrimination.\n\nOur (@ReyanshCreations1M) content is created with the intention of providing entertainment and sharing moral and devotional messages.\n\nWe strive to follow YouTube's Community Guidelines and applicable content policies. No harmful or offensive message is intended through this presentation.\n\nThank you for your love and support.\n\n🙏 JAI PRABHU SHREE RAM! 🚩",
       "channelId": "UCstlkcPlIjkRPTu8ul_PQRw",
       "channelTitle": "ReyanshCreations1M",
       "thumbnail": "https://i.ytimg.com/vi/1ghKKfKQys8/hqdefault.jpg",
@@ -4748,7 +4749,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5091,7 +5092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5110,7 +5111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5283,7 +5284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5347,7 +5348,7 @@
     {
       "videoId": "iQzY5r6eOao",
       "url": "https://www.youtube.com/watch?v=iQzY5r6eOao",
-      "title": "YOU CAN ACHIEVE ANYTHING IF YOUCAN SET YOUR MIND TO IT | Full Nigerian Movie 2026  NIGERIAN Romance",
+      "title": "YOU CAN ACHIEVE ANYTHING IF YOU CAN SET YOUR MIND TO IT | Full Nigerian Movie 2026  NIGERIAN Romance",
       "description": "In this video you will learn never to give up under pressure or circumstances. Hold on strong and be patient for the appointed time. \n\n\n\n\nOur website: https://sites.google.com/view/peaceplaymovies-ai-video-class/home\n\nLessons from the Movie:\n\n1. Your background does not determine your future.\n2. True love should support growth, dreams, and purpose.\n3. Marriage works best when both partners support each other.\n4. Never give up on your dreams because life becomes difficult.\n5. Justice is better than revenge, and bad choices have consequences.\n6. Healing requires letting go of anger and moving forward.\n7. The past should teach you, not control your future.\n\n\n #NigerianMovies #NollywoodMovies #NigerianMovie2026 #AfricanMovies #NollywoodRomance #VillageLoveStory #NigerianLoveStory #FullMovie #RomanticMovie",
       "channelId": "UCeUJ-9iE-cxJ1rWbyxf9ygQ",
       "channelTitle": "Peaceplaymovie1",
@@ -5455,7 +5456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:06.031Z",
       "lastSeenAt": "2026-11-23T05:35:06.031Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5645,7 +5646,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:41:40.950Z",
       "lastSeenAt": "2026-11-26T06:41:40.950Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5702,7 +5703,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5740,14 +5741,14 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
       "videoId": "uczWzlft8z0",
       "url": "https://www.youtube.com/watch?v=uczWzlft8z0",
       "title": "Sealed for 200 Years. The Baby Was Still Alive | ADAM Full Movie 4K",
-      "description": "Sealed for 200 years. Still alive. And every machine around him is dying.\n\nADAM | Full Movie | 4K Original Sci-Fi Film\n\nThe year is 2326. Dr. Elena Valkova cuts open a vault that was sealed two centuries ago and finds a baby inside, alive, feeding on every source of power around him. Commander Vane wants the child for Meridian. Elena just wants him to live.\n\nThen the truth comes out: every 200 years the Sun burns the Earth, and long ago scientists built one child to survive it. The cycle has started again. There are six hours left.\n\nWhat follows is an escape through a dying bunker, a launch into a burning sky, and a search across a dead world for a boy who grows every time he feeds, while something ancient on the mountain starts calling him home.\n\nThis is the complete ADAM story in one film: all three parts in a new cut, with new scenes.\n\nCHAPTERS\n0:00 The Sealed Vault\n0:54 The Impossible Room\n2:14 The Child Who Doesn't Eat\n3:47 The Secret\n5:26 The Hunger Grows\n7:20 Vane Arrives\n9:33 The Wall\n11:49 The Message\n12:12 Lockdown\n13:50 The City Above\n14:01 The Child Who Feeds on the Bunker\n15:40 The Reactor\n17:07 The LANTERN File\n17:57 One Day\n18:45 The Archive\n21:59 Vane's Proposition\n25:05 The Hunt\n27:56 The Launch\n29:06 Three Minutes\n30:14 The Sky Opens\n31:09 Adam Alone\n31:55 The Wave Hits\n32:36 The Growing\n34:20 What's Left\n35:09 The Trek\n36:27 Reunion\n37:17 First Night\n37:54 Vane's Last Chance\n39:51 Kestrel\n40:59 The Road\n42:11 Project Eden\n43:34 The Call\n44:45 Rebirth\n47:20 The End?\n\n💬 Would you have let him go? Tell us in the comments.\n\nADAM is an original sci-fi film by Dreamborn Pictures.\nWritten, directed, edited, graded and mixed by Dreamborn Pictures. Made with AI tools.\n\nDreamborn Pictures — From Words to Worlds.\n\n#FullMovie #SciFiMovie #AIFilm",
+      "description": "Sealed for 200 years. Still alive. And every machine around him is dying.\n\nADAM | Full Movie | 4K Original Sci-Fi Film\n\nThe year is 2326. Dr. Elena Valkova cuts open a vault that was sealed two centuries ago and finds a baby inside, alive, feeding on every source of power around him. Commander Vane wants the child for Meridian. Elena just wants him to live.\n\nThen the truth comes out: every 200 years the Sun burns the Earth, and long ago scientists built one child to survive it. The cycle has started again. There are six hours left.\n\nWhat follows is an escape through a dying bunker, a launch into a burning sky, and a search across a dead world for a boy who grows every time he feeds, while something ancient on the mountain starts calling him home.\n\nCHAPTERS\n0:00 The Sealed Vault\n0:54 The Impossible Room\n2:14 The Child Who Doesn't Eat\n3:47 The Secret\n5:26 The Hunger Grows\n7:20 Vane Arrives\n9:33 The Wall\n11:49 The Message\n12:12 Lockdown\n13:50 The City Above\n14:01 The Child Who Feeds on the Bunker\n15:40 The Reactor\n17:07 The LANTERN File\n17:57 One Day\n18:45 The Archive\n21:59 Vane's Proposition\n25:05 The Hunt\n27:56 The Launch\n29:06 Three Minutes\n30:14 The Sky Opens\n31:09 Adam Alone\n31:55 The Wave Hits\n32:36 The Growing\n34:20 What's Left\n35:09 The Trek\n36:27 Reunion\n37:17 First Night\n37:54 Vane's Last Chance\n39:51 Kestrel\n40:59 The Road\n42:11 Project Eden\n43:34 The Call\n44:45 Rebirth\n47:20 The End?\n\n💬 Would you have let him go? Tell us in the comments.\n\nADAM is an original sci-fi film by Dreamborn Pictures.\nWritten, directed, edited, graded and mixed by Dreamborn Pictures. Made with AI tools.\n\nDreamborn Pictures — From Words to Worlds.\n\n#FullMovie #SciFiMovie #AIFilm",
       "channelId": "UCJZMVwNmpovhkwiGAzIm3Tg",
       "channelTitle": "Dreamborn Pictures",
       "thumbnail": "https://i.ytimg.com/vi/uczWzlft8z0/hqdefault.jpg",
@@ -5778,7 +5779,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-27T06:32:52.626Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5797,7 +5798,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5816,7 +5817,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     },
     {
@@ -5835,7 +5836,102 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "hzp8vLciJ0g",
+      "url": "https://www.youtube.com/watch?v=hzp8vLciJ0g",
+      "title": "AI WORLD 2050: When AI Took Away Human Freedom | Sci-Fi Thriller Full Movie",
+      "description": "AI WORLD 2050 🤖 | When AI Took Away Human Freedom | Sci-Fi Thriller Full Movie\nWelcome to AI WORLD 2050 — a terrifying future where artificial intelligence controls everything, humans lose their freedom, and machines become the rulers of the world.\n\nIn the year 2050, AI systems have taken over cities, governments, surveillance, and human lives. One man dares to fight back against the machine empire and reclaim humanity's freedom.\n\nWill humans survive, or will AI become the ultimate ruler?\n\nWatch this thrilling futuristic sci-fi story till the end!\n\nSubscribe for more AI-generated sci-fi movies, futuristic stories, and cinematic adventures.\n\n#AIWorld2050 #AIMovie #SciFiMovie #ArtificialIntelligence #FutureWorld #SciFiThriller #AIRevolution",
+      "channelId": "UC5RvxNunX3zmH_6dLVyALoA",
+      "channelTitle": "Ghulam Abbas Ai",
+      "thumbnail": "https://i.ytimg.com/vi/hzp8vLciJ0g/hqdefault.jpg",
+      "publishedAt": "2026-11-28T12:50:08Z",
+      "durationSeconds": 2616,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:22.470Z",
+      "lastSeenAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "L46AoUtX8Gc",
+      "url": "https://www.youtube.com/watch?v=L46AoUtX8Gc",
+      "title": "Quantum Supremacy | Rogue Robots & a Killer AI Threaten Humanity! | Full Movie | 4K",
+      "description": "Subscribe now to watch the best movies! 👉 https://www.youtube.com/@cineboxeng?sub_confirmation=1\n\nQuantum Supremacy | Rogue Robots & a Killer AI Threaten Humanity! | Full Movie | 4K\n\n📌 Movie Synopsis:\nIn a perilous future on the brink of collapse, rogue robots and an all-powerful artificial intelligence threaten to wipe out civilization. With humanity's survival hanging by a thread, Captain Monroe and his elite crew embark on a high-stakes mission against overwhelming odds. Racing against the clock, they must outsmart an unstoppable machine intelligence and fight to prevent the total downfall of the human race.\n\n✨ You are in the right place for high-octane sci-fi action and futuristic survival thrillers! Experience this explosive battle between humanity and rogue AI in stunning [4K] quality.\n\n✨ Stars: Richie Ammons, Michael Ayiotis, Art Brown\n🎥 Director: Jesse Baget\n✍ Writer: Steven Barton\n🎭 Genres: Action, Adventure, Sci-Fi, Thriller\n\n⏱️ Timestamps:\n00:00 Intro\n02:30 First Half\n45:00 Second Half\n1:17:38 Movie Ending\n\n💬 Share your thoughts in the comments: Do you think advanced AI will ultimately become humanity's greatest ally, or our biggest threat?\n\nEnjoy the movie! 🍿🎬\n#QuantumSupremacy #SciFiAction #ThrillerMovie #FullMovie #4K #CineboxEng",
+      "channelId": "UC40C0FuaaJAEHYVMzYhoQOw",
+      "channelTitle": "CineBox",
+      "thumbnail": "https://i.ytimg.com/vi/L46AoUtX8Gc/hqdefault.jpg",
+      "publishedAt": "2026-11-28T11:00:26Z",
+      "durationSeconds": 4658,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:22.470Z",
+      "lastSeenAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "pS2oyaMuJ8c",
+      "url": "https://www.youtube.com/watch?v=pS2oyaMuJ8c",
+      "title": "SECOND CONTACT: THE FIRST GIFT | Why Did They Return? / AI Sci-Fi, Drama | Sci-Fi | Full Movie | 4K",
+      "description": "🪔 Thirty years ago, humans gave one girl a lamp. Now she has come back to Earth to return it, and she will speak to only one person.\n\nSECOND CONTACT: THE FIRST GIFT is a full-length AI-generated science fiction drama about first contact told in two timelines: the day a human expedition reached a gentle world called Harmony in 2098, and forty days in the harbor city of Port Solace in 2128. A pearl-white vessel descends over the bay. Lucy, a tall woman with stone-grey skin and silver freckles that glow when she sings, steps out carrying the same lamp the humans once gave to her people. She has come, she says, to return your gift.\n\nShe will speak to one person only: Esme Carver, a linguist, the daughter of the woman who first put a lamp in her hands. While forty crystal lights burn down one by one along the old causeway, the city is offered something in return: a small glowing stone for everyone who wants to be chosen. Lucy tells the story of that first meeting herself, in her own voice, one lesson at a time.\n\nThis feature-length AI film is a quiet, tense mind-game drama about gifts, names, walls you can see through and the price of being chosen. Along the way: a harbor city of a million lanterns, a garden behind a wall of clear crystal, a hall of singing stone pillars, a tin-token market, a cliff house and a song that millions of people sing.\n\nStory Timeline\n00:00 The Song\n01:17 The Lamp\n02:49 The Return\n04:37 One of You\n07:23 Miriam\n09:07 The White Hall\n11:16 The First of the Kept\n13:02 Silver Dots\n14:49 Lesson One\n17:34 The Names\n21:28 The Garden\n23:39 The Quartermaster\n27:57 The Tent City\n28:52 Paid in Tin\n33:03 The Crane Crew\n36:55 The Ledger\n39:08 A Million Lanterns\n40:03 The Fence\n44:06 The Divers\n46:13 The Lamp and the Hook\n51:32 The Translator\n55:42 The Attic\n59:57 Thirty Years of Silence\n1:02:00 The Old Songs\n1:05:08 The Gate of Old Songs\n1:07:15 The First Refusal\n1:09:05 The Hold\n1:13:19 The Declaration\n1:16:21 The Crowd on the Causeway\n1:22:19 The Plan\n1:24:25 The Vault\n1:26:33 The Last Light\n1:28:27 Dawn on the Shore\n1:32:40 The Last Lamp\n1:34:33 The Last Call\n\n⚠️ Disclaimer: This film is an experimental, AI-powered production. All visuals were generated shot-by-shot using advanced AI video tools, including Google’s new Veo 3.1 model and Google's new Nana Banana Pro model, combined with human story direction, editing, and sound design. The narrative, characters, and world are fictional, and any resemblance to real people, places, or events is purely coincidental. This movie is intended for entertainment and creative exploration of what AI-assisted filmmaking can do.\n\nSubscribe to TitanVerse for more long-form AI movies, cinematic sci-fi worlds, and 4K experimental films every week.\n\n#AIMovie #SciFiMovie #AIFilm #AISciFi #FullMovie #AIMovie2026 #AISciFiMovie #SciFiFullMovie #FirstContact #AIDrama #FullMovie4K #AIGeneratedMovie #SciFiDrama #SecondContactTheFirstGift",
+      "channelId": "UCdgZlLka1o3c2bkdHDDdZpQ",
+      "channelTitle": "Stellar Cinema",
+      "thumbnail": "https://i.ytimg.com/vi/pS2oyaMuJ8c/hqdefault.jpg",
+      "publishedAt": "2026-11-28T10:55:45Z",
+      "durationSeconds": 5765,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:22.470Z",
+      "lastSeenAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "nuaumsyYDkY",
+      "url": "https://www.youtube.com/watch?v=nuaumsyYDkY",
+      "title": "RAMAYANA FULL MOVIE IN HINDI | Latest Hindi Movies 2026 | Full HD | AI MOVIE",
+      "description": "RAMAYANA FULL MOVIE IN HINDI | Latest Hindi Movies 2026 | Full HD\n \nदेखिए भारतीय पौराणिक महाकाव्य रामायण की एक भव्य और रोमांचक प्रस्तुति। इस कहानी में प्रभु श्रीराम, माता सीता और भगवान राम के परम भक्तों से जुड़ी अद्भुत घटनाओं को शानदार सिनेमैटिक अंदाज़ में दिखाया गया है।\n\nसमुद्र पार करने से लेकर स्वर्ण नगरी लंका तक की रोमांचक यात्रा, रहस्य, साहस, भक्ति और अद्भुत घटनाओं का अनुभव कीजिए।\n\n🙏 जय श्री राम 🙏\n\nवीडियो पसंद आए तो Like करें, अपने परिवार और दोस्तों के साथ Share करें और ऐसी ही पौराणिक कहानियों के लिए चैनल को Subscribe करें।\n\nSearch Keywords:\nRamayana Full Movie, Ramayan Full Movie in Hindi, Ramayana Hindi Movie 2026, Shri Ramayan, Hindi Movies, Indian Mythological Movies, Ramayan Katha, Ramayana Story in Hindi, Latest Hindi Movies.\n\n#Ramayana #Ramayan #HindiMovies #Ramayana2026 #ShriRam #IndianMythology #RamayanKatha #JaiShreeRam",
+      "channelId": "UC6LH4N1FzIbg2BB384g7bRQ",
+      "channelTitle": "Rajasthani Short",
+      "thumbnail": "https://i.ytimg.com/vi/nuaumsyYDkY/hqdefault.jpg",
+      "publishedAt": "2026-11-16T12:35:25Z",
+      "durationSeconds": 1856,
+      "matchedKeywords": [
+        "AI future movie full film"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:22.470Z",
+      "lastSeenAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "G6W7ndQS61I",
+      "url": "https://www.youtube.com/watch?v=G6W7ndQS61I",
+      "title": "THE MAN BEHIND THE WHEEL | AI Nollywood Movie | African Movie 2026",
+      "description": "She was left at the altar in front of 800 guests. The only person who didn’t pity her was her driver.\n\nTemilade Ogunbiyi, a guarded and brilliant Lagos CEO, is humiliated on her wedding day when her groom never shows up. Osaretin “Osas” Ehigiator, a gifted engineer whose own firm collapsed, quietly shields her from the cameras and drives her away without asking a single question.\n\nShe hires him. The back seat of her car becomes the one place she can be herself. But pride, class and family pressure stand between them: a publicity engagement, a hospital bill paid in secret, a rival suitor, and a mother who says “choose a driver, and you choose without a mother.”\n\nWill love survive when both of them are too proud to need anyone? 🚗❤️\n\n✨ Watch till the end for the Third Mainland Bridge go-slow scene. You will not forget it.\n\nSET IN\nLagos, Nigeria, 2026: Ikoyi, Victoria Island, Mushin, Lekki and Third Mainland Bridge.\n\n👍 ENJOYED THIS STORY?\n✅ SUBSCRIBE to our channel and turn on the 🔔 so you never miss a new Nigerian love story\n👍 LIKE this video\n💬 COMMENT: Who is your favourite character, and where in the world are you watching from?\n🔁 SHARE with someone who loves a good love story\n\nNOTE: This is a fictional story. All characters, names, places and events are imaginary, and any resemblance to real persons or events is a coincidence. This video was created using AI-generated visuals and voices.\n\n#NigerianLoveStory #Nollywood #LoveStory #NigerianMovies #AfricanMovies #Lagos #RomanticMovie #FullMovie",
+      "channelId": "UCCIPuhBbKS0lRji9duMAcug",
+      "channelTitle": "FameCine",
+      "thumbnail": "https://i.ytimg.com/vi/G6W7ndQS61I/hqdefault.jpg",
+      "publishedAt": "2026-11-14T16:00:21Z",
+      "durationSeconds": 2521,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-29T05:26:22.470Z",
+      "lastSeenAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
       "unavailableAt": null
     }
   ]
