@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:26:47.892Z",
+  "generatedAt": "2026-11-30T05:58:39.300Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +149,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -530,7 +530,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-11-27T06:33:13.902Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -704,7 +704,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -819,7 +819,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -835,11 +835,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
+      "unavailableAt": "2026-11-30T05:58:39.300Z"
     },
     {
       "videoId": "KdlFjngvUy8",
@@ -847,7 +847,7 @@
       "title": "CRONOS: MI MÁQUINA DEL TIEMPO | Película de ciencia ficción creada con IA",
       "description": "CRONOS: MI MÁQUINA DEL TIEMPO | Película de ciencia ficción creada con IA\n\n¿Y si pudieras viajar a través del tiempo y descubrir que el futuro esconde un peligro capaz de cambiar toda la historia de la humanidad?\n\n🚀 CRONOS: Mi máquina del tiempo es una película original de ciencia ficción, aventura, acción y misterio, creada con inteligencia artificial.\n\nAcompaña a Pedro en una aventura extraordinaria a través de distintas épocas, desde el pasado hasta un futuro dominado por una poderosa organización que pretende controlar el tiempo.\n\n⚡ Viajes temporales, persecuciones, tecnología futurista, secretos ocultos y una misión que podría cambiar el destino de la humanidad.\n\n🎬 Sobre esta producción: Esta es una película original creada utilizando herramientas de inteligencia artificial. La apariencia visual del protagonista puede cambiar entre escenas debido a la generación de imágenes y videos con IA; sin embargo, la intención de la historia es que sea el mismo personaje durante toda la aventura.\n\nEsta es mi primera película después de crear documentales y contar historias. Un nuevo paso en mi camino como creador independiente.\n\n🙏 Gracias por ver mi trabajo. Si disfrutas la ciencia ficción, la aventura y los viajes en el tiempo, suscríbete al canal, comparte esta película y deja tu comentario.\n\n¿A qué época viajarías si tuvieras una máquina del tiempo?\n\n© Pedro Andrade. Historia y producción original.\n\n#CRONOS #PeliculaDeCienciaFiccion #InteligenciaArtificial #ViajesEnElTiempo #PeliculasEnEspañol",
       "channelId": "UCeK7sNuV41Dl9Wf8IjxO-GQ",
-      "channelTitle": "Pedro Andr",
+      "channelTitle": "Pedro Andrade Official",
       "thumbnail": "https://i.ytimg.com/vi/KdlFjngvUy8/hqdefault.jpg",
       "publishedAt": "2026-10-27T16:00:06Z",
       "durationSeconds": 2862,
@@ -857,7 +857,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -972,7 +972,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -992,7 +992,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1087,7 +1087,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1106,7 +1106,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1125,7 +1125,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1144,7 +1144,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1399,7 +1399,7 @@
     {
       "videoId": "KS3OuLPk3Fs",
       "url": "https://www.youtube.com/watch?v=KS3OuLPk3Fs",
-      "title": "\"Perseo Enfrenta a CRONOS, el Titán de Lava | Furia de Titanes 2 Película Completa en Español\" ",
+      "title": "🔴 EN VIVO PERSEO Y  EL TITÁN  DE LAVA / PARTE 2 Película Completa en ESPAÑOL LATINO  🎬 ",
       "description": "⚠️ Obra de ficción original creada con inteligencia artificial, inspirada en la mitología griega. Personajes, historia y escenas son producto de nuestra imaginación. No tiene relación con ningún estudio ni película comercial.\n\n🎬 FURIA DE TITANES 2 PELÍCULA COMPLETA EN ESPAÑOL LATINO. Perseo y sus guerreros cruzan el Tártaro, enfrentan al Minotauro en el laberinto y se miran cara a cara con el titán Cronos en una aventura épica de mitología griega.\n\n⏱️ Duración: 1 hora y 1 minuto, los 4 episodios completos sin cortes.\n\n🔥 Batallas, monstruos, poderes y fantasía en una película de acción cinematográfica. Si te gustan las películas de mitología griega, fantasía épica y aventura en español latino, esta historia es para ti.\n\n📺 ¿Te perdiste la primera parte? Búscala en nuestro canal y mira la saga completa.\n👍 Dale like, 💬 cuéntanos en los comentarios qué escena fue tu favorita y 🔔 suscríbete para no perderte la siguiente película.\n\n⚠️ Obra de ficción original creada con inteligencia artificial, inspirada en la mitología griega. Personajes, historia y escenas son producto de nuestra imaginación. No tiene relación con ningún estudio ni película comercial.\n\n#PeliculaCompleta #FuriaDeTitanes2 #PeliculasEnEspañolLatino #MitologiaGriega #PeliculasDeFantasia #PeliculasDeAccion #PeliculaEpica #Perseo #Cronos #Minotauro #PeliculasDeMitologia #CineLatino #PeliculaEnEspañol #AventuraEpica #FantasiaEpica\n\npelícula completa en español latino, furia de titanes 2, furia de titanes 2 película completa, furia de titanes 2 español latino, furia de titanes, perseo y cronos, perseo, cronos, el minotauro, laberinto del minotauro, el tártaro, mitología griega, películas de mitología griega, películas de fantasía, películas de acción, película épica, películas en español latino, película completa en español, películas completas, aventura épica, impacto divino\n\n⏱️ CAPÍTULOS\n00:00 Episodio 1\n15:00 Episodio 2\n30:00 Episodio 3\n45:00 Episodio 4",
       "channelId": "UC7YjYN43c41Lco6kNo1mfBw",
       "channelTitle": " IMPACTO DIVINO Cinematic Estudios",
@@ -1450,7 +1450,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1471,7 +1471,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1510,7 +1510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:02.470Z",
       "lastSeenAt": "2026-11-21T05:29:02.470Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1529,7 +1529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:35.204Z",
       "lastSeenAt": "2026-11-22T04:54:35.204Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1548,7 +1548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1567,7 +1567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1624,7 +1624,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1662,7 +1662,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:06.169Z",
       "lastSeenAt": "2026-11-28T06:08:06.169Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1710,16 +1710,16 @@
       "description": "Disclaimer \n\nEsta es una obra de ficción original de Impacto Divino, inspirada en la mitología griega. Los personajes, la historia y las escenas fueron creados por nosotros con herramientas de inteligencia artificial y edición digital. No tiene relación con ningún estudio cinematográfico ni marca registrada. Es contenido hecho con fines de entretenimiento.\n\n\n🔥 ¡Bienvenidos al en vivo de Furia de Titanes Parte 2! ⚡ Gracias por acompañarnos, familia. Déjenos en el chat de dónde nos ven y cuál es su personaje favorito. 💬 Y si todavía no está suscrito, suscríbase y active la campanita 🔔 para no perderse las próximas películas y novelas. ¡Que empiece la batalla! ⚔️\n\n#PelículasEnVivo #PelículasCompletas #EspañolLatino #TelenovelasCompletas #NovelasEnEspañol #ShortFilm",
       "channelId": "UC7YjYN43c41Lco6kNo1mfBw",
       "channelTitle": " IMPACTO DIVINO Cinematic Estudios",
-      "thumbnail": "https://i.ytimg.com/vi/fLb_wlYbZEs/hqdefault.jpg?v=6b0b1985",
-      "publishedAt": "2026-11-28T18:12:18Z",
-      "durationSeconds": 3761,
+      "thumbnail": "https://i.ytimg.com/vi/fLb_wlYbZEs/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:38:50Z",
+      "durationSeconds": 3763,
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1757,7 +1757,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1776,7 +1776,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1796,7 +1796,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     },
     {
@@ -1834,7 +1834,45 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Ih6RgsNwTdg",
+      "url": "https://www.youtube.com/watch?v=Ih6RgsNwTdg",
+      "title": "La dejaron PLANTADA en el altar… y se casó con el hombre más ODIADO del pueblo 😭💔 Película Completa",
+      "description": "La dejaron plantada en el altar delante de todo el pueblo… y esa misma noche se casó con Tomás, el hombre que todos llaman criminal. Una novela completa de amor, venganza y una verdad que el pueblo calló durante ocho años.\n\nHistoria de ficción. Personajes e imágenes generados con inteligencia artificial.\n\nCapítulos:\n0:00 Plantada en el altar\n1:43 La promesa de Julián\n4:02 El hombre de la camioneta\n6:03 La kermés\n7:12 «Sí. Acepto»\n8:48 Ocho años preso\n10:43 La maleta\n13:15 La deuda\n15:46 Humillada en la plaza\n17:06 El parto en el establo\n21:08 El mercado de Uruapan\n22:59 Bajo las estrellas\n25:38 Julián vuelve\n28:58 Veneno en el establo\n32:29 La carta\n33:34 Bajo la lluvia\n37:15 El bidón vacío\n39:14 Lo que vio Ernesto\n41:15 La asamblea\n44:34 «Cásate conmigo otra vez»\n46:49 La boda\n\nMúsica: Content Creator Templates y Mixkit (licencias libres de regalías).\n\n🎬 Película completa, de principio a fin, en un solo video. Sin capítulos, sin esperar segundas partes.\n\n❤️ En Corazón de Novela cada película es una historia distinta de amor, traición y revancha, donde la verdad siempre sale a la luz.\n\n🔔 Suscríbete y activa la campanita para que la próxima película te llegue primero.\n👉 ¿Te gustó? Dime en los comentarios qué personaje merecía un castigo peor.\n\n⚠️ Historia de ficción. Los personajes, sus voces y sus imágenes se crearon con inteligencia artificial. Cualquier parecido con personas o hechos reales es coincidencia.\n\n#películacompleta #novelacompleta #telenovela",
+      "channelId": "UCV2o5jhBIPUF-1Gj26OncWw",
+      "channelTitle": "Corazon Novela",
+      "thumbnail": "https://i.ytimg.com/vi/Ih6RgsNwTdg/hqdefault.jpg",
+      "publishedAt": "2026-11-27T11:00:00Z",
+      "durationSeconds": 2916,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:39.300Z",
+      "lastSeenAt": "2026-11-30T05:58:39.300Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "GkzcHJ35kz0",
+      "url": "https://www.youtube.com/watch?v=GkzcHJ35kz0",
+      "title": "PROMESAS ROTAS | Película Turca Completa en Español | Drama y Traición",
+      "description": "💔 PROMESAS ROTAS | Película completa en español\n\n¿Qué ocurre cuando la persona en la que más confías se convierte en la causa de tu mayor dolor?\n\nNil, una reconocida doctora, dedica su vida a salvar corazones sin imaginar que el suyo está a punto de romperse. El descubrimiento de un pequeño secreto transforma su matrimonio con Kerem y la obliga a enfrentarse a una verdad que cambiará su vida para siempre.\n\nEntre promesas incumplidas, secretos, traiciones y nuevas oportunidades, Nil deberá decidir si seguir viviendo en el pasado o encontrar el valor para escribir su propia historia.\n\nUna emocionante película original inspirada en los dramas turcos, sobre el amor, la lealtad, el arrepentimiento, la dignidad y las segundas oportunidades.\n\n🎬 Película completa en español.\n💬 Subtítulos disponibles en español.\n\n❤️ Si te gustan las historias llenas de emociones, secretos familiares y giros inesperados, suscríbete a Pasiones Turcas.\n\n🔔 Nuevas películas cada domingo.\n\n👉 https://www.youtube.com/@pasionesturcasofficial\n\nEsta película es una obra de ficción original, realizada con herramientas de inteligencia artificial bajo dirección creativa humana.\n\n#PromesasRotas #PasionesTurcas #PeliculasTurcas #DramaTurco #PeliculasEnEspañol",
+      "channelId": "UCx6oSGr9f9aEe4IT6ISrk4A",
+      "channelTitle": "Pasiones Turcas",
+      "thumbnail": "https://i.ytimg.com/vi/GkzcHJ35kz0/hqdefault.jpg",
+      "publishedAt": "2026-11-29T01:00:14Z",
+      "durationSeconds": 2500,
+      "matchedKeywords": [
+        "drama IA película completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:39.300Z",
+      "lastSeenAt": "2026-11-30T05:58:39.300Z",
+      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
       "unavailableAt": null
     }
   ]

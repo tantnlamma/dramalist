@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:26:22.470Z",
+  "generatedAt": "2026-11-30T05:58:16.284Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -168,7 +168,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -383,7 +383,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -614,7 +614,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -712,7 +712,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -773,7 +773,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -1047,7 +1047,7 @@
       "status": "available",
       "discoveredAt": "2026-10-16T02:58:56.152Z",
       "lastSeenAt": "2026-10-16T02:58:56.152Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -1318,7 +1318,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -1625,7 +1625,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:27.685Z",
       "lastSeenAt": "2026-10-19T03:05:27.685Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -1664,7 +1664,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:27.685Z",
       "lastSeenAt": "2026-10-19T03:05:27.685Z",
-      "lastVerifiedAt": "2026-11-26T06:41:40.950Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -2695,7 +2695,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:31.139Z",
       "lastSeenAt": "2026-10-26T03:01:31.139Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -2792,7 +2792,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:36.755Z",
       "lastSeenAt": "2026-10-27T03:33:36.755Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3232,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3348,7 +3348,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-11-26T06:41:40.950Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3387,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3616,7 +3616,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3733,7 +3733,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3752,7 +3752,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3771,7 +3771,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -3810,7 +3810,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4095,7 +4095,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4171,7 +4171,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4228,7 +4228,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4266,7 +4266,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-11-28T06:07:40.500Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4325,7 +4325,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4401,7 +4401,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4535,7 +4535,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4575,7 +4575,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4651,7 +4651,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4691,7 +4691,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4749,7 +4749,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -4936,11 +4936,11 @@
       "matchedKeywords": [
         "artificial intelligence full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-18T05:47:15.124Z",
       "lastSeenAt": "2026-11-18T05:47:15.124Z",
-      "lastVerifiedAt": "2026-11-18T05:47:15.124Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "unavailableAt": "2026-11-30T05:58:16.284Z"
     },
     {
       "videoId": "X9MtbkQmNAo",
@@ -5111,7 +5111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5284,7 +5284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5456,7 +5456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:06.031Z",
       "lastSeenAt": "2026-11-23T05:35:06.031Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5501,7 +5501,7 @@
       "videoId": "LcENA8vrtaQ",
       "url": "https://www.youtube.com/watch?v=LcENA8vrtaQ",
       "title": "He Adopted a Baby Dragon - FULL MOVIES 4K",
-      "description": "A movie marathon, starting with the incredible story of a lonely hunter who adopted a baby dragon.\n\n\nCreated with Dreamina AI\n@dreamina_ai\n\n#DreaminaCPP @dreamina_cpp\n#dreamina #dreaminacreators",
+      "description": "🚨 Our channel has been demonetized, and we need your help to keep making movies. Please check the link: https://x.com/Neural_PicTV\n\nA movie marathon, starting with the incredible story of a lonely hunter who adopted a baby dragon.\n\n\nCreated with Dreamina AI\n@dreamina_ai\n\n#DreaminaCPP @dreamina_cpp\n#dreamina #dreaminacreators",
       "channelId": "UCS97ctTfb7CxQvUGCAfbu2g",
       "channelTitle": "Neural Pictures",
       "thumbnail": "https://i.ytimg.com/vi/LcENA8vrtaQ/hqdefault.jpg",
@@ -5510,11 +5510,11 @@
       "matchedKeywords": [
         "AI science fiction drama full movie"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-24T08:12:54.314Z",
-      "lastSeenAt": "2026-11-24T08:12:54.314Z",
-      "lastVerifiedAt": "2026-11-27T06:32:52.626Z",
-      "unavailableAt": "2026-11-27T06:32:52.626Z"
+      "lastSeenAt": "2026-11-30T05:58:16.284Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "unavailableAt": null
     },
     {
       "videoId": "zc_WcKjER48",
@@ -5551,7 +5551,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:12:54.314Z",
       "lastSeenAt": "2026-11-24T08:12:54.314Z",
-      "lastVerifiedAt": "2026-11-25T06:50:29.009Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5741,14 +5741,14 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
       "videoId": "uczWzlft8z0",
       "url": "https://www.youtube.com/watch?v=uczWzlft8z0",
       "title": "Sealed for 200 Years. The Baby Was Still Alive | ADAM Full Movie 4K",
-      "description": "Sealed for 200 years. Still alive. And every machine around him is dying.\n\nADAM | Full Movie | 4K Original Sci-Fi Film\n\nThe year is 2326. Dr. Elena Valkova cuts open a vault that was sealed two centuries ago and finds a baby inside, alive, feeding on every source of power around him. Commander Vane wants the child for Meridian. Elena just wants him to live.\n\nThen the truth comes out: every 200 years the Sun burns the Earth, and long ago scientists built one child to survive it. The cycle has started again. There are six hours left.\n\nWhat follows is an escape through a dying bunker, a launch into a burning sky, and a search across a dead world for a boy who grows every time he feeds, while something ancient on the mountain starts calling him home.\n\nCHAPTERS\n0:00 The Sealed Vault\n0:54 The Impossible Room\n2:14 The Child Who Doesn't Eat\n3:47 The Secret\n5:26 The Hunger Grows\n7:20 Vane Arrives\n9:33 The Wall\n11:49 The Message\n12:12 Lockdown\n13:50 The City Above\n14:01 The Child Who Feeds on the Bunker\n15:40 The Reactor\n17:07 The LANTERN File\n17:57 One Day\n18:45 The Archive\n21:59 Vane's Proposition\n25:05 The Hunt\n27:56 The Launch\n29:06 Three Minutes\n30:14 The Sky Opens\n31:09 Adam Alone\n31:55 The Wave Hits\n32:36 The Growing\n34:20 What's Left\n35:09 The Trek\n36:27 Reunion\n37:17 First Night\n37:54 Vane's Last Chance\n39:51 Kestrel\n40:59 The Road\n42:11 Project Eden\n43:34 The Call\n44:45 Rebirth\n47:20 The End?\n\n💬 Would you have let him go? Tell us in the comments.\n\nADAM is an original sci-fi film by Dreamborn Pictures.\nWritten, directed, edited, graded and mixed by Dreamborn Pictures. Made with AI tools.\n\nDreamborn Pictures — From Words to Worlds.\n\n#FullMovie #SciFiMovie #AIFilm",
+      "description": "Sealed for 200 years. Still alive. And every machine around him is dying.\n\nADAM | Full Movie | 4K Original Sci-Fi Film\n\nThe year is 2326. Dr. Elena Valkova cuts open a vault that was sealed two centuries ago and finds a baby inside, alive, feeding on every source of power around him. Commander Vane wants the child for Meridian. Elena just wants him to live.\n\nThen the truth comes out: every 200 years the Sun burns the Earth, and long ago scientists built one child to survive it. The cycle has started again. There are six hours left.\n\nWhat follows is an escape through a dying bunker, a launch into a burning sky, and a search across a dead world for a boy who grows every time he feeds, while something ancient on the mountain starts calling him home.\n\nCHAPTERS\n0:00 The Sealed Vault\n0:54 The Impossible Room\n2:14 The Child Who Doesn't Eat\n3:47 The Secret\n5:26 The Hunger Grows\n7:20 Vane Arrives\n9:33 The Wall\n11:49 The Message\n12:12 Lockdown\n13:50 The City Above\n14:01 The Child Who Feeds on the Bunker\n15:40 The Reactor\n17:07 The LANTERN File\n17:57 One Day\n18:45 The Archive\n21:59 Vane's Proposition\n25:05 The Hunt\n27:56 The Launch\n29:06 Three Minutes\n30:14 The Sky Opens\n31:09 Adam Alone\n31:55 The Wave Hits\n32:36 The Growing\n34:20 What's Left\n35:09 The Trek\n36:27 Reunion\n37:17 First Night\n37:54 Vane's Last Chance\n39:51 Kestrel\n40:59 The Road\n42:11 Project Eden\n43:34 The Call\n44:45 Rebirth\n47:20 The End?\n\n💬 Would you have let him go? Tell us in the comments.\n\nADAM is an original sci-fi film by Dreamborn Pictures. Written and directed by Dreamborn Pictures. Images, video and voices created with AI tools.\n\nDreamborn Pictures — From Words to Worlds.\n\n#FullMovie #SciFiMovie #AIFilm",
       "channelId": "UCJZMVwNmpovhkwiGAzIm3Tg",
       "channelTitle": "Dreamborn Pictures",
       "thumbnail": "https://i.ytimg.com/vi/uczWzlft8z0/hqdefault.jpg",
@@ -5779,7 +5779,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5798,7 +5798,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5817,7 +5817,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5836,7 +5836,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5855,7 +5855,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5874,7 +5874,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5893,7 +5893,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5912,7 +5912,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     },
     {
@@ -5931,7 +5931,83 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-11-29T05:26:22.470Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Ols1psnu9sQ",
+      "url": "https://www.youtube.com/watch?v=Ols1psnu9sQ",
+      "title": "Rajnikanth Robot Indiran (2010) Full Movie  Hindi Dubbed Movie",
+      "description": "Rajnikanth Robot indiran (2010) Full Movie Hindi Dubbed Movie\n\n#Indiran #Robot #Enthiran #Indiran2010 #Rajinikanth #AishwaryaRai #HindiDubbed #HindiMovie #SouthIndianMovie #SouthMovie #TamilMovie #HindiDubbedMovie #FullMovie #ActionMovie #SciFiMovie #RobotMovie #RajinikanthMovie #AishwaryaRaiBachchan #Shankar #IndianCinema #TamilCinema #BlockbusterMovie #SuperhitMovie #DubbedMovie #SouthIndianCinema #MovieTime #Movies #FullHindiMovie #HindiCinema #IndianMovies • #Enthiran #RobotMovie #Rajinikanth #Chitti #ChittiRobot #Vaseegaran #AishwaryaRai\n#Shankar #ARRahman",
+      "channelId": "UC-q3JbNIii4_9Vtnzme8LAw",
+      "channelTitle": "Natural_Life",
+      "thumbnail": "https://i.ytimg.com/vi/Ols1psnu9sQ/hqdefault.jpg",
+      "publishedAt": "2026-10-15T11:45:12Z",
+      "durationSeconds": 8348,
+      "matchedKeywords": [
+        "robot android drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:16.284Z",
+      "lastSeenAt": "2026-11-30T05:58:16.284Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ynK-0mgmQqY",
+      "url": "https://www.youtube.com/watch?v=ynK-0mgmQqY",
+      "title": "Ishq Ki Manzil || Complete Ai Drama || Pakistani Drama || Pakistani Serial  || AI Drama",
+      "description": "Ishq Ki Manzil | A Heart-Touching Romantic Urdu Drama | AI Drama\n\nWelcome to AI Drama!\n\nPresenting \"Ishq Ki Manzil\", a heart-touching romantic Urdu drama about love, trust, sacrifice, destiny, and the power of true relationships.\n\nManiba, an innocent village girl, finds herself trapped in a cruel conspiracy that threatens her honor and life. When everyone turns against her, a man named Faris stands up to protect her and accepts her as his wife to save her life.\n\nWhat begins as an unexpected marriage slowly turns into a beautiful love story. But destiny has another test waiting for them. A sudden accident separates the two lovers, leaving Maniba waiting for the man who promised to return.\n\nWill Faris wake up and remember his beloved wife? Will their love overcome the pain of separation? And will Maniba finally reach her destination of love?\n\nWatch Ishq Ki Manzil till the end to discover a beautiful story of unconditional love, patience, and an unbreakable bond.\n\n❤️ Drama Name: Ishq Ki Manzil\n🎬 Channel: AI Drama\n💕 Genre: Romantic Drama | Emotional Story | Family Drama | Love Story\n🌸 Language: Urdu\n\nIf you enjoy emotional love stories and romantic Urdu dramas, don't forget to:\n\n👍 Like the video\n💬 Share your thoughts in the comments\n🔔 Subscribe to AI Drama and turn on notifications for more AI-generated dramas and beautiful stories.\n\nThank you for watching!\n\n#IshqKiManzil #AIDrama #PakistaniDramaSerial #PakistaniSerial #newpakistanidrama #newdrama #aivideo #AiNovelDrama #PakistaniRomanticDrama #UrduDrama #RomanticDrama #UrduLoveStory #EmotionalDrama #AIStory  #PakistaniDrama",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/ynK-0mgmQqY/hqdefault.jpg",
+      "publishedAt": "2026-11-06T13:30:12Z",
+      "durationSeconds": 1942,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:16.284Z",
+      "lastSeenAt": "2026-11-30T05:58:16.284Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ymlMDD7b0IU",
+      "url": "https://www.youtube.com/watch?v=ymlMDD7b0IU",
+      "title": "She Woke Up Before Humanity Existed | TERMINATOR: FIRST DAY OF HUMANITY | Full Movie 4K 2026",
+      "description": "What if humanity had one last battle against Skynet? \n\n⚠️This is a fan-made, feature-length continuation set after the events of the original Terminator saga — a story about memory, identity, and what's left of someone when the war finally ends.⚠️\n\nA volcano is waking. A meteor is on its way. A tribe of humans, on what could be the first day of humanity, is about to learn what the machine really is. But she is not alone: something older is watching from above.\n\nWhat does a creator owe its creation? Watch to the end. The final minutes change everything about the war you thought you knew.\n\n0:00 The assault on the fortress\n6:18 The aftermath of the jump\n13:33 Debating the final mission\n22:55 The portal reactivation\n34:26 The machine's redemption\n50:13 Observing the human future\n\nIn this film:\n\nThe last battle between humanity and the machines\nSkynet thrown back to the age of the dinosaurs, 65 million years ago\nA volcano, a meteor and the extinction of the dinosaurs\nA tribe, a cave and the first day of humanity\nThe Entity: a faceless watcher with a halo and a black void for a face\nThe creators, a laboratory of living samples, and the choice that decided humanity\nThe discovery in the future that changes the war\n\nThis is Terminator: After Skynet, a series that follows what happens after the machines won. New episodes arrive soon. Subscribe and turn on notifications so you don't miss the next one.\n\nTerminator Extinction, Terminator fan film, Terminator full movie, Skynet dinosaurs, Skynet prehistoric, Skynet origin, 65 million years ago, first day of humanity, last battle of humanity, Terminator after Skynet, Terminator story, Skynet and humanity, what does a creator owe its creation, AI movie, sci-fi fan film.",
+      "channelId": "UCkrctyUi_Yg1xwNfLIIw5yQ",
+      "channelTitle": "Terminator | After Skynet",
+      "thumbnail": "https://i.ytimg.com/vi/ymlMDD7b0IU/hqdefault.jpg",
+      "publishedAt": "2026-10-19T18:00:27Z",
+      "durationSeconds": 3601,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:16.284Z",
+      "lastSeenAt": "2026-11-30T05:58:16.284Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3gDxJQc6CTQ",
+      "url": "https://www.youtube.com/watch?v=3gDxJQc6CTQ",
+      "title": "Kubiayai Kuliahnya, Dia Bawa Tunangan | Drama Pendek Bikin Nangis",
+      "description": "Bertahun-tahun Ayu bekerja keras menjual kue di pasar desa. Bangun sebelum subuh, menahan lapar, kehujanan saat mengantar dagangan, bahkan rela menjaminkan BPKB motor peninggalan ayahnya demi satu tujuan: membiayai kuliah Bagas, lelaki yang dicintainya, sampai berhasil mendapatkan pekerjaan.\n\nAyu tidak pernah meminta kemewahan.\n\nIa hanya ingin Bagas menepati satu janji sederhana: menikah dengannya setelah berhasil.\n\nNamun, saat Bagas akhirnya pulang dari kota, Ayu justru melihat seorang perempuan cantik dan kaya berdiri di samping lelaki yang selama ini diperjuangkannya.\n\nPerempuan itu bernama Sisca.\n\nDan di jari Sisca melingkar sebuah cincin yang dibelikan Bagas.\n\nCincin yang seharusnya menjadi lambang masa depan Ayu bersama Bagas.\n\nLebih menyakitkan lagi, Bagas datang membawa amplop berisi 40 juta rupiah, seolah seluruh keringat, air mata, rasa lapar, dan pengorbanan Ayu selama bertahun-tahun bisa diganti dengan uang.\n\nAyu bisa memohon. Bisa menangis dan meminta Bagas kembali. Bisa menerima uang itu lalu mengubur semua rasa sakitnya.\n\nTetapi keputusan Ayu justru membuat Bagas dan Sisca terkejut.\n\nApa yang Ayu lakukan terhadap uang 40 juta itu?\n\nDan bagaimana nasib perempuan penjual kue sederhana setelah ditinggalkan lelaki yang telah ia perjuangkan sampai sukses?\n\n“Kubiayai Sampai Sukses, Dia Bawa Tunangan” adalah film drama pendek Indonesia tentang cinta, pengkhianatan, pengorbanan, perjuangan hidup, kesetiaan, keluarga, dan harga diri seorang perempuan.\n\nIni bukan hanya kisah cinta menyedihkan tentang lelaki yang melupakan pengorbanan kekasihnya.\n\nIni adalah perjalanan Ayu, seorang perempuan sederhana yang harus menghadapi utang, kehilangan kepercayaan, dan luka pengkhianatan, sebelum perlahan membangun kembali kehidupannya melalui usaha kue bernama Warisan Ayu.\n\nKetika kehidupan Ayu mulai berubah, nasib Bagas justru bergerak ke arah yang tidak pernah ia bayangkan.\n\nHingga suatu hari, lelaki yang dahulu meninggalkannya kembali berdiri di depan gerbang usaha Ayu.\n\nNamun, apakah penyesalan yang datang terlambat masih pantas mendapatkan kesempatan kedua?\n\nTonton drama pendek bikin nangis ini sampai akhir untuk melihat bagaimana pengorbanan Ayu, pilihan Bagas, dan kesombongan Sisca membawa konsekuensi yang berbeda bagi kehidupan mereka.\n\nKalau kamu berada di posisi Ayu, apakah kamu akan menerima Bagas kembali setelah semua pengkhianatannya?\n\nTulis pendapatmu di kolom komentar. Menurutmu, apakah cinta yang pernah dikhianati masih layak diberi kesempatan kedua?\n\nJika kamu menyukai drama Indonesia, film pendek Indonesia, kisah cinta penuh pengorbanan, drama keluarga, kisah perselingkuhan dan pengkhianatan, perjuangan perempuan mandiri, serta cerita kehidupan yang menyentuh hati, dukung channel ini dengan LIKE, SUBSCRIBE, dan BAGIKAN film ini kepada orang yang menyukai cerita penuh pesan kehidupan.\n\nDISCLAIMER\nCerita ini merupakan karya fiksi. Seluruh nama tokoh, karakter, dialog, tempat, organisasi, dan rangkaian peristiwa dibuat untuk kebutuhan cerita. Kemiripan dengan orang, kejadian, atau kondisi nyata bersifat kebetulan dan tidak dimaksudkan untuk menggambarkan pihak tertentu.\n\nFilm ini dibuat dengan bantuan teknologi Artificial Intelligence (AI) dalam proses kreatif dan produksi, termasuk pengembangan cerita, visual, dan elemen audiovisual. Teknologi AI digunakan sebagai alat bantu kreatif untuk membentuk sebuah karya drama yang utuh dan menghibur.\n\nFilm ini mengangkat tema pengorbanan, pengkhianatan, perjuangan ekonomi, hubungan keluarga, dan harga diri sebagai bagian dari cerita fiksi. Konten ini tidak dimaksudkan sebagai nasihat medis, hukum, keuangan, atau representasi dokumenter atas kejadian nyata.",
+      "channelId": "UC7Dc5C_r5oj7tE-4ArpRpkQ",
+      "channelTitle": "DRAMAI",
+      "thumbnail": "https://i.ytimg.com/vi/3gDxJQc6CTQ/hqdefault.jpg",
+      "publishedAt": "2026-10-18T02:42:40Z",
+      "durationSeconds": 2081,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:16.284Z",
+      "lastSeenAt": "2026-11-30T05:58:16.284Z",
+      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
       "unavailableAt": null
     }
   ]

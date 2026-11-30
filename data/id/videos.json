@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:27:07.190Z",
+  "generatedAt": "2026-11-30T05:58:56.640Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -359,7 +359,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -397,7 +397,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -1424,7 +1424,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -1500,7 +1500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -1728,7 +1728,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -1766,7 +1766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -1900,7 +1900,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:57:09.559Z",
       "lastSeenAt": "2026-11-06T04:57:09.559Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -1957,7 +1957,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:26.698Z",
       "lastSeenAt": "2026-11-07T04:29:26.698Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2090,7 +2090,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:29:30.054Z",
       "lastSeenAt": "2026-11-09T04:29:30.054Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2242,7 +2242,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:14.482Z",
       "lastSeenAt": "2026-11-12T05:38:14.482Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2280,7 +2280,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:14.482Z",
       "lastSeenAt": "2026-11-12T05:38:14.482Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2375,7 +2375,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:42.463Z",
       "lastSeenAt": "2026-11-14T04:48:42.463Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2451,7 +2451,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2470,7 +2470,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2489,7 +2489,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2641,7 +2641,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2717,7 +2717,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-11-28T06:08:25.276Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2736,7 +2736,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2756,7 +2756,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:50.673Z",
       "lastSeenAt": "2026-11-20T05:35:50.673Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2813,7 +2813,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:20.980Z",
       "lastSeenAt": "2026-11-21T05:29:20.980Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -2966,7 +2966,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:56.138Z",
       "lastSeenAt": "2026-11-22T04:54:56.138Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3023,7 +3023,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3061,7 +3061,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3270,7 +3270,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3289,7 +3289,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3308,7 +3308,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3346,7 +3346,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:25.276Z",
       "lastSeenAt": "2026-11-28T06:08:25.276Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3365,7 +3365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:25.276Z",
       "lastSeenAt": "2026-11-28T06:08:25.276Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3403,7 +3403,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     },
     {
@@ -3460,7 +3460,102 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "1hfhAXc8bdA",
+      "url": "https://www.youtube.com/watch?v=1hfhAXc8bdA",
+      "title": "Phans Gya Professor |  | Complete Pakistani Drama | Ai Stories | Pakistani Serial | Ai | Ai Drama",
+      "description": "phans Gaya Professor | AI Drama\n\nWelcome to AI Drama! 🎬\n\nGet ready to watch an emotional and entertaining Pakistani AI drama, phans Gaya Professor, featuring a story of love, misunderstandings, unexpected marriage, and a journey from hatred to heartfelt affection.\n\nMeet Shahzaib, a serious and proud university professor whose peaceful life takes an unexpected turn when he gets caught in a scandal involving Munt, the wealthy and rebellious daughter of a powerful businessman, Mustafa Zaidi.\n\nAfter a misunderstanding and a series of unexpected events, Shahzaib and Munt are forced into a marriage neither of them wanted. Shahzaib struggles to accept Munt as his wife, while Munt secretly falls in love with him and tries to win his heart.\n\nBut can Munt's love break through Shahzaib's anger and pride? Will he ever understand her true feelings and give her the love and respect she deserves?\n\nFrom emotional moments and family drama to unexpected twists and a beautiful romantic journey, this story will keep you watching until the very end. ❤️\n\nWatch this complete AI-generated Urdu romantic drama and discover how an unwanted marriage can turn into a beautiful love story.\n\n✨ If you enjoy Pakistani dramas, emotional Urdu stories, romantic love stories, and AI-generated cinematic dramas, this video is for you!\n\n👍 Like the video\n💬 Share your thoughts in the comments\n🔔 Subscribe to AI Drama for more amazing AI-generated Pakistani dramas and Urdu love stories.\n\nThank you for watching! ❤️\n\n#AIDrama #PakistaniDrama #UrduDrama #RomanticDrama #LoveStory #AiStories #AIStory #DramaSeries #UrduLoveStory #Pakistaniserial #CompletePakistaniDrama #DramaPAkistani #HindiDrama",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/1hfhAXc8bdA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:30:32Z",
+      "durationSeconds": 2369,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:56.640Z",
+      "lastSeenAt": "2026-11-30T05:58:56.640Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "S41_NcwHWPA",
+      "url": "https://www.youtube.com/watch?v=S41_NcwHWPA",
+      "title": "MAMUSHA (Full Zimbabwean Ai Movie)",
+      "description": "Mamusha Full Ai Zimbabwean Movie",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/S41_NcwHWPA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:46:08Z",
+      "durationSeconds": 2468,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:56.640Z",
+      "lastSeenAt": "2026-11-30T05:58:56.640Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "p8y88Esouzc",
+      "url": "https://www.youtube.com/watch?v=p8y88Esouzc",
+      "title": "ISTRI MUDA KOMANDAN #hiburan #filmpendek #dramaai",
+      "description": "ISTRI MUDA KOMANDAN #hiburan #filmpendek #dramaai\n\nKomandan JONO, pasca-tugas di Perbatasan Merauke, pulang ke desa dengan luka batin dan pernikahan yang hampa. Ketika ia bertetangga dengan wanita muda cantik, istri muda seorang kapten, percikan terlarang pun menyala di tengah tekanan kamp militer yang mencekik. Namun, di balik gairah mereka, rahasia gelap mengintai—siapakah yang akan hancur lebih dulu: reputasi atau nyawa?\nsaksikan filmnya sampai akhir.",
+      "channelId": "UCpA63EBYZlKAIhu9HnS021w",
+      "channelTitle": "Drama Ai XX One Film",
+      "thumbnail": "https://i.ytimg.com/vi/p8y88Esouzc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T06:19:21Z",
+      "durationSeconds": 2186,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:56.640Z",
+      "lastSeenAt": "2026-11-30T05:58:56.640Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "lzq6ln3ymbs",
+      "url": "https://www.youtube.com/watch?v=lzq6ln3ymbs",
+      "title": "19 Tahun Ingatan Disegel, Ternyata Dia Kultivator Tingkat Dewa! | Drama AI",
+      "description": "Selama 19 tahun, ingatannya tersegel dan kekuatan sejatinya tersembunyi. Tak seorang pun menyangka bahwa pria sederhana ini ternyata seorang kultivator tingkat dewa dengan kekuatan luar biasa! Saat 3 penjahat berani mengganggu, rahasia kekuatannya mulai terungkap dan dunia pun gempar!\n\nSaksikan kisah drama AI penuh misteri, aksi, kekuatan dewa, dan kejutan tak terduga!\n\nJangan lupa LIKE, KOMEN, dan SUBSCRIBE agar tidak ketinggalan drama AI terbaru!\n\n#DramaAI #Kultivator #TingkatDewa #DramaChina #AlurCerita #DuniaKultivasi #DramaFantasi",
+      "channelId": "UC7uJoJNLqKnoE_YX32FTwAg",
+      "channelTitle": "Senandung Music",
+      "thumbnail": "https://i.ytimg.com/vi/lzq6ln3ymbs/hqdefault.jpg",
+      "publishedAt": "2026-11-27T18:24:53Z",
+      "durationSeconds": 7473,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:56.640Z",
+      "lastSeenAt": "2026-11-30T05:58:56.640Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "iU6R1nS944Y",
+      "url": "https://www.youtube.com/watch?v=iU6R1nS944Y",
+      "title": "MERELAKAN MASA MUDAKU HANYA UNTUK SUAMI KEJAMKU 🔥 | EP. 1-10 FULL MOVIE PART1 | AI DRAMA",
+      "description": "dibuat untuk hiburan. Cerita, hubungan antar karakter, dialog, maupun kejadian di dalam video sepenuhnya fiksi dan tidak menggambarkan kehidupan pribadi, hubungan nyata\n\n⚠️ Disclaimer\nPenggunaan nama/wajah idol dalam video hanya sebagai referensi untuk membangun karakter dalam cerita fiksi. Mohon tidak menganggap alur atau pairing dalam video ini sebagai fakta.\n\nVideo ini dibuat dengan bantuan teknologi AI. Mohon maaf apabila masih terdapat hasil AI yang kurang sempurna, seperti ekspresi wajah, gerakan, lip-sync, detail visual, transisi, atau beberapa bagian yang mungkin terlihat sedikit aneh.\n\n#aidrama #dramashorts #aivideo #aidramaseries #series #dramakeluarga #aidramaanime #shortsdrama #anime #shortvideo #aishorts #merelakanmasamudakuhanyauntuksuami kejamku #ep1-10 #fullmovie",
+      "channelId": "UCAi-V3_1Mugs3eJeVFZ8DKQ",
+      "channelTitle": "Sahab",
+      "thumbnail": "https://i.ytimg.com/vi/iU6R1nS944Y/hqdefault.jpg",
+      "publishedAt": "2026-11-15T14:47:29Z",
+      "durationSeconds": 7988,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-11-30T05:58:56.640Z",
+      "lastSeenAt": "2026-11-30T05:58:56.640Z",
+      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
       "unavailableAt": null
     }
   ]
