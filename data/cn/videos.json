@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:58:36.583Z",
+  "generatedAt": "2026-12-01T14:05:01.125Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -473,7 +473,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -531,7 +531,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -570,7 +570,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -589,7 +589,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -608,7 +608,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1547,7 +1547,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-11-24T08:13:16.516Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -2451,8 +2451,8 @@
     {
       "videoId": "i2cdf3hl4OA",
       "url": "https://www.youtube.com/watch?v=i2cdf3hl4OA",
-      "title": "Telur Naga Tertinggi Di Tangannya Full Movie AI Drama",
-      "description": "Hallo Guys Tonton ya Seru banget loh 🔥\nThe Dragonless Beggar Commands Nine Dragons | Telur Naga Tertinggi Di Tangannya Full Movie Drama AI\n\nCerita nya : Di Kekaisaran Kronos, Anggota kerajaan wajib menjinakkan naga. Lalu Klan naga Xeros dipuja bak dewa, Pangeran Reyn berikatan dengan Xeros, setelah sepuluh tahun kemudian, Xeros memberinya 9 telur naga suci dan di takdirkan sebagai pewaris kekuatan naga tertinggi, lalu ia kembali ke rumah kerajaan nya, Sang Pangeran Reyn sengaja menguji kesetiaan Saudara, Pasukan dan Tunangan nya serta pada akhirnya sang pangeran Reyn terungkap dan menyelamatkan tahkta peninggalan orang tua nya dan hidup bahagia.\n\nJangan Lupa Like, Comment & Subscribe ya 🙏🏻😊❤️",
+      "title": "Telur Naga Tertinggi Di Tangannya | The Dragonless Beggar Commands Nine Dragons Full Movie AI Drama",
+      "description": "Hallo Guys Tonton ya Seru banget loh 🔥\nThe Dragonless Beggar Commands Nine Dragons | Telur Naga Tertinggi Di Tangan nya Full Movie Drama AI\n\nCerita nya : Di Kekaisaran Kronos, Anggota kerajaan wajib menjinakkan naga. Lalu Klan naga Xeros dipuja bak dewa, Pangeran Reyn berikatan dengan Xeros, setelah sepuluh tahun kemudian, Xeros memberinya 9 telur naga suci dan di takdirkan sebagai pewaris kekuatan naga tertinggi, lalu ia kembali ke rumah kerajaan nya, Sang Pangeran Reyn sengaja menguji kesetiaan Saudara, Pasukan dan Tunangan nya serta pada akhirnya sang pangeran Reyn terungkap dan menyelamatkan tahkta peninggalan orang tua nya dan hidup bahagia.\n\nJangan Lupa Like, Comment & Subscribe ya 🙏🏻😊❤️",
       "channelId": "UCZyg67AK1lbTkwN3otFitsw",
       "channelTitle": "Reynold Bronson Official",
       "thumbnail": "https://i.ytimg.com/vi/i2cdf3hl4OA/hqdefault.jpg",
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3377,7 +3377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3397,7 +3397,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3796,7 +3796,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:02.928Z",
       "lastSeenAt": "2026-11-28T06:08:02.928Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3815,7 +3815,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:02.928Z",
       "lastSeenAt": "2026-11-28T06:08:02.928Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {
@@ -3850,11 +3850,11 @@
       "matchedKeywords": [
         "人工智能 电影 完整版"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
-      "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
-      "unavailableAt": "2026-11-30T05:58:36.583Z"
+      "lastSeenAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "unavailableAt": null
     },
     {
       "videoId": "nekbUIoV42E",
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
       "unavailableAt": null
     },
     {

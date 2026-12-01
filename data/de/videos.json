@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:58:52.511Z",
+  "generatedAt": "2026-12-01T14:05:21.562Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -34,7 +34,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -53,7 +53,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -243,7 +243,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:36.832Z",
       "lastSeenAt": "2026-10-17T02:51:36.832Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -262,7 +262,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:28.750Z",
       "lastSeenAt": "2026-10-22T03:08:28.750Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -301,7 +301,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -320,7 +320,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:13:01.160Z",
       "lastSeenAt": "2026-10-30T04:13:01.160Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -339,7 +339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:11.514Z",
       "lastSeenAt": "2026-11-01T04:09:11.514Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -396,7 +396,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -415,7 +415,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -472,7 +472,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:22.962Z",
       "lastSeenAt": "2026-11-04T04:42:22.962Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -491,7 +491,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:46.471Z",
       "lastSeenAt": "2026-11-10T05:50:46.471Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -510,7 +510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -529,7 +529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -548,7 +548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -567,7 +567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -587,7 +587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:52.524Z",
       "lastSeenAt": "2026-11-18T05:47:52.524Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -663,7 +663,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:16.595Z",
       "lastSeenAt": "2026-11-21T05:29:16.595Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -701,7 +701,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -720,7 +720,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -739,7 +739,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     },
     {
@@ -777,7 +777,26 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:52.511Z",
       "lastSeenAt": "2026-11-30T05:58:52.511Z",
-      "lastVerifiedAt": "2026-11-30T05:58:52.511Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "7rphG8iOG6Y",
+      "url": "https://www.youtube.com/watch?v=7rphG8iOG6Y",
+      "title": "[HD] Area 51 - Das Alien-Portal (Sci-Fi-Horror 2022, ganzer Film auf Deutsch)",
+      "description": "★ Schau HD- und 4K-Filme in voller Länge auf Deutsch - HIGHRESWORLD abonnieren: http://bit.ly/HighressworldAbo\n► Ein Experiment in der geheimen Forschungsanlage Area 51 öffnet ein Portal zu einer fremden Welt. Als aggressive Kreaturen in die Anlage eindringen, beginnt für die Überlebenden ein erbitterter Kampf um ihr Leben.\n---\nAREA 51 - DAS ALIEN-PORTAL (2022)\nOriginaltitel: The Area 51 Incident\nMit: Scott Chambers, Toby Wynn-Davies, Megan Purvis, Sian Altman, Heather Jackson\nRegie: Rhys Frake-Waterfield\nFSK: Freigegeben ab 16 Jahren\n\nINHALTSANGABE:\nDie Nachwuchswissenschaftler Jenny und Trent besuchen ein geheimes Forschungslabor in Area 51, das von Trents Vater Doug geleitet wird. Dort untersucht ein Team ein rätselhaftes Portal, das eine Verbindung zu einer anderen Dimension herstellen könnte.\n\nAls sich das Portal unerwartet öffnet, wird die Anlage von außerirdischen Kreaturen überrannt. Trent, Jenny und einige weitere Überlebende können entkommen und suchen Schutz in einem Militärbunker. Doch auch dort sind sie nicht sicher: Die Eindringlinge haben eine gefährliche Möglichkeit gefunden, ihre menschliche Beute weiterzuverfolgen.\n#ganzerFilm #HD #FilmeaufDeutsch\n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. Bei Fragen wenden Sie sich gerne an: copyright.berlin@plaion.com\n\nCOPYRIGHT:\nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\nPLAION PICTURES GmbH is a serious and legal video-on-demand (VOD) company located in München, Germany. We are holding a proper license for all movies published on YouTube. For any questions please contact: copyright.berlin@plaion.com .\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+      "channelId": "UCJ1l7ArIR1jhnF2qLSJ-TZQ",
+      "channelTitle": "Highresworld Deutsch",
+      "thumbnail": "https://i.ytimg.com/vi/7rphG8iOG6Y/hqdefault.jpg",
+      "publishedAt": "2026-11-20T16:00:07Z",
+      "durationSeconds": 4915,
+      "matchedKeywords": [
+        "KI Science Fiction Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-01T14:05:21.562Z",
+      "lastSeenAt": "2026-12-01T14:05:21.562Z",
+      "lastVerifiedAt": "2026-12-01T14:05:21.562Z",
       "unavailableAt": null
     }
   ]
