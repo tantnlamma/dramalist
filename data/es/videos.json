@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:05:04.438Z",
+  "generatedAt": "2026-12-02T19:57:08.001Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +149,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -416,7 +416,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -530,7 +530,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -704,7 +704,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -819,7 +819,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -857,7 +857,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -972,7 +972,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -992,7 +992,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1087,7 +1087,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1106,7 +1106,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1125,7 +1125,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1144,7 +1144,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1409,11 +1409,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-15T04:39:51.439Z",
       "lastSeenAt": "2026-11-15T04:39:51.439Z",
-      "lastVerifiedAt": "2026-11-19T05:46:36.852Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "unavailableAt": "2026-12-02T19:57:08.001Z"
     },
     {
       "videoId": "Yg7bUsSahV0",
@@ -1450,7 +1450,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1471,7 +1471,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1548,7 +1548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1662,7 +1662,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:06.169Z",
       "lastSeenAt": "2026-11-28T06:08:06.169Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1719,7 +1719,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1776,7 +1776,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1796,7 +1796,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1815,7 +1815,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1834,7 +1834,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-11-30T05:58:39.300Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1878,7 +1878,7 @@
     {
       "videoId": "hu8miTd7zVU",
       "url": "https://www.youtube.com/watch?v=hu8miTd7zVU",
-      "title": "👉 Ella revivió para ser una novia robot – Película Completa en Español",
+      "title": "👉 Nueva Película de Amor: Ella revivió para ser una androide espía soviética",
       "description": "👉 La Androide Zombie – Película Completa en Español (La Novia Zombie/La Novia Androide)\n\nAnna había muerto, pero su historia no había terminado. Un misterioso científico ruso consigue devolverla a la vida, transformándola en una androide y ofreciéndole una segunda oportunidad bajo una nueva identidad, como si perteneciera a la Unión Soviética.\n\nEn esta nueva existencia, Anna conocerá a Max, un granjero alemán del que terminará enamorándose. Sin embargo, Max es rival de Michael, el hermano de Anna, y ese conflicto podría poner en peligro su inesperada historia de amor.\n\n¿Podrá Anna encontrar la felicidad en su segunda vida?\n\nSuscríbete a mi canal.\n\n¿Quieres moverte por Lima o cualquier ciudad del Perú pagando lo justo? 🚕🇵🇪 En este video te explico paso a paso cómo usar inDrive de forma rápida, fácil y segura.\nAprende a proponer tu propia tarifa, elegir al mejor conductor según su calificación y evitar estafas o contratiempos en tus viajes diarios.",
       "channelId": "UCsTUrjpzWNOefuWOVP1Y2xg",
       "channelTitle": "Achtungato",
@@ -1891,7 +1891,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:04.438Z",
       "lastSeenAt": "2026-12-01T14:05:04.438Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     },
     {
@@ -1911,6 +1911,44 @@
       "discoveredAt": "2026-12-01T14:05:04.438Z",
       "lastSeenAt": "2026-12-01T14:05:04.438Z",
       "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3pWMT8KdoJ8",
+      "url": "https://www.youtube.com/watch?v=3pWMT8KdoJ8",
+      "title": "DAVID Y GOLIAT | Todos Temblaban… Menos un Pastor de ovejas que Confiaba en Dios | Película Bíblica",
+      "description": "DAVID Y GOLIAT | La Película\n\nDurante cuarenta días, un gigante desafió al ejército de Israel y nadie se atrevió a enfrentarlo. Hasta que llegó un pastor de Belén con una honda, cinco piedras y una fe que no cabía en el valle.\n\nEsta película recrea, toma por toma, el relato de 1 Samuel 17: el desafío de Goliat en el valle de Ela, el joven David que defendió a sus ovejas del león y del oso, la armadura del rey Saúl que no quiso llevar, y el momento en que una sola piedra cambió la historia de un pueblo.\n\n«Tú vienes a mí con espada y lanza y jabalina; mas yo vengo a ti en el nombre de Jehová de los ejércitos.» (1 Samuel 17:45)\n\n📖 Basada en 1 Samuel 17 (Reina-Valera 1960). Algunos diálogos y escenas fueron dramatizados para la narración.\n🎬 Película realizada con inteligencia artificial.\n\nSi esta historia fortaleció tu fe, compártela con alguien que hoy esté frente a su propio gigante. Suscríbete y activa la campana para ver las próximas películas bíblicas.\n\n#LasCrónicasDeDavid #DavidYGoliat #PelículaCristiana #HistoriasDeLaBiblia #PelículaBíblica #1Samuel17",
+      "channelId": "UC_uGrntKBkZL9XofUGTUS5g",
+      "channelTitle": "EB Estudios",
+      "thumbnail": "https://i.ytimg.com/vi/3pWMT8KdoJ8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T21:08:22Z",
+      "durationSeconds": 1811,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:57:08.001Z",
+      "lastSeenAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "9RGh_ukJoyY",
+      "url": "https://www.youtube.com/watch?v=9RGh_ukJoyY",
+      "title": "Un Vaquero Encontró a una Viuda Apache y 3 Niños en Su Granero… Lo Que Hizo Desafió a Todo el Pueblo",
+      "description": "Una madrugada helada, los caballos de Jesse Colter no dejaban de relinchar. Cuando abrió la puerta del granero con la lámpara en la mano, encontró entre el heno a una viuda apache con un cuchillo… y a tres niños temblando de frío detrás de ella.\n\nTerritorio de Arizona, 1886. El ejército está subiendo a las familias apaches a trenes que las llevan lejos de su tierra, y hay una recompensa por cada fugitivo. Jesse, un vaquero solitario que dejó la caballería y no quiere problemas con nadie, sabe exactamente lo que debería hacer. Pero esa mujer, Luna de Invierno, trae algo envuelto en un trapo y una frase que lo cambia todo: su esposo, el explorador que un día le salvó la vida en la Sierra Madre, le dijo que si algo le pasaba, buscara a Jesse Colter.\n\nEsconderlos es arriesgarlo todo. Y en el pueblo de Dry Creek, el hombre más rico y temido, Harlan Pike, empieza a hacer preguntas. ¿Por qué tanto interés en un niño pequeño de ojos verdes? ¿Qué esconde Pike? ¿Y quién será capaz de traicionar a Jesse cuando las deudas aprieten?\n\nUna madrugada, veinte jinetes armados rodean el rancho. Jesse sale solo hasta la tranquera, sin levantar su rifle, y se niega a entregar a nadie.\n\nUna película completa del Viejo Oeste sobre el honor, la deuda entre dos hombres que la guerra separó, una mujer que nunca aceptó ser rescatada y un vaquero que eligió estar del lado correcto aunque todo el pueblo estuviera en su contra.\n\n🤠 Si te gustó esta historia, deja tu like y suscríbete para más películas del Oeste.\n💬 Cuéntanos en los comentarios: ¿desde qué país nos estás viendo?\n\nEsta es una obra de ficción original. Todos los personajes, lugares y hechos son ficticios, y cualquier parecido con personas reales es pura coincidencia. Las imágenes fueron creadas con ayuda de herramientas de inteligencia artificial.\n\n#películadeloeste #western #viejooeste #películacompleta #vaqueros #historiasdeloeste #apache #arizona #drama #salvajeoeste",
+      "channelId": "UCGkx3USptpS9eAcMZApBQiQ",
+      "channelTitle": "Romances de telenovela",
+      "thumbnail": "https://i.ytimg.com/vi/9RGh_ukJoyY/hqdefault.jpg",
+      "publishedAt": "2026-11-08T15:19:34Z",
+      "durationSeconds": 2171,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:57:08.001Z",
+      "lastSeenAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
       "unavailableAt": null
     }
   ]

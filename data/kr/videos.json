@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:04:49.856Z",
+  "generatedAt": "2026-12-02T19:56:57.194Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -54,7 +54,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -74,7 +74,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -173,7 +173,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -214,7 +214,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -272,7 +272,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -291,7 +291,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -311,7 +311,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -331,7 +331,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -351,7 +351,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -371,7 +371,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -390,7 +390,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -745,7 +745,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -804,7 +804,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-11-30T05:58:28.099Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -923,7 +923,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -963,7 +963,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:42.142Z",
       "lastSeenAt": "2026-10-18T02:52:42.142Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1002,7 +1002,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:42.142Z",
       "lastSeenAt": "2026-10-18T02:52:42.142Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1023,7 +1023,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:38.001Z",
       "lastSeenAt": "2026-10-19T03:05:38.001Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1082,7 +1082,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:38.965Z",
       "lastSeenAt": "2026-10-20T03:14:38.965Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1103,7 +1103,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1181,7 +1181,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:03.963Z",
       "lastSeenAt": "2026-10-22T03:08:03.963Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1239,7 +1239,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1278,7 +1278,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1375,7 +1375,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1410,11 +1410,11 @@
       "matchedKeywords": [
         "AI 드라마 영화"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-10-24T03:07:49.651Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
+      "unavailableAt": "2026-12-02T19:56:57.194Z"
     },
     {
       "videoId": "yJwNmV_bGqw",
@@ -1494,7 +1494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:42.351Z",
       "lastSeenAt": "2026-10-26T03:01:42.351Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1513,7 +1513,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:42.351Z",
       "lastSeenAt": "2026-10-26T03:01:42.351Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1760,7 +1760,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:12:53.850Z",
       "lastSeenAt": "2026-10-29T04:12:53.850Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1858,7 +1858,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-11-29T05:26:35.278Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1878,7 +1878,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -1972,11 +1972,11 @@
       "matchedKeywords": [
         "AI 드라마 영화"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-11-12T05:37:43.565Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
+      "unavailableAt": "2026-12-02T19:56:57.194Z"
     },
     {
       "videoId": "OTBu4rrp0s8",
@@ -2185,7 +2185,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:41.401Z",
       "lastSeenAt": "2026-11-02T04:12:41.401Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2339,7 +2339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:32.997Z",
       "lastSeenAt": "2026-11-03T05:11:32.997Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2359,7 +2359,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:32.997Z",
       "lastSeenAt": "2026-11-03T05:11:32.997Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2513,7 +2513,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:37.936Z",
       "lastSeenAt": "2026-11-06T04:56:37.936Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2553,7 +2553,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:58.544Z",
       "lastSeenAt": "2026-11-07T04:28:58.544Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2572,7 +2572,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:35.612Z",
       "lastSeenAt": "2026-11-08T04:14:35.612Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2629,7 +2629,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:57.045Z",
       "lastSeenAt": "2026-11-09T04:28:57.045Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2650,7 +2650,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:57.045Z",
       "lastSeenAt": "2026-11-09T04:28:57.045Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2861,7 +2861,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:31.096Z",
       "lastSeenAt": "2026-11-11T04:32:31.096Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -2978,7 +2978,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:43.565Z",
       "lastSeenAt": "2026-11-12T05:37:43.565Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -3051,11 +3051,11 @@
       "matchedKeywords": [
         "AI 드라마 영화"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-14T04:48:10.491Z",
       "lastSeenAt": "2026-11-14T04:48:10.491Z",
-      "lastVerifiedAt": "2026-11-23T05:35:16.974Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
+      "unavailableAt": "2026-12-02T19:56:57.194Z"
     },
     {
       "videoId": "mvtan_X8xpY",
@@ -3247,7 +3247,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:25.965Z",
       "lastSeenAt": "2026-11-16T04:36:25.965Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -3685,7 +3685,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -3998,7 +3998,7 @@
       "videoId": "MfFivreKYAQ",
       "url": "https://www.youtube.com/watch?v=MfFivreKYAQ",
       "title": "[Full movie] 크로우 공작을 찾아야 살아남습니다 Finding Duke Crow 리마스터 몰아보기 풀버전 완결 로맨스 판타지 ai로판 Romans Fantasy Drama",
-      "description": "Finding Duke Crow '크로우 공작을 찾아야 살아남습니다' \n\n까마귀의 검은 깃털이 그녀를 선택했다\n저주받은 공작의 반려로 지목된 아리나. 그를 찾지 못하면, 그녀는 사라진다\n\n원인 모를 고열에 시달리던 올리브 농장의 영애 아리나는\n자신이 '크로우 공작'의 반려로 각인되었다는 말을 듣는다\n얼굴조차 모르는 공작을 찾아 나선 그녀 앞에, 정체를 알 수 없는 한 남자가 자꾸만 나타나는데…\n\n1화부터 마지막 화까지 한 편으로 이어 붙인 리마스터 통합본입니다\n\n본 영상은 AI 도구를 활용하여 생성된 이미지를 바탕으로, \n크리에이터가 직접 대본 작성, 장면별 색 보정, 사운드 디자인 등 \n정교한 후반 작업을 거쳐 제작되었습니다\n\n\n#RomanceFantasy #DarkFantasy #AIFilm #FantasySeries  #로맨스판타지 #AI로판 \n\n로맨스 판타지 \nRomance Fantasy Story\nFinding Duke Crow \n\"크로우 공작을 찾아야 살아남습니다\"\n\n\nEp.1 https://youtu.be/4uRLX_MJeAk?si=eo_I8eM33W2WUxsd\nEp.2 https://youtu.be/nbpWZBu1sEM?si=L6z9J8XBVHPr3SeN\nEp.3 https://youtu.be/uVE6vMbISRM?si=ZzLzDL2UcLTej9DF\nEp.4 https://youtu.be/3hXeGDVGceI?si=vVRdYBxVC8SAsSyI\nEp.5 https://youtu.be/H9bfVFB1ADI?si=W_9iKJ4Kql-lWntO\nEp.6 https://youtu.be/i_jhI-mkK7M?si=moqadOr37_357l9T\nEp.7 https://youtu.be/myelfZG_WCU?si=LIy3pqKdgrC5CDNv\nEp.8 https://youtu.be/hhq6SARXanI?si=vEHHyy4zPdIL3eb3\nEp.9 https://youtu.be/oOsYeGgyWAM?si=dfUf-WL5ynOe2v4x\nEp.10 https://youtu.be/aVaotSBGJEE?si=SAA5DzGQJWxsrFR3\nEp.11 https://youtu.be/rnh_xTiWORo?si=CsvXypPIZUbK5g-W\nEp.12 https://youtu.be/u8Afo3rk7zg?si=f7XOc0zsd6Pwh9Hq\nEp.13 https://youtu.be/GBkX_xfPhnM?si=_pMBY2SfUDVWBUS3\nEp.14 https://youtu.be/1vrh6ZFgozs?si=QW0ytqE_fl70u0-g\nEp.15 https://youtu.be/2eXQPw4Kgs8?si=2BaV6iFsiPkQCkh4\nEp.16 https://youtu.be/1MGTPmK9qS0?si=Dd0h1JaFucBwuMoh\nEp.17 https://youtu.be/d_xw6YAds9c?si=m3hlveRQ7-veOjT0\nep.18 https://youtu.be/Pj2hF6EQeok?si=QWMbHufRDWM-cFYm\nep.19 https://youtu.be/yA-J6cK4yf0?si=KDj-8FGoJFH47Gw4\nep.20 https://youtu.be/rQW8XO8yQzk?si=u1N00Y6LQj-Qr0nh",
+      "description": "Finding Duke Crow '크로우 공작을 찾아야 살아남습니다' \n\n까마귀의 검은 깃털이 그녀를 선택했다\n저주받은 공작의 반려로 지목된 아리나. 그를 찾지 못하면, 그녀는 사라진다\n\n원인 모를 고열에 시달리던 올리브 농장의 영애 아리나는\n자신이 '크로우 공작'의 반려로 각인되었다는 말을 듣는다\n얼굴조차 모르는 공작을 찾아 나선 그녀 앞에, 정체를 알 수 없는 한 남자가 자꾸만 나타나는데…\n\n1화부터 마지막 화까지 한 편으로 이어 붙인 리마스터 통합본입니다\n\n본 영상은 AI 도구를 활용하여 생성된 이미지를 바탕으로, \n크리에이터가 직접 대본 작성, 장면별 색 보정, 사운드 디자인 등 \n정교한 후반 작업을 거쳐 제작되었습니다\n\n\n#RomanceFantasy #DarkFantasy #AIFilm #FantasySeries  #로맨스판타지 #AI로판 \n\n로맨스 판타지 \nRomance Fantasy Story\nFinding Duke Crow \n\"크로우 공작을 찾아야 살아남습니다\"\n\n\n본 영상에 포함된 모든 스토리, 대본, 설정, 캐릭터, 연출 및 오리지널 콘텐츠의 저작권은 몰라영AD 제작자에게 있습니다.\n저작권자의 사전 서면 허가 없이 본 영상의 내용 및 대본을 무단으로 복제, 재가공, 번역, 배포, 상업적 이용하거나 타 플랫폼에 재업로드하는 행위를 엄격히 금지합니다. 위반 시 저작권법에 의거하여 법적 조치가 취해질 수 있습니다.\n\n[Copyright Notice]\nAll rights to the original story, script, world-building, characters, direction, and content in this video belong exclusively to 몰라영AD.\nUnauthorized reproduction, adaptation, translation, distribution, commercial use, or re-uploading of any part of this video or its script to other platforms without prior written permission from the copyright holder is strictly prohibited. Any infringement may result in legal action under applicable copyright laws.\n\n\nEp.1 https://youtu.be/4uRLX_MJeAk?si=eo_I8eM33W2WUxsd\nEp.2 https://youtu.be/nbpWZBu1sEM?si=L6z9J8XBVHPr3SeN\nEp.3 https://youtu.be/uVE6vMbISRM?si=ZzLzDL2UcLTej9DF\nEp.4 https://youtu.be/3hXeGDVGceI?si=vVRdYBxVC8SAsSyI\nEp.5 https://youtu.be/H9bfVFB1ADI?si=W_9iKJ4Kql-lWntO\nEp.6 https://youtu.be/i_jhI-mkK7M?si=moqadOr37_357l9T\nEp.7 https://youtu.be/myelfZG_WCU?si=LIy3pqKdgrC5CDNv\nEp.8 https://youtu.be/hhq6SARXanI?si=vEHHyy4zPdIL3eb3\nEp.9 https://youtu.be/oOsYeGgyWAM?si=dfUf-WL5ynOe2v4x\nEp.10 https://youtu.be/aVaotSBGJEE?si=SAA5DzGQJWxsrFR3\nEp.11 https://youtu.be/rnh_xTiWORo?si=CsvXypPIZUbK5g-W\nEp.12 https://youtu.be/u8Afo3rk7zg?si=f7XOc0zsd6Pwh9Hq\nEp.13 https://youtu.be/GBkX_xfPhnM?si=_pMBY2SfUDVWBUS3\nEp.14 https://youtu.be/1vrh6ZFgozs?si=QW0ytqE_fl70u0-g\nEp.15 https://youtu.be/2eXQPw4Kgs8?si=2BaV6iFsiPkQCkh4\nEp.16 https://youtu.be/1MGTPmK9qS0?si=Dd0h1JaFucBwuMoh\nEp.17 https://youtu.be/d_xw6YAds9c?si=m3hlveRQ7-veOjT0\nep.18 https://youtu.be/Pj2hF6EQeok?si=QWMbHufRDWM-cFYm\nep.19 https://youtu.be/yA-J6cK4yf0?si=KDj-8FGoJFH47Gw4\nep.20 https://youtu.be/rQW8XO8yQzk?si=u1N00Y6LQj-Qr0nh",
       "channelId": "UCTd5ONvZQQWwUF4V7toihhQ",
       "channelTitle": "몰라영AD",
       "thumbnail": "https://i.ytimg.com/vi/MfFivreKYAQ/hqdefault.jpg",
@@ -4011,7 +4011,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:07.471Z",
       "lastSeenAt": "2026-11-24T08:13:07.471Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4258,7 +4258,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:03.648Z",
       "lastSeenAt": "2026-11-27T06:33:03.648Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4277,7 +4277,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:03.648Z",
       "lastSeenAt": "2026-11-27T06:33:03.648Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4315,7 +4315,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:03.648Z",
       "lastSeenAt": "2026-11-27T06:33:03.648Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4374,7 +4374,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:52.693Z",
       "lastSeenAt": "2026-11-28T06:07:52.693Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4412,7 +4412,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:52.693Z",
       "lastSeenAt": "2026-11-28T06:07:52.693Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4431,7 +4431,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:35.278Z",
       "lastSeenAt": "2026-11-29T05:26:35.278Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4469,7 +4469,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:35.278Z",
       "lastSeenAt": "2026-11-29T05:26:35.278Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4545,7 +4545,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:28.099Z",
       "lastSeenAt": "2026-11-30T05:58:28.099Z",
-      "lastVerifiedAt": "2026-11-30T05:58:28.099Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4564,7 +4564,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:28.099Z",
       "lastSeenAt": "2026-11-30T05:58:28.099Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4602,7 +4602,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:28.099Z",
       "lastSeenAt": "2026-11-30T05:58:28.099Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4621,7 +4621,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:49.856Z",
       "lastSeenAt": "2026-12-01T14:04:49.856Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4640,7 +4640,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:49.856Z",
       "lastSeenAt": "2026-12-01T14:04:49.856Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     },
     {
@@ -4659,7 +4659,64 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:49.856Z",
       "lastSeenAt": "2026-12-01T14:04:49.856Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "qcEvbljPUN8",
+      "url": "https://www.youtube.com/watch?v=qcEvbljPUN8",
+      "title": "좀비보다 돈이 더 무서운 남자. 한국 AI좀비 드라마 [세망살] 몰아보기",
+      "description": "#박문혁 #AI영화 #AI드라마 #좀비 #세망살",
+      "channelId": "UCgHr3-TuUjQAusnPQnr86Bw",
+      "channelTitle": "박문혁",
+      "thumbnail": "https://i.ytimg.com/vi/qcEvbljPUN8/hqdefault.jpg",
+      "publishedAt": "2026-12-02T12:51:18Z",
+      "durationSeconds": 3908,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:56:57.194Z",
+      "lastSeenAt": "2026-12-02T19:56:57.194Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "757oTJ4RiTo",
+      "url": "https://www.youtube.com/watch?v=757oTJ4RiTo",
+      "title": "AI 노래 한 곡이 SBS 인기가요 1위 차지하자, 세계 외신들이 주목한 한류의 대격변! “한국이 바꾸려는 건 음악만이 아니다!”",
+      "description": "유튜브 조회수 3천만 회를 넘겨버린 ‘꿈꾸던 어른이 되었나요?’.\n\n결국 AI가 부른 이 노래가 인기 아이돌 그룹들을 제치고 지상파 음악방송 1위를 차지하면서 세계 주요 외신들까지 이 사건을 주목하기 시작했습니다.\n\n그런데 이미 수개월 전부터 미국 CNN을 비롯한 세계 각국의 언론들은 대한민국 문화산업에서 벌어지고 있는 심상치 않은 변화에 주목하고 있었는데요. 누군가는 한류의 위기를, 누군가는 새로운 기회를, 또 누군가는 한류의 진화를 이야기하고 있습니다. 음악뿐만 아니라 영화와 드라마, 애니메이션에 이르기까지 우리가 생각했던 것보다 훨씬 빠르게 진행되고 있는 변화. 그리고 세계의 주요 문화강국들이 마련하고 있는 각기 다른 기준과 대안들.\n\nAI 시대를 맞이한 대한민국의 문화산업은 과연 어디로 향하고 있을까요? 세계 언론들의 다양한 시선을 통해 한류의 미래를 살펴봤습니다.\n\n#꿈꾸던어른이되었나요 #머무르 #AI가수 #AI인기가요1위 #K팝 #한류 #AI한류 #인공지능 #생성형AI #AI영화 #AI드라마 #K콘텐츠 #K드라마 #한국영화 #문화강국 #해외반응 #외신반응 #바이스톰코리아",
+      "channelId": "UC_YMjWL8rj2TRkunDRrlUPA",
+      "channelTitle": "바이스톰 코리아",
+      "thumbnail": "https://i.ytimg.com/vi/757oTJ4RiTo/hqdefault.jpg",
+      "publishedAt": "2026-12-02T07:15:32Z",
+      "durationSeconds": 2002,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:56:57.194Z",
+      "lastSeenAt": "2026-12-02T19:56:57.194Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "fJzRjKTXcFI",
+      "url": "https://www.youtube.com/watch?v=fJzRjKTXcFI",
+      "title": "[ 악녀처방전 1화~4화 몰아보기 ] 돼지라 놀림 받던 그녀가 인플루언서가 되어 돌아왔다",
+      "description": "🎬 악녀처방전 1~4화 몰아보기 | 돼지라 놀림받던 그녀가 인플루언서가 되어 돌아왔다\n\n\"안녕, 오랜만이야.\"\n\n고등학교 시절, 나는 '돼지 김유진'이었다.\n식판은 바닥에 쏟아졌고, 친구라던 아이들은 나를 이용했고,\n유일하게 내 편이던 현준이마저 모두 앞에서 등을 돌렸다.\n\n이를 악물고 공부해서 그 교실을 탈출했다.\n그리고 다시 태어났다. 인플루언서 '제나'로.\n\n나를 '돼지'라 부르던 강우석에게는, 생일 파티에서 똑같이.\n'친구'라는 말로 내 3년을 빼앗은 김태오에게는, '파트너'라는 말로.\n하나씩, 정확하게 돌려줬다.\n\n그런데 그날 밤, 오랜만에 다시 마주친 얼굴.\n\"……김유진?\"\n\n▶ 다음 이야기\n\"고등학교 때 너한테 했던 말... 사과할게.\"\n현준이 숨겨 온 그날의 진실, 그리고 다음 복수 상대는 승현.\n\n🩷 악녀처방전 5화 바로보기 🩷 https://youtu.be/EZPRrIEuxr8\n\n\n🔔 구독과 알림 설정을 하시면 다음 화를 가장 먼저 볼 수 있어요.\n💬 여러분이 유진이었다면 누구에게 가장 먼저 복수했을까요? 댓글로 알려 주세요.\n\n※ 이 영상은 AI로 제작된 창작 드라마입니다.\n※ 등장인물, 단체, 사건은 모두 허구이며 실제와 관련이 없습니다.\n\n#악녀처방전 #몰아보기 #정주행 #AI드라마 #복수드라마 #사이다 #학폭복수 #웹드라마 #K드라마 #참교육",
+      "channelId": "UCIxlWPX_buRsSbdkknCPSkw",
+      "channelTitle": "ai재생중",
+      "thumbnail": "https://i.ytimg.com/vi/fJzRjKTXcFI/hqdefault.jpg",
+      "publishedAt": "2026-11-26T02:30:19Z",
+      "durationSeconds": 1956,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:56:57.194Z",
+      "lastSeenAt": "2026-12-02T19:56:57.194Z",
+      "lastVerifiedAt": "2026-12-02T19:56:57.194Z",
       "unavailableAt": null
     }
   ]

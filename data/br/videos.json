@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:05:09.236Z",
+  "generatedAt": "2026-12-02T19:57:12.114Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -112,7 +112,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -131,7 +131,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -421,7 +421,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -497,7 +497,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -517,7 +517,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -651,7 +651,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -670,7 +670,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -765,7 +765,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -785,7 +785,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -842,7 +842,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -994,7 +994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:55.610Z",
       "lastSeenAt": "2026-11-15T04:39:55.610Z",
-      "lastVerifiedAt": "2026-11-17T06:22:48.806Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1070,7 +1070,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1134,7 +1134,7 @@
       "videoId": "2wPLrqNba34",
       "url": "https://www.youtube.com/watch?v=2wPLrqNba34",
       "title": "Nenhuma Babá Aguentava O Filho Do Milionário Viúvo, Até Que Ela Chegou... - FILME COMPLETO",
-      "description": "Sete babás em um ano. Nenhuma aguentou o pequeno Theo. 🐸💙 Desde que perdeu a mãe, o menino de seis anos espanta todo mundo com baldes de água, tinta e sapos, e o pai, o milionário viúvo Heitor Albuquerque, não sabe mais como falar com o próprio filho.\n\nAté que chega Luana, uma professora de creche da periferia de São Paulo que acabou de perder o emprego. Ela não grita, não desiste e ainda adota o sapo. Com barracas no jardim, aviões de papel e brigadeiro escondido, Luana faz Theo sorrir de novo. ☀️😂\n\nMas a elegante Beatriz quer mandar o menino para um colégio interno na Suíça, e guarda um segredo sobre a falecida Marina e sobre as babás que foram embora. ❤️\n\nQuando Luana é acusada e mandada embora, um menino de seis anos vai ter que encontrar a própria voz. Assista até o final! 💛\n\n👉 Se inscreva no canal e ative o sininho para mais histórias de amor.\n\n⚠️ Esta é uma obra de ficção original. Personagens, imagens e vozes foram criados com inteligência artificial (geração de imagem e síntese de voz). Qualquer semelhança com pessoas reais é coincidência.\n\n#filmecompleto #historiadeamor #milionario #baba #filmeromantico",
+      "description": "Sete babás em um ano. Nenhuma aguentou o pequeno Theo. 🐸💙 Desde que perdeu a mãe, o menino de seis anos espanta todo mundo com baldes de água, tinta e sapos, e o pai, o milionário viúvo Heitor Albuquerque, não sabe mais como falar com o próprio filho.\n\nAté que chega Luana, uma professora de creche da periferia de São Paulo que acabou de perder o emprego. Ela não grita, não desiste e ainda adota o sapo. Com barracas no jardim, aviões de papel e brigadeiro escondido, Luana faz Theo sorrir de novo. ☀️😂\n\nMas a elegante Beatriz quer mandar o menino para um colégio interno na Suíça, e guarda um segredo sobre a falecida Marina e sobre as babás que foram embora. ❤️\n\nQuando Luana é acusada e mandada embora, um menino de seis anos vai ter que encontrar a própria voz. Assista até o final! 💛\n\n👉 Se inscreva no canal e ative o sininho para mais histórias de amor.\n\n⚠️ Esta é uma obra de ficção original. Personagens, imagens e vozes foram criados com inteligência artificial (geração de imagem e síntese de voz). Qualquer semelhança com pessoas reais é coincidência.\n\n #historiadeamor #milionario #baba #filmeromantico",
       "channelId": "UCPDb5uOVwgMUwFI98WnLk_Q",
       "channelTitle": "Júlia - Romances de Milionário",
       "thumbnail": "https://i.ytimg.com/vi/2wPLrqNba34/hqdefault.jpg",
@@ -1146,7 +1146,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1222,7 +1222,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1242,14 +1242,14 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
       "videoId": "BdT7M8Rlz0c",
       "url": "https://www.youtube.com/watch?v=BdT7M8Rlz0c",
       "title": "Nenhuma Cuidadora Aguentava O Milionário Cego E Arrogante, Até Que Ela Chegou... - FILME COMPLETO",
-      "description": "Numa noite de gala em Copacabana, uma garçonete derruba uma bandeja de molho no smoking de Gustavo Saldanha, dono de tudo. Ele a humilha na frente de trezentas pessoas: \"Nem olhe pra mim. Some daqui.\" 🍽️ Uma hora depois, na estrada da serra, debaixo de chuva, a vida dele apaga.\n\nOnze meses depois, Gustavo está cego, trancado num casarão na Floresta da Tijuca, e já expulsou seis cuidadoras. Até que chega Nina, técnica de enfermagem de Niterói, que atravessa a baía de barca todo dia às 5h40 — e que ele nunca olhou direito. 💛\n\nEle não sabe quem ela é. Ela sabe exatamente quem ele é. E alguém dentro da empresa sabe o que aconteceu naquela noite de chuva… 😱\n\nUma história sobre orgulho, perdão e sobre enxergar as pessoas que ninguém vê. Assista até o final! 💙\n\n0:00 O que ninguém esperava\n0:33 A noite da gala e a chuva na serra\n10:15 A sétima cuidadora\n20:15 O caderno de nomes\n29:57 A verdade sobre aquela noite\n\n👉 Se inscreva no canal e ative o sininho para mais histórias de amor.\n\n⚠️ Esta é uma obra de ficção original. Personagens, empresas, imagens e vozes foram criados com inteligência artificial (geração de imagem e síntese de voz). Qualquer semelhança com pessoas reais é coincidência.\n\n#filmecompleto #historiadeamor #milionario #cuidadora #romance",
+      "description": "Numa noite de gala em Copacabana, uma garçonete derruba uma bandeja de molho no smoking de Gustavo Saldanha, dono de tudo. Ele a humilha na frente de trezentas pessoas: \"Nem olhe pra mim. Some daqui.\" 🍽️ Uma hora depois, na estrada da serra, debaixo de chuva, a vida dele apaga.\n\nOnze meses depois, Gustavo está cego, trancado num casarão na Floresta da Tijuca, e já expulsou seis cuidadoras. Até que chega Nina, técnica de enfermagem de Niterói, que atravessa a baía de barca todo dia às 5h40 — e que ele nunca olhou direito. 💛\n\nEle não sabe quem ela é. Ela sabe exatamente quem ele é. E alguém dentro da empresa sabe o que aconteceu naquela noite de chuva… 😱\n\nUma história sobre orgulho, perdão e sobre enxergar as pessoas que ninguém vê. Assista até o final! 💙\n\n0:00 O que ninguém esperava\n0:33 A noite da gala e a chuva na serra\n10:15 A sétima cuidadora\n20:15 O caderno de nomes\n29:57 A verdade sobre aquela noite\n\n👉 Se inscreva no canal e ative o sininho para mais histórias de amor.\n\n⚠️ Esta é uma obra de ficção original. Personagens, empresas, imagens e vozes foram criados com inteligência artificial (geração de imagem e síntese de voz). Qualquer semelhança com pessoas reais é coincidência.\n\n #historiadeamor #milionario #cuidadora #romance",
       "channelId": "UCPDb5uOVwgMUwFI98WnLk_Q",
       "channelTitle": "Júlia - Romances de Milionário",
       "thumbnail": "https://i.ytimg.com/vi/BdT7M8Rlz0c/hqdefault.jpg",
@@ -1261,7 +1261,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1280,7 +1280,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1318,7 +1318,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1337,7 +1337,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     },
     {
@@ -1356,7 +1356,26 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-01T14:05:09.236Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "imD-NNhcrRg",
+      "url": "https://www.youtube.com/watch?v=imD-NNhcrRg",
+      "title": "Nenhuma Babá Aguentava O Filho Do Milionário Viúvo, Até Que Ela Chegou... - FILME COMPLETO",
+      "description": "Dez babás em seis meses. O pequeno Bento, de cinco anos, mordia, gritava e dormia escondido no closet da mãe, que morreu há dois anos. O pai, Rafael Monteiro, dono de uma empresa de logística no Rio, já não sabia mais o que fazer.\n\nEntão chegou Luana, uma moça do Vale do Jequitinhonha, com uma mala de papelão e um saquinho de barro no bolso do avental. Ela não gritou. Não puxou o menino do armário. Sentou na porta e cantou.\n\nMas a noiva de Rafael tinha outros planos para o menino: um internato na Suíça. E uma tarde na piscina mudou tudo.\n\nAssista até o fim: um vídeo guardado numa caixa de madeira revela quem a mãe do Bento conheceu numa feira em Minas.\n\n00:00 Abertura 00:57 A décima babá 05:43 O armário 10:18 A mordida 14:32 O jardim proibido 19:04 O internato 23:52 A piscina 28:20 A rodoviária 32:54 A caixa da Isabela 37:29 O vídeo 42:06 A festa de noivado\n\nVocê já cuidou de uma criança que ninguém conseguia acalmar? Conte nos comentários. Inscreva-se no Virada do Destino para novas histórias toda semana.\n\n※ Drama de ficção. Personagens, imagem e voz foram criados com inteligência artificial. Qualquer semelhança com pessoas reais é coincidência.\n\n#filmecompleto #babá #milionário #novela #reviravolta",
+      "channelId": "UCU8ql8mBk-7VwROAYIYw9Cw",
+      "channelTitle": "Virada do Destino",
+      "thumbnail": "https://i.ytimg.com/vi/imD-NNhcrRg/hqdefault.jpg",
+      "publishedAt": "2026-11-30T18:24:54Z",
+      "durationSeconds": 2777,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:57:12.114Z",
+      "lastSeenAt": "2026-12-02T19:57:12.114Z",
+      "lastVerifiedAt": "2026-12-02T19:57:12.114Z",
       "unavailableAt": null
     }
   ]

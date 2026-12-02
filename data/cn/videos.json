@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:05:01.125Z",
+  "generatedAt": "2026-12-02T19:57:05.749Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -473,7 +473,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -531,7 +531,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -570,7 +570,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1547,7 +1547,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -2994,11 +2994,11 @@
       "matchedKeywords": [
         "人工智能 电影 完整版"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-17T06:22:40.526Z",
       "lastSeenAt": "2026-11-17T06:22:40.526Z",
-      "lastVerifiedAt": "2026-11-26T06:42:00.485Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
+      "unavailableAt": "2026-12-02T19:57:05.749Z"
     },
     {
       "videoId": "5N2YGZfFeuY",
@@ -3377,7 +3377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3397,7 +3397,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3796,7 +3796,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:02.928Z",
       "lastSeenAt": "2026-11-28T06:08:02.928Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3815,7 +3815,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:02.928Z",
       "lastSeenAt": "2026-11-28T06:08:02.928Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3860,7 +3860,7 @@
       "videoId": "nekbUIoV42E",
       "url": "https://www.youtube.com/watch?v=nekbUIoV42E",
       "title": "【完整版】《接單》台灣 AI 動作電影：只不過接了一張外送單，他為什麼突然被致命追殺？｜#AI電影 #台灣AI短劇 #台灣AI影片",
-      "description": "這是一部由台灣原創打造的 33 分鐘 AI 動作電影《接單》完整版。\n\n原本只是一趟再普通不過的外送，卻在接下這張外送單的那一刻徹底變調。沒有退路的街頭追殺、步步進逼的致命威脅，一名普通外送員究竟無意間捲入了什麼樣的黑幕？\n\n如果你正在找台灣 AI 影片、台灣 AI 短劇與原創 AI 劇情片，歡迎訂閱【下一幕 NEXT SCENE】，我們持續挑戰台灣原創 AI 動作與懸疑推理電影。\n\n▶ 看完歡迎留言告訴我你的想法，每一則留言我都會看！\n▶ NG 花絮：下週上片\n▶ 下一部大型動作懸疑新作《證詞》即將上線，訂閱並開啟小鈴鐺不錯過最新動態。\n\n#AI電影 #台灣AI短劇 #台灣AI影片 #台灣原創 #動作電影\n\n【章節】\n0:00 序幕\n0:45〈勿開箱〉\n7:00〈飛航模式〉\n14:00〈通緝大逃殺〉\n21:44 大結局\n31:43 片尾\n\n\n\n\n本片畫面與聲音由 AI 生成，劇本、分鏡、剪輯為原創。\n故事純屬虛構，人物、店家、外送平台皆為虛構。\n\n下一幕｜台灣 AI 短劇・AI 電影\n訂閱頻道 ▶ https://www.youtube.com/@NextSceneTW\n\n#外送員#AI電影 #台灣AI短劇 #台灣AI影片 #台灣原創 #動作電影",
+      "description": "這是一部由台灣原創打造的 33 分鐘 AI 動作電影《接單》完整版。\n\n原本只是一趟再普通不過的外送，卻在接下這張外送單的那一刻徹底變調。沒有退路的街頭追殺、步步進逼的致命威脅，一名普通外送員究竟無意間捲入了什麼樣的黑幕？\n\n如果你正在找台灣 AI 影片、台灣 AI 短劇與原創 AI 劇情片，歡迎訂閱【下一幕 NEXT SCENE】，我們持續挑戰台灣原創 AI 動作與懸疑推理電影。\n\n▶ 看完歡迎留言告訴我你的想法，每一則留言我都會看！\n▶ 下一部大型動作懸疑新作《證詞》即將上線，訂閱並開啟小鈴鐺不錯過最新動態。\n\n#AI電影 #台灣AI短劇 #台灣AI影片 #台灣原創 #動作電影\n\n【章節】\n0:00 序幕\n0:45〈勿開箱〉\n7:00〈飛航模式〉\n14:00〈通緝大逃殺〉\n21:44 大結局\n31:43 片尾\n\n\n\n\n本片畫面與聲音由 AI 生成，劇本、分鏡、剪輯為原創。\n故事純屬虛構，人物、店家、外送平台皆為虛構。\n\n下一幕｜台灣 AI 短劇・AI 電影\n訂閱頻道 ▶ https://www.youtube.com/@NextSceneTW\n\n#外送員#AI電影 #台灣AI短劇 #台灣AI影片 #台灣原創 #動作電影",
       "channelId": "UCTTs-NeKPqwGlver_EV0DAw",
       "channelTitle": "下一幕",
       "thumbnail": "https://i.ytimg.com/vi/nekbUIoV42E/hqdefault.jpg",
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-01T14:05:01.125Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     },
     {
@@ -3892,6 +3892,25 @@
       "discoveredAt": "2026-11-30T05:58:36.583Z",
       "lastSeenAt": "2026-11-30T05:58:36.583Z",
       "lastVerifiedAt": "2026-11-30T05:58:36.583Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "jPNhmjbszjs",
+      "url": "https://www.youtube.com/watch?v=jPNhmjbszjs",
+      "title": "【首播漫劇】直擊《太子是我隨手指的》#完整版一口氣追完 #全劇 #AI漫畫 #AI二次元 #AI微電影 #高燃神作 #番劇 #影集 #現代 #翻盤 #熱血 #虎爺動漫社",
+      "description": "🛒 影片中的好物：\n① 台灣製石墨烯加厚發熱衣（男女款） 👉 https://s.shopee.tw/9pf8PMcq7d\n② 隨行折疊露營椅（輕巧・釣魚・旅行） 👉 https://s.shopee.tw/905lLv7R6m\n③ 【蝦皮直營】甲珍 韓國恆溫電熱毯 KR3800J（單/雙人） 👉 https://s.shopee.tw/1W00TjlRPB\n\n\n感謝大家長久以來的支持與肯定！\n⚖️ 【版權聲明】 本頻道所有影音內容均已獲得正版官方授權。\n🛡️ 本頻道嚴格遵守平台社群使用規範，全片合法合規，請安心觀賞。\n🔔 精彩節目不漏接，請立即【訂閱】並開啟小鈴鐺，給我們點個讚吧👉\n#連載漫畫小說 #新番 #AI二次元 #異世界 #大片 #華語影視 #劇場 #幽默 #羈絆 #虎爺動漫社",
+      "channelId": "UCE9h5M6UJL3BJF42Xjei-6A",
+      "channelTitle": "虎爺漫劇社",
+      "thumbnail": "https://i.ytimg.com/vi/jPNhmjbszjs/hqdefault.jpg",
+      "publishedAt": "2026-12-02T17:07:09Z",
+      "durationSeconds": 4343,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-02T19:57:05.749Z",
+      "lastSeenAt": "2026-12-02T19:57:05.749Z",
+      "lastVerifiedAt": "2026-12-02T19:57:05.749Z",
       "unavailableAt": null
     }
   ]
