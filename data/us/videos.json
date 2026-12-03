@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:56:44.449Z",
+  "generatedAt": "2026-12-03T23:34:40.498Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -168,7 +168,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -614,7 +614,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -712,7 +712,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -773,7 +773,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -795,7 +795,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-11-26T06:41:40.950Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -1047,7 +1047,7 @@
       "status": "available",
       "discoveredAt": "2026-10-16T02:58:56.152Z",
       "lastSeenAt": "2026-10-16T02:58:56.152Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -1318,7 +1318,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -1664,7 +1664,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:27.685Z",
       "lastSeenAt": "2026-10-19T03:05:27.685Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -1794,11 +1794,11 @@
       "matchedKeywords": [
         "AI science fiction drama full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-20T03:14:28.710Z",
       "lastSeenAt": "2026-10-20T03:14:28.710Z",
-      "lastVerifiedAt": "2026-11-16T04:36:14.086Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
+      "unavailableAt": "2026-12-03T23:34:40.498Z"
     },
     {
       "videoId": "Fh13zUTDHpY",
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -2695,7 +2695,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:31.139Z",
       "lastSeenAt": "2026-10-26T03:01:31.139Z",
-      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -2792,7 +2792,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:36.755Z",
       "lastSeenAt": "2026-10-27T03:33:36.755Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3232,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3348,7 +3348,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3387,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3616,7 +3616,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3733,7 +3733,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3747,12 +3747,13 @@
       "publishedAt": "2026-10-04T05:30:31Z",
       "durationSeconds": 1889,
       "matchedKeywords": [
+        "AI science fiction drama full movie",
         "artificial intelligence short drama full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3771,7 +3772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -3810,7 +3811,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4095,7 +4096,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4171,7 +4172,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4228,7 +4229,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4266,7 +4267,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4325,7 +4326,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4401,7 +4402,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4439,7 +4440,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:31.325Z",
       "lastSeenAt": "2026-11-12T05:37:31.325Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4535,7 +4536,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4575,7 +4576,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4651,7 +4652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4691,7 +4692,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -4749,7 +4750,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5053,7 +5054,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5092,7 +5093,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5111,7 +5112,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5284,7 +5285,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5475,7 +5476,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:06.031Z",
       "lastSeenAt": "2026-11-23T05:35:06.031Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5551,7 +5552,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:12:54.314Z",
       "lastSeenAt": "2026-11-24T08:12:54.314Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5703,7 +5704,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5779,7 +5780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5798,7 +5799,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5836,7 +5837,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5893,7 +5894,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5931,7 +5932,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -5969,7 +5970,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -6007,7 +6008,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-01T14:04:34.992Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -6026,7 +6027,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -6045,7 +6046,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -6083,7 +6084,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -6103,7 +6104,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:44.449Z",
       "lastSeenAt": "2026-12-02T19:56:44.449Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     },
     {
@@ -6160,7 +6161,46 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:44.449Z",
       "lastSeenAt": "2026-12-02T19:56:44.449Z",
-      "lastVerifiedAt": "2026-12-02T19:56:44.449Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "xn3a3vj8wzs",
+      "url": "https://www.youtube.com/watch?v=xn3a3vj8wzs",
+      "title": "Latest Invention By AI Becomes Seven Dreams | Full Sci-Fi Movie in English",
+      "description": "Seven Students. Seven Dreams. One Unbreakable Friendship.\n\nSEVEN DREAMS is an emotional English sci-fi movie that takes you on an unforgettable journey of friendship, artificial intelligence, futuristic technology, ambition, sacrifice, and hope.\n\nSeven young students from different countries arrive at an international university with extraordinary dreams of changing the world.\n\nTogether, they explore four revolutionary technologies:\n\n• An advanced AI-powered surgical robot\n• A revolutionary AI knowledge chip\n• A futuristic battery designed to last 20 years\n• An innovative agricultural technology that grows food in just one hour\n\nBut when a devastating mountain accident threatens the life of one of their closest friends, their dreams become a fight for survival.\n\nAs the world celebrates their groundbreaking inventions, one young researcher refuses to give up. Can artificial intelligence achieve what once seemed impossible?\n\nExperience a cinematic science fiction adventure filled with powerful emotions, unexpected twists, inspiring friendships, and the extraordinary potential of human innovation.\n\nMovie Title: SEVEN DREAMS\nLanguage: English\nGenre: Science Fiction, Adventure, Emotional Drama, Inspirational\nTheme: Artificial Intelligence, Friendship and Future Technology\n\nThis is a fictional, AI-generated cinematic movie. The futuristic technologies portrayed are imaginative concepts created for storytelling.\n\nWatch until the end and discover the true power of friendship, determination, and an unbreakable dream.\n\nIf you enjoyed this movie, please LIKE, COMMENT, SHARE and SUBSCRIBE for more cinematic AI movies and extraordinary stories.\n\nWhat would you invent if you had the power to change the world? Tell us in the comments!\nseven dreams, seven dreams movie, sci fi movie, full movie in english, AI movie 2026, science fiction movie, AI generated movie, english full movie, futuristic technology, artificial intelligence movie, emotional movie, friendship movie, inspirational movie, motivational movie, cinematic AI film, AI robot movie, university life movie, future technology movie, adventure movie, emotional sci fi, student success story, Google Flow movie, AI filmmaking, seven dreams full movie\n#SevenDreams #SciFiMovie #AIMovie #FullMovie #EnglishMovie #ArtificialIntelligence #ScienceFiction #FutureTechnology #EmotionalMovie #Friendship #InspirationalStory #CinematicMovie #AdventureMovie #AIFilm #GoogleFlow\n\n#SevenDreams #SciFiMovie #AIMovie #EnglishMovie #ArtificialIntelligence",
+      "channelId": "UCY9ttny0Np4TYFyp2qXSsPg",
+      "channelTitle": "The Eco Series",
+      "thumbnail": "https://i.ytimg.com/vi/xn3a3vj8wzs/hqdefault.jpg",
+      "publishedAt": "2026-12-03T09:15:22Z",
+      "durationSeconds": 1884,
+      "matchedKeywords": [
+        "AI science fiction drama full movie",
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-03T23:34:40.498Z",
+      "lastSeenAt": "2026-12-03T23:34:40.498Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "VeLFJIeCY_s",
+      "url": "https://www.youtube.com/watch?v=VeLFJIeCY_s",
+      "title": "🔥 FULL HD MOVIE | AI DESTROYED EARTH! 🌍 | DIGITAL USB | 300 YEARS LATER | Sci-Fi Adventure",
+      "description": "🔥 AI Sci-Fi Full Movie 2026 | DIGITAL USB – FULL HD SCI-FI ADVENTURE MOVIE🌍 DIGITAL USB – 300 YEARS LATER\n\n🔥 WHAT HAPPENS WHEN A COMPUTER SYSTEM TAKES OVER THE WORLD?\n\nThe world faces its darkest nightmare when a powerful computer system launches a devastating attack on Earth, destroying civilization and bringing humanity to the edge of extinction.\n\nAmid the destruction, one brilliant female scientist survives.\n\nShe finds shelter in a mysterious cave alongside a group of villagers. Together, they make an extraordinary decision: build a spaceship and travel to another planet in search of help.\n\nBut will they reach their destination?\nWill they find someone willing to help humanity?\nCan they save Earth from total destruction?\n\n🚀 An incredible journey of survival, hope, science, and adventure begins!\n\n🎬 WATCH THE FULL MOVIE IN ENGLISH!\n\n🎥 Movie Name: DIGITAL USB\n🌌 Genre: Sci-Fi | Adventure | Action | AI Movie\n📺 Presented by: MUZMMIL FUTURE\n\n👍 LIKE\n💬 COMMENT\n🔔 SUBSCRIBE to MUZMMIL FUTURE for more amazing AI movies!\n\nShare this movie with your friends!\n\n#DigitalUSB #AIMovie #SciFiMovie #FullMovie #AdventureMovie #ArtificialIntelligence #SpaceAdventure #MuzmmilFuture",
+      "channelId": "UCrxDmOOrI-cqulSVorr67fQ",
+      "channelTitle": "MUZAMMIL FUTURE",
+      "thumbnail": "https://i.ytimg.com/vi/VeLFJIeCY_s/hqdefault.jpg",
+      "publishedAt": "2026-11-30T01:00:07Z",
+      "durationSeconds": 8657,
+      "matchedKeywords": [
+        "AI future movie full film"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-03T23:34:40.498Z",
+      "lastSeenAt": "2026-12-03T23:34:40.498Z",
+      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
       "unavailableAt": null
     }
   ]

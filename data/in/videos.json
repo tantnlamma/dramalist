@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:56:51.004Z",
+  "generatedAt": "2026-12-03T23:34:47.587Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -802,11 +802,11 @@
       "matchedKeywords": [
         "AI movie full hindi"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-18T02:52:36.184Z",
       "lastSeenAt": "2026-11-18T05:47:21.352Z",
-      "lastVerifiedAt": "2026-11-18T05:47:21.352Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "unavailableAt": "2026-12-03T23:34:47.587Z"
     },
     {
       "videoId": "HyIq086mdmc",
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -1379,7 +1379,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:42.284Z",
       "lastSeenAt": "2026-10-27T03:33:42.284Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -1647,7 +1647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2563,7 +2563,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2926,7 +2926,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:20.530Z",
       "lastSeenAt": "2026-11-16T04:36:20.530Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -2985,7 +2985,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:20.530Z",
       "lastSeenAt": "2026-11-16T04:36:20.530Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3408,7 +3408,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3465,7 +3465,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3484,7 +3484,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3561,7 +3561,7 @@
       "status": "available",
       "discoveredAt": "2026-11-25T06:50:35.961Z",
       "lastSeenAt": "2026-11-25T06:50:35.961Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3810,7 +3810,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3829,7 +3829,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3886,7 +3886,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3924,7 +3924,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:43.845Z",
       "lastSeenAt": "2026-12-01T14:04:43.845Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3944,7 +3944,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3963,7 +3963,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -3982,7 +3982,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     },
     {
@@ -4001,7 +4001,45 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Ny-c6qSoSqc",
+      "url": "https://www.youtube.com/watch?v=Ny-c6qSoSqc",
+      "title": "FULL MOVIE: Anak Lang Daw Siya ng Driver... Kaya Hindi Na Itinuloy ng Tatay Niya ang Kasal",
+      "description": "\"Janine, anak ka lang ng driver, 'di ba? Kaya doon ka kumain sa labas, kasama ng driver namin.\" — 'Yan ang sinabi ni Vivian sa fiancée ng anak niya, sa harap ng buong pamilya, habang umuulan sa labas.\n\nIkakasal na sina Janine at Gian sa Mayo. Nang mag-book ang pamilya Aragon ng van para sa 4-day anniversary tour nila sa Ilocos, hindi nila alam na ang van company na pinili nila ay pag-aari ng tatay ni Janine, si Nestor Galvez. Ang alam lang nila, driver siya.\n\nKaya nagdesisyon si Tatay Nestor: siya mismo ang magmamaneho, at walang makakaalam na tatay siya ni Janine. Gusto lang niyang makita kung paano itrato ng pamilyang papasukan ng anak niya ang taong akala nila ay mahirap.\n\nSa loob ng apat na araw, mula Vigan hanggang Pagudpud, nakita niya ang lahat. Sa van pinatulog ang driver. Pinagbintangan siya. Pinalabas sa ulan ang anak niya. At ang lalaking pakakasalan nito, hindi man lang siya ipinagtanggol. Hanggang sa tumirik ang van sa gitna ng highway.\n\nAng tunay na ugali ng tao, makikita mo sa trato niya sa taong nagsisilbi sa kanya.\n\n🔔 Mag-subscribe sa Victor AI Drama para sa bagong kwentong pamilya tuwing 2 araw.\n💬 Kung ikaw si Janine, itutuloy mo pa ba ang kasal? I-comment mo sa ibaba!\n\nMGA KABANATA\n0:00 Anak Ka Lang ng Driver\n0:43 Ang Anniversary Tour\n1:23 Ang Unang Hapunan\n2:21 Bakit Hindi Mo Ako Ipinagtanggol\n2:51 Ang Booking ng Aragon\n3:31 Ako ang Magmamaneho\n3:59 Gagawin Kong Alalay\n4:58 Anak Lang ng Tindera\n5:47 Ang Gabi Bago ang Tour\n6:30 Unang Araw ng Tour\n7:30 Sa Gasolinahan\n8:30 Sa Stopover sa Tarlac\n9:56 Sa Van Ka Matulog\n11:12 Ang Tawag ni Gian\n11:59 Ang Takot ni Vivian\n13:18 Ikalawang Araw sa Vigan\n13:48 Ang Nahulog na Banga\n14:16 Ang Nawawalang Relo\n15:25 Lumayo Ka sa Anak Ko\n16:12 Sa Plaza Salcedo\n17:02 Limang Van sa Candon\n17:49 Ang Hapunan sa Ulan\n19:18 Lumabas si Ramon\n20:17 Ikatlong Araw sa Bangui\n20:57 Sa Kapurpurawan\n21:28 Walang Kwarto para kay Janine\n22:18 Dalawang Tatay sa Parking\n23:36 Ang Usapan sa Beach\n24:16 Ang Narinig ni Tatay\n24:37 Ang Lihim ni Chloe\n25:26 Ang Totoong Gian\n25:56 Naging Katulad Ako\n26:56 Ikaapat na Araw, Pauwi\n27:36 Tumirik ang Van\n28:26 Boss Nestor\n29:06 Ituloy Na Natin ang Kasal\n30:07 Huwag Nang Ituloy ang Kasal\n30:17 Ang Paghingi ng Tawad\n30:56 Isang Pagkakataon Pa\n31:15 Ang Pagdalaw\n32:05 Balik sa Vigan\n32:25 Ang Aral\n\n⚠️ Paalala: Ito ay kathang-isip na kwento na ginawa gamit ang AI. Ang mga tauhan, pangalan, negosyo at pangyayari ay gawa-gawa lamang. Anumang pagkakahawig sa totoong tao o pangyayari ay hindi sinasadya.\n\n#TagalogDrama #FullMovie #KwentongPamilya #PinoyDrama #VictorAIDrama",
+      "channelId": "UCl305MR-GGI3F5jWlB7ggHQ",
+      "channelTitle": "Victor AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/Ny-c6qSoSqc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T11:00:33Z",
+      "durationSeconds": 1981,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-03T23:34:47.587Z",
+      "lastSeenAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CFC4kr6NFEI",
+      "url": "https://www.youtube.com/watch?v=CFC4kr6NFEI",
+      "title": "6 Months Wali Shaadi | Full Movie | Rehan & Inaya | Contract Marriage Love Story | Season 1",
+      "description": "6 Months Wali Shaadi | Full Movie | Rehan & Inaya | Season 1\n\nEk 6 mahine ke contract se shuru hui shaadi, jahan pehle sirf matlab aur majboori thi—kya woh kabhi sacche pyaar mein badal payegi? \n\nDekhiye Rehan aur Inaya ki dil ko chhoo lene wali kahani, jahan dheere-dheere saari galatfehmiyan door hoti hain aur unke beech ek anjaana sa pyaar panapne lagta hai. Lekin dono ne abhi tak apne dil ki baat ek-dusre se nahi kahi hai... Kya hoga aage? Jaanne ke liye dekhiye Season 1 ki yeh poori movie!\n\n🔥 Season 2 jald hi aa raha hai! Channel ko Subscribe zaroor karein taaki aap agla part miss na karein.\n\n🎬 Story & Characters:\n• Rehan\n• Inaya\n• Genre: Romantic Drama, Contract Marriage, Emotional Love Story\n• Language: Hindi\n\n⚠️ Disclaimer:\nThis is a fictional story created using AI tools (AI-generated visuals/storytelling) purely for entertainment purposes. Any resemblance to real persons or events is purely coincidental.\n\nAgar aapko Rehan aur Inaya ki jodi pasand aayi ho, toh Video ko LIKE karein, COMMENT mein apna favourite scene batayein, aur SHARE zaroor karein!\n\n6 months wali shaadi, 6 months wali shaadi full movie, rehan and inaya, rehan inaya love story, contract marriage love story in hindi, contract marriage full movie, hindi romantic full movie, 6 mahine ki shaadi, forced marriage to love story, new hindi movie 2026, ai generated movie hindi, ai love story, romantic drama movie hindi, 6 months wali shaadi season 1, 6 months wali shaadi season 2, hindi kahaniyan, emotional love story, shaadi ke baad pyaar\n\n• 6 Months Wali Shaadi Full Movie\n• Rehan aur Inaya Love Story\n• Contract Marriage Hindi Movie\n• Shaadi Ke Baad Pyaar Full Movie\n• AI Generated Hindi Movie\n\n#6MonthsWaliShaadi #RehanAndInaya #ContractMarriage #HindiFullMovie #RomanticLoveStory #AIStory #HindiKahani #LoveStoryMovie",
+      "channelId": "UCkxEuEAzlG1NVcwa1XyBBBQ",
+      "channelTitle": "GenAI-Vibe",
+      "thumbnail": "https://i.ytimg.com/vi/CFC4kr6NFEI/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:34:56Z",
+      "durationSeconds": 3387,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-03T23:34:47.587Z",
+      "lastSeenAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
       "unavailableAt": null
     }
   ]

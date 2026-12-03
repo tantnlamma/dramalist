@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:57:08.001Z",
+  "generatedAt": "2026-12-03T23:35:06.751Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +149,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -416,7 +416,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -589,7 +589,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:49.640Z",
       "lastSeenAt": "2026-10-20T03:14:49.640Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -659,7 +659,7 @@
       "channelTitle": "Historiahoy360",
       "thumbnail": "https://i.ytimg.com/vi/DxO6BbNVKfw/hqdefault.jpg",
       "publishedAt": "2026-10-22T11:54:02Z",
-      "durationSeconds": 1952,
+      "durationSeconds": 1953,
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
@@ -704,7 +704,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -857,7 +857,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -890,12 +890,13 @@
       "publishedAt": "2026-10-23T17:36:00Z",
       "durationSeconds": 3403,
       "matchedKeywords": [
-        "drama IA película completa"
+        "drama IA película completa",
+        "película de ciencia ficción IA completa"
       ],
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-10-30T04:12:47.855Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -972,7 +973,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -992,7 +993,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1087,7 +1088,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1099,14 +1100,14 @@
       "channelTitle": "Plan de Contingencia",
       "thumbnail": "https://i.ytimg.com/vi/rgfZ6FhgGU8/hqdefault.jpg",
       "publishedAt": "2026-10-09T16:00:02Z",
-      "durationSeconds": 7763,
+      "durationSeconds": 7764,
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1125,7 +1126,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1216,12 +1217,13 @@
       "durationSeconds": 4418,
       "matchedKeywords": [
         "drama IA película completa",
-        "película completa inteligencia artificial"
+        "película completa inteligencia artificial",
+        "película de ciencia ficción IA completa"
       ],
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1450,7 +1452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1471,7 +1473,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1719,7 +1721,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1754,11 +1756,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-01T14:05:04.438Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "unavailableAt": "2026-12-03T23:35:06.751Z"
     },
     {
       "videoId": "3oQDE4DWr9o",
@@ -1796,7 +1798,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1815,7 +1817,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1834,7 +1836,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1929,7 +1931,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     },
     {
@@ -1948,7 +1950,45 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ao_bk1p50vU",
+      "url": "https://www.youtube.com/watch?v=ao_bk1p50vU",
+      "title": "Humillaron al Viejo Herrero… Sin Saber que Era el Marshal Más Temido del Oeste | Película Completa",
+      "description": "Humillaron al Viejo Herrero… Sin Saber que Era el Marshal Más Temido del Oeste | Película Completa\n\nDurante veinte años nadie en San Judas del Río supo su verdadero nombre. Esta tarde, le tiraron al lodo lo único que le quedaba de su esposa.\n\nDon Tomás es un herrero viudo de sesenta y ocho años. En San Judas nadie conoce su apellido. Sobre la puerta de su herrería cuelga una pequeña herradura de oro que forjó con los anillos de boda de su Carmen. Rutilio Garza, el hijo del hombre más poderoso del pueblo, se niega a pagarle dos pesos, arranca la herradura, la avienta al lodo y lo pone de rodillas frente a todos.\n\nSolo una persona se atrevió.\n\nElena Robles, la viuda de la fonda de enfrente, cruza la calle, levanta la herradura y le dice a Rutilio lo que nadie se atreve a decirle. Esa misma mañana le cierran la fonda. Y cuando descubre lo que los Garza hacen de noche en el río, la acusan de ladrona y la meten a la cárcel.\n\nPero un forastero lo vio todo desde el portal de la cantina. Y debajo de la piedra de la forja, el viejo herrero guarda algo que nadie en San Judas ha visto en veinte años.\n\nEL HERRERO DE SAN JUDAS es una película original del Oeste sobre el honor, la humildad, la justicia y la suerte que siempre regresa a la gente buena.\n\n¿Quién es en realidad Don Tomás? ¿Por qué un forastero conoce el nombre de su padre? ¿Y qué va a pasar en la fiesta de San Judas, cuando el pueblo entero vea la estrella que el herrero escondió?\n\n🎬 PERSONAJES\nDon Tomás — el herrero\nElena Robles — la viuda de la fonda\nMateo Ríos — el forastero\nRutilio Garza — el hijo del cacique\nDon Ezequiel Garza — el cacique\nPrudencio Lara — el alguacil\nDoña Chonita — la cocinera\nEl Chato — el pistolero de los Garza\n\n📌 CAPÍTULOS\n0:00 La herradura en el lodo\n2:54 La Golondrina\n5:40 El forastero\n8:38 El plan de los Garza\n10:44 La oferta\n13:06 Lo que vio Elena\n14:18 La noche del fuego\n16:34 La tumba de Carmen\n18:04 La cárcel\n20:38 El libro verde\n22:02 El saco de Carmen\n23:22 La fiesta de San Judas\n27:36 La herradura de oro\n\n💬 Cuéntanos en los comentarios: ¿tú habrías vendido la herrería? ¿Y desde qué ciudad nos estás viendo?\n\n👉 Si te gustan las películas del Oeste con honor, familia y justicia, suscríbete y activa la campanita 🔔 para no perderte el próximo estreno.\n\n⚠️ Esta es una película de ficción. Los personajes, lugares y hechos son inventados; cualquier parecido con la realidad es pura coincidencia. Producida con ayuda de herramientas de inteligencia artificial.\n\n#ViejoOeste #PelículaCompleta #HistoriasDeHonor #PelículaDelOeste #ElHerreroDeSanJudas",
+      "channelId": "UCZXLEumv_aOxOhpKqScWlfA",
+      "channelTitle": "Jinete de Oro Películas",
+      "thumbnail": "https://i.ytimg.com/vi/ao_bk1p50vU/hqdefault.jpg",
+      "publishedAt": "2026-11-27T21:24:21Z",
+      "durationSeconds": 1855,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-03T23:35:06.751Z",
+      "lastSeenAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vhRIbNA5nqk",
+      "url": "https://www.youtube.com/watch?v=vhRIbNA5nqk",
+      "title": "Profesor de Acero: El Robot que Convirtió la Escuela en una Zona de Guerra",
+      "description": "En un futuro cercano, las escuelas han cambiado.\n\nLa violencia domina los pasillos.\n\nLas pandillas controlan zonas enteras.\n\nLos profesores tradicionales apenas pueden mantener el orden.\n\nEntonces aparece una solución que nadie esperaba:\n\nun profesor sustituto que no es humano.\n\nA primera vista parece simplemente un nuevo maestro.\n\nPero debajo de su apariencia se esconde una avanzada máquina experimental diseñada con tecnología que va mucho más allá de la educación.\n\nEl nuevo profesor no tolera amenazas.\n\nNo siente miedo.\n\nNo retrocede.\n\nY cuando los estudiantes más problemáticos intentan ponerlo a prueba, descubren rápidamente que este maestro responde de una manera completamente diferente.\n\nPero su verdadera misión comienza cuando decide enfrentarse a las pandillas que han convertido la escuela en su territorio.\n\nPasillo tras pasillo, la máquina comienza a imponer un nuevo orden.\n\nEl problema es que alguien fuera de la escuela sabe exactamente qué clase de tecnología se encuentra dentro de ese cuerpo artificial.\n\nUn agente del gobierno quiere capturarlo.\n\nNo para destruirlo.\n\nSino para utilizar su tecnología como base de un ejército de robots experimentales.\n\nAhora la escuela se convierte en el centro de una lucha mucho mayor.\n\nPandillas por un lado.\n\nAgentes gubernamentales por otro.\n\nY en medio de todos ellos, una máquina creada para cumplir órdenes que comienza a decidir por sí misma qué significa realmente proteger a sus estudiantes.\n\n🤖 Un profesor que esconde tecnología experimental.\n🏫 Una escuela dominada por pandillas.\n💥 Ciencia ficción, acción y humor negro.\n⚙️ Un proyecto gubernamental que debe ser recuperado.\n🔥 Una máquina creada para combatir que empieza a desarrollar su propia misión.\n\n📌 Todos los filmes del canal son completamente licenciados.\nEl canal posee derechos oficiales para la exhibición del contenido.\n\n📽️ Todos los filmes del canal están licenciados y restaurados con tecnología de inteligencia artificial (IA)\npara ofrecerte una mejor calidad de imagen y sonido.\n\n💥 Suscríbete para más películas remasterizadas,\n👍 Deja tu like si te gustó la historia,\ny 💬 comenta cuál fue tu momento favorito.\n\n00:00 – La escuela más peligrosa del futuro\n15:00 – Llega el misterioso profesor sustituto\n30:00 – Los estudiantes descubren que algo no es normal\n45:00 – El profesor se enfrenta a las pandillas\n01:00:00 – Se revela el verdadero origen de la máquina",
+      "channelId": "UC3tc-_SC5TzRRQq_Au7O4bQ",
+      "channelTitle": "Impacto Hispano",
+      "thumbnail": "https://i.ytimg.com/vi/vhRIbNA5nqk/hqdefault.jpg",
+      "publishedAt": "2026-09-26T16:00:09Z",
+      "durationSeconds": 4797,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-03T23:35:06.751Z",
+      "lastSeenAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
       "unavailableAt": null
     }
   ]
