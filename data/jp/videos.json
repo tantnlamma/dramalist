@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:34:57.797Z",
+  "generatedAt": "2026-12-04T12:49:21.378Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-02T19:57:01.140Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -546,7 +546,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -914,7 +914,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:45.742Z",
       "lastSeenAt": "2026-10-26T03:01:45.742Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1404,7 +1404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1580,7 +1580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1639,7 +1639,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1678,7 +1678,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:29.896Z",
       "lastSeenAt": "2026-11-16T04:36:29.896Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1872,11 +1872,11 @@
       "matchedKeywords": [
         "人工知能 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-20T05:35:22.785Z",
-      "lastSeenAt": "2026-11-20T05:35:22.785Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
-      "unavailableAt": "2026-12-03T23:34:57.797Z"
+      "lastSeenAt": "2026-12-04T12:49:21.378Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
+      "unavailableAt": null
     },
     {
       "videoId": "TRp6Q-FHLwk",
@@ -1895,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1915,7 +1915,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -1993,7 +1993,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2148,7 +2148,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2415,11 +2415,11 @@
       "matchedKeywords": [
         "人工知能 映画 フル"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-26T06:41:55.970Z",
       "lastSeenAt": "2026-11-26T06:41:55.970Z",
-      "lastVerifiedAt": "2026-12-02T19:57:01.140Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
+      "unavailableAt": "2026-12-04T12:49:21.378Z"
     },
     {
       "videoId": "ax4Mh3K2eoA",
@@ -2476,7 +2476,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:41:55.970Z",
       "lastSeenAt": "2026-11-26T06:41:55.970Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2552,7 +2552,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:07.511Z",
       "lastSeenAt": "2026-11-27T06:33:07.511Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2572,7 +2572,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:57.221Z",
       "lastSeenAt": "2026-11-28T06:07:57.221Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2648,7 +2648,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2667,7 +2667,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2686,7 +2686,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2724,7 +2724,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2782,7 +2782,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:31.764Z",
       "lastSeenAt": "2026-11-30T05:58:31.764Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2858,7 +2858,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     },
     {
@@ -2896,7 +2896,45 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:01.140Z",
       "lastSeenAt": "2026-12-02T19:57:01.140Z",
-      "lastVerifiedAt": "2026-12-03T23:34:57.797Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "PUglMLElS1o",
+      "url": "https://www.youtube.com/watch?v=PUglMLElS1o",
+      "title": "WIRO SABLENG REBORN EPISODE 2 | AI MOVIE | FILM AKSI LAGA INDONESIA ",
+      "description": "🔥 WIRO SABLENG REBORN — PERTARUNGAN DI JEPANG 🔥\n\nPetualangan Wiro Sableng kembali berlanjut! Kali ini, Wiro harus menghadapi ancaman berbahaya dari organisasi mafia Jepang bernama KUROTSUKI.\n\nMira, pemimpin Nusantara Global Group, diculik dan dibawa ke Jepang oleh kelompok mafia yang mengincar sebuah rahasia besar bernama KAGAMI CORE.\n\nDemi menyelamatkan Mira, Wiro bersama Pak Jaya nekat berangkat ke Jepang. Namun, perjalanan mereka bukanlah misi penyelamatan biasa. Mereka harus menghadapi para pendekar bayaran Jepang yang memiliki kekuatan supranatural luar biasa.\n\nPertarungan sengit pun tak terhindarkan!\n\nMulai dari pertempuran melawan pendekar berilmu tinggi, aksi bela diri supercepat, hingga pertarungan menegangkan di atas kereta api yang melaju kencang di tengah pegunungan Jepang.\n\nDengan kekuatan Kapak Naga Geni, Wiro harus menghadapi Kurogane, pemimpin mafia yang memiliki kekuatan misterius dan menyimpan rencana berbahaya.\n\nAkankah Wiro berhasil menyelamatkan Mira? Siapakah sebenarnya sosok di balik organisasi KUROTSUKI? Dan rahasia besar apa yang tersembunyi di balik Kagami Core?\n\nSaksikan sampai akhir! Ada kejutan dan plot twist yang tidak terduga!\n\n⚔️ WIRO SABLENG REBORN\nFilm AI bergenre aksi, laga, petualangan, fantasi, dan bela diri supranatural.\n\n🎬 Dibuat dengan teknologi AI (Artificial Intelligence) sebagai karya hiburan dan kreativitas digital.\n\n👍 Jangan lupa:\n\n- Like jika kalian menyukai film ini.\n- Subscribe untuk mengikuti petualangan Wiro Sableng berikutnya.\n- Aktifkan lonceng notifikasi agar tidak ketinggalan episode terbaru.\n- Bagikan video ini kepada teman-teman pecinta film aksi laga Indonesia.\n\nDukung terus karya film AI Indonesia!\n\n#WiroSablengReborn #FilmAksiIndonesia #AIMovie",
+      "channelId": "UCN8Q5BRKRQfTPY2fYqvV-Ng",
+      "channelTitle": "SAPTA82",
+      "thumbnail": "https://i.ytimg.com/vi/PUglMLElS1o/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:29Z",
+      "durationSeconds": 2652,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:21.378Z",
+      "lastSeenAt": "2026-12-04T12:49:21.378Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "8TUMkMJQuCM",
+      "url": "https://www.youtube.com/watch?v=8TUMkMJQuCM",
+      "title": "〈장군님 출근하십니다〉 1~9화 몰아보기 AI 드라마",
+      "description": "AI로 제작한 판타지 드라마 채널, 씬나루입니다.\n\n현대와 과거, 현실과 판타지를 넘나드는 다양한 이야기를 영화처럼 선보입니다.\n\n구독과 좋아요는 다음 이야기를 만드는 데 큰 힘이 됩니다.\n\n※ 본 영상은 AI 기술을 활용하여 제작한 창작물입니다.\n※ 등장인물, 지명 및 사건은 모두 허구입니다.",
+      "channelId": "UC6UNd8oSXecuHtq2lBaFibQ",
+      "channelTitle": "씬나루 AI Studio",
+      "thumbnail": "https://i.ytimg.com/vi/8TUMkMJQuCM/hqdefault.jpg",
+      "publishedAt": "2026-11-06T07:22:02Z",
+      "durationSeconds": 5627,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:21.378Z",
+      "lastSeenAt": "2026-12-04T12:49:21.378Z",
+      "lastVerifiedAt": "2026-12-04T12:49:21.378Z",
       "unavailableAt": null
     }
   ]

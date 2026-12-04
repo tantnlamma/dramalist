@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:35:22.618Z",
+  "generatedAt": "2026-12-04T12:49:46.496Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -34,7 +34,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -53,7 +53,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -243,7 +243,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:36.832Z",
       "lastSeenAt": "2026-10-17T02:51:36.832Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -262,7 +262,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:28.750Z",
       "lastSeenAt": "2026-10-22T03:08:28.750Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -301,7 +301,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -320,7 +320,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:13:01.160Z",
       "lastSeenAt": "2026-10-30T04:13:01.160Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -339,7 +339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:11.514Z",
       "lastSeenAt": "2026-11-01T04:09:11.514Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -396,7 +396,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -415,7 +415,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -472,7 +472,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:22.962Z",
       "lastSeenAt": "2026-11-04T04:42:22.962Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -491,7 +491,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:46.471Z",
       "lastSeenAt": "2026-11-10T05:50:46.471Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -510,7 +510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -529,7 +529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -548,7 +548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -567,7 +567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -587,7 +587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:52.524Z",
       "lastSeenAt": "2026-11-18T05:47:52.524Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -663,7 +663,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:16.595Z",
       "lastSeenAt": "2026-11-21T05:29:16.595Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -701,7 +701,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -720,7 +720,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -796,7 +796,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:21.562Z",
       "lastSeenAt": "2026-12-01T14:05:21.562Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     },
     {
@@ -815,7 +815,26 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:22.618Z",
       "lastSeenAt": "2026-12-03T23:35:22.618Z",
-      "lastVerifiedAt": "2026-12-03T23:35:22.618Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "bE8T3ZU8xJc",
+      "url": "https://www.youtube.com/watch?v=bE8T3ZU8xJc",
+      "title": "WALL-E  – Ganzer Film auf Deutsch | Ein Roboter verändert die Welt (Game Movie) 2026",
+      "description": "🤖🌍 **MACH DICH BEREIT FÜR EIN UNVERGESSLICHES ABENTEUER MIT WALL-E!** 🚀❤️\n\nWillkommen in einer faszinierenden Zukunft, in der die Erde von Menschen verlassen wurde und ein kleiner Roboter eine ganz besondere Aufgabe erfüllt!\n\nLerne WALL-E kennen – einen liebenswerten kleinen Aufräumroboter, der seit vielen Jahren allein auf der Erde arbeitet. Tag für Tag sammelt er Müll und verwandelt ihn in kleine Würfel. Doch eines Tages begegnet er EVE, einem modernen Erkundungsroboter, und sein Leben verändert sich für immer!\n\nGemeinsam begeben sie sich auf eine unglaubliche Reise voller Überraschungen, Gefahren, Freundschaft und Hoffnung. Ein kleines Abenteuer beginnt, das das Schicksal der gesamten Menschheit verändern könnte!\n\n🚀 **EIN UNVERGESSLICHES ABENTEUER ERWARTET DICH!**\n\nBegleite WALL-E und EVE auf einer emotionalen Reise durch eine faszinierende Zukunft – von der verlassenen Erde bis zu den Weiten des Weltraums!\n\n🔥 **DAS ERWARTET DICH:**\n- 🤖 Die spannende Geschichte des kleinen Roboters WALL-E\n- ❤️ Eine besondere Freundschaft zwischen WALL-E und EVE\n- 🌍 Eine geheimnisvolle und verlassene Erde\n- 🚀 Eine aufregende Reise durch den Weltraum\n- ⚡ Gefährliche Situationen und unerwartete Wendungen\n- 😂 Humorvolle Momente und unvergessliche Szenen\n- 🎬 Eine zusammenhängende Geschichte im filmischen Game-Movie-Format\n\n🎥 **ÜBER DIESEN GAME MOVIE**\n\nDieser fanbasierte, filmische Game Movie wurde mit unseren eigenen Gameplay-Aufnahmen erstellt.\n\nWir haben Story-Szenen und wichtige Spielmomente miteinander verbunden und Wiederholungen, Ladebildschirme, Pausen sowie unnötige Abschnitte entfernt, damit du das Abenteuer als zusammenhängende Geschichte im Stil eines Films erleben kannst.\n\n⚠️ **HAFTUNGSAUSSCHLUSS**\n\nDies ist ein inoffizieller, von Fans erstellter Game Movie, der ausschließlich zu Unterhaltungszwecken dient. Das Video enthält eigene Gameplay-Aufnahmen und einen kreativen Videoschnitt.\n\nAlle Rechte an den Originalfiguren, Namen, der Musik, dem Spiel und allen weiteren Elementen gehören den jeweiligen Rechteinhabern.\n\nDieses Projekt ist kein offizieller Film und steht in keiner Verbindung zu Disney, Pixar oder anderen Rechteinhabern. Es wird von ihnen weder unterstützt noch offiziell genehmigt.\n\nEin Game Movie ist bearbeitetes Gameplay, das in einem filmischen Format präsentiert wird. Die Jahreszahl 2026 bezieht sich auf diese Videoversion.\n\n❤️ Vielen Dank fürs Zuschauen! Abonniere **LomakoPlay**, um keine weiteren filmischen Gaming-Abenteuer zu verpassen!\n\n#WALLE #WALLEDeutsch #WALLEGanzerFilm #GanzerFilm #Deutsch #GameMovie #WALLERoboter #EVE #Animationsfilm #Abenteuerfilm #RoboterAbenteuer #Pixar #DisneyPixar #GameplayFilm #CinematicGameplay #LomakoPlay",
+      "channelId": "UCFeby3tTXaTLF_W70mIL09Q",
+      "channelTitle": "LomakoPlay",
+      "thumbnail": "https://i.ytimg.com/vi/bE8T3ZU8xJc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:55:49Z",
+      "durationSeconds": 4060,
+      "matchedKeywords": [
+        "Roboter Film komplett deutsch"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:46.496Z",
+      "lastSeenAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
       "unavailableAt": null
     }
   ]

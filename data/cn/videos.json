@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:35:03.666Z",
+  "generatedAt": "2026-12-04T12:49:27.359Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -473,7 +473,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -531,7 +531,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -625,11 +625,11 @@
         "AI 科幻电影 完整版",
         "人工智能 剧情电影"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-11-27T06:33:11.774Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
+      "unavailableAt": "2026-12-04T12:49:27.359Z"
     },
     {
       "videoId": "QK90zUm0vkw",
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1547,7 +1547,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "videoId": "56An_Ke08rI",
       "url": "https://www.youtube.com/watch?v=56An_Ke08rI",
       "title": "完整版 AI 交易教學｜Claude 連接 TradingView，不會寫代碼也能做出策略並回測",
-      "description": "👉👉👉加入交易倫 AI 交易機器人實戰班： https://www.skool.com/luntrading/about \n\n👉👉👉TradingView 連結 （用我們的連結可能會有優惠）： https://www.tradingview.com/pricing/?share_your_love=BarryAllen_Thee \n\n一位會用 AI 的交易員，和一位不用 AI 的交易員，誰的優勢大？這是完整版 AI 交易教學：把 Claude 連接到 TradingView，讓 AI 看你的圖表、標支撐阻力、做多時框分析，最後讓它寫出一套策略並回測。不會寫代碼也能跟著做，但你要先把自己的交易思路講清楚。\n\n這支影片你會學到：\n・Claude 桌面版連接 TradingView 桌面版的完整步驟\n・怎樣跟 AI 溝通，才能得到你要的答案\n・讓 AI 用道氏理論判斷趨勢，標出 U 轉位置和市場階段\n・讓 AI 標支撐阻力區域，再用 ICT 標 Order Block、FVG、BOS、CHoCH\n・多時框分析：周線、日線、4 小時、15 分鐘，給出做多和做空兩種情境\n・讓 AI 用 Pine Script 寫策略並回測，結果怎麼看，有什麼限制\n\n⏱ 章節\n1:37 今天學什麼：AI 加 TradingView\n1:57 AI 做不到的事\n2:35 兩個部分、四個工作流\n5:45 準備：桌面版 Claude 和 TradingView\n7:11 連接步驟：Node.js 和 TradingView MCP\n11:16 設定 Claude 桌面版，驗證連接成功\n12:25 先把話講清楚：怎樣跟 AI 溝通\n14:34 工作流一：讓 AI 用道氏理論讀懂市場結構\n18:43 工作流二：標記支撐阻力區域\n20:07 工作流三：用 ICT 標 Order Block、FVG、BOS\n21:52 工作流四：多時框分析，做多和做空兩種情境\n25:09 讓 AI 寫 Pine Script 策略\n28:03 回測結果怎麼看\n30:59 檢查入場和出場對不對\n32:03 總結\n\n🎓 👉👉👉加入交易倫 AI 交易機器人實戰班： https://www.skool.com/luntrading/about \n\n2027 年 1 月 25 日至 29 日，連續 5 天線上直播，有回放。不會寫代碼沒關係，AI 幫你寫，我帶你一步一步做。\n👉👉👉 名額與報名：https://www.skool.com/luntrading/about\n\n#日內交易 #當沖 #交易倫",
+      "description": "👉👉👉加入交易倫 AI 交易機器人實戰班： https://www.skool.com/luntrading/about \n\n👉👉👉TradingView 連結 （用我們的連結可能會有優惠）： https://www.tradingview.com/pricing/?share_your_love=BarryAllen_Thee \n\n一位會用 AI 的交易員，和一位不用 AI 的交易員，誰的優勢大？這是完整版 AI 交易教學：把 Claude 連接到 TradingView，讓 AI 看你的圖表、標支撐阻力、做多時框分析，最後讓它寫出一套策略並回測。不會寫代碼也能跟著做，但你要先把自己的交易思路講清楚。\n\n這支影片你會學到：\n・Claude 桌面版連接 TradingView 桌面版的完整步驟\n・怎樣跟 AI 溝通，才能得到你要的答案\n・讓 AI 用道氏理論判斷趨勢，標出 U 轉位置和市場階段\n・讓 AI 標支撐阻力區域，再用 ICT 標 Order Block、FVG、BOS、CHoCH\n・多時框分析：周線、日線、4 小時、15 分鐘，給出做多和做空兩種情境\n・讓 AI 用 Pine Script 寫策略並回測，結果怎麼看，有什麼限制\n\n⏱ 章節\n0:00 開場：為什麼交易員要會用 AI\n1:37 今天學什麼、AI 做不到的事\n5:45 準備和連接：Claude 桌面版、TradingView MCP\n12:25 怎樣跟 AI 溝通\n14:34 工作流一：道氏理論讀市場結構\n18:43 工作流二、三：支撐阻力和 ICT\n21:52 工作流四：多時框分析\n25:09 讓 AI 寫 Pine Script 策略並回測\n32:03 總結\n\n🎓 👉👉👉加入交易倫 AI 交易機器人實戰班： https://www.skool.com/luntrading/about \n\n2027 年 1 月 25 日至 29 日，連續 5 天線上直播，有回放。不會寫代碼沒關係，AI 幫你寫，我帶你一步一步做。\n👉👉👉 名額與報名：https://www.skool.com/luntrading/about\n\n#日內交易 #當沖 #交易倫",
       "channelId": "UCGTDHRerNo4eIyaliexDxtA",
       "channelTitle": "交易倫 - AT",
       "thumbnail": "https://i.ytimg.com/vi/56An_Ke08rI/hqdefault.jpg",
@@ -3377,7 +3377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3397,7 +3397,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3796,7 +3796,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:02.928Z",
       "lastSeenAt": "2026-11-28T06:08:02.928Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3815,7 +3815,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:02.928Z",
       "lastSeenAt": "2026-11-28T06:08:02.928Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3929,7 +3929,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,45 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-03T23:35:03.666Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ynaHkycg8sU",
+      "url": "https://www.youtube.com/watch?v=ynaHkycg8sU",
+      "title": "AI 漫剧《旅游谈个校花女友》完整版，讲的是刚毕业的高中生林森木和校花姜鸢在火车高软包厢里从陌生到互生好感的全程。#旅游谈个校花女友 #AI短剧 #AI漫剧 #AI电影",
+      "description": "",
+      "channelId": "UCP2jzSaMSclWOwDaHqAYrgg",
+      "channelTitle": "豆蔻年华",
+      "thumbnail": "https://i.ytimg.com/vi/ynaHkycg8sU/hqdefault.jpg",
+      "publishedAt": "2026-12-04T03:18:11Z",
+      "durationSeconds": 5020,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:27.359Z",
+      "lastSeenAt": "2026-12-04T12:49:27.359Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "PUglMLElS1o",
+      "url": "https://www.youtube.com/watch?v=PUglMLElS1o",
+      "title": "WIRO SABLENG REBORN EPISODE 2 | AI MOVIE | FILM AKSI LAGA INDONESIA ",
+      "description": "🔥 WIRO SABLENG REBORN — PERTARUNGAN DI JEPANG 🔥\n\nPetualangan Wiro Sableng kembali berlanjut! Kali ini, Wiro harus menghadapi ancaman berbahaya dari organisasi mafia Jepang bernama KUROTSUKI.\n\nMira, pemimpin Nusantara Global Group, diculik dan dibawa ke Jepang oleh kelompok mafia yang mengincar sebuah rahasia besar bernama KAGAMI CORE.\n\nDemi menyelamatkan Mira, Wiro bersama Pak Jaya nekat berangkat ke Jepang. Namun, perjalanan mereka bukanlah misi penyelamatan biasa. Mereka harus menghadapi para pendekar bayaran Jepang yang memiliki kekuatan supranatural luar biasa.\n\nPertarungan sengit pun tak terhindarkan!\n\nMulai dari pertempuran melawan pendekar berilmu tinggi, aksi bela diri supercepat, hingga pertarungan menegangkan di atas kereta api yang melaju kencang di tengah pegunungan Jepang.\n\nDengan kekuatan Kapak Naga Geni, Wiro harus menghadapi Kurogane, pemimpin mafia yang memiliki kekuatan misterius dan menyimpan rencana berbahaya.\n\nAkankah Wiro berhasil menyelamatkan Mira? Siapakah sebenarnya sosok di balik organisasi KUROTSUKI? Dan rahasia besar apa yang tersembunyi di balik Kagami Core?\n\nSaksikan sampai akhir! Ada kejutan dan plot twist yang tidak terduga!\n\n⚔️ WIRO SABLENG REBORN\nFilm AI bergenre aksi, laga, petualangan, fantasi, dan bela diri supranatural.\n\n🎬 Dibuat dengan teknologi AI (Artificial Intelligence) sebagai karya hiburan dan kreativitas digital.\n\n👍 Jangan lupa:\n\n- Like jika kalian menyukai film ini.\n- Subscribe untuk mengikuti petualangan Wiro Sableng berikutnya.\n- Aktifkan lonceng notifikasi agar tidak ketinggalan episode terbaru.\n- Bagikan video ini kepada teman-teman pecinta film aksi laga Indonesia.\n\nDukung terus karya film AI Indonesia!\n\n#WiroSablengReborn #FilmAksiIndonesia #AIMovie",
+      "channelId": "UCN8Q5BRKRQfTPY2fYqvV-Ng",
+      "channelTitle": "SAPTA82",
+      "thumbnail": "https://i.ytimg.com/vi/PUglMLElS1o/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:29Z",
+      "durationSeconds": 2652,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:27.359Z",
+      "lastSeenAt": "2026-12-04T12:49:27.359Z",
+      "lastVerifiedAt": "2026-12-04T12:49:27.359Z",
       "unavailableAt": null
     }
   ]

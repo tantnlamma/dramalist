@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:34:47.587Z",
+  "generatedAt": "2026-12-04T12:49:13.114Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -957,7 +957,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:34.393Z",
       "lastSeenAt": "2026-10-20T03:14:34.393Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -1379,7 +1379,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:42.284Z",
       "lastSeenAt": "2026-10-27T03:33:42.284Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -1647,7 +1647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2563,7 +2563,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2753,7 +2753,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-01T14:04:43.845Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -2985,7 +2985,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:20.530Z",
       "lastSeenAt": "2026-11-16T04:36:20.530Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3408,7 +3408,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3465,7 +3465,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3484,7 +3484,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3638,7 +3638,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:58.729Z",
       "lastSeenAt": "2026-11-27T06:32:58.729Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3769,11 +3769,11 @@
       "matchedKeywords": [
         "AI movie full hindi"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-02T19:56:51.004Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
+      "unavailableAt": "2026-12-04T12:49:13.114Z"
     },
     {
       "videoId": "EoDi69g-zYk",
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3810,7 +3810,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3829,7 +3829,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3886,7 +3886,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3919,12 +3919,13 @@
       "publishedAt": "2026-11-30T06:00:13Z",
       "durationSeconds": 2018,
       "matchedKeywords": [
-        "AI drama movie hindi full"
+        "AI drama movie hindi full",
+        "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:43.845Z",
       "lastSeenAt": "2026-12-01T14:04:43.845Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3944,7 +3945,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -3963,7 +3964,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -4001,7 +4002,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -4015,12 +4016,13 @@
       "publishedAt": "2026-11-29T11:00:33Z",
       "durationSeconds": 1981,
       "matchedKeywords": [
-        "AI drama movie hindi full"
+        "AI drama movie hindi full",
+        "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:47.587Z",
       "lastSeenAt": "2026-12-03T23:34:47.587Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     },
     {
@@ -4039,7 +4041,102 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:47.587Z",
       "lastSeenAt": "2026-12-03T23:34:47.587Z",
-      "lastVerifiedAt": "2026-12-03T23:34:47.587Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "eDDdPa2ecbM",
+      "url": "https://www.youtube.com/watch?v=eDDdPa2ecbM",
+      "title": "KGF Chapter 3, full Hindi movie ￼in Ai 🤖 movie 🎥 #kgf ",
+      "description": "",
+      "channelId": "UCHCEyFvpfsEjMoZyLimYy6g",
+      "channelTitle": "Sonu",
+      "thumbnail": "https://i.ytimg.com/vi/eDDdPa2ecbM/hqdefault.jpg",
+      "publishedAt": "2026-12-04T10:49:36Z",
+      "durationSeconds": 7880,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:13.114Z",
+      "lastSeenAt": "2026-12-04T12:49:13.114Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "7VxRZYRwjWI",
+      "url": "https://www.youtube.com/watch?v=7VxRZYRwjWI",
+      "title": "￼ KGF Chapter 3, full Hindi movie Ai 🤖 movies 🎥 #movie #kgf3 ￼",
+      "description": "",
+      "channelId": "UCfyJ_KA2Xl_L5sX-8rE1bvQ",
+      "channelTitle": "Sonu tha vlogger ",
+      "thumbnail": "https://i.ytimg.com/vi/7VxRZYRwjWI/hqdefault.jpg",
+      "publishedAt": "2026-12-04T10:33:41Z",
+      "durationSeconds": 7880,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:13.114Z",
+      "lastSeenAt": "2026-12-04T12:49:13.114Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "O5SILcnxZo8",
+      "url": "https://www.youtube.com/watch?v=O5SILcnxZo8",
+      "title": "English Full | I Married a Broken Soldier ｜ COMPLETE DRAMA S1 & S2｜#romance #drama #ai",
+      "description": "Welcome to the complete story of I Married a Broken Soldier (He Was a Duke). Watch the full episode drama as the story unfolds in this full movie collection. Whether you've been following the broken soldier journey from part 1 or looking for the full story in English, enjoy the entire season right here.\n\n\ni married a broke soldier he was a duke\ni married a broke soldier he was a duke full story\ni married a broke soldier he was a duke full episode\nbroken soldier he was a duke\nmarried a broke soldier he was a duke full movie\ni married a broke soldier he was a duke full movie english\ni married a broken soldier\nbroken soldier he was a duke full episode\nbroken soldier full movie\ni married a broken soldier he was a duke\nbroken soldier\ni married a broke soldier he was a duke full drama\nshe married a broke soldier he was a duke full movie\ni married broken soldier he was a duke\nthe broken soldier he was a duke\nhe was a duke full movie\nmarried a broken soldier\na broken soldier is a duke\nmarried to a broken soldier he was a duke\n\n\nEnglish Full | I Married a Broken Soldier ｜ COMPLETE DRAMA ｜#romance #drama #aivideo\n\n\n\nbroken soldier full movie, i married a broken soldier, broken soldier he was a duke full episode, i married a broken soldier he was a duke, i married a broke soldier he was a duke full movie, broken soldier, she married a broke soldier he was a duke full movie, i married a broke soldier he was a duke full drama, the broken soldier he was a duke, i married broken soldier he was a duke, i married a broke soldier he was a duke full story part 3, he was a duke full movie, i'm married a broke soldier he was a duke, i married a broke soldier he was a duke part 3, married a broken soldier, a married a broke soldier he was a duke, a broken soldier is a duke, married to a broken soldier he was a duke, i married a broke soldier he was a duke full story part 1, i am married a broke soldier full movie, i married a broken soldier he was a duke, married broken soldier full movie, i married broken soldier full movie, i married a broke soldier full movie, i married a broke soldier he was a duke part 2, i married a broke soldier full movie english, married broken soldier, i married a broke soldier he was a duke part 1, the broken soldier, i married the broken soldier he was a duke, she married a broke soldier he was a duke, i married a broke soldier he was a duke, free drama i married a broke soldier he was a duke, he married a broke soldier he was a duke, married a broken soldier he was a duke, i married a broken soldier, he was a duke, i married a broken soldier he was a duke 3, he was a duke, i married a broken soldier he was a duke full, i married a broke soldier part 3, i married a broken soldier 3, i married a broken soldier, he was a duke, i married to a broken soldier he was a duke, mon mari soldat était un duc film complet en français",
+      "channelId": "UCIzslBSvkcFF7d9Bq51jUhQ",
+      "channelTitle": "StoryToReal",
+      "thumbnail": "https://i.ytimg.com/vi/O5SILcnxZo8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:09:04Z",
+      "durationSeconds": 15106,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:13.114Z",
+      "lastSeenAt": "2026-12-04T12:49:13.114Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "wpr0eNhnC_I",
+      "url": "https://www.youtube.com/watch?v=wpr0eNhnC_I",
+      "title": "Dastan E Mahubbat || Complete Ai Drama || Pakistani Drama || Ai || Pakistani Serial || AI Drama",
+      "description": "Dastaan-e-Mohabbat | AI Drama\n\nSome relationships begin with love, while others begin with hatred, misunderstandings, and broken hearts. But sometimes, love has the power to heal even the deepest wounds.\n\nDastaan-e-Mohabbat is an emotional Pakistani family romantic drama that revolves around Nayab Shah, a stubborn and strong-willed young woman whose heart is filled with resentment because of her father's second marriage.\n\nNayab refuses to accept her stepmother and half-brother, and her hatred gradually affects every relationship in her life. When her family arranges her marriage to Azlan Shah, a man who already has two children from his previous marriage, Nayab strongly opposes the decision.\n\nBut Azlan is not an ordinary man. With his patience, understanding, and unconditional affection, he slowly begins to change Nayab's perspective on life and relationships.\n\nAs secrets unfold and hidden truths come to light, Nayab begins to question everything she once believed. Will she finally let go of her hatred? Will she accept the family she once rejected? And can love turn broken relationships into beautiful bonds?\n\nWatch this beautiful journey of love, family, forgiveness, and second chances.\n\n❤️ Dastaan-e-Mohabbat — Where love heals hearts and brings families together.\n\nPresented by AI Drama\n\nSubscribe to AI Drama for more emotional Pakistani AI dramas and heart-touching stories.\n\n#DastaanEMohabbat \n#AiPakistaniDrama \n#AIDrama #PakistaniDrama  #RomanticDrama #PakistaniSerial \n#AiVideo\n#NewAiDrama \n#CompleteAiDrama\n#PakistanDrama \n#NewPakistaniDrama\n#Ai \n#DramaPakistani \n#AiGenratedVideo \n#AIStory",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/wpr0eNhnC_I/hqdefault.jpg",
+      "publishedAt": "2026-11-20T13:30:38Z",
+      "durationSeconds": 2322,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:13.114Z",
+      "lastSeenAt": "2026-12-04T12:49:13.114Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "uiyqVBqjHQo",
+      "url": "https://www.youtube.com/watch?v=uiyqVBqjHQo",
+      "title": "Junoon e Ishq || Complete Ai Drama || Pakistani Drama || Pakistani Serial || Ai Video || Ai Drama",
+      "description": "💔 A Wife's Jealousy, A Fake Marriage | AI Drama\n\nHow far can someone go in the name of love? Can jealousy destroy a relationship and turn a loving wife into a dangerous person?\n\nThis is the emotional story of Dawar Malik, Parisa, and Alia.\n\nWhen Dawar's grandmother wishes to see him marry again and have an heir, he finds himself trapped between his beloved wife and the woman who raised him. To fulfill her wish without destroying his marriage, he comes up with an unusual plan: a fake second marriage.\n\nAlia, a poor and innocent girl, enters the Malik mansion to help her father financially. But she has no idea that her arrival will change everyone's lives forever.\n\nJealousy, secrets, betrayal, and obsession that destroys a family and changes Dawar's life forever.\n\nWill Dawar ever find peace again? Will Alia become the reason for his happiness? And will Parisa pay the price for her obsession?\n\nWatch this complete AI drama story to discover what happens next!\n\n━━━━━━━━━━━━━━\n\n❤️ WELCOME TO AI DRAMA\n\nAI Drama brings you engaging AI-generated stories filled with love, emotions, family conflicts, suspense, betrayal, and unexpected twists.\n\n👍 Like this video.\n💬 Share your thoughts in the comments.\n🔔 Subscribe to AI Drama and turn on notifications!\n\nThank you for being part of our AI Drama family!\n\n#AIDrama \n#PakistaniDrama \n#PakistaniSerial \n#AiCompleteDrama \n#NewPakistaniDrama \n#CompletePakistaniDrama\n#DramaPakistani \n#Ai\n#UrduDrama #AIStory \n#AiVideo  #PakistaniStories #DramaStory #AIGenerated",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/uiyqVBqjHQo/hqdefault.jpg",
+      "publishedAt": "2026-11-15T15:47:28Z",
+      "durationSeconds": 2619,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:13.114Z",
+      "lastSeenAt": "2026-12-04T12:49:13.114Z",
+      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
       "unavailableAt": null
     }
   ]

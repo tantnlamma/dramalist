@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:35:27.994Z",
+  "generatedAt": "2026-12-04T12:49:52.598Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -359,7 +359,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -397,7 +397,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-12-02T19:57:26.643Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -1174,11 +1174,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-26T03:02:17.400Z",
       "lastSeenAt": "2026-10-26T03:02:17.400Z",
-      "lastVerifiedAt": "2026-11-15T04:40:11.055Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
+      "unavailableAt": "2026-12-04T12:49:52.598Z"
     },
     {
       "videoId": "rqVmU5sjoD0",
@@ -1424,7 +1424,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -1728,7 +1728,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-02T19:57:26.643Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -1766,7 +1766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-02T19:57:26.643Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2090,7 +2090,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:29:30.054Z",
       "lastSeenAt": "2026-11-09T04:29:30.054Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2280,7 +2280,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:14.482Z",
       "lastSeenAt": "2026-11-12T05:38:14.482Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2375,7 +2375,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:42.463Z",
       "lastSeenAt": "2026-11-14T04:48:42.463Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2432,7 +2432,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:11.055Z",
       "lastSeenAt": "2026-11-15T04:40:11.055Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2451,7 +2451,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2470,7 +2470,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2489,7 +2489,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2641,7 +2641,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2660,7 +2660,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2717,7 +2717,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2736,7 +2736,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2756,7 +2756,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:50.673Z",
       "lastSeenAt": "2026-11-20T05:35:50.673Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2813,7 +2813,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:20.980Z",
       "lastSeenAt": "2026-11-21T05:29:20.980Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -2966,7 +2966,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:56.138Z",
       "lastSeenAt": "2026-11-22T04:54:56.138Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3023,7 +3023,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-02T19:57:26.643Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3061,7 +3061,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3270,7 +3270,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3289,7 +3289,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3308,7 +3308,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3403,7 +3403,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3460,7 +3460,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3479,7 +3479,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3498,7 +3498,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3517,7 +3517,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3593,7 +3593,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3612,7 +3612,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3650,7 +3650,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3707,7 +3707,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3726,7 +3726,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3783,13 +3783,13 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:27.994Z",
       "lastSeenAt": "2026-12-03T23:35:27.994Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
       "videoId": "8nrK-NnIwbg",
       "url": "https://www.youtube.com/watch?v=8nrK-NnIwbg",
-      "title": "IDENTITAS CEO TERBONGKAR! Akhir Cinta Saka & Zahra | CEO Muda Jatuh Cinta dengan Santriwati Part 02",
+      "title": "CEO MUDA JATUH CINTA DENGAN SANTRIWATI | Identitas CEO Terbongkar - PART 02 | Film Romantis Religi",
       "description": "CEO MUDA JATUH CINTA DENGAN SANTRIWATI — PART 02\nFilm Drama Romantis Religi Indonesia | LIRANA STUDIO\n\nBagaimana jika orang yang paling kamu cintai ternyata menyembunyikan identitas aslinya?\n\nRahasia besar akhirnya terbongkar. Saka, santri sederhana yang selama ini dikenal Zahra, ternyata adalah Rasyad Arkananta, seorang CEO muda dari keluarga pengusaha kaya raya.\n\nKejujuran yang terlambat membuat Zahra kecewa dan kepercayaan Kiai Ahmad terguncang. Rasyad harus meninggalkan pesantren dan menghadapi konsekuensi dari kebohongannya.\n\nNamun, perpisahan justru mengubah hidupnya.\n\nSelama enam bulan, Rasyad berusaha membangun kehidupan baru dengan kerja kerasnya sendiri. Ia belajar bahwa cinta sejati bukan tentang kekayaan, jabatan, atau janji manis, melainkan kejujuran, kesabaran, tanggung jawab, dan keberanian untuk berubah.\n\nAkankah Zahra membuka kembali hatinya?\n\nMampukah Rasyad membuktikan bahwa cintanya bukan sekadar kata-kata?\n\nSaksikan kelanjutan hingga akhir perjalanan cinta Saka dan Zahra dalam CEO Muda Jatuh Cinta dengan Santriwati — Part 02.\n\n❤️ Kalau kisah ini menyentuh hatimu, jangan lupa LIKE, KOMENTAR, dan SUBSCRIBE LIRANA STUDIO.\n\n💬 Menurut kalian, apakah Zahra sudah tepat memberikan kesempatan kedua kepada Saka? Tulis pendapat kalian di kolom komentar!\n\n🎬 Produksi: LIRANA STUDIO\n🎭 Genre: Drama Romantis, Religi, Keluarga\n🎞️ Format: Film Fiksi Indonesia Berbasis AI\n\nDISCLAIMER:\nFilm ini merupakan karya fiksi yang diproduksi dengan bantuan teknologi kecerdasan buatan (AI). Seluruh karakter, adegan, dan peristiwa dibuat untuk kepentingan hiburan serta penyampaian pesan moral. Kemiripan dengan individu atau kejadian nyata bersifat tidak disengaja.\n\n© 2026 LIRANA STUDIO. All Rights Reserved.\n\n#FilmRomantisReligi #CEOMudaJatuhCintaDenganSantriwati #LiranaStudio",
       "channelId": "UCrNo39gRbFlMs11eWobtgKQ",
       "channelTitle": "LIRANA STUDIO",
@@ -3821,7 +3821,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:27.994Z",
       "lastSeenAt": "2026-12-03T23:35:27.994Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     },
     {
@@ -3841,6 +3841,44 @@
       "discoveredAt": "2026-12-03T23:35:27.994Z",
       "lastSeenAt": "2026-12-03T23:35:27.994Z",
       "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "9DzYSFmVQYY",
+      "url": "https://www.youtube.com/watch?v=9DzYSFmVQYY",
+      "title": "GAK | FULL MOVIE - One Body, Three Personalities (Sci-Fi Action Film)",
+      "description": "GAK and J.X take place in the same universe. Discover Jay’s story in J.X Season 1 and get ready for his next adventure with Quill in Season 2.\n\nWatch the complete season here: https://youtu.be/9ubs5-PxZUQ\n\nExperience GAK in its entirety with this full movie edition. We created this complete version to deliver a seamless cinematic experience, letting you follow the story and its characters’ journeys from beginning to end. \n\nBefore Quill and Jay begin their next adventure, discover Quill’s origin story in GAK FULL MOVIE.\n\nWith no family or friends, Quill is a lonely young man, constantly looked down on and shunned by those around him. As his pain and frustration build, he develops two distinct personalities: Jeky, brilliant and confident, and GAK, an immensely powerful warrior with an unrelenting hunger for battle.\n\nIn a world where combat strength and extraordinary abilities determine a person’s fate, Jeky’s intelligence reveals a path that could change Quill’s life forever. Together, they set out in search of the power to rewrite his destiny.\n\nWill Quill find the extraordinary abilities he seeks—and the chance to finally take control of his own future?\n\nExperience the complete GAK film, following Quill’s journey from beginning to end in one seamless cinematic experience.\n\n⏱️CHAPTERS: \n00:00 - Life in the Sewers & Tony's Ambush\n04:36 - Gak Awakens \n05:53 - Meets Dr. Jeky\n10:26 - Dr. Jeky Takes Control\n11:57 - Testing the Trial Serum\n18:41 - Edrik's Tragic Past & the Noxerion Gem\n32:28 - Infiltrating Edrik's Lair\n36:19 - Edrik's Wrath & the Chase\n43:40 - Stealing the Second Gem from the Guardian\n48:23 - Trapped in the Cave: The Final Transformation\n54:54 - Gak vs. the Ancient Guardian\n1:00:23 - Final Showdown: Gak vs. Edrik\n1:06:22 - The Mystery Warrior Arrives\n1:09:14 - The Sovereign Trials & J.X's Appearance\n1:11:39 - Gak vs. Zev (The Prince of Speed)\n\n⚠️ IMPORTANT DISCLAIMERS:\n• Production Process: The visual elements in this video were generated using AI technology. However, the original storyline, scriptwriting, directing, and video editing were entirely created and crafted by a human creator.\n• Mature Audience: This video contains intense fantasy action and is intended for mature audiences.\n• Fictional Content: This is a work of dark sci-fi and fantasy. The story, characters, abilities, and events depicted in this video are 100% fictional and created solely for entertainment purposes. Any resemblance to real persons, living or dead, or actual events is purely coincidental.\n• No Violence Endorsement: This video does not promote, endorse, or encourage any forms of real-world violence, harm, or dangerous behavior.\n\n\n#GAK #FullMovie #SciFiMovie #maxaimovie",
+      "channelId": "UCKJdopqG_2e8SJ6bbh03KOQ",
+      "channelTitle": "MAX AI MOVIE",
+      "thumbnail": "https://i.ytimg.com/vi/9DzYSFmVQYY/hqdefault.jpg",
+      "publishedAt": "2026-11-28T13:06:44Z",
+      "durationSeconds": 4524,
+      "matchedKeywords": [
+        "film fiksi ilmiah AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:52.598Z",
+      "lastSeenAt": "2026-12-04T12:49:52.598Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zClvOMXCOoI",
+      "url": "https://www.youtube.com/watch?v=zClvOMXCOoI",
+      "title": "Kisah mertua dan adik ipar disaat satu atap   ~ MOVIE  Film pendek",
+      "description": "",
+      "channelId": "UC9UPDCUG84rLi13s0NMv9Jg",
+      "channelTitle": "Cerita Pena Ai Film",
+      "thumbnail": "https://i.ytimg.com/vi/zClvOMXCOoI/hqdefault.jpg",
+      "publishedAt": "2026-11-15T13:02:05Z",
+      "durationSeconds": 2229,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:52.598Z",
+      "lastSeenAt": "2026-12-04T12:49:52.598Z",
+      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
       "unavailableAt": null
     }
   ]

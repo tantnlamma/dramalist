@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:35:06.751Z",
+  "generatedAt": "2026-12-04T12:49:30.010Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +149,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -416,7 +416,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -704,7 +704,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -819,7 +819,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -857,7 +857,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -973,7 +973,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -993,7 +993,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1088,7 +1088,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1107,7 +1107,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1126,7 +1126,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1223,7 +1223,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1452,7 +1452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1473,7 +1473,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1708,7 +1708,7 @@
     {
       "videoId": "fLb_wlYbZEs",
       "url": "https://www.youtube.com/watch?v=fLb_wlYbZEs",
-      "title": "🔴 EN ViVO - FURIA DE TITANES 2  PELÍCULA COMPLETA EN ESPAÑOL LATINO",
+      "title": "FURIA DE TITANES 2 \"CRONOS EL DIOS DE LAVA\" PELÍCULA COMPLETA EN ESPAÑOL LATINO",
       "description": "Disclaimer \n\nEsta es una obra de ficción original de Impacto Divino, inspirada en la mitología griega. Los personajes, la historia y las escenas fueron creados por nosotros con herramientas de inteligencia artificial y edición digital. No tiene relación con ningún estudio cinematográfico ni marca registrada. Es contenido hecho con fines de entretenimiento.\n\n\n🔥 ¡Bienvenidos al en vivo de Furia de Titanes Parte 2! ⚡ Gracias por acompañarnos, familia. Déjenos en el chat de dónde nos ven y cuál es su personaje favorito. 💬 Y si todavía no está suscrito, suscríbase y active la campanita 🔔 para no perderse las próximas películas y novelas. ¡Que empiece la batalla! ⚔️\n\n#PelículasEnVivo #PelículasCompletas #EspañolLatino #TelenovelasCompletas #NovelasEnEspañol #ShortFilm",
       "channelId": "UC7YjYN43c41Lco6kNo1mfBw",
       "channelTitle": " IMPACTO DIVINO Cinematic Estudios",
@@ -1721,7 +1721,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1778,7 +1778,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1798,7 +1798,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1817,7 +1817,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1836,7 +1836,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1880,7 +1880,7 @@
     {
       "videoId": "hu8miTd7zVU",
       "url": "https://www.youtube.com/watch?v=hu8miTd7zVU",
-      "title": "👉 Nueva Película de Amor: Ella revivió para ser una androide espía soviética",
+      "title": "👉 Ella revivió para encontrar a su futuro marido (Película completa en español)",
       "description": "👉 La Androide Zombie – Película Completa en Español (La Novia Zombie/La Novia Androide)\n\nAnna había muerto, pero su historia no había terminado. Un misterioso científico ruso consigue devolverla a la vida, transformándola en una androide y ofreciéndole una segunda oportunidad bajo una nueva identidad, como si perteneciera a la Unión Soviética.\n\nEn esta nueva existencia, Anna conocerá a Max, un granjero alemán del que terminará enamorándose. Sin embargo, Max es rival de Michael, el hermano de Anna, y ese conflicto podría poner en peligro su inesperada historia de amor.\n\n¿Podrá Anna encontrar la felicidad en su segunda vida?\n\nSuscríbete a mi canal.\n\n¿Quieres moverte por Lima o cualquier ciudad del Perú pagando lo justo? 🚕🇵🇪 En este video te explico paso a paso cómo usar inDrive de forma rápida, fácil y segura.\nAprende a proponer tu propia tarifa, elegir al mejor conductor según su calificación y evitar estafas o contratiempos en tus viajes diarios.",
       "channelId": "UCsTUrjpzWNOefuWOVP1Y2xg",
       "channelTitle": "Achtungato",
@@ -1888,12 +1888,13 @@
       "publishedAt": "2026-11-27T22:46:42Z",
       "durationSeconds": 4782,
       "matchedKeywords": [
+        "película androide drama completa",
         "película robot completa en español"
       ],
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:04.438Z",
       "lastSeenAt": "2026-12-01T14:05:04.438Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1931,7 +1932,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1950,7 +1951,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1969,7 +1970,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     },
     {
@@ -1988,7 +1989,26 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CzglU0LSrXI",
+      "url": "https://www.youtube.com/watch?v=CzglU0LSrXI",
+      "title": "¡Esta Película No Te Dejará Relajarte Ni Un Segundo! Megatiburón contra Kolossus | Acción",
+      "description": "¡Esta Película No Te Dejará Relajarte Ni Un Segundo! Megatiburón contra Kolossus | Acción\n\nMegatiburón contra Kolossus\n\nUn tiburón prehistórico gigante amenaza a la humanidad, mientras científicos rusos despiertan accidentalmente a Kolossus, un robot de guerra de la Guerra Fría. En esta película de acción, ciencia ficción y catástrofes, dos fuerzas destructivas se enfrentan en una batalla por la supervivencia.\n\nGéneros: Acción, Comedia, Aventura\n\n🎬 Bienvenido a VERPEL — tu canal de películas completas en español latino. Disfruta acción, terror, drama, suspenso, ciencia ficción y más. Mira películas completas gratis en HD y 4K, cine en español latino, estrenos, películas online y los mejores filmes para disfrutar sin límites.\n\n#pelicula #peliculas #cine",
+      "channelId": "UCHUnSL1BGn6BWNF0P6nzdlg",
+      "channelTitle": "VERPEL",
+      "thumbnail": "https://i.ytimg.com/vi/CzglU0LSrXI/hqdefault.jpg",
+      "publishedAt": "2026-12-01T20:00:13Z",
+      "durationSeconds": 5325,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-04T12:49:30.010Z",
+      "lastSeenAt": "2026-12-04T12:49:30.010Z",
+      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
       "unavailableAt": null
     }
   ]
