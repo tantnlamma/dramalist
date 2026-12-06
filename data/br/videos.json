@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:49:34.720Z",
+  "generatedAt": "2026-12-06T05:39:52.346Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -498,7 +498,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -518,7 +518,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -652,7 +652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -671,7 +671,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -766,7 +766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -786,7 +786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -843,7 +843,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1071,7 +1071,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1147,7 +1147,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1223,7 +1223,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1243,7 +1243,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1319,7 +1319,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1338,7 +1338,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1357,7 +1357,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1376,7 +1376,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:12.114Z",
       "lastSeenAt": "2026-12-02T19:57:12.114Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1395,7 +1395,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:11.427Z",
       "lastSeenAt": "2026-12-03T23:35:11.427Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     },
     {
@@ -1434,6 +1434,63 @@
       "discoveredAt": "2026-12-03T23:35:11.427Z",
       "lastSeenAt": "2026-12-03T23:35:11.427Z",
       "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "d0cjBOAs8bM",
+      "url": "https://www.youtube.com/watch?v=d0cjBOAs8bM",
+      "title": "O Caçador da Coroa - A Bruxa da mina - Filme Completo em Português",
+      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
+      "channelId": "UCnwf8TU3iH3k73TZ2ftdQRw",
+      "channelTitle": "Igor Piacini Tv",
+      "thumbnail": "https://i.ytimg.com/vi/d0cjBOAs8bM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T03:00:04Z",
+      "durationSeconds": 2209,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-06T05:39:52.346Z",
+      "lastSeenAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "AvyorTjFJ0s",
+      "url": "https://www.youtube.com/watch?v=AvyorTjFJ0s",
+      "title": "Nenhum Motorista Aguentava a Herdeira Mimada, Até Que Ele Chegou... - FILME COMPLETO",
+      "description": "Valentina Bragança, herdeira mimada de uma fábrica têxtil em São Paulo, já mandou embora nove motoristas em um ano. Regra número um: motorista não olha pelo espelho. 🚗\n\nAté que chega Gabriel. Calado, paciente, de terno barato e relógio de plástico.\n\nEla joga café na camisa dele. Deixa ele esperando três horas na chuva. O noivo dela o trata como se fosse invisível no banco da frente. E no meio da festa de noivado, uma pulseira de diamantes aparece no porta-luvas do carro… \"Ladrão!\" 💔\n\nNinguém naquela mansão sabia quem ele era de verdade. 🙏\n\nAssista até o fim! ❤️\n\n00:00 Abertura\n00:45 O nono motorista\n05:05 O motorista\n09:22 O espelho\n13:43 A pulseira\n17:58 Sozinha\n22:29 A assinatura\n27:13 O banco da frente\n\nVocê acha que o jeito que tratamos as pessoas um dia volta pra gente? Conte nos comentários de qual cidade você está assistindo. 🙏\nInscreva-se no Ele Era o Dono e ative o sininho para uma nova história toda semana.\n\n※ História de ficção. Personagens, imagens e vozes foram criados com inteligência artificial. Qualquer semelhança com pessoas reais é coincidência.\n\n#eleeraodono #bilionáriodisfarçado #filmecompleto #históriaemocionante #novela",
+      "channelId": "UCjpFxzk60trumWew5xLdMKw",
+      "channelTitle": "Ele Era o Dono",
+      "thumbnail": "https://i.ytimg.com/vi/AvyorTjFJ0s/hqdefault.jpg",
+      "publishedAt": "2026-12-04T17:15:09Z",
+      "durationSeconds": 1925,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-06T05:39:52.346Z",
+      "lastSeenAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "HzF2tPVZUWg",
+      "url": "https://www.youtube.com/watch?v=HzF2tPVZUWg",
+      "title": "BOQUENILCE - O FILME | COMPILADO DE 1 HORA DE HISTÓRIAS COMPLETAS - Novela das Frutas",
+      "description": "Boquenilce só se envolve em confusão! Em uma das histórias da novela das frutas, ela passa uma vergonha quando mainha pede ela para ir comprar papel higiênico,  e além disso, várias outros babados acontecem com ela, nesse vídeo compilado da Boquenilce de 1 hora!\nOlá, somos o canal FrutasEnlouquecidas! Com esse mais novo episódio da nossa novelinha das frutas, as histórias de drama de IA ficam ainda mais polêmicas e emocionantes! Dos mesmos criadores da novela de IA com as histórias da Moranguete e Morangudo,  da Boquenilce, assim como Pêra e Goiaba e também Cerejinha e Cerejete, aqui o drama  e a emoção estão ON com as nossas frutas falantes em histórias! Só filme das frutas de qualidade!  #boquenilce #noveladasfrutas #animação3d #novelinha",
+      "channelId": "UCNzWXO87abuoR7TDoTYj0Eg",
+      "channelTitle": "Frutas Enlouquecidas",
+      "thumbnail": "https://i.ytimg.com/vi/HzF2tPVZUWg/hqdefault.jpg",
+      "publishedAt": "2026-11-07T13:00:35Z",
+      "durationSeconds": 3739,
+      "matchedKeywords": [
+        "drama IA filme completo"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-06T05:39:52.346Z",
+      "lastSeenAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
       "unavailableAt": null
     }
   ]

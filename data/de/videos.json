@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:49:46.496Z",
+  "generatedAt": "2026-12-06T05:40:02.175Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -34,7 +34,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -53,7 +53,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -72,7 +72,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -262,7 +262,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:28.750Z",
       "lastSeenAt": "2026-10-22T03:08:28.750Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -301,7 +301,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -320,7 +320,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:13:01.160Z",
       "lastSeenAt": "2026-10-30T04:13:01.160Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -339,7 +339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:11.514Z",
       "lastSeenAt": "2026-11-01T04:09:11.514Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -396,7 +396,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -415,7 +415,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -472,7 +472,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:22.962Z",
       "lastSeenAt": "2026-11-04T04:42:22.962Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -491,7 +491,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:46.471Z",
       "lastSeenAt": "2026-11-10T05:50:46.471Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -510,7 +510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -529,7 +529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -548,7 +548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -567,7 +567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -587,7 +587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:52.524Z",
       "lastSeenAt": "2026-11-18T05:47:52.524Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -603,11 +603,11 @@
       "matchedKeywords": [
         "KI Science Fiction Film komplett"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-19T05:46:50.017Z",
       "lastSeenAt": "2026-11-19T05:46:50.017Z",
-      "lastVerifiedAt": "2026-11-21T05:29:16.595Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
+      "unavailableAt": "2026-12-06T05:40:02.175Z"
     },
     {
       "videoId": "D9bSd1folTM",
@@ -663,7 +663,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:16.595Z",
       "lastSeenAt": "2026-11-21T05:29:16.595Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -701,7 +701,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -720,7 +720,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -796,7 +796,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:21.562Z",
       "lastSeenAt": "2026-12-01T14:05:21.562Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     },
     {
@@ -812,11 +812,11 @@
       "matchedKeywords": [
         "KI Science Fiction Film komplett"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-03T23:35:22.618Z",
       "lastSeenAt": "2026-12-03T23:35:22.618Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
+      "unavailableAt": "2026-12-06T05:40:02.175Z"
     },
     {
       "videoId": "bE8T3ZU8xJc",
@@ -834,7 +834,45 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:46.496Z",
       "lastSeenAt": "2026-12-04T12:49:46.496Z",
-      "lastVerifiedAt": "2026-12-04T12:49:46.496Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "rQDL_5sETys",
+      "url": "https://www.youtube.com/watch?v=rQDL_5sETys",
+      "title": "Blade Runner 2049: Alles hatte seinen Grund",
+      "description": "War K wirklich Herr seiner Entscheidungen – oder nur Teil eines Plans? Wir werfen einen frischen Blick auf Blade Runner 2049: von Anas möglicher Manipulation über Joi und KI bis zu den großen Fragen nach freiem Willen und Menschlichkeit. Diese Theorie könnte den Film für euch komplett verändern. Was meint ihr?\n#BladeRunner #FilmAnalyse #ScienceFiction\nAbonniert unseren Kanal für weitere spannende Filmanalysen!\nKommentiert, was euch am Video am besten gefallen hat.\n\n👉 Dieser Kanal wird in Zusammenarbeit mit https://www.youtube.com/@43pers betrieben.\n\n0:00 - Blade Runner neu betrachtet\n3:51 - Ks Suche und die Zufälle\n6:48 - Anas möglicher Plan\n10:24 - K als Werkzeug und sein Schicksal\n14:11 - Freier Wille und Deckards Vergangenheit\n17:19 - Joi, KI und emotionale Nähe\n21:18 - Überwachung und Manipulation\n24:38 - Matrix, Philosophie und menschliche Erfahrung\n\nWir sind jetzt auf Spotify verfügbar! Jetzt anhören https://open.spotify.com/show/3bKdu4RjhcI8bHUw6kQOFq",
+      "channelId": "UCMXhxF1sgbVWmFdTt_mddeA",
+      "channelTitle": "Wer ist die Figur?",
+      "thumbnail": "https://i.ytimg.com/vi/rQDL_5sETys/hqdefault.jpg",
+      "publishedAt": "2026-12-04T20:19:41Z",
+      "durationSeconds": 1940,
+      "matchedKeywords": [
+        "KI Science Fiction Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-06T05:40:02.175Z",
+      "lastSeenAt": "2026-12-06T05:40:02.175Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tu1kaMP9Gw4",
+      "url": "https://www.youtube.com/watch?v=tu1kaMP9Gw4",
+      "title": "FORSAKEN – MISSION MARS – Ein Astronaut stürzt auf dem Mars ab und entdeckt etwas Unglaubliches!",
+      "description": "🤠 Klassische Western auf Deutsch in voller Länge – jetzt abonnieren: http://bit.ly/DracoAbo\n🌵 Ein verheerender Raumschiffabsturz, ein einsamer Kosmonaut und ein fremder Planet voller unerklärlicher Gefahren! 🚀🪐🔥\n\nFORSAKEN - MISSION MAR\nOriginaltitel: Forsaken - Mission Mar\nMit: Anna Banshchikova; Rodrigo Borges; Andrey Da!\nRegie: Alexander Kulikov; Karina Mirzoyan; Mikhail Raskhodnikov\nFSK: Freigegeben ab 12 Jahren\n\nINHALTSANGABE:\nAstronaut Chapajew und seine Besatzung wird beim Anflug auf den Mars von einem heftigen Sturm überrascht. Zwar kann der Captain seine Crew retten, stürzt aber selbst ab. Alle glauben, dass er tot ist. Aber dann werden sie durch ein Signal überrascht. Er lebt, aber seine Chancen sind gering. Alle machen sich bereit, ihn zu retten. \n\n#Spielfilm #ganzerFilm #Western\n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. \n\nBei Fragen wenden Sie sich bitte an:  copyright.berlin@plaion.com \n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+      "channelId": "UCHAE4BV0_nvubIyNuCrtg3A",
+      "channelTitle": "Draco - Actionfilme",
+      "thumbnail": "https://i.ytimg.com/vi/tu1kaMP9Gw4/hqdefault.jpg",
+      "publishedAt": "2026-12-03T16:00:29Z",
+      "durationSeconds": 5423,
+      "matchedKeywords": [
+        "KI Science Fiction Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-06T05:40:02.175Z",
+      "lastSeenAt": "2026-12-06T05:40:02.175Z",
+      "lastVerifiedAt": "2026-12-06T05:40:02.175Z",
       "unavailableAt": null
     }
   ]
