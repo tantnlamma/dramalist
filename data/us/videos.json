@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:22.497Z",
+  "generatedAt": "2026-12-07T05:59:50.426Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -168,7 +168,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -614,7 +614,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-05T05:52:44.627Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -712,7 +712,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -773,7 +773,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -1047,7 +1047,7 @@
       "status": "available",
       "discoveredAt": "2026-10-16T02:58:56.152Z",
       "lastSeenAt": "2026-10-16T02:58:56.152Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -1318,7 +1318,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -1664,7 +1664,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:27.685Z",
       "lastSeenAt": "2026-10-19T03:05:27.685Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-05T05:52:44.627Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -2695,7 +2695,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:31.139Z",
       "lastSeenAt": "2026-10-26T03:01:31.139Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -2792,7 +2792,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:36.755Z",
       "lastSeenAt": "2026-10-27T03:33:36.755Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -2861,7 +2861,7 @@
       "channelTitle": "Com. Movies",
       "thumbnail": "https://i.ytimg.com/vi/tpfG7KmOWYE/hqdefault.jpg",
       "publishedAt": "2026-10-27T10:45:37Z",
-      "durationSeconds": 7413,
+      "durationSeconds": 7414,
       "matchedKeywords": [
         "artificial intelligence full movie"
       ],
@@ -3117,7 +3117,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3232,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3348,7 +3348,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3387,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3616,7 +3616,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3733,7 +3733,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-03T23:34:40.498Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3753,7 +3753,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3772,7 +3772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -3811,7 +3811,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4096,7 +4096,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4172,7 +4172,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4229,7 +4229,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4267,7 +4267,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4326,7 +4326,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4402,7 +4402,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4536,7 +4536,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4652,7 +4652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -4750,7 +4750,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5054,7 +5054,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5093,7 +5093,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-05T05:52:44.627Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5112,7 +5112,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5227,7 +5227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5285,7 +5285,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5349,7 +5349,7 @@
     {
       "videoId": "iQzY5r6eOao",
       "url": "https://www.youtube.com/watch?v=iQzY5r6eOao",
-      "title": "HOW YO LOVE A WOMAN AND BE HAPPY | Full Nigerian Movie 2026  NIGERIAN Romance",
+      "title": "HOW TO LOVE A WOMAN AND BE HAPPY | Full Nigerian Movie 2026  NIGERIAN Romance",
       "description": "In this video you will learn how to love a woman and be happy yourself, you will learn never to give up under pressure or circumstances. Hold on strong and be patient for the appointed time. \n\nOriginal story concept, animation, and final editing by Ene Washington for Peaceplaymovie1.\n\nI came up with the movie idea and used ChatGPT to help refine the story and generate the images. I animated those images using Grok, then used CapCut to assemble the scenes, edit the footage, and complete the final cut myself.\n\n\n\nOur website: https://sites.google.com/view/peaceplaymovies-ai-video-class/home\n\nLessons from the Movie:\n\n1. Your background does not determine your future.\n2. True love should support growth, dreams, and purpose.\n3. Marriage works best when both partners support each other.\n4. Never give up on your dreams because life becomes difficult.\n5. Justice is better than revenge, and bad choices have consequences.\n6. Healing requires letting go of anger and moving forward.\n7. The past should teach you, not control your future.\n\n\n #NigerianMovies #NollywoodMovies #NigerianMovie2026 #AfricanMovies #NollywoodRomance #VillageLoveStory #NigerianLoveStory #FullMovie #RomanticMovie",
       "channelId": "UCeUJ-9iE-cxJ1rWbyxf9ygQ",
       "channelTitle": "Peaceplaymovie1",
@@ -5362,7 +5362,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:09.624Z",
       "lastSeenAt": "2026-11-22T04:54:09.624Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5476,7 +5476,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:06.031Z",
       "lastSeenAt": "2026-11-23T05:35:06.031Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5552,7 +5552,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:12:54.314Z",
       "lastSeenAt": "2026-11-24T08:12:54.314Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5704,7 +5704,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5780,7 +5780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5837,7 +5837,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5932,7 +5932,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -5970,7 +5970,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6008,7 +6008,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6027,7 +6027,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6047,7 +6047,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6092,7 +6092,7 @@
       "videoId": "YOSxixoZWmU",
       "url": "https://www.youtube.com/watch?v=YOSxixoZWmU",
       "title": "Never meant to be - Full movie",
-      "description": "NEVER MEANT TO BE | AI Quality Films\n\nAn original AI-assisted feature film exploring love, jealousy, technology and the ethical boundaries of human reproduction.\n\nIn a world where science is pushing the limits of what it means to create life, the choices we make can have consequences far beyond what we ever imagined.\n\nNever Meant to Be is a thought-provoking drama exploring relationships, fertility treatment, genetic engineering and the emotional consequences of scientific progress.\n\nAs personal relationships become increasingly complicated, the film asks an important question: just because science makes something possible, does that mean we should do it?\n\nFeaturing themes of IVF, CRISPR gene editing, reproductive technology, artificial intelligence and the future of humanity, Never Meant to Be combines emotional storytelling with questions about the world we are creating.\n\nAn original independent film from Michael Hinton, AI Quality Films.\n\nIf you enjoy science fiction, relationship dramas, thought-provoking cinema and AI-generated films, please like, comment and subscribe.\n\n#NeverMeantToBe #AIFilm #AIMovie #ScienceFiction #IndependentFilm #AIQualityFilms #DramaFilm #ArtificialIntelligence #CRISPR #IVF #videoexpress #fullmovie #scifi #movie #movies",
+      "description": "NEVER MEANT TO BE | AI Quality Films\n\nAn original AI-assisted feature film exploring love, jealousy, technology and the ethical boundaries of human reproduction.\n\nIn a world where science is pushing the limits of what it means to create life, the choices we make can have consequences far beyond what we ever imagined.\n\nNever Meant to Be is a thought-provoking drama exploring relationships, fertility treatment, genetic engineering and the emotional consequences of scientific progress.\n\nAs personal relationships become increasingly complicated, the film asks an important question: just because science makes something possible, does that mean we should do it?\n\nFeaturing themes of IVF, CRISPR gene editing, reproductive technology, artificial intelligence and the future of humanity, Never Meant to Be combines emotional storytelling with questions about the world we are creating.\n\nAn original independent film from Michael Hinton, AI Quality Films.\n\nIf you enjoy science fiction, relationship dramas, thought-provoking cinema and AI-generated films, please like, comment and subscribe.\n\n#NeverMeantToBe #AIFilm #AIMovie #ScienceFiction #IndependentFilm #AIQualityFilms #DramaFilm #ArtificialIntelligence #CRISPR #IVF #videoexpress #fullmovie #scifi #movie #movies #truestory",
       "channelId": "UCAvxTbgzqJqk_uMqRTZEHFA",
       "channelTitle": "Mick Hinton & AI Quality Films",
       "thumbnail": "https://i.ytimg.com/vi/YOSxixoZWmU/hqdefault.jpg",
@@ -6105,7 +6105,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:44.449Z",
       "lastSeenAt": "2026-12-02T19:56:44.449Z",
-      "lastVerifiedAt": "2026-12-05T05:52:44.627Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6220,7 +6220,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6258,7 +6258,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:22.497Z",
       "lastSeenAt": "2026-12-06T05:39:22.497Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     },
     {
@@ -6277,7 +6277,83 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:22.497Z",
       "lastSeenAt": "2026-12-06T05:39:22.497Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "sFftnLXluyI",
+      "url": "https://www.youtube.com/watch?v=sFftnLXluyI",
+      "title": "CHECKMATE: THE MIND GAMES (2026) | Full Psychological Thriller Movie | Part 1",
+      "description": "A billion-dollar chess tournament. Twenty elite competitors. One artificial intelligence that may be playing a much bigger game than anyone realizes.\n\nCHECKMATE: THE MIND GAMES — PART 1 is an original cinematic psychological thriller from DreamForge Cinema.\n\nJane Ayo, a brilliant Nigerian chess prodigy, receives an invitation to an exclusive international chess championship with an extraordinary prize. But as the competition unfolds, she discovers that something is not right.\n\nBehind the luxurious tournament lies a secret experiment controlled by billionaire Victor Blackwood and an advanced artificial intelligence known as PEGASUS.\n\nEvery move is being analysed. Every competitor is being studied. And Jane may be the one player the system cannot predict.\n\nAs Jane wins her first major battle, a new challenge emerges: HUMAN VS AI.\n\nCan human intelligence defeat a machine designed to calculate millions of possibilities?\n\nPART 1: Approximately 30 minutes of suspense, strategy, mystery and cinematic storytelling.\n\nPART 2: Coming soon — the human-versus-AI battle continues.\n\n🎬 PRODUCTION: DreamForge Cinema  \n🎭 GENRE: Psychological Thriller | Mystery | Technology | Chess  \n♟️ STORY:An original AI-powered cinematic production.\n\nIf you enjoy psychological thrillers, intelligent mysteries, artificial intelligence stories and mind-bending chess battles, this movie is for you.\n\n👍 Like the movie, subscribe to DreamForge Cinema and turn on notifications so you don't miss Part 2.\n\nWHO WILL WIN — HUMAN OR AI?\n\nShare your prediction in the comments!\n\n#CheckmateTheMindGames #PsychologicalThriller #DreamForgeCinema#CheckmateTheMindGames #DreamForgeCinema #PsychologicalThriller #HumanVsAI #ChessMovie #AIThriller #MysteryMovie #FullMovie #Part1 #ArtificialIntelligence",
+      "channelId": "UCLAejsgK18jiZB_uLj2NKIQ",
+      "channelTitle": "DREAMFORGE CINEMA",
+      "thumbnail": "https://i.ytimg.com/vi/sFftnLXluyI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:02:57Z",
+      "durationSeconds": 1865,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T05:59:50.426Z",
+      "lastSeenAt": "2026-12-07T05:59:50.426Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "m4vz7ZpUKtc",
+      "url": "https://www.youtube.com/watch?v=m4vz7ZpUKtc",
+      "title": "THE LAST MERCENARY II: RISE OF THE DARK FLEET | Full AI Sci-Fi Action Movie (4K) EP2",
+      "description": "**THE LAST MERCENARY II: RISE OF THE DARK FLEET | Full AI Sci-Fi Action Movie (4K)**\n\nThe battle for survival was only the beginning.\n\nAfter escaping Sector 9, Captain Jack Ryder and his crew discover a devastated alien colony and awaken a terrifying secret buried beneath its ruins. An ancient fleet of unstoppable warships is rising, threatening the survival of the entire galaxy.\n\nWith Lena Cross, Aria, K-17, and the mysterious warrior Seraphina by his side, Jack must confront a powerful enemy, uncover an ancient alien weapon, and fight against overwhelming odds.\n\nFrom intense robot combat and deadly energy sword battles to massive interstellar warfare, the fate of the galaxy hangs in the balance.\n\nWill the last mercenary survive the rise of the Dark Fleet?\n\n**MOVIE INFORMATION**\n\n- Title: The Last Mercenary II – Rise of the Dark Fleet\n- Genre: Science Fiction, Action, Adventure, Space Warfare\n- Runtime: Approximately 32 Minutes\n- Language: English\n- Resolution: 4K UHD\n- Production: NEXOVOID FILMS\n- Format: AI-Generated Cinematic Movie\n\n**MOVIE CHAPTERS**\n\n00:00 – The Fallen Colony\n08:00 – The Ancient Weapon\n16:00 – War in the Stars\n24:00 – The Final Stand\n\nExperience an immersive science fiction adventure featuring cinematic visuals, futuristic spacecraft, alien civilizations, epic space battles, powerful robots, and intense action sequences.\n\nIf you enjoy AI movies, science fiction films, futuristic warfare, and cinematic storytelling, subscribe to NEXOVOID FILMS for more original adventures.\n\nLike, comment, and share to support our next movie.\n\n**NEXOVOID FILMS — Beyond Imagination. Beyond Reality.**\n\nThis is a fictional, AI-generated science fiction film created for entertainment purposes.\n\n#AIMovie #SciFiMovie #ScienceFiction #ActionMovie #FullMovie #SpaceBattle #AIFilm #NEXOVOIDFILMS #4KMovie #TheLastMercenary",
+      "channelId": "UC-uhIR6crnBb7LaWV5ZkPvA",
+      "channelTitle": "NEXOVOID FILMS",
+      "thumbnail": "https://i.ytimg.com/vi/m4vz7ZpUKtc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T14:00:03Z",
+      "durationSeconds": 1921,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T05:59:50.426Z",
+      "lastSeenAt": "2026-12-07T05:59:50.426Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "nIydSVTyRVQ",
+      "url": "https://www.youtube.com/watch?v=nIydSVTyRVQ",
+      "title": "Robot Full Movie 2010 Hindi | Rajinikanth | Aishwarya Rai | Sci-Fi Action Movie",
+      "description": "Robot (2010) Hindi Movie | Rajinikanth | Aishwarya Rai Bachchan | Danny Denzongpa\n\nRobot is an exciting science-fiction action movie directed by S. Shankar. The film follows Dr. Vaseegaran, a brilliant scientist who creates an advanced humanoid robot named Chitti. But things take a dangerous turn when Chitti develops human emotions.\n\nStarring: Rajinikanth, Aishwarya Rai Bachchan, Danny Denzongpa\nDirector: S. Shankar\nMusic: A. R. Rahman\nOriginal Movie: Enthiran (2010)\n\n#Robot #Rajinikanth #AishwaryaRai #HindiMovie #SciFiMovie #BusterMovies\n\n#Robot #Rajinikanth #HindiDubbedMovie #AishwaryaRai #SciFiMovie #SouthMovie #BusterMovies",
+      "channelId": "UCaxl_GdjREiTHEJekTnbqbQ",
+      "channelTitle": "Buster Movies Hindi",
+      "thumbnail": "https://i.ytimg.com/vi/nIydSVTyRVQ/hqdefault.jpg",
+      "publishedAt": "2026-11-06T08:29:12Z",
+      "durationSeconds": 8481,
+      "matchedKeywords": [
+        "robot android drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T05:59:50.426Z",
+      "lastSeenAt": "2026-12-07T05:59:50.426Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "kJ5DJPBpzn4",
+      "url": "https://www.youtube.com/watch?v=kJ5DJPBpzn4",
+      "title": "Long Ai Drama Video FREE mein kaise Banaye🔥 | Create 10-12 mins Drama | ai video banana sikhe",
+      "description": "AI Drama Video Kaise Banaye FREE Mein 🔥 | 10-12 Min Long Video Mobile Se\n\nLearn how to create 10-12 minutes long AI Drama Videos for FREE using your mobile phone! 🔥 In this complete step-by-step tutorial, I will show you how to make professional-looking AI drama videos easily without complicated editing skills.\n\nअगर आप भी AI से Long Drama Videos बनाना चाहते हैं, तो यह वीडियो आपके लिए है। इस tutorial में मैंने एक-एक process को आसान तरीके से explain किया है, जिससे आप अपने मोबाइल से AI की मदद से शानदार long drama videos बना सकते हैं।\n\nIn this video, you will learn:\n- How to create AI Drama Videos for FREE\n- How to make 10-12 minutes long AI videos\n- Complete step-by-step AI video creation process\n- How to create AI characters and scenes\n- How to create engaging AI storytelling videos\n- Mobile-based AI video creation tutorial\n\nअगर आपको यह tutorial helpful लगे तो वीडियो को LIKE करें, SHARE करें और चैनल को SUBSCRIBE जरूर करें।\n\nSearch Keywords: AI Drama Video Kaise Banaye, AI Video Kaise Banaye, Free AI Video Generator, Long AI Video Creation, AI Drama Video Maker, 10 Minutes AI Video, AI Video Editing Tutorial, AI Video Making on Mobile, Create AI Videos for Free, AI Story Video Creation.\n\n#AIDramaVideo #AIVideoKaiseBanaye #FreeAIVideo\n\nTags:-\n\nAI drama video, AI drama video kaise banaye, AI video kaise banaye, free AI video maker, long AI video, 10 minute AI video, 12 minute AI video, AI video making tutorial, AI video editing, AI video generator, AI video creation, mobile se AI video kaise banaye, AI story video, AI storytelling, long video kaise banaye, free AI video generator, AI drama maker, AI video tutorial Hindi, AI video banana sikhe, create AI videos for free, ai drama in hindi\n\nTopics Covered:-\n\nAI Drama Video Creation\nFree AI Video Making Process\n10–12 Minutes Long Video Creation\nMobile Se AI Video Banana\nAI Image Generation\nAI Image to Video Process\nAI Character Creation\nAI Storytelling Video\nStep-by-Step AI Video Tutorial\nLong-Form AI Content Creation\n\nHow to Make Long AI Videos FREE\nbarsha trading\nai video kaise banaye\nai drama kaise banaye\nhow to create ai long drama\nhow to make ai long drama\nai hindi drama kaise banaye\nai hindi drama\nlong ai video kaise banaye\nai videos\nai video\nai long video \nLong AI Video Generator\nLong AI Drama Video\nAI Video Kaise Banaye\nAI Drama Kaise Banaye\nFree AI Video Generator\nHindi AI Drama Tutorial\nAI Video Creation Full Course\nCreate Long Videos with AI\nAI Movie Maker Free\nAI Video Tools for Beginners\nYouTube AI Video Tutorial\n\n#AIDramaVideo #aivideokaisebanaye #FreeAIVideo #LongAIVideo #AIVideoTutorial\n#aivideo​ #aidrama​ #ai\n\n\nDisclaimer: \nThis video is made for educational purposes only. All tools and methods demonstrated are subject to their respective terms, conditions, and usage policies. Results may vary depending on the tools and their free usage limits.",
+      "channelId": "UCLGey4rE0bVm6g-dKErCadg",
+      "channelTitle": "Barsha Trading",
+      "thumbnail": "https://i.ytimg.com/vi/kJ5DJPBpzn4/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:37:44Z",
+      "durationSeconds": 2448,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T05:59:50.426Z",
+      "lastSeenAt": "2026-12-07T05:59:50.426Z",
+      "lastVerifiedAt": "2026-12-07T05:59:50.426Z",
       "unavailableAt": null
     }
   ]

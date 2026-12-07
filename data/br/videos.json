@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:52.346Z",
+  "generatedAt": "2026-12-07T06:00:19.116Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-03T23:35:11.427Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -498,7 +498,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -518,7 +518,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -652,7 +652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -671,7 +671,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -766,7 +766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -786,7 +786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -843,7 +843,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1071,7 +1071,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1087,11 +1087,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-20T05:35:35.736Z",
       "lastSeenAt": "2026-11-20T05:35:35.736Z",
-      "lastVerifiedAt": "2026-11-23T05:35:32.596Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
+      "unavailableAt": "2026-12-07T06:00:19.116Z"
     },
     {
       "videoId": "6g-bnOcNz6Y",
@@ -1147,7 +1147,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1243,7 +1243,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1319,7 +1319,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1338,7 +1338,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1352,12 +1352,13 @@
       "publishedAt": "2026-11-30T21:00:18Z",
       "durationSeconds": 5358,
       "matchedKeywords": [
-        "filme completo inteligência artificial"
+        "filme completo inteligência artificial",
+        "filme de robô completo português"
       ],
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1376,7 +1377,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:12.114Z",
       "lastSeenAt": "2026-12-02T19:57:12.114Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1395,7 +1396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:11.427Z",
       "lastSeenAt": "2026-12-03T23:35:11.427Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1452,7 +1453,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1471,7 +1472,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     },
     {
@@ -1490,7 +1491,45 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "fMxV_xZtzVo",
+      "url": "https://www.youtube.com/watch?v=fMxV_xZtzVo",
+      "title": "O Filho Do Milionário Fugiu De Casa E Foi Parar Na Porta Da Garçonete Pobre... O Que- FILME COMPLETO",
+      "description": "Uma noite de chuva em Santa Felicidade, Curitiba. Dez e meia. Alguém bate na porta dos fundos da casinha da Giovana. É um menino de oito anos, de pijama de dinossauro e capa de chuva vermelha, segurando um guardanapo que ela desenhou três meses antes.\n\nEle é o Davi, filho do dono da Mate Zanetti. Fugiu de casa com oitenta reais do cofrinho. E contou três coisas que ninguém quis ouvir: a noiva do pai beijou o próprio irmão, os dois vão levar o dinheiro da família, e foi ela que derrubou a Giovana no dia em que ela perdeu o emprego.\n\nMinutos depois, o pai chegou com a polícia. E a garçonete virou suspeita de sequestro.\n\nAssista até o fim: o casamento vai acontecer no jardim, e o menino que ninguém escutava vai falar na frente de todo mundo.\n\n00:00 Abertura\n00:59 A porta dos fundos\n05:27 Sequestro?\n10:19 A cozinheira\n14:28 O que o Davi viu\n18:31 A fábrica de mate\n22:44 Palavra de criança\n26:36 A câmera do restaurante\n31:01 A segunda fuga\n35:01 O plano\n39:17 O sim que não veio\n43:33 Polenta de domingo\n\nVocê já foi a única pessoa que acreditou numa criança? Conte nos comentários.\nInscreva-se no Virada do Destino para novas histórias toda semana.\n\n※ Drama de ficção. Personagens, imagem e voz foram criados com inteligência artificial. Qualquer semelhança com pessoas reais é coincidência.\n\n#filmecompleto #milionário #garçonete #novela #reviravolta",
+      "channelId": "UCU8ql8mBk-7VwROAYIYw9Cw",
+      "channelTitle": "Virada do Destino",
+      "thumbnail": "https://i.ytimg.com/vi/fMxV_xZtzVo/hqdefault.jpg",
+      "publishedAt": "2026-12-05T17:15:32Z",
+      "durationSeconds": 2871,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:19.116Z",
+      "lastSeenAt": "2026-12-07T06:00:19.116Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "8Qo27w2rHyY",
+      "url": "https://www.youtube.com/watch?v=8Qo27w2rHyY",
+      "title": "Mi vida en un K-Drama XXL Película romántica de ficción creada con IA",
+      "description": "🎬 MI VIDA EN UN K-DRAMA XXL 💕\n\n\n¿Quién dijo que para protagonizar un K-drama hay que cumplir con los estándares de belleza tradicionales?\n\nDespués de descubrir la infidelidad de su novio, Izzy, una chica latina de talla plus size, decide viajar a Corea del Sur para comenzar de nuevo.\n\nLo que jamás imaginó es que terminaría trabajando como actriz, rodeada de estrellas coreanas, situaciones vergonzosas, escenas de acción, celos y un romance que parece sacado de un auténtico K-drama. ❤️\n\nUna comedia romántica que rompe estereotipos y nos recuerda que cualquier mujer puede ser protagonista de su propia historia de amor.\n\n🎭 **AVISO IMPORTANTE — OBRA DE FICCIÓN**\n\nEsta película es una fantasía romántica ficticia, creada mediante herramientas de inteligencia artificial.\n\nLos acontecimientos, diálogos, relaciones románticas y situaciones representadas son completamente ficticios.\n\nAlgunos personajes pueden presentar semejanzas visuales con celebridades reales como parte de esta representación artística. Ningún actor o celebridad real ha participado, interpretado estos papeles ni respaldado esta producción.\n\nEste contenido no representa hechos reales, entrevistas auténticas ni relaciones sentimentales verdaderas.\n\n✨ Una historia de ficción para quienes alguna vez soñaron con vivir su propio K-drama.\n🎶❤️ ¡Las canciones de esta película ya están disponibles en Spotify!\n\n🎧 Escucha la banda sonora aquí:\nhttps://open.spotify.com/album/01PNxyTJVba6uQxABESEIp\n\n#KDrama #Romance #ComediaRomantica #PelículaIA #PlusSize #KDramaRomantico",
+      "channelId": "UCNL6cZDTEFiaPJs_rWh_fSw",
+      "channelTitle": "katseyaIA",
+      "thumbnail": "https://i.ytimg.com/vi/8Qo27w2rHyY/hqdefault.jpg",
+      "publishedAt": "2026-10-10T19:27:35Z",
+      "durationSeconds": 2992,
+      "matchedKeywords": [
+        "drama IA filme completo"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:19.116Z",
+      "lastSeenAt": "2026-12-07T06:00:19.116Z",
+      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
       "unavailableAt": null
     }
   ]

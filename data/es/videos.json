@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:47.986Z",
+  "generatedAt": "2026-12-07T06:00:14.589Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +149,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -416,7 +416,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +492,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -704,7 +704,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -819,7 +819,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -857,7 +857,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -973,7 +973,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -993,7 +993,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1088,7 +1088,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1107,7 +1107,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1126,7 +1126,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1145,7 +1145,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1223,7 +1223,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1452,7 +1452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1473,7 +1473,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1570,7 +1570,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1589,7 +1589,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1799,7 +1799,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1837,7 +1837,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1892,11 +1892,11 @@
         "película androide drama completa",
         "película robot completa en español"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-01T14:05:04.438Z",
       "lastSeenAt": "2026-12-01T14:05:04.438Z",
-      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "unavailableAt": "2026-12-07T06:00:14.589Z"
     },
     {
       "videoId": "vVYIKN5Gi9c",
@@ -1933,7 +1933,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -1990,7 +1990,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -2009,7 +2009,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:30.010Z",
       "lastSeenAt": "2026-12-04T12:49:30.010Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -2028,7 +2028,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     },
     {
@@ -2047,7 +2047,83 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-06T05:39:47.986Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YSnuMQMXC1k",
+      "url": "https://www.youtube.com/watch?v=YSnuMQMXC1k",
+      "title": "Se casó con el desconocido del avión… y en la gala descubrió quién era | El hombre del 2A",
+      "description": "Alba Valcárcel, la joven presidenta de un gran grupo de Madrid, tiene que casarse antes del viernes o perderá su sillón. En el avión le ofrece un matrimonio por contrato al desconocido del asiento 2A: un hombre con una chaqueta gastada que dice que trabaja de noche en un almacén. Él dice que no… hasta que esa misma tarde su vida da un giro y sube al piso 42 para decirle que sí. Lo que nadie sabe es quién es de verdad Leo Arenas.\n\nEl hombre del 2A · Película completa (episodios 1–3). Drama romántico en español con subtítulos en inglés.\n\nAlba Valcárcel, the young CEO of a Madrid family company, must be married by Friday or lose her chair. On a plane she offers a contract marriage to the stranger in seat 2A, a man in a worn jacket who says he works nights in a warehouse. He says no… until that same afternoon his life turns upside down and he goes up to the 42nd floor to say yes. Nobody knows who Leo Arenas really is.\n\nThe Man in 2A · Full movie (episodes 1–3). Spanish romantic drama with English subtitles.\n\nEsta historia es ficción y ha sido creada con ayuda de inteligencia artificial. / This story is fiction and was made with the help of AI.\n\n#ElHombreDel2A #DramaEspañol #PelículaCompleta #MatrimonioPorContrato #Romance",
+      "channelId": "UC2l69Bb8gxY1uU__JwsCcrg",
+      "channelTitle": "ZNIV",
+      "thumbnail": "https://i.ytimg.com/vi/YSnuMQMXC1k/hqdefault.jpg",
+      "publishedAt": "2026-12-04T14:00:06Z",
+      "durationSeconds": 3796,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:14.589Z",
+      "lastSeenAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "hKCYXAo0ZqY",
+      "url": "https://www.youtube.com/watch?v=hKCYXAo0ZqY",
+      "title": "Una tejedora de Teotitlán y el nieto que volvió de Los Ángeles sin avisar después de ocho años",
+      "description": "Película de ficción: personajes y hechos inventados. Imágenes y voces creadas con inteligencia artificial a partir de nuestro guion original.\n\nDoña Remedios tiene 80 años y teje tapetes en Teotitlán del Valle, Oaxaca, desde que era niña. Su yerno se los compra a cien pesos «porque los gringos ya no compran». Su hija le renta los cuartos a turistas, y ella duerme en la cocina de humo, con su perrita Xochi, una xoloitzcuintle vieja que no se le despega.\n\nLe dicen que su nieto Mateo, que se fue a Los Ángeles hace ocho años, ya se olvidó de ella.\n\nLo que nadie le dijo es que Mateo le manda quinientos dólares cada mes. Y que este año decidió volver sin avisarle a nadie.\n\nTelares de Teotitlán del Valle, tapetes de lana teñida a mano y un nieto que nunca se olvidó de su abuela.\n\n¿Usted también tiene un familiar lejos que extraña? Mándele un saludo aquí abajo.",
+      "channelId": "UCXcoWfk0X2e8DwGpNX1eEbQ",
+      "channelTitle": "Cine de Abuelos ",
+      "thumbnail": "https://i.ytimg.com/vi/hKCYXAo0ZqY/hqdefault.jpg",
+      "publishedAt": "2026-11-09T19:00:17Z",
+      "durationSeconds": 5692,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:14.589Z",
+      "lastSeenAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "EF4jqyrBR4s",
+      "url": "https://www.youtube.com/watch?v=EF4jqyrBR4s",
+      "title": "Lázaro ( Película 2026) El Hombre que Volvió de la Muerte | Película Bíblica Completa 4K",
+      "description": "De noche, en el Templo, el sumo sacerdote Caifás da una orden: «Que mueran los dos». Uno es el galileo; el otro, un hombre que estuvo cuatro días en la tumba y salió caminando. Al amanecer, su siervo Malco llega a Betania con un cuchillo escondido… y con una pregunta que nadie le sabe responder: ¿qué hay del otro lado?\n\n🙏 Juan 11 – 12 · Lucas 10:38-42 · Juan 10:22-42 · Mateo 26 · Juan 18\n\"Dícele Jesús: Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá. — Juan 11:25\"\n\nEsta película bíblica completa cuenta la historia de Lázaro de Betania, el amigo de Jesús, en dos tiempos que se cruzan. En el presente, seis días antes de la Pascua, Malco, siervo del sumo sacerdote Caifás, sube a Betania con la orden de matar al hombre que volvió de la muerte, y lo encuentra sacando agua del pozo, prensando aceite, comiendo pan con sus hermanas. En el pasado, cuatro meses antes, vemos la vida de Lázaro con Marta y María, la casa donde Jesús siempre tenía pan y techo, las piedras del Templo en la fiesta de la Dedicación, la fiebre, el mensajero que corre al Jordán, la muerte, el entierro y los cuatro días de espera de las dos hermanas frente a la piedra. Jesús tarda. Marta corre a su encuentro: «Si hubieras estado aquí…». Jesús llora. Manda quitar la piedra y grita el nombre de su amigo en la oscuridad de la cueva, y el muerto sale atado con las vendas. Después vienen la cena en casa de Simón, el perfume de nardo que María rompe a los pies de Jesús, las treinta monedas de Judas, la noche del huerto de Getsemaní, donde Pedro hiere a Malco y Jesús le sana la oreja, y las tinieblas al mediodía. Una épica bíblica sobre la amistad, la fe en medio del duelo y la resurrección, dramatizada escena por escena y fiel al Evangelio de Juan — contada por el hombre que fue enviado a matar a Lázaro y terminó preguntándole qué vio del otro lado.\n\n🔔 Suscríbete — una nueva épica bíblica cada semana.\nHecha con animación asistida por IA, escrita y dirigida a mano, fiel al texto bíblico.\n\n\n#Lázaro #PelículaBíblica #HistoriasDeLaBiblia",
+      "channelId": "UCSdazpRY2o9Y8hLfI99RCPA",
+      "channelTitle": "Historias de la biblia",
+      "thumbnail": "https://i.ytimg.com/vi/EF4jqyrBR4s/hqdefault.jpg",
+      "publishedAt": "2026-12-05T11:00:38Z",
+      "durationSeconds": 3667,
+      "matchedKeywords": [
+        "drama IA película completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:14.589Z",
+      "lastSeenAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tqta0IFHk58",
+      "url": "https://www.youtube.com/watch?v=tqta0IFHk58",
+      "title": "Su familia quiso separarlos porque él era el hijo de la conserje  | COMPLETA | Pulso Series",
+      "description": "PELÍCULA COMPLETA | La heredera y el precio de amar | Pulso Series\n\nLa película completa de La heredera y el precio de amar, los 5 capítulos seguidos y sin cortes, en 1 hora y 54 minutos.\n\nEmilia Alvarado lo tiene todo, menos la libertad de elegir a quién amar. Bruno Rivas es el hijo de la conserje del edificio de su familia, y entre los dos nace un amor que nadie quiere ver. Su madre, Teresa, hará lo que sea para separarlos; Damián, el hombre que le conviene a la familia, no piensa perderla; y Ernesto, su padre, guarda un secreto que podría destruirlo todo.\n\nUn video, cien firmas, un abuelo que vio demasiado y una confesión en la terraza. Mira la historia completa, de principio a final.\n\nTodos los capítulos por separado:\nhttps://www.youtube.com/watch?v=JHwczm8zpJc&list=PLe457YAHpmss\n\nMás historias en Pulso Series:\nhttps://www.youtube.com/@pulsoseries\n\n0:00 Capítulo 1\n19:47 Capítulo 2\n40:51 Capítulo 3\n1:04:13 Capítulo 4\n1:28:43 Capítulo 5 · Final\n\nAudio original en español. Ficción creada con herramientas de inteligencia artificial.\n\n#PelículaCompleta #Microdrama #DramaShorts #ShortDrama #SeriesVerticales",
+      "channelId": "UCqU3NF3CfC7NaufZFN_AAwQ",
+      "channelTitle": "Pulso Series y Películas",
+      "thumbnail": "https://i.ytimg.com/vi/tqta0IFHk58/hqdefault.jpg",
+      "publishedAt": "2026-12-02T21:41:31Z",
+      "durationSeconds": 6844,
+      "matchedKeywords": [
+        "drama IA película completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:14.589Z",
+      "lastSeenAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
       "unavailableAt": null
     }
   ]

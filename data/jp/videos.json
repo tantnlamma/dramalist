@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:39.195Z",
+  "generatedAt": "2026-12-07T06:00:06.150Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -546,7 +546,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1204,11 +1204,11 @@
       "matchedKeywords": [
         "AI ドラマ 映画"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-02T04:12:44.689Z",
       "lastSeenAt": "2026-11-27T06:33:07.511Z",
-      "lastVerifiedAt": "2026-11-27T06:33:07.511Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": "2026-12-07T06:00:06.150Z"
     },
     {
       "videoId": "vefbTsq7zac",
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1404,7 +1404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1499,11 +1499,11 @@
         "AI 映画 フル",
         "人工知能 映画 フル"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-12T05:37:46.885Z",
       "lastSeenAt": "2026-11-12T05:37:46.885Z",
-      "lastVerifiedAt": "2026-11-13T04:54:18.775Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": "2026-12-07T06:00:06.150Z"
     },
     {
       "videoId": "ahe6TOxjE_c",
@@ -1580,7 +1580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1639,7 +1639,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1678,7 +1678,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:29.896Z",
       "lastSeenAt": "2026-11-16T04:36:29.896Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -1895,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2148,7 +2148,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2552,7 +2552,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:07.511Z",
       "lastSeenAt": "2026-11-27T06:33:07.511Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2588,11 +2588,11 @@
       "matchedKeywords": [
         "人工知能 映画 フル"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-28T06:07:57.221Z",
       "lastSeenAt": "2026-11-28T06:07:57.221Z",
-      "lastVerifiedAt": "2026-11-28T06:07:57.221Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": "2026-12-07T06:00:06.150Z"
     },
     {
       "videoId": "YLxP_XDHIdk",
@@ -2629,7 +2629,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-11-29T05:26:39.055Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2724,7 +2724,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2858,7 +2858,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2896,7 +2896,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:01.140Z",
       "lastSeenAt": "2026-12-02T19:57:01.140Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2934,7 +2934,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:21.378Z",
       "lastSeenAt": "2026-12-04T12:49:21.378Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2954,7 +2954,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -2974,14 +2974,14 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
       "videoId": "3UMW6NBhUmM",
       "url": "https://www.youtube.com/watch?v=3UMW6NBhUmM",
       "title": "The Desert Warrior | Full Movie | An AI Film by Ibrahim SSA",
-      "description": "A desert warrior risks everything to save Princess Maryam in a story of love, sacrifice and the fight for freedom.\n\nStarring Ibrahim SSA as The Desert Warrior and Maria as Princess Maryam. Created and edited by Ibrahim SSA.\n\nFollow me on Instagram: https://www.instagram.com/ibrahimssa\n\n#TheDesertWarrior #AIMovie #AIFilmmaking #ActionAdventure #HistoricalFantasy #IndependentCinema #openai #openart #seedance #gpt",
+      "description": "A desert warrior risks everything to save Princess Maryam in a story of love, sacrifice and the fight for freedom.\n\nStarring Ibrahim SSA as The Desert Warrior and Maria as Princess Maryam. Created and edited by Ibrahim SSA.\n\nFollow me on Instagram: https://www.instagram.com/ibrahimssa\n\nThe Desert Warrior is officially entered in Season 2 of the @ChromaAwards AI Film & Media Competition!\n\nVote today to help it win an award from a $450K+ prize pool.\n\nhttps://submit.chromaawards.com/watch/1c02a0c8-4eb3-4aeb-acec-3ab41651e661\n\nMade with @openart_ai @adobe @ElevenLabs\n\n#TheDesertWarrior #AIMovie #AIFilmmaking #ActionAdventure #HistoricalFantasy #IndependentCinema #openai #openart #seedance #gpt",
       "channelId": "UC5T1eIyesGjlhHhxGtaf9JA",
       "channelTitle": "Ibrahim SSA",
       "thumbnail": "https://i.ytimg.com/vi/3UMW6NBhUmM/hqdefault.jpg",
@@ -2994,7 +2994,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -3013,14 +3013,14 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
       "videoId": "0xpLdRHGTIU",
       "url": "https://www.youtube.com/watch?v=0xpLdRHGTIU",
       "title": "\"AI가 인간을 사냥하는 2099년 미래\"라는 소재로, 공개하자마자 전 세계 시청량 1위 찍은, 역대급 대충격의 신작..",
-      "description": "#지무비 #드라마 #블레이드러너2099\n🎬프라임 비디오 오리지널 시리즈 ≪블레이드 러너 2099≫입니다.\n---------------------------------------------\n📌 ≪블레이드 러너 2099≫ 이 다음 내용, 멤버십 확장판 보러 가기\n→ https://youtu.be/WoQ7yrAz4QU\n---------------------------------------------\n★★★★★★★★★★★★★★★★★★★★★\n🔆신  등급🔆 가입해주신 Lee-HongWi, 김대선님께 감사드립니다.\n★★★★★★★★★★★★★★★★★★★★★\n---------------------------------------------\n📌 지무비 멤버십 가입 → https://www.youtube.com/channel/UCaHGOzOyeYzLQeKsVkfLEGA/join\n*멤버십에 가입하시면 일부 영상들의🔥결말 끝까지 다룬 영상🔥멤버십 한정 히든 영상🔥영상 선공개🔥회원 전용 특별 포스팅을 즐기실 수 있습니다.\n---------------------------------------------\n'IMAX 티켓 한 장' 등급 가입해주신\n★비둘기, healyoursoul, OKV, 뿡뿡, 모석진, unknown, 김일갑, itall Take, 토마토호두, 이선간님 감사드립니다.★\n---------------------------------------------\n'일반관 티켓 한장' 등급 가입해주신\n녹총, BI, 파커래미우리, Hongsouk Park, sangchoul youn, ALL AROUND OFFICIAL, 정재욱, 꾸앤꾸, 김혜영, 변정원, 일영 Musk, tkkim, shihu1202, Alex Ko, 그림쟁이dks, 캣도그라데이션ASMR AI, 이효영, 준환 배, 장일산, 노샷건, 박주환, 우창호, 미아, 삼남매, harim song, brz, 박선영, 빠라빠빠, Kim GARSIA, 금청, 로은이, 김상돈, Jirim Jeong, 기린, José, 상한가, 안나영, 김영신, pororo.error_horror, Andy, 온리님 감사드립니다.\n---------------------------------------------\n📌G score : ★★★★★★☆☆☆☆\n---------------------------------------------\n💡지무비가 7년 간 축척한 모든 유튜브 비법 노하우💡\n  📚도서 ≪지무비의 유튜브 엑시트 ≫ 구매 링크 \n   → https://vo.la/EJKnMEq\n---------------------------------------------\n📌 지무비 공식 홈페이지→ https://g-movie.co.kr/\n📌 지무비 인스타 → https://www.instagram.com/awayout1\n📌 지무비 굿즈스토어 → https://smartstore.naver.com/gmovie\n📌 문의 → business@grnco.kr\n---------------------------------------------\n🚨저작권 허가를 받아 제작한 영상입니다.\n🚨무단 편집, 업로드 및 재배포를 엄격히 금지합니다. 특히 타SNS 불펌러들은 발견 즉시 강경 대응하며 선처는 절대 없음을 알려드립니다.\n🚨The movie clips on my channel has gotten copyright permission of copyright holder.",
+      "description": "#지무비 #드라마 #블레이드러너2099\n🎬프라임 비디오 오리지널 시리즈 ≪블레이드 러너 2099≫입니다.\n---------------------------------------------\n📌 ≪블레이드 러너 2099≫ 이 다음 내용, 멤버십 확장판 보러 가기\n→ https://youtu.be/WoQ7yrAz4QU\n---------------------------------------------\n★★★★★★★★★★★★★★★★★★★★★\n🔆신  등급🔆 가입해주신 Lee-HongWi, 김대선님께 감사드립니다.\n★★★★★★★★★★★★★★★★★★★★★\n---------------------------------------------\n📌 지무비 멤버십 가입 → https://www.youtube.com/channel/UCaHGOzOyeYzLQeKsVkfLEGA/join\n*멤버십에 가입하시면 일부 영상들의🔥결말 끝까지 다룬 영상🔥멤버십 한정 히든 영상🔥영상 선공개🔥회원 전용 특별 포스팅을 즐기실 수 있습니다.\n---------------------------------------------\n'IMAX 티켓 한 장' 등급 가입해주신\n★비둘기, healyoursoul, OKV, 뿡뿡, 모석진, unknown, 김일갑, itall Take, 토마토호두, 이선간님 감사드립니다.★\n---------------------------------------------\n'일반관 티켓 한장' 등급 가입해주신\n녹총, BI, 파커래미우리, Hongsouk Park, sangchoul youn, ALL AROUND OFFICIAL, 정재욱, 꾸앤꾸, 김혜영, 변정원, 일영 Musk, tkkim, shihu1202, Alex Ko, 그림쟁이dks, 캣도그라데이션ASMR AI, 이효영, 준환 배, 장일산, 노샷건, 박주환, 우창호, 미아, 삼남매, harim song, brz, 박선영, 빠라빠빠, Kim GARSIA, 금청, 로은이, 김상돈, Jirim Jeong, 기린, José, 상한가, 안나영, 김영신, pororo.error_horror, Andy, 온리님 감사드립니다.\n---------------------------------------------\n📌G score : ★★★★★☆☆☆☆☆\n---------------------------------------------\n💡지무비가 7년 간 축척한 모든 유튜브 비법 노하우💡\n  📚도서 ≪지무비의 유튜브 엑시트 ≫ 구매 링크 \n   → https://vo.la/EJKnMEq\n---------------------------------------------\n📌 지무비 공식 홈페이지→ https://g-movie.co.kr/\n📌 지무비 인스타 → https://www.instagram.com/awayout1\n📌 지무비 굿즈스토어 → https://smartstore.naver.com/gmovie\n📌 문의 → business@grnco.kr\n---------------------------------------------\n🚨저작권 허가를 받아 제작한 영상입니다.\n🚨무단 편집, 업로드 및 재배포를 엄격히 금지합니다. 특히 타SNS 불펌러들은 발견 즉시 강경 대응하며 선처는 절대 없음을 알려드립니다.\n🚨The movie clips on my channel has gotten copyright permission of copyright holder.",
       "channelId": "UCaHGOzOyeYzLQeKsVkfLEGA",
       "channelTitle": "지무비 : G Movie",
       "thumbnail": "https://i.ytimg.com/vi/0xpLdRHGTIU/hqdefault.jpg",
@@ -3032,7 +3032,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -3051,7 +3051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     },
     {
@@ -3070,7 +3070,85 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "d4SEWQYIeKA",
+      "url": "https://www.youtube.com/watch?v=d4SEWQYIeKA",
+      "title": "SUCCUBUS (2026) | Full AI Movie | Dark Fantasy Horror",
+      "description": "The Birth of a Succubus.\n\nAncient Babylon, 1800 BC.\n\nAn original cinematic AI film set in ancient Babylon, born from imagination and inspired by mythology, ancient legends, and supernatural folklore.\n\nThis film is a fictional work. All characters were created using AI-generated prompts. Any resemblance to actual persons, living or deceased, is purely coincidental.\n\n\n\n\n#Succubus #AIMovie #DarkFantasy #Babylon #AIFilm",
+      "channelId": "UCaahvQYGjvxgXAh0Vjx6i7Q",
+      "channelTitle": "DESERT STORM KW - Productions",
+      "thumbnail": "https://i.ytimg.com/vi/d4SEWQYIeKA/hqdefault.jpg",
+      "publishedAt": "2026-12-06T13:41:48Z",
+      "durationSeconds": 2320,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:06.150Z",
+      "lastSeenAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tGtQewSIXmg",
+      "url": "https://www.youtube.com/watch?v=tGtQewSIXmg",
+      "title": "【Full Movie】She Faked Being Rich. He Knew Her Secret—and Wanted Her Anyway |Romcom|AI Film",
+      "description": "Title: Fake It With Me\n\nThe complete story of Zoey and Nate is here! They get on each other’s nerves, keep finding excuses to spend time together, and flirt like they’re trying to win an argument. Now you can watch their story from the first lie to the moment they finally get honest.\n\nFull Movie\n\nZoey Carter is a scholarship student whose online life looks far richer than she is. When classmates mistake her for a hotel heiress, the attention brings invitations, new followers, and brand deals that could cover her tuition. She lets the misunderstanding grow.\n\nThen a charity gala threatens to expose her. She has the dress and the sponsorship—but no invitation.\n\nNate arrives with one bearing her name. At the gala, Zoey discovers that he belongs to the world she’s been pretending to live in—and that he’s known her secret all along.\n\nKeeping it quiet comes with conditions. An uneasy deal keeps them close, but between photo shoots, coffee runs, and arguments neither wants to end, their feelings become harder to ignore.\n\nThen Zoey’s real life is exposed online, pulling her mother into the fallout. Zoey has to face the people she misled, while Nate must confront the way he used her secret to keep her around.\n\nWhen everyone knows the truth, will they still choose each other?\n\n#AI #AIFilm #Romance #RomCom #Drama #FullMovie #CompleteSeries #CollegeRomance #RomanticTension #FakeRichGirl #FakeHeiress #FakeItWithMe",
+      "channelId": "UCawOvKdh1M7AD55bTFwOimA",
+      "channelTitle": "Elise Lorne",
+      "thumbnail": "https://i.ytimg.com/vi/tGtQewSIXmg/hqdefault.jpg",
+      "publishedAt": "2026-12-05T12:39:49Z",
+      "durationSeconds": 2169,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:06.150Z",
+      "lastSeenAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "w_pU22PAXNs",
+      "url": "https://www.youtube.com/watch?v=w_pU22PAXNs",
+      "title": "Aasmanon Pe Likha | Complete Story | Powerful Wadera & Innocent Girl | Pakistani AI Romantic Drama",
+      "description": "Aasmanon Pe Likha – A heart-touching Pakistani romantic drama about destiny, promises, sacrifice, jealousy and unexpected love. ❤️\n\nAmeer Azlan, a powerful, wealthy and authoritative Wadera, makes a life-changing promise to his dying best friend, Hamza, to protect his younger sister, Gulrukh.\n\nGulrukh, a beautiful, innocent yet strong-willed girl, enters his luxurious haveli, unaware that her arrival will change his life forever.\n\nWhat begins as a responsibility slowly transforms into an extraordinary love story. But family opposition, class differences, jealousy, misunderstandings and an unwanted engagement threaten to separate two hearts destined for each other.\n\nWill Azlan choose his family's expectations over his true love? Will Gulrukh find the happiness she deserves? Or will destiny bring them together against all odds?\n\nWatch the complete story of Aasmanon Pe Likha, an emotional journey filled with romance, heartbreak, family drama, possessiveness, beautiful moments and unconditional love.\n\nThis is a fictional, AI-generated Pakistani romantic drama created for entertainment purposes.\n\nIf you enjoy Pakistani dramas, Urdu romantic stories and emotional love stories, don't forget to LIKE, COMMENT, SHARE and SUBSCRIBE for more original AI dramas.\n\n#AasmanonPeLikha #PakistaniDrama #AIDrama #WaderaLoveStory #RomanticDrama #UrduLoveStory #CompleteStory #PakistaniAIDrama #EmotionalLoveStory #RomanticStory",
+      "channelId": "UCNy-u5ZeXrGfWTHLLFYH40A",
+      "channelTitle": " Dastaan-e-Ishq",
+      "thumbnail": "https://i.ytimg.com/vi/w_pU22PAXNs/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:00:32Z",
+      "durationSeconds": 2090,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:06.150Z",
+      "lastSeenAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "qr8-3mc9faU",
+      "url": "https://www.youtube.com/watch?v=qr8-3mc9faU",
+      "title": "マーリー 世界一おバカな犬が教えてくれたこと | Marley & Me (感動, 犬, 泣ける映画, 無料フル)",
+      "description": "⚡ 見逃せないスリラー＆アクション映画を毎週フルで更新！https://bit.ly/DzangoJP-SUB\n💣 いたずら好きで手のかかるラブラドール・マーリーが、ある夫婦の人生を大きく変えていく――笑いと涙に包まれた、犬と家族のかけがえのない日々を描く感動作。\n\nマーリー 世界一おバカな犬が教えてくれたこと (2008)\n原題: Marley & Me\n出演: Owen Wilson（オーウェン・ウィルソン）Jennifer Aniston（ジェニファー・アニストン）Eric Dane（エリック・デイン）\n監督: David Frankel（デヴィッド・フランケル）\n年齢制限: PG\n\n概要: 新婚生活を始めた新聞記者のジョンとジェニーは、家族の一員としてラブラドール・レトリーバーの子犬マーリーを迎える。しかし、マーリーは家具を壊し、家中を走り回り、しつけもまったく通用しない問題児だった。次々と騒動を巻き起こすマーリーに振り回されながらも、夫婦は少しずつ家族として成長していく。やがて子どもたちが生まれ、仕事や家庭にさまざまな変化が訪れる中、マーリーはいつも家族のそばにいた。決して完璧ではないけれど、誰よりも愛おしい存在。犬との暮らしを通じて、家族の絆や人生の喜び、そして別れの意味を描く、笑いと涙の感動ドラマ。\n\n#フルムービー #無料映画 #ザンゴシネマ\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UCrmi03_ySjmuZ-hNnqIF_gw",
+      "channelTitle": "Dzango Cinema | ザンゴ・シネマ ",
+      "thumbnail": "https://i.ytimg.com/vi/qr8-3mc9faU/hqdefault.jpg",
+      "publishedAt": "2026-12-06T02:30:08Z",
+      "durationSeconds": 6933,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:06.150Z",
+      "lastSeenAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
       "unavailableAt": null
     }
   ]

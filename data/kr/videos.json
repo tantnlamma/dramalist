@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:35.192Z",
+  "generatedAt": "2026-12-07T06:00:02.394Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -49,12 +49,13 @@
       "publishedAt": "2026-10-13T21:30:00Z",
       "durationSeconds": 2265,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -74,7 +75,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -133,7 +134,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-04T12:49:18.012Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -173,7 +174,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -193,7 +194,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -214,7 +215,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -272,7 +273,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -291,7 +292,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -311,7 +312,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -331,7 +332,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -351,7 +352,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -725,14 +726,14 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
       "videoId": "6eiCrRAtpPY",
       "url": "https://www.youtube.com/watch?v=6eiCrRAtpPY",
       "title": "⚔️ 천하진검 1~6화 몰아보기 | 37명이 지킨 소년의 비밀 [60분·KDrama·AI 영화·AI드라마·무협 판타지드라마 몰아보기] | 武侠电影·古装武侠剧·武侠|Wuxia·무림",
-      "description": "37명이 지켜낸 아이. 17년 뒤, 부모의 원수가 그 소년의 힘을 노립니다.\n⚔️ AI 영화·AI드라마 《천하진검》 1화~6화 몰아보기 — 약 60분으로 이어 보는 창작 무협 판타지드라마.\n\n어머니가 남긴 흑옥, 여섯 번의 낙방, 그리고 길 위에서 만난 수상한 노인.\n자신의 뿌리를 찾아 강호로 나선 소년 하진은 감춰진 아버지의 정체와 마주합니다.\n소중한 사람을 지키려는 선택 끝에 도착한 무영곡.\n부모의 원수 ‘그림자’는 왜 하진 안의 힘을 원하는 걸까요?\n\n이번 영상은 《천하진검》 1화부터 6화까지를 이어 붙인 몰아보기입니다.\n탄생의 비밀부터 흑옥의 단서, 목 노인과의 인연, 추격과 대결까지 한 번에 감상하세요.\n전체 재생 시간: 60분 38초.\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 소년의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1부 — 프롤로그·탄생의 비밀: https://www.youtube.com/watch?v=XKdFUuPgZ1k\n2부 — 흑옥의 비밀: https://www.youtube.com/watch?v=i43J_Snw1NU\n3부 — 수상한 노인과의 만남: https://www.youtube.com/watch?v=6fKF0MdtDz4\n4부 — 아버지의 정체: https://www.youtube.com/watch?v=Y8dzpUpRo00\n5부 — 소년의 결심: https://www.youtube.com/watch?v=tp8b_jcHYV8\n6부 — 부모의 원수와 숨겨진 힘: https://www.youtube.com/watch?v=J-TIOEhxwBA\n7부 — 아버지의 검을 배우다: 10월 21일 공개 예정\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #몰아보기\n\n관련 검색 키워드\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 1화부터 6화, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 60분 무협 영화, 한 시간 영화, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n1–6集合集适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。",
+      "description": "37명이 지켜낸 아이. 17년 뒤, 부모의 원수가 그 소년의 힘을 노립니다.\n⚔️ AI 영화·AI드라마 《천하진검》 1화~6화 몰아보기 — 약 60분으로 이어 보는 창작 무협 판타지드라마.\n\n어머니가 남긴 흑옥, 여섯 번의 낙방, 그리고 길 위에서 만난 수상한 노인.\n자신의 뿌리를 찾아 강호로 나선 소년 하진은 감춰진 아버지의 정체와 마주합니다.\n소중한 사람을 지키려는 선택 끝에 도착한 무영곡.\n부모의 원수 ‘그림자’는 왜 하진 안의 힘을 원하는 걸까요?\n\n이번 영상은 《천하진검》 1화부터 6화까지를 이어 붙인 몰아보기입니다.\n탄생의 비밀부터 흑옥의 단서, 목 노인과의 인연, 추격과 대결까지 한 번에 감상하세요.\n전체 재생 시간: 60분 38초.\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 소년의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1부 — 프롤로그·탄생의 비밀: https://www.youtube.com/watch?v=XKdFUuPgZ1k\n2부 — 흑옥의 비밀: https://www.youtube.com/watch?v=i43J_Snw1NU\n3부 — 수상한 노인과의 만남: https://www.youtube.com/watch?v=6fKF0MdtDz4\n4부 — 아버지의 정체: https://www.youtube.com/watch?v=Y8dzpUpRo00\n5부 — 소년의 결심: https://www.youtube.com/watch?v=tp8b_jcHYV8\n6부 — 부모의 원수와 숨겨진 힘: https://www.youtube.com/watch?v=J-TIOEhxwBA\n7부 — 아버지의 검을 배우다: 10월 21일 공개 예정\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #몰아보기\n\n관련 검색 키워드\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 1화부터 6화, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 60분 무협 영화, 한 시간 영화, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n1–6集合集适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마, 웹드라마, 사극 드라마",
       "channelId": "UCaLfqgAemI8opLl805SBmyA",
       "channelTitle": "Studio Glow",
       "thumbnail": "https://i.ytimg.com/vi/6eiCrRAtpPY/hqdefault.jpg",
@@ -746,7 +747,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -805,7 +806,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -924,7 +925,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1003,7 +1004,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:42.142Z",
       "lastSeenAt": "2026-10-18T02:52:42.142Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1024,7 +1025,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:38.001Z",
       "lastSeenAt": "2026-10-19T03:05:38.001Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1083,7 +1084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:38.965Z",
       "lastSeenAt": "2026-10-20T03:14:38.965Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1104,7 +1105,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1182,7 +1183,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1201,7 +1202,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:03.963Z",
       "lastSeenAt": "2026-10-22T03:08:03.963Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1240,7 +1241,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1279,7 +1280,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1351,12 +1352,13 @@
       "publishedAt": "2026-10-17T09:00:31Z",
       "durationSeconds": 10865,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-11-02T04:12:41.401Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1377,7 +1379,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1496,7 +1498,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:42.351Z",
       "lastSeenAt": "2026-10-26T03:01:42.351Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1638,7 +1640,7 @@
       "title": "혼인신고를 서두르던 남자, 제 집을 팔지 않겠다고 하자 연락이 끊겼습니다 #황혼이혼 #이혼 #복수끝집 #복수드라마 #복수 #사이다 #Ai드라마",
       "description": "",
       "channelId": "UC8Yc2-dc0aoCpKwKa4Y9u2g",
-      "channelTitle": "복수끝집",
+      "channelTitle": "인과 야담",
       "thumbnail": "https://i.ytimg.com/vi/lqOCMYU3a-s/hqdefault.jpg",
       "publishedAt": "2026-10-06T07:33:08Z",
       "durationSeconds": 2409,
@@ -1762,7 +1764,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:12:53.850Z",
       "lastSeenAt": "2026-10-29T04:12:53.850Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -1939,7 +1941,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-12-01T14:04:49.856Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2341,7 +2343,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:32.997Z",
       "lastSeenAt": "2026-11-03T05:11:32.997Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2481,8 +2483,8 @@
     {
       "videoId": "RCrY_mgNGc0",
       "url": "https://www.youtube.com/watch?v=RCrY_mgNGc0",
-      "title": "⚔️ 천하진검 7~12부 몰아보기 | 흑막을 향한 첫걸음 [53분·KDrama·AI 영화·AI드라마·무협 판타지드라마 몰아보기] | 武侠电影·古装武侠剧·武侠 | Wuxia·무림",
-      "description": "아버지의 검을 배우던 소년이 무림맹 조사단과 함께 길을 나서기까지, 하진은 무엇을 지키려 했을까요?\n⚔️ AI 영화·AI드라마 《천하진검》 7~12부 몰아보기 — 목 노인의 수련부터 무림맹 입성, 밤의 습격과 조사단의 첫걸음까지.\n\n목 노인이 하진에게 건넨 첫 과제는 검을 휘두르는 일이 아니라 바람 속에 가만히 서는 일이었습니다. 대나무숲에서 상대의 검을 읽은 하진은 아영과 함께 무림맹에 들어섭니다.\n이름을 감추고 머물던 하진은 청이 연회장을 빠져나간 이유를 알게 됩니다. 곧이어 야영지에 닥친 습격. 동료들을 지키기 위해 힘을 드러낸 하진 앞에 수상한 환약이 남습니다. 그 단서는 강호의 누구를 가리키고 있을까요?\n\n이번 영상은 《천하진검》 7부부터 12부까지를 이어 보는 몰아보기입니다.\n전체 재생 시간: 52분 47초.\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 소년의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://youtu.be/6eiCrRAtpPY\n7~9부 몰아보기: https://youtu.be/5fsDn7I1GBA\n7부 — 아버지의 검을 배우다: https://youtu.be/7TndqLWmyzQ\n8부 — 검보다 먼저 바람을 읽다: https://youtu.be/x3WKDqY6CnA\n9부 — 무림맹에 입성하다: https://youtu.be/Ncp4ahleRrs\n10부 — 숨겨온 실력이 드러나다: https://youtu.be/5OiT5RVciCY\n11부 — 피할 수 없는 혈투: https://youtu.be/VsIH31vwHDM\n12부 — 흑막을 향한 첫걸음: https://youtu.be/ytivYJnu9tg\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #몰아보기\n\n관련 검색 키워드\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 7부부터 12부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 53분 무협 영화, 7~12부 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n7–12集合集适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 검색 키워드: AI영상, 웹드라마, 무협지, 무협 드라마 추천",
+      "title": "한국 드라마 천하진검 7~12부 몰아보기 | AI 영상·ai 드라마·드라마 몰아보기",
+      "description": "아버지의 검을 배우던 소년이 무림맹 조사단과 함께 길을 나서기까지, 하진은 무엇을 지키려 했을까요?\n⚔️ AI 영화·AI드라마 《천하진검》 7~12부 몰아보기 — 목 노인의 수련부터 무림맹 입성, 밤의 습격과 조사단의 첫걸음까지.\n\n목 노인이 하진에게 건넨 첫 과제는 검을 휘두르는 일이 아니라 바람 속에 가만히 서는 일이었습니다. 대나무숲에서 상대의 검을 읽은 하진은 아영과 함께 무림맹에 들어섭니다.\n이름을 감추고 머물던 하진은 청이 연회장을 빠져나간 이유를 알게 됩니다. 곧이어 야영지에 닥친 습격. 동료들을 지키기 위해 힘을 드러낸 하진 앞에 수상한 환약이 남습니다. 그 단서는 강호의 누구를 가리키고 있을까요?\n\n이번 영상은 《천하진검》 7부부터 12부까지를 이어 보는 몰아보기입니다.\n전체 재생 시간: 52분 47초.\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 소년의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://youtu.be/6eiCrRAtpPY\n7~9부 몰아보기: https://youtu.be/5fsDn7I1GBA\n7부 — 아버지의 검을 배우다: https://youtu.be/7TndqLWmyzQ\n8부 — 검보다 먼저 바람을 읽다: https://youtu.be/x3WKDqY6CnA\n9부 — 무림맹에 입성하다: https://youtu.be/Ncp4ahleRrs\n10부 — 숨겨온 실력이 드러나다: https://youtu.be/5OiT5RVciCY\n11부 — 피할 수 없는 혈투: https://youtu.be/VsIH31vwHDM\n12부 — 흑막을 향한 첫걸음: https://youtu.be/ytivYJnu9tg\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #몰아보기\n\n관련 검색 키워드\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 7부부터 12부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 53분 무협 영화, 7~12부 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n7–12集合集适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 검색 키워드: AI영상, 웹드라마, 무협지, 무협 드라마 추천\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마, 사극 드라마",
       "channelId": "UCaLfqgAemI8opLl805SBmyA",
       "channelTitle": "Studio Glow",
       "thumbnail": "https://i.ytimg.com/vi/RCrY_mgNGc0/hqdefault.jpg",
@@ -2515,7 +2517,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:37.936Z",
       "lastSeenAt": "2026-11-06T04:56:37.936Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2555,7 +2557,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:58.544Z",
       "lastSeenAt": "2026-11-07T04:28:58.544Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2569,12 +2571,13 @@
       "publishedAt": "2026-11-08T01:00:06Z",
       "durationSeconds": 2677,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:35.612Z",
       "lastSeenAt": "2026-11-08T04:14:35.612Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2631,7 +2634,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:57.045Z",
       "lastSeenAt": "2026-11-09T04:28:57.045Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2652,7 +2655,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:57.045Z",
       "lastSeenAt": "2026-11-09T04:28:57.045Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2864,7 +2867,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:31.096Z",
       "lastSeenAt": "2026-11-11T04:32:31.096Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -2976,12 +2979,13 @@
       "durationSeconds": 4147,
       "matchedKeywords": [
         "AI 드라마 영화",
-        "AI 영화 풀버전"
+        "AI 영화 풀버전",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:43.565Z",
       "lastSeenAt": "2026-11-12T05:37:43.565Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -3250,7 +3254,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:25.965Z",
       "lastSeenAt": "2026-11-16T04:36:25.965Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -3611,7 +3615,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -3655,7 +3659,7 @@
     {
       "videoId": "_LT21A5VrSQ",
       "url": "https://www.youtube.com/watch?v=_LT21A5VrSQ",
-      "title": "Putri Yang Tak Pernah Mereka Lihat Film Lengkap Drama AI",
+      "title": "Putri Yang Tak Pernah Mereka Lihat | The Daughter They Never Saw Full Movie AI Drama",
       "description": "Hallo Guys Tonton ya Seru & Sangat Dramatis loh🔥\nPutri Yang Tak Pernah Mereka Lihat | The Daughter They Had Never Seen Full Movie AI Drama Sub Indo\n\nCerita nya : Kisah Ella yang menyedihkan Seorang gadis enam tahun yang diabaikan orangtua nya karena Ella dinilai nakal dan tidak menurut, Adik Ella yang manja menangis karena tidak di berikan barang kepunyaan ella dan pada saat itu Ella harus menerima hukuman dikurung ibunya di lemari es. keesokan harinya orang tua Ella lupa membuka lemari es karena Amarahnya yang tak kunjung reda, setelah itu Ella bertahan selama tiga hari dan Roh nya menyaksikan keluarganya yang terlambat menyelamatkan dan sia-sia, lalu sang nenek mailakat menemani Roh Ella yang masih ingin bertemu dan menjelaskan keadaan sebenarnya, lalu pada hari berikutnya Guru dan teman Ella berkunjung ke rumah Ella dan menceritakan tentang Ella yang selama ini dinilai nakal ternyata Ella itu anak yang sangat baik di mata guru dan teman teman nya pun belum bisa meyakinkan ibu nya, sampai akhirnya orang tua Ella menyesal kehilangan Putri nya yang selama ini tak mereka lihat. \n(Mimin pun menangis menonton nya guys)\n\nJangan Lupa Like, Comment & Subscribe ya 🙏🏻😊❤️\n\n#movie #film #drama #ai #putriyangtakpernahmerekalihat #thedaughterhadneverseen #familydrama #love #ella",
       "channelId": "UCZyg67AK1lbTkwN3otFitsw",
       "channelTitle": "Reynold Bronson Official",
@@ -3688,7 +3692,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -3981,8 +3985,8 @@
     {
       "videoId": "0tdItc8Tc0s",
       "url": "https://www.youtube.com/watch?v=0tdItc8Tc0s",
-      "title": "⚔️ 천하진검 13~15부 몰아보기 | 계절이 흐르고, 모두 달라졌다 [38분·KDrama·AI 영화·AI드라마·무협 판타지드라마 몰아보기] | 武侠电影·古装武侠剧·武侠|Wuxia",
-      "description": "계절이 흐르고, 모두 달라졌다.\n⚔️ AI 영화·AI드라마 《천하진검》 13부~15부 몰아보기 — 약 38분으로 이어 보는 창작 무협 판타지드라마.\n\n환약의 비밀을 쫓아 도착한 마을. 지켜야 할 사람들이 괴력을 얻어 적이 됩니다.\n하진 일행은 암시장에서 환약 원액의 단서를 찾지만, 남궁청을 겨눈 칼끝과 일사의 덫이 그들을 기다립니다.\n붙잡힌 아영을 구하려는 순간, 하진의 눈이 붉어지고 검이 깨어납니다.\n전투 뒤에 남은 마음, 흘러가는 계절, 그리고 달라진 모습으로 다시 만난 일행까지.\n\n이번 영상은 《천하진검》 13부부터 15부까지의 이야기를 이어 보는 몰아보기입니다.\n마을 조사와 해독을 둘러싼 대립, 환약 원액의 행방, 인질 구출과 붉은 검의 각성을 한 번에 감상하세요.\n전체 재생 시간: 37분 55초.\n\n⏱️ 타임스탬프\n00:00 인트로\n01:09 13부 환약이 퍼지고 있다\n10:55 14부 남궁청을 겨눈 칼끝\n19:30 15부 붉은 눈, 깨어난 검\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n13부 — 벨 수 없는 적, 환약의 비밀: https://www.youtube.com/watch?v=FfHgQvRy1iQ\n14부 — 남궁청을 겨눈 칼끝: https://www.youtube.com/watch?v=DHsNvPX_5e0\n15부 — 막을 수 없는 폭주: https://www.youtube.com/watch?v=xE_NQhzJumg\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #몰아보기\n\n관련 검색 키워드\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 13부부터 15부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 38분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n13–15集合集适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。",
+      "title": "한국 드라마 천하진검 13~15부 몰아보기 | AI 영상·ai 드라마·드라마 몰아보기",
+      "description": "계절이 흐르고, 모두 달라졌다.\n⚔️ AI 영화·AI드라마 《천하진검》 13부~15부 몰아보기 — 약 38분으로 이어 보는 창작 무협 판타지드라마.\n\n환약의 비밀을 쫓아 도착한 마을. 지켜야 할 사람들이 괴력을 얻어 적이 됩니다.\n하진 일행은 암시장에서 환약 원액의 단서를 찾지만, 남궁청을 겨눈 칼끝과 일사의 덫이 그들을 기다립니다.\n붙잡힌 아영을 구하려는 순간, 하진의 눈이 붉어지고 검이 깨어납니다.\n전투 뒤에 남은 마음, 흘러가는 계절, 그리고 달라진 모습으로 다시 만난 일행까지.\n\n이번 영상은 《천하진검》 13부부터 15부까지의 이야기를 이어 보는 몰아보기입니다.\n마을 조사와 해독을 둘러싼 대립, 환약 원액의 행방, 인질 구출과 붉은 검의 각성을 한 번에 감상하세요.\n전체 재생 시간: 37분 55초.\n\n⏱️ 타임스탬프\n00:00 인트로\n01:09 13부 환약이 퍼지고 있다\n10:55 14부 남궁청을 겨눈 칼끝\n19:30 15부 붉은 눈, 깨어난 검\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n13부 — 벨 수 없는 적, 환약의 비밀: https://www.youtube.com/watch?v=FfHgQvRy1iQ\n14부 — 남궁청을 겨눈 칼끝: https://www.youtube.com/watch?v=DHsNvPX_5e0\n15부 — 막을 수 없는 폭주: https://www.youtube.com/watch?v=xE_NQhzJumg\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #몰아보기\n\n관련 검색 키워드\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 13부부터 15부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 38분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n13–15集合集适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마, 웹드라마, 사극 드라마",
       "channelId": "UCaLfqgAemI8opLl805SBmyA",
       "channelTitle": "Studio Glow",
       "thumbnail": "https://i.ytimg.com/vi/0tdItc8Tc0s/hqdefault.jpg",
@@ -3994,7 +3998,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:16.974Z",
       "lastSeenAt": "2026-11-23T05:35:16.974Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4318,7 +4322,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:03.648Z",
       "lastSeenAt": "2026-11-27T06:33:03.648Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4377,7 +4381,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:52.693Z",
       "lastSeenAt": "2026-11-28T06:07:52.693Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4402,8 +4406,8 @@
     {
       "videoId": "k1aHiJ8qD0s",
       "url": "https://www.youtube.com/watch?v=k1aHiJ8qD0s",
-      "title": "⚔️ 양아치의 삥을 뜯는 천하의 망나니 | 천하진검 시즌2 1부 [55분·KDrama·AI 영화·AI드라마·무협 판타지드라마 몰아보기] | 武侠电影·古装武侠剧·武侠 | Wuxia",
-      "description": "양아치의 삥을 뜯는 천하의 망나니.\n⚔️ AI 영화·AI드라마 《천하진검》 시즌2 1부 — 성인이 된 하진의 새로운 강호 이야기.\n\n약한 사람에게 큰소리치던 건달 셋. 하지만 골목에서 하진을 마주친 순간, 뜯는 쪽과 뜯기는 쪽이 뒤집힙니다.\n떡가루를 뒤집어쓴 건달들 앞에서 슬쩍 손을 드는 하진. 머리를 감싸고, 벽에 붙고, 두 손 모아 비는 건달들의 사정은 봐줄 생각이 없어 보입니다.\n등불 축제의 소동에서 시작된 이야기는 수상한 환약, 남궁청의 맞선, 하인 석이의 위기로 이어집니다.\n능청스러운 말 한마디 뒤에 숨은 마음, 모용세가 마당과 빗속 수로에서 펼쳐지는 전투까지 함께해 주세요.\n\n이번 영상은 《천하진검》 시즌2의 첫 번째 이야기입니다.\n초반에 직전 화 이야기가 포함되어 있습니다. 전체 재생 시간: 55분 1초.\n\n타임스탬프\n00:00 인트로\n00:53 직전 화 이야기\n04:17 아영의 새 옷\n06:37 등불 축제를 향해\n08:55 골목의 망나니\n13:37 수상한 환약\n15:26 한밤의 백초당\n18:16 약방 마당의 대련\n19:54 장부에 남은 단서\n22:09 남궁청의 맞선\n25:37 석이를 구하라\n26:33 모용세가 마당 전투\n31:18 약방에 퍼진 소문\n35:05 열 냥의 현상금\n37:47 약초 캐러 가는 길\n41:09 수로 선착장 전투\n47:41 해독의 밤\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n이번 회차 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 55분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第1集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 검색 키워드: AI영상, 웹드라마, 무협지, 무협 드라마 추천",
+      "title": "한국 드라마 천하진검 시즌2 1부 | AI 영상·ai 드라마·드라마 몰아보기",
+      "description": "양아치의 삥을 뜯는 천하의 망나니.\n⚔️ AI 영화·AI드라마 《천하진검》 시즌2 1부 — 성인이 된 하진의 새로운 강호 이야기.\n\n약한 사람에게 큰소리치던 건달 셋. 하지만 골목에서 하진을 마주친 순간, 뜯는 쪽과 뜯기는 쪽이 뒤집힙니다.\n떡가루를 뒤집어쓴 건달들 앞에서 슬쩍 손을 드는 하진. 머리를 감싸고, 벽에 붙고, 두 손 모아 비는 건달들의 사정은 봐줄 생각이 없어 보입니다.\n등불 축제의 소동에서 시작된 이야기는 수상한 환약, 남궁청의 맞선, 하인 석이의 위기로 이어집니다.\n능청스러운 말 한마디 뒤에 숨은 마음, 모용세가 마당과 빗속 수로에서 펼쳐지는 전투까지 함께해 주세요.\n\n이번 영상은 《천하진검》 시즌2의 첫 번째 이야기입니다.\n초반에 직전 화 이야기가 포함되어 있습니다. 전체 재생 시간: 55분 1초.\n\n타임스탬프\n00:00 인트로\n00:53 직전 화 이야기\n04:17 아영의 새 옷\n06:37 등불 축제를 향해\n08:55 골목의 망나니\n13:37 수상한 환약\n15:26 한밤의 백초당\n18:16 약방 마당의 대련\n19:54 장부에 남은 단서\n22:09 남궁청의 맞선\n25:37 석이를 구하라\n26:33 모용세가 마당 전투\n31:18 약방에 퍼진 소문\n35:05 열 냥의 현상금\n37:47 약초 캐러 가는 길\n41:09 수로 선착장 전투\n47:41 해독의 밤\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n이번 회차 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 55분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第1集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 검색 키워드: AI영상, 웹드라마, 무협지, 무협 드라마 추천\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마, 사극 드라마",
       "channelId": "UCaLfqgAemI8opLl805SBmyA",
       "channelTitle": "Studio Glow",
       "thumbnail": "https://i.ytimg.com/vi/k1aHiJ8qD0s/hqdefault.jpg",
@@ -4415,7 +4419,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:52.693Z",
       "lastSeenAt": "2026-11-28T06:07:52.693Z",
-      "lastVerifiedAt": "2026-12-03T23:34:53.744Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4434,7 +4438,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:35.278Z",
       "lastSeenAt": "2026-11-29T05:26:35.278Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4472,7 +4476,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:35.278Z",
       "lastSeenAt": "2026-11-29T05:26:35.278Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4624,7 +4628,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:49.856Z",
       "lastSeenAt": "2026-12-01T14:04:49.856Z",
-      "lastVerifiedAt": "2026-12-04T12:49:18.012Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4681,7 +4685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:57.194Z",
       "lastSeenAt": "2026-12-02T19:56:57.194Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4738,7 +4742,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:53.744Z",
       "lastSeenAt": "2026-12-03T23:34:53.744Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4757,7 +4761,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:53.744Z",
       "lastSeenAt": "2026-12-03T23:34:53.744Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4795,7 +4799,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:18.012Z",
       "lastSeenAt": "2026-12-04T12:49:18.012Z",
-      "lastVerifiedAt": "2026-12-04T12:49:18.012Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4814,7 +4818,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:18.012Z",
       "lastSeenAt": "2026-12-04T12:49:18.012Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4852,7 +4856,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:18.012Z",
       "lastSeenAt": "2026-12-04T12:49:18.012Z",
-      "lastVerifiedAt": "2026-12-04T12:49:18.012Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4890,7 +4894,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:18.012Z",
       "lastSeenAt": "2026-12-04T12:49:18.012Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4928,7 +4932,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4947,7 +4951,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -4966,14 +4970,14 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
       "videoId": "Aq5Po8R1_9w",
       "url": "https://www.youtube.com/watch?v=Aq5Po8R1_9w",
-      "title": "⚔️ 천하진검 시즌2 1~2화 몰아보기 | 양아치처럼 사는 천하제일 망나니 | AI 무협 드라마 [110분·ai드라마·ai 드라마·웹드라마·무협 판타지드라마]",
-      "description": "양아치처럼 사는 천하제일 망나니.\n⚔️ 《천하진검》 시즌2 1~2화 몰아보기 | AI 무협 드라마 · ai드라마 · ai 드라마\n\n골목의 건달들을 떨게 하는 하진, 등불 축제의 소동과 남궁청의 맞선, 위기에 놓인 석이.\n모용세가 마당과 빗속 수로를 지나, 장터에서 다시 만난 동수와 무림맹 연회로 이야기가 이어집니다.\n능청스러운 웃음 뒤에 숨겨 둔 실력. 비무장과 폐창고, 약방 마당에서 펼쳐지는 전투와 동료들을 향한 마음을 함께해 주세요.\n\n시즌2 1화와 2화를 이어 담은 1시간 49분 52초 몰아보기입니다.\n\n타임스탬프\n00:00 인트로\n00:53 직전 화 이야기\n04:17 아영의 새 옷\n06:37 등불 축제를 향해\n08:55 골목의 망나니\n13:37 수상한 환약\n15:26 한밤의 백초당\n18:16 약방 마당의 대련\n19:54 장부에 남은 단서\n22:09 남궁청의 맞선\n25:37 석이를 구하라\n26:33 모용세가 마당 전투\n31:18 약방에 퍼진 소문\n35:05 열 냥의 현상금\n37:47 약초 캐러 가는 길\n41:09 수로 선착장 전투\n47:41 해독의 밤\n55:01 2화 인트로 · 직전 전투 하이라이트\n55:54 약방의 아침\n56:47 장터에서 만난 동수\n58:32 골목의 망나니\n01:01:23 다시 모인 친구들\n01:04:00 맹주의 부름\n01:05:50 연두색 머리끈\n01:08:50 연회로 향하는 일행\n01:11:01 연못가의 두 사람\n01:12:13 비무장 전투\n01:18:39 하진이 고른 상\n01:20:47 연회가 끝난 뒤\n01:24:09 폐창고 전투\n01:34:20 돌아온 하진\n01:35:41 남궁청의 마음\n01:40:15 약방 마당 전투\n01:46:19 전투가 지나간 자리\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n2화 관련: 천하진검 시즌2 2부, 천하진검 시즌2 2화, 동수, 아영, 남궁청, 연두색 머리끈, 무림맹 연회, 비무장 전투, 폐창고 전투, 마인 우두머리, 약방 마당 전투, 아영을 지키는 검, 뭐 이런 괴물이 다 있어, 무협 액션 하이라이트\n\n1화 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 110분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第1～2集合集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 핵심 키워드\n사극 드라마, 웹드라마, 유튜브 영화, AI 드라마 추천",
+      "title": "한국 드라마 천하진검 시즌2 1~2화 몰아보기 | AI 영상·ai 드라마·드라마 몰아보기",
+      "description": "양아치처럼 사는 천하제일 망나니.\n⚔️ 《천하진검》 시즌2 1~2화 몰아보기 | AI 무협 드라마 · ai드라마 · ai 드라마\n\n골목의 건달들을 떨게 하는 하진, 등불 축제의 소동과 남궁청의 맞선, 위기에 놓인 석이.\n모용세가 마당과 빗속 수로를 지나, 장터에서 다시 만난 동수와 무림맹 연회로 이야기가 이어집니다.\n능청스러운 웃음 뒤에 숨겨 둔 실력. 비무장과 폐창고, 약방 마당에서 펼쳐지는 전투와 동료들을 향한 마음을 함께해 주세요.\n\n시즌2 1화와 2화를 이어 담은 1시간 49분 52초 몰아보기입니다.\n\n타임스탬프\n00:00 인트로\n00:53 직전 화 이야기\n04:17 아영의 새 옷\n06:37 등불 축제를 향해\n08:55 골목의 망나니\n13:37 수상한 환약\n15:26 한밤의 백초당\n18:16 약방 마당의 대련\n19:54 장부에 남은 단서\n22:09 남궁청의 맞선\n25:37 석이를 구하라\n26:33 모용세가 마당 전투\n31:18 약방에 퍼진 소문\n35:05 열 냥의 현상금\n37:47 약초 캐러 가는 길\n41:09 수로 선착장 전투\n47:41 해독의 밤\n55:01 2화 인트로 · 직전 전투 하이라이트\n55:54 약방의 아침\n56:47 장터에서 만난 동수\n58:32 골목의 망나니\n01:01:23 다시 모인 친구들\n01:04:00 맹주의 부름\n01:05:50 연두색 머리끈\n01:08:50 연회로 향하는 일행\n01:11:01 연못가의 두 사람\n01:12:13 비무장 전투\n01:18:39 하진이 고른 상\n01:20:47 연회가 끝난 뒤\n01:24:09 폐창고 전투\n01:34:20 돌아온 하진\n01:35:41 남궁청의 마음\n01:40:15 약방 마당 전투\n01:46:19 전투가 지나간 자리\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n2화 관련: 천하진검 시즌2 2부, 천하진검 시즌2 2화, 동수, 아영, 남궁청, 연두색 머리끈, 무림맹 연회, 비무장 전투, 폐창고 전투, 마인 우두머리, 약방 마당 전투, 아영을 지키는 검, 뭐 이런 괴물이 다 있어, 무협 액션 하이라이트\n\n1화 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 110분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第1～2集合集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 핵심 키워드\n사극 드라마, 웹드라마, 유튜브 영화, AI 드라마 추천\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마",
       "channelId": "UCaLfqgAemI8opLl805SBmyA",
       "channelTitle": "Studio Glow",
       "thumbnail": "https://i.ytimg.com/vi/Aq5Po8R1_9w/hqdefault.jpg",
@@ -4985,7 +4989,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5004,7 +5008,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5023,7 +5027,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5042,7 +5046,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5061,14 +5065,14 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
       "videoId": "1FmcbmOYPZw",
       "url": "https://www.youtube.com/watch?v=1FmcbmOYPZw",
-      "title": "⚔️ 뭐 이런 괴물이 다 있어?! | 천하진검 시즌2 2부 [55분·KDrama·AI 영화·AI드라마·무협 판타지드라마 몰아보기] | 武侠电影·古装武侠剧·武侠 | Wuxia",
-      "description": "뭐 이런 괴물이 다 있어?!\n⚔️ AI 영화·AI드라마 《천하진검》 시즌2 2부 — 웃음 뒤에 감춰진 검, 지키고 싶은 사람들.\n\n장터에서 다시 만난 동수, 작은 머리끈에 담긴 마음, 연회에서 꺼내진 혼담.\n능청스럽게 하루를 보내던 하진 앞에, 가볍게 넘길 수 없는 싸움이 찾아옵니다.\n비무장의 대결부터 폐창고에서 맞붙는 마인 우두머리, 약방 마당의 전투까지.\n하진의 검 끝과 남궁청의 표정에 담긴 이야기를 함께해 주세요.\n\n이번 영상은 《천하진검》 시즌2의 두 번째 이야기입니다.\n초반 53초는 직전 전투 장면을 활용한 오프닝입니다. 전체 재생 시간: 54분 50초.\n\n타임스탬프\n00:00 인트로 · 직전 전투 하이라이트\n00:53 약방의 아침\n01:46 장터에서 만난 동수\n03:31 골목의 망나니\n06:22 다시 모인 친구들\n08:59 맹주의 부름\n10:49 연두색 머리끈\n13:49 연회로 향하는 일행\n16:00 연못가의 두 사람\n17:12 비무장 전투\n23:38 하진이 고른 상\n25:46 연회가 끝난 뒤\n29:08 폐창고 전투\n39:19 돌아온 하진\n40:40 남궁청의 마음\n45:14 약방 마당 전투\n51:18 전투가 지나간 자리\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n이번 회차 관련: 천하진검 시즌2 2부, 천하진검 시즌2 2화, 동수, 아영, 남궁청, 연두색 머리끈, 무림맹 연회, 비무장 전투, 폐창고 전투, 마인 우두머리, 약방 마당 전투, 아영을 지키는 검, 뭐 이런 괴물이 다 있어, 무협 액션 하이라이트\n\n시리즈·직전 회차 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 55분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第2集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。",
+      "title": "한국 드라마 천하진검 시즌2 2부 | AI 영화·AI드라마·드라마 몰아보기",
+      "description": "뭐 이런 괴물이 다 있어?!\n⚔️ AI 영화·AI드라마 《천하진검》 시즌2 2부 — 웃음 뒤에 감춰진 검, 지키고 싶은 사람들.\n\n장터에서 다시 만난 동수, 작은 머리끈에 담긴 마음, 연회에서 꺼내진 혼담.\n능청스럽게 하루를 보내던 하진 앞에, 가볍게 넘길 수 없는 싸움이 찾아옵니다.\n비무장의 대결부터 폐창고에서 맞붙는 마인 우두머리, 약방 마당의 전투까지.\n하진의 검 끝과 남궁청의 표정에 담긴 이야기를 함께해 주세요.\n\n이번 영상은 《천하진검》 시즌2의 두 번째 이야기입니다.\n초반 53초는 직전 전투 장면을 활용한 오프닝입니다. 전체 재생 시간: 54분 50초.\n\n타임스탬프\n00:00 인트로 · 직전 전투 하이라이트\n00:53 약방의 아침\n01:46 장터에서 만난 동수\n03:31 골목의 망나니\n06:22 다시 모인 친구들\n08:59 맹주의 부름\n10:49 연두색 머리끈\n13:49 연회로 향하는 일행\n16:00 연못가의 두 사람\n17:12 비무장 전투\n23:38 하진이 고른 상\n25:46 연회가 끝난 뒤\n29:08 폐창고 전투\n39:19 돌아온 하진\n40:40 남궁청의 마음\n45:14 약방 마당 전투\n51:18 전투가 지나간 자리\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n이번 회차 관련: 천하진검 시즌2 2부, 천하진검 시즌2 2화, 동수, 아영, 남궁청, 연두색 머리끈, 무림맹 연회, 비무장 전투, 폐창고 전투, 마인 우두머리, 약방 마당 전투, 아영을 지키는 검, 뭐 이런 괴물이 다 있어, 무협 액션 하이라이트\n\n시리즈·직전 회차 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 55분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第2集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마, 웹드라마, 사극 드라마",
       "channelId": "UCaLfqgAemI8opLl805SBmyA",
       "channelTitle": "Studio Glow",
       "thumbnail": "https://i.ytimg.com/vi/1FmcbmOYPZw/hqdefault.jpg",
@@ -5080,7 +5084,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5099,7 +5103,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5118,7 +5122,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5137,7 +5141,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5156,7 +5160,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     },
     {
@@ -5176,6 +5180,101 @@
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
       "lastVerifiedAt": "2026-12-06T05:39:35.192Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "xmdbkrkYCHI",
+      "url": "https://www.youtube.com/watch?v=xmdbkrkYCHI",
+      "title": "🔥720시간 걸려서 만든 로판 드라마 몰아보기🔥 세상은 로판에 미쳐있다 | Ai 로판 드라마",
+      "description": "00:00 ep1. 황태자의 생일\n18:50 ep2. 악역 영애의 음모\n38:35 특별 번외편. 두명의 황후\n46:40 ep3. 황태자의 배신\n1:00:30 ep4. 호위 기사의 속마음\n\n▶ EP.01 보러 가기\nhttps://youtu.be/_1AmfqL3YTQ?si=qQBxBf6mckTjgL-H\n\n▶ EP.02 보러 가기\nhttps://youtu.be/aY1usigY2I4?si=ExJDVcBR5ahLPzS5\n\n▶ 번외 특별편 보러 가기\nhttps://youtu.be/xwHLrEDsGaI?si=_-tndMptIfYDmX8D\n\n▶ EP.03 보러 가기\nhttps://youtu.be/qSA34j8MckA\n\n▶ EP.04 보러 가기\nhttps://youtu.be/p7at90jZ50g?si=2CIiJTeKg1XHfcHI\n\n| AI 로판 드라마 | 세상은 로판에 미쳐있다 1~4화 몰아보기\n\n#황태자 #로판 #ai드라마 #ai로판 #후회남주 #kdrama #RomanceVideo #RomanceFantasy #FantasyRomance #AIDrama #AIStory #DarkFantasy #FantasyShorts #youtubeshortsVideo #FullMovie #FantasyAdventure #AIFilm #AIcinematic #fantasydrama #FantasyMovie\n\n씨댄스 2.5 로 제작되었습니다",
+      "channelId": "UCesCkZL6A1C4FadhOlkgJfg",
+      "channelTitle": "응가리",
+      "thumbnail": "https://i.ytimg.com/vi/xmdbkrkYCHI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:00:10Z",
+      "durationSeconds": 4571,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:02.394Z",
+      "lastSeenAt": "2026-12-07T06:00:02.394Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "6m4ka2LTNso",
+      "url": "https://www.youtube.com/watch?v=6m4ka2LTNso",
+      "title": "너무 예쁜 로봇이랑 동거하면 생기는 일 | 《반도체 심장》 1~4화 몰아보기",
+      "description": "너무 예쁜 로봇이랑 동거하면 생기는 일 | 《반도체 심장》 1~4화 몰아보기\n\n'쉬었음' 청년 도윤의 자취방에 어느 날 배달된 휴머노이드 로봇 '봄'. 그렇게 시작된 아슬아슬한 동거!\n도윤은 치열한 취업 준비를, 봄은 그의 닫힌 일상을 열기 위해 각자의 방식으로 하루를 채워간다.\n과연 두 사람은 멈춰 있던 서로의 심장을 다시 뛰게 할 수 있을까요? 💓\n\n🎬 회차별 타임라인\n00:00 1화 봄이 왔습니다\n10:20 2화 민들레꽃\n19:49 3화 이터널 선샤인\n31:08 4화 오늘의 이름\n\n✨ 구독과 알림 설정 🔔 으로 파트2를 가장 먼저 만나보세요!\n\n자막 지원 : 한국어 / English / 日本語 / Español / 中文(繁體)\n\n#ai드라마 #몰아보기 #정주행 #로맨틱코미디 #웹드라마 #kdrama #숏드라마",
+      "channelId": "UC4jjInIa9ofGcpjDpLoBTJQ",
+      "channelTitle": "그래픽션",
+      "thumbnail": "https://i.ytimg.com/vi/6m4ka2LTNso/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:00:36Z",
+      "durationSeconds": 2938,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:02.394Z",
+      "lastSeenAt": "2026-12-07T06:00:02.394Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "_Zrn5xqVmGs",
+      "url": "https://www.youtube.com/watch?v=_Zrn5xqVmGs",
+      "title": "한국 드라마 천하진검 시즌1 1~15화 몰아보기 | AI 영상·ai 드라마·드라마 몰아보기",
+      "description": "37명이 지켜낸 소년. 흑옥에 숨겨진 비밀을 따라 강호로 나섭니다.\n⚔️ 《천하진검》 시즌1 1~15화 몰아보기 | AI 무협 드라마 · ai드라마 · ai 드라마\n\n어머니가 남긴 흑옥과 아버지의 흔적, 길 위에서 만난 동료들.\n하진은 자신의 뿌리를 찾아 나선 여정에서 검을 배우고, 소중한 사람을 지키기 위한 선택과 마주합니다.\n무림맹에서 시작된 새로운 인연과 수상한 환약의 단서. 서로를 지키려는 이들의 성장과 검술 액션을 함께해 주세요.\n\n기존 1~6화, 7~12화, 13~15화 몰아보기 세 편을 순서대로 연결한 시즌1 전체 모음입니다.\n전체 재생 시간: 2시간 31분 19초.\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 Studio Glow\nhttps://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌1 #KDrama\n\n관련 검색 키워드\n시즌1: 천하진검 시즌1, 천하진검 시즌1 1~15화, 시즌1 전편 몰아보기, 하진, 아영, 남궁청, 흑옥, 무풍검왕, 출생의 비밀, 사제의 인연, 무림맹, 환약의 비밀, 무협 성장물\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌1 1~15화, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 150분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第一季第1～15集全集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 핵심 키워드\n사극 드라마, 웹드라마, 유튜브 영화, AI 드라마 추천\n\n\n📌 구간 안내\n00:00 인트로\n00:50 문 앞의 전투\n11:10 청석 시험\n16:21 흑옥\n21:55 길을 떠나다\n26:33 산길 전투\n34:33 흑옥의 단서\n39:55 추격자와의 전투\n50:55 무영곡\n59:27 새로운 여정\n01:00:38 직전 이야기\n01:01:43 검술 수련\n01:06:35 축제 거리의 전투\n01:17:35 검객과의 전투\n01:22:01 무림맹으로\n01:24:46 비무 전투\n01:29:59 연회의 밤\n01:32:41 야영지 전투\n01:45:25 환약 조사\n01:53:25 인트로·직전 이야기\n01:56:35 마을 전투\n02:04:45 경매장 잠입\n02:07:38 낯선 검객과의 전투\n02:12:58 전갈\n02:14:56 폐사 전투\n02:24:09 전투가 지나간 뒤\n02:29:00 창고 소동\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마",
+      "channelId": "UCaLfqgAemI8opLl805SBmyA",
+      "channelTitle": "Studio Glow",
+      "thumbnail": "https://i.ytimg.com/vi/_Zrn5xqVmGs/hqdefault.jpg",
+      "publishedAt": "2026-12-05T03:26:41Z",
+      "durationSeconds": 9080,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:02.394Z",
+      "lastSeenAt": "2026-12-07T06:00:02.394Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "jQW5zmeurt0",
+      "url": "https://www.youtube.com/watch?v=jQW5zmeurt0",
+      "title": "이무기가 왕이 된 조선 | ‘찬룡’ 12~16화 완전판 몰아보기 Part.03",
+      "description": "찬룡 12~16화\nCreated with @HiggsfieldAI\n\n\n인간과 요괴, 그리고 무너져가는 조선을 지키려는 자들의 이야기.\n시네마틱 판타지 드라마 〈찬룡 篡龍〉\n\n\nWritten & Directed by MORROW\nProduced by TO:MORROW\n\n본 작품은 AI 기술을 활용하여 제작된 창작물이며,\n고전 설화와 민담·괴담을 바탕으로 새롭게 각색한 판타지 작품입니다.\n실제 역사적 인물·사건·지명과는 무관합니다.\n\n본 작품의 영상, 이미지 및 기타 콘텐츠에 대한\n무단 복제·편집·재업로드·배포·2차 가공을 금합니다.\n\n\n#AI드라마 #찬룡 #사극 #판타지 #액션",
+      "channelId": "UChzE2J_9Gcmc-fZnLCt78Qw",
+      "channelTitle": "투모로우 TO:MORROW",
+      "thumbnail": "https://i.ytimg.com/vi/jQW5zmeurt0/hqdefault.jpg",
+      "publishedAt": "2026-12-03T10:00:01Z",
+      "durationSeconds": 5892,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:02.394Z",
+      "lastSeenAt": "2026-12-07T06:00:02.394Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "KgJV9DvyavA",
+      "url": "https://www.youtube.com/watch?v=KgJV9DvyavA",
+      "title": "[[ 학교 다니기 정말 힘들어 ]] 1화~7화 몰아보기 / AI 드라마",
+      "description": "[[ 학교 다니기 정말 힘들어 ]] 1화~7화 몰아보기 / AI 드라마",
+      "channelId": "UCsqAXkVwXMr1tB63w6HR5Iw",
+      "channelTitle": "학교 다니기 정말 힘들어",
+      "thumbnail": "https://i.ytimg.com/vi/KgJV9DvyavA/hqdefault.jpg",
+      "publishedAt": "2026-11-26T02:20:31Z",
+      "durationSeconds": 1898,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-07T06:00:02.394Z",
+      "lastSeenAt": "2026-12-07T06:00:02.394Z",
+      "lastVerifiedAt": "2026-12-07T06:00:02.394Z",
       "unavailableAt": null
     }
   ]
