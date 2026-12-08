@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:00:06.150Z",
+  "generatedAt": "2026-12-08T09:41:40.875Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -546,7 +546,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1244,11 +1244,11 @@
         "AI 映画 フル",
         "人工知能 映画 フル"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-03T05:11:36.574Z",
       "lastSeenAt": "2026-11-03T05:11:36.574Z",
-      "lastVerifiedAt": "2026-11-07T04:29:01.561Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": "2026-12-08T09:41:40.875Z"
     },
     {
       "videoId": "7aqyWrGiD2g",
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1404,7 +1404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1449,7 +1449,7 @@
     {
       "videoId": "vb4dGGS3BUE",
       "url": "https://www.youtube.com/watch?v=vb4dGGS3BUE",
-      "title": "SISI VANGU (Full Zimbabwean Ai Movie)",
+      "title": "SISI VANGU (Full Zimbabwean Ai Movie).",
       "description": "",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -1580,7 +1580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1639,7 +1639,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1678,7 +1678,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:29.896Z",
       "lastSeenAt": "2026-11-16T04:36:29.896Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -1823,8 +1823,8 @@
     {
       "videoId": "TrnoAueBjws",
       "url": "https://www.youtube.com/watch?v=TrnoAueBjws",
-      "title": "RANGBAAZ (2026) | Full Hindi Action Romance Movie | 2 Hours 6 Minutes | AI Movie",
-      "description": "🔥 RANGBAAZ (2026) – Full Hindi AI Action Romance  | Mehtab Hossain Film 🔥\n\nFamily greed, hidden secrets, and a fierce battle for justice in royal Jaipur. Starring Arjun Rathore and Meera Singhania against Vikram Singhania, RANGBAAZ blends high-voltage action, Holi romance, betrayal, and emotional drama in a full-length AI feature film.\n\n🎬 MOVIE DETAILS\n• Movie Title: RANGBAAZ (2026)\n• Written & Directed by: Mehtab Hossain\n• Production: Nyxora Studios\n• Genre: Action | Romance | Mystery | Emotional Drama\n• Language: Hindi\n• Runtime: 2 Hours 6 Minutes\n• Release Date: 19 November 2026\n• Format: Full-Length AI Feature Film\n\n❤️ HIGHLIGHTS & SONGS\n• High-energy action & hero-villain face-offs\n• Royal Jaipur backdrop, Kurium mine mystery & vibrant Holi romance\n• Featured Songs: \"Rang Tera\" & \"Sun Le Meri Sada\"\n• Family secrets, betrayal, and a dramatic climax\n\n⏱️ CHAPTERS / TIMESTAMPS\n00:00 - Opening & The Singhania Family Legacy\n00:29 - The Singhania Feud & Kurium Mine Conflict\n05:15 - The Secret Formula & First Ambush\n09:20 - Raghav Rathore Stands Strong & The Will for Meera\n14:38 - Holi Celebrations & Rising Danger\n24:21 - Betrayal Night & Tragedy Strikes\n26:43 - Enter Arjun Rathore in Jaipur\n29:31 - Royal Victory & The Holi Challenge\n32:52 - Holi Face-Off & Romantic Song (\"Rang Tera\")\n38:30 - Palace Clash & Family Past Revealed\n45:54 - Vikram's Marriage Plot & The Royal Trust\n1:05:33 - The Mining Conspiracy & Holi Romance Song\n1:13:31 - Wedding Pressure & Plan to Strike Back\n1:19:38 - Street Ambush & Arjun's Retaliation\n1:23:58 - Uncovering the Truth & Storming Vikram's Den\n1:31:02 - Heartbreak, Truth & Song (\"Sun Le Meri Sada\")\n1:43:01 - Village Eviction & Evidence Against Vikram\n1:51:17 - Meera's Captivity & The Final Ultimatum\n1:59:03 - Final Showdown & Justice Prevails\n\n🙏 SUPPORT INDEPENDENT CINEMA\nIf you enjoyed RANGBAAZ (2026), please LIKE the video, COMMENT your favourite scene, SHARE with friends & family, and SUBSCRIBE to Nyxora Studios for more full-length Hindi AI movies.",
+      "title": "RANGBAAZ (Full Movie) | Hindi Action Thriller Movie | Big Budget Bollywood Action Romance | 4K",
+      "description": "🔥 RANGBAAZ (2026) | FULL HINDI ACTION ROMANCE MOVIE | BIG BUDGET BOLLYWOOD ACTION FILM 🔥\n\n🌍 A CHALLENGE TO THE ENTIRE WORLD!\n\n\"I PROMISE — NO ONE IN THE WORLD HAS EVER MADE A MOVIE LIKE RANGBAAZ BEFORE!\"\n\nI openly challenge filmmakers and movie lovers across the world:\n\nIf anyone can prove that a movie of this kind has already been made anywhere in the world, I promise to give 100% OF THE TOTAL REVENUE GENERATED BY RANGBAAZ to the person who successfully proves it!\n\nThis is my promise. This is my challenge!\n\nCAN ANYONE PROVE ME WRONG?\n\n---\n\n🎬 ABOUT THE MOVIE\n\nWelcome to the world of RANGBAAZ — an ambitious big-budget independent AI-assisted cinematic film presented by NYXORA STUDIOS.\n\nSet in the royal city of Jaipur, RANGBAAZ brings together family greed, a deadly Kurium mine conspiracy, and a 20-year-old betrayal.\n\nWhen fearless champion Arjun Rathore rises against the ruthless tycoon Vikram Singhania, he must fight to protect Meera Singhania and uncover the truth behind a dangerous conspiracy.\n\nExperience high-voltage mass action, powerful hero-villain confrontations, vibrant Holi romance, heartbreaking emotions, shocking family secrets, betrayal, revenge, and an explosive climax.\n\nThis is not just a love story. This is a battle of LOVE, POWER, REVENGE, and JUSTICE!\n\n📌 Watch till the end for the emotional climax, shocking revelations, hidden secrets, and the ultimate final showdown!\n\n---\n\n🎬 MOVIE DETAILS\n\n• Movie Title: RANGBAAZ (2026)\n• Written & Directed by: Mehtab Hossain\n• Production House: NYXORA STUDIOS\n• Genre: Action | Romance | Mystery | Family Drama\n• Language: Hindi\n• Runtime: 2 Hours 6 Minutes\n• Release Date: 19 November 2026\n\n❤️ ACTION, ROMANCE & MOVIE HIGHLIGHTS\n\n🔥 High-voltage Bollywood mass-action sequences\n⚔️ Powerful Arjun Rathore vs Vikram Singhania face-offs\n🏰 Royal Jaipur backdrop and grand palace atmosphere\n💥 Kurium mine mystery and dangerous conspiracies\n❤️ Beautiful Holi celebrations and romantic moments\n💔 Deep family secrets, betrayal, and heartbreaking emotions\n⚡ An explosive climax and ultimate showdown\n\n🎵 FEATURED SONGS\n\n• \"Rang Tera\"\n• \"Sun Le Meri Sada\"\n\n---\n\n⏱️ CHAPTERS / TIMESTAMPS\n\n00:00 - Opening & The Singhania Family Legacy\n00:29 - The Singhania Feud & Kurium Mine Conflict\n05:15 - The Secret Formula & First Ambush\n09:20 - Raghav Rathore Stands Strong & The Will for Meera\n14:38 - Holi Celebrations & Rising Danger\n24:21 - Betrayal Night & Tragedy Strikes\n26:43 - Enter Arjun Rathore in Jaipur\n29:31 - Royal Victory & The Holi Challenge\n32:52 - Holi Face-Off & Romantic Song (\"Rang Tera\")\n38:30 - Palace Clash & Family Past Revealed\n45:54 - Vikram's Marriage Plot & The Royal Trust\n1:05:33 - The Mining Conspiracy & Holi Romance Song\n1:13:31 - Wedding Pressure & Plan to Strike Back\n1:19:38 - Street Ambush & Arjun's Retaliation\n1:23:58 - Uncovering the Truth & Storming Vikram's Den\n1:31:02 - Heartbreak, Truth & Song (\"Sun Le Meri Sada\")\n\n---\n\n🎥 A FILM BY MEHTAB HOSSAIN\n\nRANGBAAZ is an ambitious independent AI-assisted filmmaking project created with a vision to deliver a grand cinematic experience.\n\nWritten and directed by Mehtab Hossain, this film combines action, romance, mystery, family drama, and emotional storytelling.\n\nPRESENTED BY NYXORA STUDIOS\n\nEvery scene, every emotion, and every action sequence represents a cinematic vision brought to life.\n\n---\n\n❤️ SUPPORT INDEPENDENT FILMMAKING\n\nIf you enjoyed RANGBAAZ:\n\n👍 LIKE this movie\n💬 COMMENT your favourite character and action scene\n🔔 SUBSCRIBE to NYXORA STUDIOS\n📢 SHARE this movie with your friends and family\n\nYour support motivates us to create bigger, better, and more ambitious cinematic experiences.\n\nTHE JOURNEY OF NYXORA STUDIOS HAS JUST BEGUN!\n\n🔥 RANGBAAZ — LOVE. REVENGE. POWER. JUSTICE. 🔥\n\n#RANGBAAZ #Rangbaaz2026 #FullMovie #HindiActionMovie #BollywoodActionMovie #ActionRomance #HindiFullMovie #NyxoraStudios #MehtabHossain #BigBudgetMovie #AIActionMovie #IndianCinema",
       "channelId": "UC7mnFfEo4FQrcg0I0WHjNmg",
       "channelTitle": "Nyxora Studios",
       "thumbnail": "https://i.ytimg.com/vi/TrnoAueBjws/hqdefault.jpg",
@@ -1895,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2086,11 +2086,11 @@
       "matchedKeywords": [
         "AI ドラマ 映画"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-22T04:54:26.029Z",
       "lastSeenAt": "2026-11-22T04:54:26.029Z",
-      "lastVerifiedAt": "2026-11-24T08:13:11.472Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": "2026-12-08T09:41:40.875Z"
     },
     {
       "videoId": "QVw1TAeylPs",
@@ -2148,7 +2148,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2629,7 +2629,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2724,7 +2724,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2858,7 +2858,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2896,7 +2896,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:01.140Z",
       "lastSeenAt": "2026-12-02T19:57:01.140Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2934,7 +2934,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:21.378Z",
       "lastSeenAt": "2026-12-04T12:49:21.378Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2954,14 +2954,14 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
       "videoId": "VmzMQlTHVdU",
       "url": "https://www.youtube.com/watch?v=VmzMQlTHVdU",
       "title": "BEFORE MY BLOODLINE | Dark Fantasy AI Full Movie | Original Story - SUB",
-      "description": "A war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
+      "description": "A war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
       "channelId": "UCuFFpGOYksdpiTpTwygrFLQ",
       "channelTitle": "Bluu Lore",
       "thumbnail": "https://i.ytimg.com/vi/VmzMQlTHVdU/hqdefault.jpg",
@@ -2974,7 +2974,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -2994,7 +2994,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3013,7 +3013,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3032,7 +3032,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3051,7 +3051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3070,7 +3070,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3090,7 +3090,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3129,7 +3129,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     },
     {
@@ -3149,6 +3149,121 @@
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
       "lastVerifiedAt": "2026-12-07T06:00:06.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "D4vyND2054M",
+      "url": "https://www.youtube.com/watch?v=D4vyND2054M",
+      "title": "KUVIMBIKA (Full Zimbabwean Ai Movie).",
+      "description": "ZVINOITA KUSAVIMBIKA (Full Zimbabwean Ai Movie)",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/D4vyND2054M/hqdefault.jpg",
+      "publishedAt": "2026-12-01T06:32:22Z",
+      "durationSeconds": 4734,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:40.875Z",
+      "lastSeenAt": "2026-12-08T09:41:40.875Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "dbblfeT8jxs",
+      "url": "https://www.youtube.com/watch?v=dbblfeT8jxs",
+      "title": "THE LAST FIGHT - Part 1 | Full Film | AI Cinematic Action-Thriller",
+      "description": "THE LAST FIGHT | AI Cinematic Action-Thriller | TEER STUDIO\n\n“Fear the man who fights. But fear even more the man who has decided never to fight again.”\n\nAlex Carter lives a quiet life in New York with his young daughter, Emma. He has a simple job and a small home, and he keeps a calm heart that never answers anger with anger. But Dayana, the kind and courageous woman who has become part of their lives, senses he’s hiding something.\n\nOne night, Alex finally tells her the truth.\nYears ago, he was a special forces soldier on a mission that officially never existed. When it went wrong, he was locked away in a prison run by a criminal organization. \n\nThere he was forced into an underground fighting ring, and his wife’s life was the price if he refused. With no other choice, Alex fought to protect the woman he loved.\n\nBut when the fighting was over, he learned the painful truth. A powerful man named Mark had taken his wife from him, all because Mark wanted Alex working for him.\n\nNow, the man who swore never to fight again has one reason left to stand up. This is his last fight.\n\nThis is a story about love, loss and sacrifice, and about a father who fights for the people he loves rather than for anger.\n\nCreated by TEER STUDIO\nThis is an original fictional film made with AI video tools. All characters, organizations and events are fictional. Any resemblance to real people or events is coincidental.\n\nIf you enjoyed the story, please like, comment and subscribe for more cinematic films from TEER STUDIO.v\nWatch part 2 here: https://youtu.be/u2zt5nqQ5Bk?si=j49yS6zTIVQ2ZvPt \n\nTell us in the comments: would you have made the same choice as Alex?\n\n#TheLastFight #actionmovies #aifilm #actionthriller #shortfilm  #aimovie #aigenerated #aivideo #actionfilm #SpecialForces #prisonfight #seedance25 #Teermovi #ai #fighting",
+      "channelId": "UCwQjQ4WrqXQcVUe2HNpd9Mg",
+      "channelTitle": "Teer",
+      "thumbnail": "https://i.ytimg.com/vi/dbblfeT8jxs/hqdefault.jpg",
+      "publishedAt": "2026-11-21T05:37:21Z",
+      "durationSeconds": 3767,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:40.875Z",
+      "lastSeenAt": "2026-12-08T09:41:40.875Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "UtB_e0E2P2M",
+      "url": "https://www.youtube.com/watch?v=UtB_e0E2P2M",
+      "title": "Anjaan Mohabbat — Complete Drama ❤️ #pakistanidrama #romantic #ai #Anjaanmohabbat ",
+      "description": "❤️ ANJAAN MOHABBAT | COMPLETE PAKISTANI ROMANTIC DRAMA | 1 HOUR FULL DRAMA\n\nWhat happens when a wedding meant for one sister changes the destiny of another?\n\nEylul never imagined that one unexpected decision would turn her entire life upside down. When her elder sister Mehmal disappears on her wedding day, Eylul is left to take her place and marry Burhan—a powerful, successful CEO who never wanted this marriage to happen.\n\nBound together by an unexpected relationship, Eylul and Burhan begin their journey as two strangers living under the same roof. His coldness, her quiet strength, and the misunderstandings between them create a distance neither knows how to overcome.\n\nBut behind Burhan’s silence lies a truth Eylul never expected. A love hidden beneath pride, a heart broken by misunderstandings, and a confession that changes everything.\n\nWill Eylul and Burhan find their way to each other, or will the secrets of the past keep them apart forever?\n\nWatch Anjaan Mohabbat, a complete emotional love story filled with unexpected marriage, family drama, heartbreak, jealousy, hidden feelings, and a love that was never truly unknown.\n\n✨ A story of two strangers who were destined to become each other’s home.\n\n🎬 Drama: Anjaan Mohabbat\n⏳ Duration: 1 Hour\n❤️ Genre: Romantic Drama | Pakistani Family Drama | Emotional Love Story\n✍️ Original Story & Lyrics: Sarosh Abbasi\n\nThank you for watching and being part of Eylul and Burhan’s beautiful journey.\n\n#AnjaanMohabbat #CompleteDrama #PakistaniDrama #RomanticDrama #FullDrama #EylulAndBurhan #LoveStory #DramaFinale",
+      "channelId": "UCUagVg50r4cJ8OX6uGINJgg",
+      "channelTitle": "sarcasm clashes ",
+      "thumbnail": "https://i.ytimg.com/vi/UtB_e0E2P2M/hqdefault.jpg",
+      "publishedAt": "2026-12-07T17:31:15Z",
+      "durationSeconds": 3759,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:40.875Z",
+      "lastSeenAt": "2026-12-08T09:41:40.875Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "k1aHiJ8qD0s",
+      "url": "https://www.youtube.com/watch?v=k1aHiJ8qD0s",
+      "title": "한국 드라마 천하진검 시즌2 1부 | AI 영상·ai 드라마·드라마 몰아보기",
+      "description": "양아치의 삥을 뜯는 천하의 망나니.\n⚔️ AI 영화·AI드라마 《천하진검》 시즌2 1부 — 성인이 된 하진의 새로운 강호 이야기.\n\n약한 사람에게 큰소리치던 건달 셋. 하지만 골목에서 하진을 마주친 순간, 뜯는 쪽과 뜯기는 쪽이 뒤집힙니다.\n떡가루를 뒤집어쓴 건달들 앞에서 슬쩍 손을 드는 하진. 머리를 감싸고, 벽에 붙고, 두 손 모아 비는 건달들의 사정은 봐줄 생각이 없어 보입니다.\n등불 축제의 소동에서 시작된 이야기는 수상한 환약, 남궁청의 맞선, 하인 석이의 위기로 이어집니다.\n능청스러운 말 한마디 뒤에 숨은 마음, 모용세가 마당과 빗속 수로에서 펼쳐지는 전투까지 함께해 주세요.\n\n이번 영상은 《천하진검》 시즌2의 첫 번째 이야기입니다.\n초반에 직전 화 이야기가 포함되어 있습니다. 전체 재생 시간: 55분 1초.\n\n타임스탬프\n00:00 인트로\n00:53 직전 화 이야기\n04:17 아영의 새 옷\n06:37 등불 축제를 향해\n08:55 골목의 망나니\n13:37 수상한 환약\n15:26 한밤의 백초당\n18:16 약방 마당의 대련\n19:54 장부에 남은 단서\n22:09 남궁청의 맞선\n25:37 석이를 구하라\n26:33 모용세가 마당 전투\n31:18 약방에 퍼진 소문\n35:05 열 냥의 현상금\n37:47 약초 캐러 가는 길\n41:09 수로 선착장 전투\n47:41 해독의 밤\n\n🎬 작품 소개\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\n실사풍 무협 영화, 동양 판타지, 사제의 인연과 성장 이야기를 좋아하신다면 함께해 주세요.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 《천하진검》 본편 이어 보기\n1~6부 몰아보기: https://www.youtube.com/watch?v=6eiCrRAtpPY\n7~12부 몰아보기: https://www.youtube.com/watch?v=RCrY_mgNGc0\nStudio Glow: https://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n👍 하진의 다음 여정도 함께해 주세요.\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n🔔 알림을 켜두시면 새 에피소드를 놓치지 않고 만나실 수 있습니다.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌2 #KDrama\n\n관련 검색 키워드\n이번 회차 관련: 천하진검 시즌2, 천하진검 시즌2 1부, 천하진검 시즌2 1화, 성인 하진, 양아치의 삥을 뜯는 천하의 망나니, 건달 참교육, 사이다 무협, 코믹 무협, 먼치킨 주인공, 남궁청의 맞선, 석이, 모용세가 전투, 수로 선착장 전투, 등불 축제, 떡가루 건달, 무협 액션 드라마, 한 시간 무협 드라마\n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌2 1부, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 55분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第二季第1集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 검색 키워드: AI영상, 웹드라마, 무협지, 무협 드라마 추천\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마, 사극 드라마\n\nAI 드라마 풀버전 · ai드라마 몰아보기 · ai 드라마 몰아보기\n#ai드라마풀버전 #ai드라마몰아보기",
+      "channelId": "UCaLfqgAemI8opLl805SBmyA",
+      "channelTitle": "Studio Glow",
+      "thumbnail": "https://i.ytimg.com/vi/k1aHiJ8qD0s/hqdefault.jpg",
+      "publishedAt": "2026-11-25T01:38:46Z",
+      "durationSeconds": 3302,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:40.875Z",
+      "lastSeenAt": "2026-12-08T09:41:40.875Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "TnNJs5wLh6M",
+      "url": "https://www.youtube.com/watch?v=TnNJs5wLh6M",
+      "title": "【無料映画】リヴォルト（吹替版） | 人類存亡を賭けた、謎の機械生命体との大バトル！　ＳＦサバイバル・アクション",
+      "description": "プレシディオチャンネルは無料で映画が見放題\n今すぐチャンネル登録を！\n\n人類VS謎の機械生命体――。\n記憶を失った兵士が、壊滅した世界で人類最後の戦いに挑むSFサバイバル・アクション！\n\n⚡ ストーリー\n\n何者かに侵略され、崩壊した東アフリカ。\n\n牢獄で目を覚ましたひとりの男は、自分が何者なのか、なぜここにいるのか、すべての記憶を失っていた。\n\n同じ牢には、フランス人医師ナディアの姿が。\n\n彼女から外の世界が謎の機械生命体によって襲撃され、人類が壊滅的な状況に追い込まれていることを知らされる。\n\nやがて牢獄から脱出した二人は、生き残った人々が集まる場所を目指して危険な荒野を進むことに。\n\nしかし、行く先々には人間を容赦なく攻撃する巨大な機械兵器が待ち構えていた。\n\n失われた記憶。\n自らの身体に隠された謎。\nそして、人類を襲う侵略者の正体――。\n\n極限状態の中、男は自らの過去と人類の未来を懸けた戦いへと身を投じていく！\n\n🎯 見どころ\n\n・巨大な機械生命体VS人類を描く本格SFアクション\n・荒廃したアフリカを舞台にした終末世界の圧倒的なスケール感\n・記憶喪失の兵士という謎を軸に進むサスペンスフルなストーリー\n・銃撃戦、爆破、巨大ロボットとの戦闘を盛り込んだ迫力のバトル\n・『ホビット』シリーズのリー・ペイスが主人公を熱演\n・『007 スカイフォール』のベレニス・マーロウが、行動をともにする医師ナディア役で共演\n\n🎖️ 基本情報\n\n邦題：リヴォルト\n原題：Revolt\n製作年：2017年\n製作国：イギリス／南アフリカ\nジャンル：SF／アクション／サバイバル\n\n監督：ジョー・ミアーレ\n出演：\nボー：リー・ペイス（松田健一郎）\nナディア：ベレニス・マーロウ（園崎未恵）\n\n#リヴォルト #Revolt #リーペイス #SF映画 #ロボット #エイリアン侵略 #サバイバルアクション #アクション映画 #映画紹介 #吹替版 #吹替 #吹き替え\n\nメンバーシップ加入は以下のURLから！\n↓↓↓↓↓↓\nhttps://www.youtube.com/channel/UCjvWHjhiY-Pj4-5dLSw7-tQ/join",
+      "channelId": "UCjvWHjhiY-Pj4-5dLSw7-tQ",
+      "channelTitle": "【公式】プレシディオチャンネル",
+      "thumbnail": "https://i.ytimg.com/vi/TnNJs5wLh6M/hqdefault.jpg",
+      "publishedAt": "2026-10-15T10:00:09Z",
+      "durationSeconds": 5236,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:40.875Z",
+      "lastSeenAt": "2026-12-08T09:41:40.875Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "IFhiCTsc-dI",
+      "url": "https://www.youtube.com/watch?v=IFhiCTsc-dI",
+      "title": "イーオン・フラックス | Aeon Flux (吹き替え, SF, アクション, 近未来, 陰謀, 暗殺者, 洋画)",
+      "description": "☠️ 悪夢と名作の配信 – Screamtime JPだけのホラー体験: https://bit.ly/ScreamtimeJP-SUB\n⚰️ 疫病で人類の大半が滅びた近未来、政府要人の暗殺を命じられた美しき反政府戦士イーオンが、人類を支配する巨大な秘密と自らの過去に迫るSFアクション。\n\nイーオン・フラックス (2005)\n原題: Aeon Flux\n出演: Charlize Theron（シャーリーズ・セロン）Frances McDormand（フランシス・マクドーマンド）Sophie Okonedo（ソフィー・オコネドー）\n監督: Karyn Kusama（カリン・クサマ）\n年齢制限: PG-13\n\n概要: 致死性ウイルスによって人類の大半が滅びてから400年。生き残った人々は、巨大な壁に囲まれた未来都市ブレーニャで政府の厳しい統制下に置かれていた。反政府組織モニカンに所属する凄腕の暗殺者イーオン・フラックスは、最高権力者トレバー・グッドチャイルドの暗殺を命じられる。しかし標的へ接近した彼女を待っていたのは、自らの記憶と過去を揺るがす不可解な真実。相次ぐ失踪、政府が隠す秘密、そして人類存続に関わる計画――イーオンは何を信じ、誰と戦うべきなのかを迫られていく。\n\n#フルムービー #無料映画 #オリジナルバージョン\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com .\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UCzzWVtV9lMRkWVuS45xbOpg",
+      "channelTitle": "Screamtime JP | ホラー映画特集",
+      "thumbnail": "https://i.ytimg.com/vi/IFhiCTsc-dI/hqdefault.jpg",
+      "publishedAt": "2026-10-04T00:30:23Z",
+      "durationSeconds": 5572,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:40.875Z",
+      "lastSeenAt": "2026-12-08T09:41:40.875Z",
+      "lastVerifiedAt": "2026-12-08T09:41:40.875Z",
       "unavailableAt": null
     }
   ]

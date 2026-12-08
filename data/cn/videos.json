@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:00:11.532Z",
+  "generatedAt": "2026-12-08T09:41:45.512Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -725,7 +725,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-11-03T05:11:42.638Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -2546,7 +2546,7 @@
     {
       "videoId": "vb4dGGS3BUE",
       "url": "https://www.youtube.com/watch?v=vb4dGGS3BUE",
-      "title": "SISI VANGU (Full Zimbabwean Ai Movie)",
+      "title": "SISI VANGU (Full Zimbabwean Ai Movie).",
       "description": "",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3168,7 +3168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3203,11 +3203,11 @@
       "matchedKeywords": [
         "人工智能 剧情电影"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-11-24T08:13:16.516Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "unavailableAt": "2026-12-08T09:41:45.512Z"
     },
     {
       "videoId": "sMheUm_bNOc",
@@ -3269,8 +3269,8 @@
     {
       "videoId": "TrnoAueBjws",
       "url": "https://www.youtube.com/watch?v=TrnoAueBjws",
-      "title": "RANGBAAZ (2026) | Full Hindi Action Romance Movie | 2 Hours 6 Minutes | AI Movie",
-      "description": "🔥 RANGBAAZ (2026) – Full Hindi AI Action Romance  | Mehtab Hossain Film 🔥\n\nFamily greed, hidden secrets, and a fierce battle for justice in royal Jaipur. Starring Arjun Rathore and Meera Singhania against Vikram Singhania, RANGBAAZ blends high-voltage action, Holi romance, betrayal, and emotional drama in a full-length AI feature film.\n\n🎬 MOVIE DETAILS\n• Movie Title: RANGBAAZ (2026)\n• Written & Directed by: Mehtab Hossain\n• Production: Nyxora Studios\n• Genre: Action | Romance | Mystery | Emotional Drama\n• Language: Hindi\n• Runtime: 2 Hours 6 Minutes\n• Release Date: 19 November 2026\n• Format: Full-Length AI Feature Film\n\n❤️ HIGHLIGHTS & SONGS\n• High-energy action & hero-villain face-offs\n• Royal Jaipur backdrop, Kurium mine mystery & vibrant Holi romance\n• Featured Songs: \"Rang Tera\" & \"Sun Le Meri Sada\"\n• Family secrets, betrayal, and a dramatic climax\n\n⏱️ CHAPTERS / TIMESTAMPS\n00:00 - Opening & The Singhania Family Legacy\n00:29 - The Singhania Feud & Kurium Mine Conflict\n05:15 - The Secret Formula & First Ambush\n09:20 - Raghav Rathore Stands Strong & The Will for Meera\n14:38 - Holi Celebrations & Rising Danger\n24:21 - Betrayal Night & Tragedy Strikes\n26:43 - Enter Arjun Rathore in Jaipur\n29:31 - Royal Victory & The Holi Challenge\n32:52 - Holi Face-Off & Romantic Song (\"Rang Tera\")\n38:30 - Palace Clash & Family Past Revealed\n45:54 - Vikram's Marriage Plot & The Royal Trust\n1:05:33 - The Mining Conspiracy & Holi Romance Song\n1:13:31 - Wedding Pressure & Plan to Strike Back\n1:19:38 - Street Ambush & Arjun's Retaliation\n1:23:58 - Uncovering the Truth & Storming Vikram's Den\n1:31:02 - Heartbreak, Truth & Song (\"Sun Le Meri Sada\")\n1:43:01 - Village Eviction & Evidence Against Vikram\n1:51:17 - Meera's Captivity & The Final Ultimatum\n1:59:03 - Final Showdown & Justice Prevails\n\n🙏 SUPPORT INDEPENDENT CINEMA\nIf you enjoyed RANGBAAZ (2026), please LIKE the video, COMMENT your favourite scene, SHARE with friends & family, and SUBSCRIBE to Nyxora Studios for more full-length Hindi AI movies.",
+      "title": "RANGBAAZ (Full Movie) | Hindi Action Thriller Movie | Big Budget Bollywood Action Romance | 4K",
+      "description": "🔥 RANGBAAZ (2026) | FULL HINDI ACTION ROMANCE MOVIE | BIG BUDGET BOLLYWOOD ACTION FILM 🔥\n\n🌍 A CHALLENGE TO THE ENTIRE WORLD!\n\n\"I PROMISE — NO ONE IN THE WORLD HAS EVER MADE A MOVIE LIKE RANGBAAZ BEFORE!\"\n\nI openly challenge filmmakers and movie lovers across the world:\n\nIf anyone can prove that a movie of this kind has already been made anywhere in the world, I promise to give 100% OF THE TOTAL REVENUE GENERATED BY RANGBAAZ to the person who successfully proves it!\n\nThis is my promise. This is my challenge!\n\nCAN ANYONE PROVE ME WRONG?\n\n---\n\n🎬 ABOUT THE MOVIE\n\nWelcome to the world of RANGBAAZ — an ambitious big-budget independent AI-assisted cinematic film presented by NYXORA STUDIOS.\n\nSet in the royal city of Jaipur, RANGBAAZ brings together family greed, a deadly Kurium mine conspiracy, and a 20-year-old betrayal.\n\nWhen fearless champion Arjun Rathore rises against the ruthless tycoon Vikram Singhania, he must fight to protect Meera Singhania and uncover the truth behind a dangerous conspiracy.\n\nExperience high-voltage mass action, powerful hero-villain confrontations, vibrant Holi romance, heartbreaking emotions, shocking family secrets, betrayal, revenge, and an explosive climax.\n\nThis is not just a love story. This is a battle of LOVE, POWER, REVENGE, and JUSTICE!\n\n📌 Watch till the end for the emotional climax, shocking revelations, hidden secrets, and the ultimate final showdown!\n\n---\n\n🎬 MOVIE DETAILS\n\n• Movie Title: RANGBAAZ (2026)\n• Written & Directed by: Mehtab Hossain\n• Production House: NYXORA STUDIOS\n• Genre: Action | Romance | Mystery | Family Drama\n• Language: Hindi\n• Runtime: 2 Hours 6 Minutes\n• Release Date: 19 November 2026\n\n❤️ ACTION, ROMANCE & MOVIE HIGHLIGHTS\n\n🔥 High-voltage Bollywood mass-action sequences\n⚔️ Powerful Arjun Rathore vs Vikram Singhania face-offs\n🏰 Royal Jaipur backdrop and grand palace atmosphere\n💥 Kurium mine mystery and dangerous conspiracies\n❤️ Beautiful Holi celebrations and romantic moments\n💔 Deep family secrets, betrayal, and heartbreaking emotions\n⚡ An explosive climax and ultimate showdown\n\n🎵 FEATURED SONGS\n\n• \"Rang Tera\"\n• \"Sun Le Meri Sada\"\n\n---\n\n⏱️ CHAPTERS / TIMESTAMPS\n\n00:00 - Opening & The Singhania Family Legacy\n00:29 - The Singhania Feud & Kurium Mine Conflict\n05:15 - The Secret Formula & First Ambush\n09:20 - Raghav Rathore Stands Strong & The Will for Meera\n14:38 - Holi Celebrations & Rising Danger\n24:21 - Betrayal Night & Tragedy Strikes\n26:43 - Enter Arjun Rathore in Jaipur\n29:31 - Royal Victory & The Holi Challenge\n32:52 - Holi Face-Off & Romantic Song (\"Rang Tera\")\n38:30 - Palace Clash & Family Past Revealed\n45:54 - Vikram's Marriage Plot & The Royal Trust\n1:05:33 - The Mining Conspiracy & Holi Romance Song\n1:13:31 - Wedding Pressure & Plan to Strike Back\n1:19:38 - Street Ambush & Arjun's Retaliation\n1:23:58 - Uncovering the Truth & Storming Vikram's Den\n1:31:02 - Heartbreak, Truth & Song (\"Sun Le Meri Sada\")\n\n---\n\n🎥 A FILM BY MEHTAB HOSSAIN\n\nRANGBAAZ is an ambitious independent AI-assisted filmmaking project created with a vision to deliver a grand cinematic experience.\n\nWritten and directed by Mehtab Hossain, this film combines action, romance, mystery, family drama, and emotional storytelling.\n\nPRESENTED BY NYXORA STUDIOS\n\nEvery scene, every emotion, and every action sequence represents a cinematic vision brought to life.\n\n---\n\n❤️ SUPPORT INDEPENDENT FILMMAKING\n\nIf you enjoyed RANGBAAZ:\n\n👍 LIKE this movie\n💬 COMMENT your favourite character and action scene\n🔔 SUBSCRIBE to NYXORA STUDIOS\n📢 SHARE this movie with your friends and family\n\nYour support motivates us to create bigger, better, and more ambitious cinematic experiences.\n\nTHE JOURNEY OF NYXORA STUDIOS HAS JUST BEGUN!\n\n🔥 RANGBAAZ — LOVE. REVENGE. POWER. JUSTICE. 🔥\n\n#RANGBAAZ #Rangbaaz2026 #FullMovie #HindiActionMovie #BollywoodActionMovie #ActionRomance #HindiFullMovie #NyxoraStudios #MehtabHossain #BigBudgetMovie #AIActionMovie #IndianCinema",
       "channelId": "UC7mnFfEo4FQrcg0I0WHjNmg",
       "channelTitle": "Nyxora Studios",
       "thumbnail": "https://i.ytimg.com/vi/TrnoAueBjws/hqdefault.jpg",
@@ -3377,7 +3377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3397,7 +3397,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3587,7 +3587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3929,7 +3929,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -4024,7 +4024,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:45.054Z",
       "lastSeenAt": "2026-12-06T05:39:45.054Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -4043,7 +4043,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:45.054Z",
       "lastSeenAt": "2026-12-06T05:39:45.054Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -4062,7 +4062,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -4081,7 +4081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -4100,7 +4100,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     },
     {
@@ -4119,7 +4119,102 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-07T06:00:11.532Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "mioWBudFSmI",
+      "url": "https://www.youtube.com/watch?v=mioWBudFSmI",
+      "title": "【錢線百分百】20261207完整版(中集)《\"太空AI機櫃\"引爆兆元新商機 台灣誰搶頭香!  馬斯克.貝佐斯太空戰! 5000顆衛星引爆台廠!》│非凡財經新聞│",
+      "description": "※下載非凡新聞ＡＰＰ看更多：https://reurl.cc/x3ZRO4\n※下載非凡商業ＡＰＰ學理財：https://reurl.cc/ekxrmx\n00:00 ◎\"太空AI機櫃\"引爆兆元新商機 台灣誰搶頭香! \n21:09 ◎馬斯克.貝佐斯太空戰! 5000顆衛星引爆台廠!\n34:20 ◎美台司法全面大追查 AI伺服器版圖大洗牌?\n\n\n非凡新聞台、台視財經台【錢線百分百】週一～週五 晚間21點(首播) 晚間12點半(重播)\n\n#20261207錢線影片#李冠嶔#胡毓棠#陳奇琛#陳子昂  \n\n\n\n更多內容 敬請鎖定 【非凡新聞台】【非凡商業台】\n錢線百分百粉絲團\nhttps://www.facebook.com/ustv.money100\n非凡電視台粉絲團\nhttps://www.facebook.com/ustv.fans\n非凡電視台YouTube頻道\nhttps://www.youtube.com/user/ustv\n非凡電視台官網\nhttp://www.ustv.com.tw\n台灣大時代YouTube頻道 \nhttps://www.youtube.com/@user-qv6zm1wf6r",
+      "channelId": "UCYIVkruUoN04UjV9pkBTswg",
+      "channelTitle": "USTV 非凡電視",
+      "thumbnail": "https://i.ytimg.com/vi/mioWBudFSmI/hqdefault.jpg",
+      "publishedAt": "2026-12-07T15:00:01Z",
+      "durationSeconds": 2920,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:45.512Z",
+      "lastSeenAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "-nTd8Dw2xNY",
+      "url": "https://www.youtube.com/watch?v=-nTd8Dw2xNY",
+      "title": "【錢線百分百】20261207完整版(中集)《\"太空AI機櫃\"引爆兆元新商機 台灣誰搶頭香!  馬斯克.貝佐斯太空戰! 5000顆衛星引爆台廠!》│非凡財經新聞│",
+      "description": "※下載非凡新聞ＡＰＰ看更多：https://reurl.cc/x3ZRO4\n※下載非凡商業ＡＰＰ學理財：https://reurl.cc/ekxrmx\n00:00 ◎\"太空AI機櫃\"引爆兆元新商機 台灣誰搶頭香! \n21:09 ◎馬斯克.貝佐斯太空戰! 5000顆衛星引爆台廠!\n34:20 ◎美台司法全面大追查 AI伺服器版圖大洗牌?\n\n\n非凡新聞台、台視財經台【錢線百分百】週一～週五 晚間21點(首播) 晚間12點半(重播)\n\n#20261207錢線影片#李冠嶔#胡毓棠#陳奇琛#陳子昂  \n\n\n\n更多內容 敬請鎖定 【非凡新聞台】【非凡商業台】\n錢線百分百粉絲團\nhttps://www.facebook.com/ustv.money100\n非凡電視台粉絲團\nhttps://www.facebook.com/ustv.fans\n非凡電視台YouTube頻道\nhttps://www.youtube.com/user/ustv\n非凡電視台官網\nhttp://www.ustv.com.tw\n台灣大時代YouTube頻道 \nhttps://www.youtube.com/@user-qv6zm1wf6r",
+      "channelId": "UC_ObC9O0ZQ2FhW6u9_iFlZA",
+      "channelTitle": "錢線百分百",
+      "thumbnail": "https://i.ytimg.com/vi/-nTd8Dw2xNY/hqdefault.jpg",
+      "publishedAt": "2026-12-07T15:00:18Z",
+      "durationSeconds": 2920,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:45.512Z",
+      "lastSeenAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "maBTg653oxs",
+      "url": "https://www.youtube.com/watch?v=maBTg653oxs",
+      "title": "He Survived a Pirate Massacre and Awakened a DRAGON | The Drowntide Chronicles | Full Movie 4K",
+      "description": "He Survived a Pirate Massacre and Awakened a DRAGON | The Drowntide Chronicles | Full Movie 4K\n\nWhen a pirate fleet storms the shores of Drowntide Bay, Rem barely survives the massacre that follows. Taken prisoner beneath Whiteskull Castle, he discovers that his blood can awaken a dragon chained beneath the bay. A ruthless prince and a blood witch are already plotting to use that power for themselves. With his old crew at his side, Rem returns to the bay seeking revenge. But the closer he gets to the throne, the harder it becomes to tell who is giving the orders. And when the dragon finally rises, the entire bay will learn what his blood can do.\n\nWelcome to MEAGAR AI Film\nMEAGAR is a YouTube channel dedicated to AI filmmaking, inviting viewers into mysterious worlds of epic fantasy. Ancient kingdoms, mythical creatures, and battles that shape the fate of entire worlds come to life through cinematic storytelling. Each film is a journey through courage, love, and sacrifice. \n\n✨ Subscribe to MEAGAR and discover stories beyond imagination.\n♦ Subscribe: https://www.youtube.com/@Megarfilm\n♦ Website: https://megarscience.blogspot.com/\n♦ Facebook: https://www.facebook.com/profile.php?id=61565325794922\n\n⚠️ Disclaimer\nAI handles visuals and audio. The story, the structure, the creative decisions those stay human. Every project is an original IP, conceptualized, written, directed, edited, and sound-designed from scratch.\nWe believe the technology is only as good as the story behind it. So we take the story seriously.\nWe disclose AI use in all our videos, in full compliance with YouTube guidelines.\n\n#TheMothersMonster #DragonMovie #FantasyMovie #FullMovie #DarkFantasy #EpicFantasy  #AIFilm #MEGAR",
+      "channelId": "UC1ZfqhrB_VEp_LrPIonq0MQ",
+      "channelTitle": "MEGAR AI Film",
+      "thumbnail": "https://i.ytimg.com/vi/maBTg653oxs/hqdefault.jpg",
+      "publishedAt": "2026-12-05T12:00:23Z",
+      "durationSeconds": 2455,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:45.512Z",
+      "lastSeenAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "lcxV-DC5O98",
+      "url": "https://www.youtube.com/watch?v=lcxV-DC5O98",
+      "title": "2026最新AI电影！蘇逢蒙冤入獄五年歸來，兄弟反目，一場港城黑幫大戰#AI 港風電影 #蘇逢 #江湖恩怨 #黑幫動作片 #影視解說",
+      "description": "歡迎來到【華語影視剪輯】！\n這裡匯聚精彩中國電視劇與熱門影視作品，專注於警匪破案、懸疑推理、玄幻奇幻、古裝探案與爆笑喜劇。\n從驚心動魄的案件追捕，到充滿想像力的奇幻世界，再到輕鬆有趣的喜劇故事，帶你發現更多精彩劇情與經典角色。\n🎬 精彩劇情｜高清畫質｜連續觀看\n🔎 警匪破案｜懸疑推理｜玄幻奇幻\n😂 爆笑喜劇｜經典劇集｜熱門影視\n華語影視剪輯，帶你走進精彩的中國影視世界。\n歡迎訂閱，發現更多好劇！\nEnglish\nWelcome to 华语影视剪辑！\nDiscover exciting Chinese TV dramas featuring crime investigations, mystery, suspense, fantasy, historical adventures, and comedy.\nFrom thrilling cases and unexpected twists to imaginative worlds and hilarious stories, enjoy compelling plots and memorable characters from Chinese television.\n🎬 Great Stories | HD Quality | Long-Form Viewing\n🔎 Crime & Investigation | Mystery | Fantasy\n😂 Comedy | Classic Dramas | Popular Chinese Series\nChina Drama | 华语影视剪辑 — Your gateway to the world of Chinese television.\nSubscribe for more exciting Chinese dramas!",
+      "channelId": "UCyzA3R9S0-m8yCxLOok2qvw",
+      "channelTitle": "华语影视剪辑",
+      "thumbnail": "https://i.ytimg.com/vi/lcxV-DC5O98/hqdefault.jpg",
+      "publishedAt": "2026-12-04T06:00:13Z",
+      "durationSeconds": 5296,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:45.512Z",
+      "lastSeenAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "dbblfeT8jxs",
+      "url": "https://www.youtube.com/watch?v=dbblfeT8jxs",
+      "title": "THE LAST FIGHT - Part 1 | Full Film | AI Cinematic Action-Thriller",
+      "description": "THE LAST FIGHT | AI Cinematic Action-Thriller | TEER STUDIO\n\n“Fear the man who fights. But fear even more the man who has decided never to fight again.”\n\nAlex Carter lives a quiet life in New York with his young daughter, Emma. He has a simple job and a small home, and he keeps a calm heart that never answers anger with anger. But Dayana, the kind and courageous woman who has become part of their lives, senses he’s hiding something.\n\nOne night, Alex finally tells her the truth.\nYears ago, he was a special forces soldier on a mission that officially never existed. When it went wrong, he was locked away in a prison run by a criminal organization. \n\nThere he was forced into an underground fighting ring, and his wife’s life was the price if he refused. With no other choice, Alex fought to protect the woman he loved.\n\nBut when the fighting was over, he learned the painful truth. A powerful man named Mark had taken his wife from him, all because Mark wanted Alex working for him.\n\nNow, the man who swore never to fight again has one reason left to stand up. This is his last fight.\n\nThis is a story about love, loss and sacrifice, and about a father who fights for the people he loves rather than for anger.\n\nCreated by TEER STUDIO\nThis is an original fictional film made with AI video tools. All characters, organizations and events are fictional. Any resemblance to real people or events is coincidental.\n\nIf you enjoyed the story, please like, comment and subscribe for more cinematic films from TEER STUDIO.v\nWatch part 2 here: https://youtu.be/u2zt5nqQ5Bk?si=j49yS6zTIVQ2ZvPt \n\nTell us in the comments: would you have made the same choice as Alex?\n\n#TheLastFight #actionmovies #aifilm #actionthriller #shortfilm  #aimovie #aigenerated #aivideo #actionfilm #SpecialForces #prisonfight #seedance25 #Teermovi #ai #fighting",
+      "channelId": "UCwQjQ4WrqXQcVUe2HNpd9Mg",
+      "channelTitle": "Teer",
+      "thumbnail": "https://i.ytimg.com/vi/dbblfeT8jxs/hqdefault.jpg",
+      "publishedAt": "2026-11-21T05:37:21Z",
+      "durationSeconds": 3767,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:45.512Z",
+      "lastSeenAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:00:14.589Z",
+  "generatedAt": "2026-12-08T09:41:48.456Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -125,12 +125,13 @@
       "publishedAt": "2026-10-10T19:27:35Z",
       "durationSeconds": 2992,
       "matchedKeywords": [
-        "drama IA película completa"
+        "drama IA película completa",
+        "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-10-30T04:12:47.855Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -149,7 +150,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -416,7 +417,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -492,7 +493,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +629,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -647,7 +648,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -704,7 +705,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -819,7 +820,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -857,7 +858,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -947,7 +948,7 @@
       "channelTitle": "ApócrifaStudios",
       "thumbnail": "https://i.ytimg.com/vi/Kak743ZbUoI/hqdefault.jpg",
       "publishedAt": "2026-10-29T04:50:54Z",
-      "durationSeconds": 2926,
+      "durationSeconds": 2927,
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
@@ -973,7 +974,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -993,7 +994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1088,7 +1089,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1107,7 +1108,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1126,7 +1127,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1145,7 +1146,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1223,7 +1224,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1452,7 +1453,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1473,7 +1474,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1589,7 +1590,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1799,7 +1800,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1837,7 +1838,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1933,7 +1934,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -1990,7 +1991,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -2009,7 +2010,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:30.010Z",
       "lastSeenAt": "2026-12-04T12:49:30.010Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -2047,7 +2048,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -2066,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -2085,7 +2086,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     },
     {
@@ -2123,7 +2124,64 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "FtSlL3NxYyU",
+      "url": "https://www.youtube.com/watch?v=FtSlL3NxYyU",
+      "title": "EL MUNDO ANTES DEL DILUVIO | Película completa | La ira del cielo y el fin de los Nephilim",
+      "description": "EL MUNDO ANTES DEL DILUVIO | Película completa | La humanidad que desafió al cielo y desapareció 4K\n\nLos Nephilim, gigantes temidos como dioses, exigían tributos de sangre y se devoraron entre sí cuando no quedó nada. La tierra se ahogó en sangre antes de ahogarse en agua. Noé, un hombre justo, caminó con Dios mientras los cielos observaban en silencio.\n\nEn este video:\n0:00 Los Nephilim exigían tributos de sangre\n1:34 La serpiente susurró en el corazón de Eva\n4:32 Caín huye marcado por la culpa\n6:02 Pocos invocaban el nombre del Señor\n7:36 Altares para ídolos de poder y riqueza\n12:01 La guerra se volvió un arte\n13:31 Trajeron saberes que el hombre no debía poseer\n15:01 Nacen los gigantes, hijos de la corrupción\n16:32 Ciudades consagradas a los vigilantes\n18:03 El rugido de la justicia se aproximaba\n19:34 El Altísimo reúne a sus santos ángeles\n22:32 Noé, hombre sereno y justo, escucha la voz\n25:30 Miguel desciende a destruir a los gigantes\n28:33 Los Nephilim se destruyen con sus propias manos\n30:04 Los animales llegan guiados por un instinto invisible\n31:37 Noé y su familia entran en el arca\n36:03 La humanidad reducida a una sola familia\n39:05 La vida reverdece en silencio\n\nCon Noé, Nephilim, Creador, Caín, Miguel, Eva, Abel, Adán y Enoc.\n\nInspirada en la Biblia, textos apócrifos y tradiciones antiguas, con licencia poética.\n\nAviso importante:\nEste video tiene fines de entretenimiento y reflexión. Las historias y narraciones basadas en la Biblia, textos antiguos y tradiciones apócrifas son representaciones libres y no deben tomarse como interpretaciones literales, históricas o doctrinales.\n\nCreación: guion, imágenes y voz elaborados con herramientas de inteligencia artificial.\n\n👉 Suscríbete para no perderte la próxima película completa basada en la Biblia y los textos apócrifos.\n💬 Cuéntame en los comentarios qué momento te impactó más.\n\n#PeliculaCompleta #Nephilim #Diluvio",
+      "channelId": "UCqjwWPEC-EcXhm-TiEfPEgQ",
+      "channelTitle": "ApócrifaStudios",
+      "thumbnail": "https://i.ytimg.com/vi/FtSlL3NxYyU/hqdefault.jpg",
+      "publishedAt": "2026-12-08T03:10:00Z",
+      "durationSeconds": 2386,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:48.456Z",
+      "lastSeenAt": "2026-12-08T09:41:48.456Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "S357VF9BtzU",
+      "url": "https://www.youtube.com/watch?v=S357VF9BtzU",
+      "title": "JUDAS MACABEO | Película Completa | Capítulo 1 | La Rebelión | Serie Bíblica FULL HD",
+      "description": "La fiesta que Jesús celebró en el Templo (Juan 10:22) nació de esta historia.\n\nJerusalén, 167 a.C. El rey Antíoco profana el Templo y prohíbe la fe de Israel. Un anciano sacerdote, Matatías, se niega a obedecer… y con sus hijos enciende la rebelión que cambiará la historia. Este es el Capítulo 1 de la serie JUDAS MACABEO.\n\nBasada en el Primer Libro de los Macabeos, capítulos 1 al 4.\n\n⏱ CAPÍTULOS\n0:00 Prólogo\n0:46 Egipto: la humillación del rey\n3:44 Antíoco profana el Templo\n5:20 La persecución\n7:41 El anciano que no comió cerdo\n8:40 La madre y sus hijos\n10:32 Modín: Matatías se levanta\n13:17 Los rebeldes en los montes\n17:25 La muerte de Matatías\n21:00 Judas Macabeo al mando\n27:23 Lisias envía a Gorgias\n28:34 El campamento de Gorgias\n32:09 La batalla\n35:06 La purificación del Templo\n36:51 La luz que no se apagó\n39:26 Epílogo\n40:10 Créditos\n\n📺 Capítulo 2 muy pronto. Suscríbete y activa la campanita 🔔 para no perdértelo.\n\nEscrita, dirigida y editada por Wilquins Sosa.\nImágenes y voces creadas con inteligencia artificial (Higgsfield · Seedance). Música: ElevenLabs.\n\n#JudasMacabeo #Macabeos #PelículaBíblica #SerieBíblica #Janucá #PelículaCompleta #HistoriaBíblica",
+      "channelId": "UCU9Rh1jIfSvz3D70M54QJYg",
+      "channelTitle": "willtaylor",
+      "thumbnail": "https://i.ytimg.com/vi/S357VF9BtzU/hqdefault.jpg",
+      "publishedAt": "2026-12-08T00:00:35Z",
+      "durationSeconds": 2436,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:48.456Z",
+      "lastSeenAt": "2026-12-08T09:41:48.456Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vBKDaPAfK6c",
+      "url": "https://www.youtube.com/watch?v=vBKDaPAfK6c",
+      "title": "Despidieron a Papá Noel por una IA… y ella pidió el deseo imposible | N.I.C.K. · Película completa",
+      "description": "Navidad de 2090. Una inteligencia artificial calcula que el amor vale cero, jubila a Papá Noel y decide borrar a medianoche todos los deseos sin código de producto. Pero un rayo cae justo cuando Marivic escribe su deseo… y nace Nick.\n\nUn viaje en trineo por Tokio, los Andes y Ámsterdam para descubrir lo único que ninguna máquina puede calcular.\n\n🎬 Película completa · Subtítulos en inglés y español\n🎄 YVE Short Dramas\n\n—\n\nChristmas 2090. An AI calculates that love is worth zero, retires Santa Claus and plans to delete every wish at midnight. Then lightning strikes as Marivic types her wish… and Nick is born. Full movie with English and Spanish subtitles.\n\n⚠️ Esta película ha sido creada con inteligencia artificial (vídeo y voces generados con IA).\nThis film was made with AI-generated video and voices.\n\n#Navidad #PelículaDeNavidad #ChristmasMovie #AIFilm #PapáNoel",
+      "channelId": "UC3ZcQWWlZNxCV_CSACaPlug",
+      "channelTitle": "Yve",
+      "thumbnail": "https://i.ytimg.com/vi/vBKDaPAfK6c/hqdefault.jpg",
+      "publishedAt": "2026-12-05T20:00:31Z",
+      "durationSeconds": 4567,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:48.456Z",
+      "lastSeenAt": "2026-12-08T09:41:48.456Z",
+      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
       "unavailableAt": null
     }
   ]

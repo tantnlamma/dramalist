@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:59:56.750Z",
+  "generatedAt": "2026-12-08T09:41:32.429Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -1647,7 +1647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2083,11 +2083,11 @@
       "matchedKeywords": [
         "AI drama movie hindi full"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-11-06T04:56:31.480Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": "2026-12-08T09:41:32.429Z"
     },
     {
       "videoId": "sSuLH7x9Mtg",
@@ -2152,7 +2152,7 @@
       "title": "재혼황후 팬메이드 드라마 종합편 | The Remarried Empress Fanmade Drama (Full Movie)",
       "description": "내가 보고 싶어서 만들어 본 《재혼황후 실사 드라마 The Remarried Empress Fanmade Drama 종합편 》입니다. \n본 채널의 영상은 ai로 제작 되었습니다. \n\n이 영상은 알파타르트 작가님의 《재혼 황후》를 바탕으로 새롭게 각색·연출한 비공식 비영리 AI 팬메이드 작품입니다. 공식 드라마 및 공식 홍보물이 아니며, 원작에 관한 모든 권리는 정당한 권리자에게 있습니다. 영상·음악·음성은 팬 창작을 위해 새롭게 제작했습니다\n\n#재혼황후 #theremarriedempress #재혼황후실사 #ai드라마 #실사화 #ai #재혼황후드라마 #AIDrama #AIVideo #LiveAction #実写化",
       "channelId": "UCY5BuZgpoeOBkx1GJQ7vlYQ",
-      "channelTitle": "Caffe AI",
+      "channelTitle": "Studio Caffe LYNA",
       "thumbnail": "https://i.ytimg.com/vi/pZM0jsXk6cQ/hqdefault.jpg",
       "publishedAt": "2026-10-31T11:00:37Z",
       "durationSeconds": 2346,
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2563,7 +2563,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -2985,7 +2985,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:20.530Z",
       "lastSeenAt": "2026-11-16T04:36:20.530Z",
-      "lastVerifiedAt": "2026-12-06T05:39:29.316Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3040,11 +3040,11 @@
       "matchedKeywords": [
         "AI drama movie hindi full"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-17T06:22:26.029Z",
       "lastSeenAt": "2026-11-17T06:22:26.029Z",
-      "lastVerifiedAt": "2026-11-24T08:13:02.221Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": "2026-12-08T09:41:32.429Z"
     },
     {
       "videoId": "LcENA8vrtaQ",
@@ -3222,8 +3222,8 @@
     {
       "videoId": "TrnoAueBjws",
       "url": "https://www.youtube.com/watch?v=TrnoAueBjws",
-      "title": "RANGBAAZ (2026) | Full Hindi Action Romance Movie | 2 Hours 6 Minutes | AI Movie",
-      "description": "🔥 RANGBAAZ (2026) – Full Hindi AI Action Romance  | Mehtab Hossain Film 🔥\n\nFamily greed, hidden secrets, and a fierce battle for justice in royal Jaipur. Starring Arjun Rathore and Meera Singhania against Vikram Singhania, RANGBAAZ blends high-voltage action, Holi romance, betrayal, and emotional drama in a full-length AI feature film.\n\n🎬 MOVIE DETAILS\n• Movie Title: RANGBAAZ (2026)\n• Written & Directed by: Mehtab Hossain\n• Production: Nyxora Studios\n• Genre: Action | Romance | Mystery | Emotional Drama\n• Language: Hindi\n• Runtime: 2 Hours 6 Minutes\n• Release Date: 19 November 2026\n• Format: Full-Length AI Feature Film\n\n❤️ HIGHLIGHTS & SONGS\n• High-energy action & hero-villain face-offs\n• Royal Jaipur backdrop, Kurium mine mystery & vibrant Holi romance\n• Featured Songs: \"Rang Tera\" & \"Sun Le Meri Sada\"\n• Family secrets, betrayal, and a dramatic climax\n\n⏱️ CHAPTERS / TIMESTAMPS\n00:00 - Opening & The Singhania Family Legacy\n00:29 - The Singhania Feud & Kurium Mine Conflict\n05:15 - The Secret Formula & First Ambush\n09:20 - Raghav Rathore Stands Strong & The Will for Meera\n14:38 - Holi Celebrations & Rising Danger\n24:21 - Betrayal Night & Tragedy Strikes\n26:43 - Enter Arjun Rathore in Jaipur\n29:31 - Royal Victory & The Holi Challenge\n32:52 - Holi Face-Off & Romantic Song (\"Rang Tera\")\n38:30 - Palace Clash & Family Past Revealed\n45:54 - Vikram's Marriage Plot & The Royal Trust\n1:05:33 - The Mining Conspiracy & Holi Romance Song\n1:13:31 - Wedding Pressure & Plan to Strike Back\n1:19:38 - Street Ambush & Arjun's Retaliation\n1:23:58 - Uncovering the Truth & Storming Vikram's Den\n1:31:02 - Heartbreak, Truth & Song (\"Sun Le Meri Sada\")\n1:43:01 - Village Eviction & Evidence Against Vikram\n1:51:17 - Meera's Captivity & The Final Ultimatum\n1:59:03 - Final Showdown & Justice Prevails\n\n🙏 SUPPORT INDEPENDENT CINEMA\nIf you enjoyed RANGBAAZ (2026), please LIKE the video, COMMENT your favourite scene, SHARE with friends & family, and SUBSCRIBE to Nyxora Studios for more full-length Hindi AI movies.",
+      "title": "RANGBAAZ (Full Movie) | Hindi Action Thriller Movie | Big Budget Bollywood Action Romance | 4K",
+      "description": "🔥 RANGBAAZ (2026) | FULL HINDI ACTION ROMANCE MOVIE | BIG BUDGET BOLLYWOOD ACTION FILM 🔥\n\n🌍 A CHALLENGE TO THE ENTIRE WORLD!\n\n\"I PROMISE — NO ONE IN THE WORLD HAS EVER MADE A MOVIE LIKE RANGBAAZ BEFORE!\"\n\nI openly challenge filmmakers and movie lovers across the world:\n\nIf anyone can prove that a movie of this kind has already been made anywhere in the world, I promise to give 100% OF THE TOTAL REVENUE GENERATED BY RANGBAAZ to the person who successfully proves it!\n\nThis is my promise. This is my challenge!\n\nCAN ANYONE PROVE ME WRONG?\n\n---\n\n🎬 ABOUT THE MOVIE\n\nWelcome to the world of RANGBAAZ — an ambitious big-budget independent AI-assisted cinematic film presented by NYXORA STUDIOS.\n\nSet in the royal city of Jaipur, RANGBAAZ brings together family greed, a deadly Kurium mine conspiracy, and a 20-year-old betrayal.\n\nWhen fearless champion Arjun Rathore rises against the ruthless tycoon Vikram Singhania, he must fight to protect Meera Singhania and uncover the truth behind a dangerous conspiracy.\n\nExperience high-voltage mass action, powerful hero-villain confrontations, vibrant Holi romance, heartbreaking emotions, shocking family secrets, betrayal, revenge, and an explosive climax.\n\nThis is not just a love story. This is a battle of LOVE, POWER, REVENGE, and JUSTICE!\n\n📌 Watch till the end for the emotional climax, shocking revelations, hidden secrets, and the ultimate final showdown!\n\n---\n\n🎬 MOVIE DETAILS\n\n• Movie Title: RANGBAAZ (2026)\n• Written & Directed by: Mehtab Hossain\n• Production House: NYXORA STUDIOS\n• Genre: Action | Romance | Mystery | Family Drama\n• Language: Hindi\n• Runtime: 2 Hours 6 Minutes\n• Release Date: 19 November 2026\n\n❤️ ACTION, ROMANCE & MOVIE HIGHLIGHTS\n\n🔥 High-voltage Bollywood mass-action sequences\n⚔️ Powerful Arjun Rathore vs Vikram Singhania face-offs\n🏰 Royal Jaipur backdrop and grand palace atmosphere\n💥 Kurium mine mystery and dangerous conspiracies\n❤️ Beautiful Holi celebrations and romantic moments\n💔 Deep family secrets, betrayal, and heartbreaking emotions\n⚡ An explosive climax and ultimate showdown\n\n🎵 FEATURED SONGS\n\n• \"Rang Tera\"\n• \"Sun Le Meri Sada\"\n\n---\n\n⏱️ CHAPTERS / TIMESTAMPS\n\n00:00 - Opening & The Singhania Family Legacy\n00:29 - The Singhania Feud & Kurium Mine Conflict\n05:15 - The Secret Formula & First Ambush\n09:20 - Raghav Rathore Stands Strong & The Will for Meera\n14:38 - Holi Celebrations & Rising Danger\n24:21 - Betrayal Night & Tragedy Strikes\n26:43 - Enter Arjun Rathore in Jaipur\n29:31 - Royal Victory & The Holi Challenge\n32:52 - Holi Face-Off & Romantic Song (\"Rang Tera\")\n38:30 - Palace Clash & Family Past Revealed\n45:54 - Vikram's Marriage Plot & The Royal Trust\n1:05:33 - The Mining Conspiracy & Holi Romance Song\n1:13:31 - Wedding Pressure & Plan to Strike Back\n1:19:38 - Street Ambush & Arjun's Retaliation\n1:23:58 - Uncovering the Truth & Storming Vikram's Den\n1:31:02 - Heartbreak, Truth & Song (\"Sun Le Meri Sada\")\n\n---\n\n🎥 A FILM BY MEHTAB HOSSAIN\n\nRANGBAAZ is an ambitious independent AI-assisted filmmaking project created with a vision to deliver a grand cinematic experience.\n\nWritten and directed by Mehtab Hossain, this film combines action, romance, mystery, family drama, and emotional storytelling.\n\nPRESENTED BY NYXORA STUDIOS\n\nEvery scene, every emotion, and every action sequence represents a cinematic vision brought to life.\n\n---\n\n❤️ SUPPORT INDEPENDENT FILMMAKING\n\nIf you enjoyed RANGBAAZ:\n\n👍 LIKE this movie\n💬 COMMENT your favourite character and action scene\n🔔 SUBSCRIBE to NYXORA STUDIOS\n📢 SHARE this movie with your friends and family\n\nYour support motivates us to create bigger, better, and more ambitious cinematic experiences.\n\nTHE JOURNEY OF NYXORA STUDIOS HAS JUST BEGUN!\n\n🔥 RANGBAAZ — LOVE. REVENGE. POWER. JUSTICE. 🔥\n\n#RANGBAAZ #Rangbaaz2026 #FullMovie #HindiActionMovie #BollywoodActionMovie #ActionRomance #HindiFullMovie #NyxoraStudios #MehtabHossain #BigBudgetMovie #AIActionMovie #IndianCinema",
       "channelId": "UC7mnFfEo4FQrcg0I0WHjNmg",
       "channelTitle": "Nyxora Studios",
       "thumbnail": "https://i.ytimg.com/vi/TrnoAueBjws/hqdefault.jpg",
@@ -3236,7 +3236,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:14.496Z",
       "lastSeenAt": "2026-11-20T05:35:14.496Z",
-      "lastVerifiedAt": "2026-12-05T05:52:52.253Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3408,7 +3408,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3465,7 +3465,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3484,7 +3484,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:12.441Z",
       "lastSeenAt": "2026-11-23T05:35:12.441Z",
-      "lastVerifiedAt": "2026-12-06T05:39:29.316Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3580,7 +3580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:41:47.111Z",
       "lastSeenAt": "2026-11-26T06:41:47.111Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3606,8 +3606,8 @@
     {
       "videoId": "dbblfeT8jxs",
       "url": "https://www.youtube.com/watch?v=dbblfeT8jxs",
-      "title": "THE LAST FIGHT | Full Film | AI Cinematic Action-Thriller",
-      "description": "THE LAST FIGHT | AI Cinematic Action-Thriller | TEER STUDIO\n\n“Fear the man who fights. But fear even more the man who has decided never to fight again.”\n\nAlex Carter lives a quiet life in New York with his young daughter, Emma. He has a simple job and a small home, and he keeps a calm heart that never answers anger with anger. But Dayana, the kind and courageous woman who has become part of their lives, senses he’s hiding something.\n\nOne night, Alex finally tells her the truth.\nYears ago, he was a special forces soldier on a mission that officially never existed. When it went wrong, he was locked away in a prison run by a criminal organization. \n\nThere he was forced into an underground fighting ring, and his wife’s life was the price if he refused. With no other choice, Alex fought to protect the woman he loved.\n\nBut when the fighting was over, he learned the painful truth. A powerful man named Mark had taken his wife from him, all because Mark wanted Alex working for him.\n\nNow, the man who swore never to fight again has one reason left to stand up. This is his last fight.\n\nThis is a story about love, loss and sacrifice, and about a father who fights for the people he loves rather than for anger.\n\nCreated by TEER STUDIO\nThis is an original fictional film made with AI video tools. All characters, organizations and events are fictional. Any resemblance to real people or events is coincidental.\n\nIf you enjoyed the story, please like, comment and subscribe for more cinematic films from TEER STUDIO.\n\nTell us in the comments: would you have made the same choice as Alex?\n\n#TheLastFight #actionmovies #aifilm #actionthriller #shortfilm  #aimovie #aigenerated #aivideo #actionfilm #SpecialForces #prisonfight #seedance25 #Teermovi #ai #fighting",
+      "title": "THE LAST FIGHT - Part 1 | Full Film | AI Cinematic Action-Thriller",
+      "description": "THE LAST FIGHT | AI Cinematic Action-Thriller | TEER STUDIO\n\n“Fear the man who fights. But fear even more the man who has decided never to fight again.”\n\nAlex Carter lives a quiet life in New York with his young daughter, Emma. He has a simple job and a small home, and he keeps a calm heart that never answers anger with anger. But Dayana, the kind and courageous woman who has become part of their lives, senses he’s hiding something.\n\nOne night, Alex finally tells her the truth.\nYears ago, he was a special forces soldier on a mission that officially never existed. When it went wrong, he was locked away in a prison run by a criminal organization. \n\nThere he was forced into an underground fighting ring, and his wife’s life was the price if he refused. With no other choice, Alex fought to protect the woman he loved.\n\nBut when the fighting was over, he learned the painful truth. A powerful man named Mark had taken his wife from him, all because Mark wanted Alex working for him.\n\nNow, the man who swore never to fight again has one reason left to stand up. This is his last fight.\n\nThis is a story about love, loss and sacrifice, and about a father who fights for the people he loves rather than for anger.\n\nCreated by TEER STUDIO\nThis is an original fictional film made with AI video tools. All characters, organizations and events are fictional. Any resemblance to real people or events is coincidental.\n\nIf you enjoyed the story, please like, comment and subscribe for more cinematic films from TEER STUDIO.v\nWatch part 2 here: https://youtu.be/u2zt5nqQ5Bk?si=j49yS6zTIVQ2ZvPt \n\nTell us in the comments: would you have made the same choice as Alex?\n\n#TheLastFight #actionmovies #aifilm #actionthriller #shortfilm  #aimovie #aigenerated #aivideo #actionfilm #SpecialForces #prisonfight #seedance25 #Teermovi #ai #fighting",
       "channelId": "UCwQjQ4WrqXQcVUe2HNpd9Mg",
       "channelTitle": "Teer",
       "thumbnail": "https://i.ytimg.com/vi/dbblfeT8jxs/hqdefault.jpg",
@@ -3635,11 +3635,11 @@
       "matchedKeywords": [
         "AI drama movie hindi full"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-27T06:32:58.729Z",
       "lastSeenAt": "2026-11-27T06:32:58.729Z",
-      "lastVerifiedAt": "2026-12-04T12:49:13.114Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": "2026-12-08T09:41:32.429Z"
     },
     {
       "videoId": "wMp4qBtoT3c",
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3810,7 +3810,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3829,7 +3829,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3886,7 +3886,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3925,7 +3925,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:43.845Z",
       "lastSeenAt": "2026-12-01T14:04:43.845Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3945,7 +3945,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -3964,7 +3964,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4002,7 +4002,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4022,7 +4022,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:47.587Z",
       "lastSeenAt": "2026-12-03T23:34:47.587Z",
-      "lastVerifiedAt": "2026-12-06T05:39:29.316Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4060,7 +4060,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:13.114Z",
       "lastSeenAt": "2026-12-04T12:49:13.114Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4155,7 +4155,7 @@
       "status": "available",
       "discoveredAt": "2026-12-05T05:52:52.253Z",
       "lastSeenAt": "2026-12-05T05:52:52.253Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4212,7 +4212,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4250,7 +4250,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     },
     {
@@ -4270,6 +4270,101 @@
       "discoveredAt": "2026-12-07T05:59:56.750Z",
       "lastSeenAt": "2026-12-07T05:59:56.750Z",
       "lastVerifiedAt": "2026-12-07T05:59:56.750Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "TcN9BKFFSUk",
+      "url": "https://www.youtube.com/watch?v=TcN9BKFFSUk",
+      "title": "KGF chapter 3 full Hindi movie in AI ￼| #kgf #movie ",
+      "description": "",
+      "channelId": "UCHCEyFvpfsEjMoZyLimYy6g",
+      "channelTitle": "Sonu",
+      "thumbnail": "https://i.ytimg.com/vi/TcN9BKFFSUk/hqdefault.jpg",
+      "publishedAt": "2026-12-07T04:30:24Z",
+      "durationSeconds": 7880,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:32.429Z",
+      "lastSeenAt": "2026-12-08T09:41:32.429Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "44gKBw2ZDZI",
+      "url": "https://www.youtube.com/watch?v=44gKBw2ZDZI",
+      "title": "Adobe Premiere Pro 2027 Masterclass | Video Editing & New Updates | 13 Hours | Beginner to Advanced",
+      "description": "Master Adobe Premiere Pro 2027 with this FREE, 13+ hours complete video editing masterclass in Hindi/Urdu, designed for absolute beginners, content creators, YouTubers, freelancers, and aspiring professional video editors.\n\nThis comprehensive course covers 24 detailed chapters, taking you from basic video editing fundamentals to advanced professional editing techniques through practical demonstrations and real-world editing workflows.\n\nWhether you want to edit YouTube videos, Instagram Reels, cinematic videos, short films, commercials, or professional client projects, this masterclass will help you develop essential video editing skills.\n\n⏱️ Course Chapters & Timestamps:\n\n00:00:00 Introduction to Premiere Pro 2027 Masterclass\n00:04:35 Chapter 01 – Premiere Pro Interface, Workspace & Media Management\n00:45:17 Chapter 02 – Understanding Sequences & Sequence Settings\n01:15:32 Chapter 03 – Timeline Editing Essentials\n01:45:26 Chapter 04 – Advanced Trimming Tools & Editing Workflow\n02:14:27 Chapter 05 – Automate to Sequence\n02:39:19 Chapter 06 – Essential Clip Properties & Controls\n02:56:05 Chapter 07 – Mastering Video Effects & Transitions\n03:54:34 Chapter 08 – Using Markers Like a Professional Editor\n04:22:46 Chapter 09 – Track Matte Key & Creative Video Effects\n04:52:58 Chapter 10 – Graphics Masking with Shapes\n05:12:58 Chapter 11 – Speed Ramping & Time Remapping\n05:32:47 Chapter 12 – Keyframe Animation & Motion Effects\n06:03:51 Chapter 13 – Text, Titles, Graphics & Shapes\n06:36:53 Chapter 14 – Green Screen Editing & Chroma Key\n06:57:32 Chapter 15 – Advanced Masking Techniques & HSL Mask\n08:13:26 Chapter 16 – Auto Captions, Transcription & Reels Editing\n09:03:38 Chapter 17 – Audio Editing, Mixing & Sound Design\n09:38:22 Chapter 18 – Professional Editing Cuts: Hard, L, J & Match Cuts\n10:09:39 Chapter 19 – Nested Sequences, Linking & Grouping\n10:28:06 Chapter 20 – Color Correction, Color Grading & New Color Tools\n11:53:52 Chapter 21 – Multicam Editing Workflow\n12:21:34 Chapter 22 – Dynamic Link with Adobe After Effects\n12:29:09 Chapter 23 – Proxy Workflow for Smooth Video Editing\n12:38:47 Chapter 24 – Best Export Settings & Project Handover\n\n📥 Download Free Exercise Files for the Adobe Premiere Pro 2027 Full Course\nhttps://hammadsayed.com/digital-learning/courses/video-editing/adobe-premiere-pro-2027/#exercise-files\n\n🎓 Explore More 100% FREE Courses:\nhttps://www.youtube.com/@HammadSayed/courses\n\n🔔 Subscribe for More Free Masterclasses:\nhttps://www.youtube.com/@HammadSayed\n\nLearn professional creative and digital skills with Hammad Sayed. Subscribe to explore free courses in video editing, graphic designing, motion graphics, artificial intelligence, digital marketing, and much more.\n\nIf you find this masterclass helpful, please like the video, share it with your friends, and leave your feedback in the comments.\n\n#AdobePremierePro #PremierePro2027 #PremiereProMasterclass #VideoEditing #PremiereProFullCourse #VideoEditingCourse #PremiereProHindi #PremiereProUrdu #LearnVideoEditing #ColorGrading #HammadSayed",
+      "channelId": "UCvag1PoPmFLnI_WlVpOjSqA",
+      "channelTitle": "Hammad Sayed",
+      "thumbnail": "https://i.ytimg.com/vi/44gKBw2ZDZI/hqdefault.jpg",
+      "publishedAt": "2026-12-05T05:14:50Z",
+      "durationSeconds": 47081,
+      "matchedKeywords": [
+        "artificial intelligence hindi movie full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:32.429Z",
+      "lastSeenAt": "2026-12-08T09:41:32.429Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "IPIEcVFVi_0",
+      "url": "https://www.youtube.com/watch?v=IPIEcVFVi_0",
+      "title": "Blind Date Goes Wrong: An Educated Bricklayer In A Mercedes Benz And A Classy Lagos Girl",
+      "description": "What happens when a classy Lagos big girl goes on a blind date, only to discover that her date is the same bricklayer she humiliated just a few weeks earlier — and he is now driving a brand-new Mercedes-Benz?\n\nMarvellous, a Civil Engineering graduate, earns an honest living as a bricklayer despite his academic qualifications. Ridiculed, rejected and humiliated by a wealthy young woman who believes his profession makes him unworthy of her love, he refuses to let society's perception of his occupation define his future.\n\nBut when an unexpected opportunity allows him to demonstrate his intelligence, creativity and exceptional engineering skills, his life takes a remarkable turn. The same man who was once considered unworthy suddenly becomes the man everyone wants to associate with.\n\nAs ambition, corporate betrayal, jealousy, regret and unexpected romance intertwine, Marvellous discovers that genuine love is not determined by wealth, social class or material possessions.\n\n**THE EDUCATED BRICKLAYER** is a captivating Nollywood drama filled with emotional moments, humour, romance, suspense, unexpected twists and powerful life lessons.\n\nNever look down on anyone because of their present circumstances. Nobody knows how high the person they despise today may rise tomorrow.\n\nWatch until the end and let us know in the comment section: If you were Marvellous, would you give Victoria another chance?\n\nDon't forget to LIKE, COMMENT, SHARE and SUBSCRIBE to **AfriCinema AI Nollywood** for more captivating African stories.\n\n**DISCLAIMER:** This movie is entirely fictional and was produced using artificial intelligence tools. Any resemblance to actual persons, living or deceased, or real-life events is purely coincidental. All rights reserved. Unauthorized reproduction or redistribution is prohibited.\n\n#TheEducatedBricklayer #NollywoodMovies #AfricanMovies #NigerianMovies #BlindDateGoneWrong #LoveAndBetrayal #AfricanStories #LatestNollywoodMovies #AIMovies #AfriCinema",
+      "channelId": "UCJia481g08JqkYnHw-S6vYA",
+      "channelTitle": "AfriCinema",
+      "thumbnail": "https://i.ytimg.com/vi/IPIEcVFVi_0/hqdefault.jpg",
+      "publishedAt": "2026-12-07T07:14:41Z",
+      "durationSeconds": 6644,
+      "matchedKeywords": [
+        "कृत्रिम बुद्धिमत्ता फिल्म पूरी"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:32.429Z",
+      "lastSeenAt": "2026-12-08T09:41:32.429Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "6y-TeTmt2uo",
+      "url": "https://www.youtube.com/watch?v=6y-TeTmt2uo",
+      "title": "How to Make a Micro Drama with AI (Full Guide)🔥| Ai se hindi drama kaise banaye | ai video generator",
+      "description": "Ai se Free mein Micro Drama Kaise Banaye | How to Make Micro Drama with AI (Full Guide)🔥 Using Phone\n\nइस वीडियो में मैं आपको बताने वाली हूँ कि कैसे आप AI Tools का इस्तेमाल करके शानदार Micro Drama बना सकते हैं। बिना किसी महंगे कैमरे या प्रोफेशनल एडिटिंग स्किल्स के आप अपनी खुद की AI Love Story और Korean Style Drama तैयार कर सकते हैं।\nइस Tutorial में आपको Step-by-Step पूरा Process समझाया जाएगा, जिससे आप आसानी से AI Characters, Story, Images और Videos बनाना सीख सकते हैं।\n🎬 इस वीडियो में आप सीखेंगे:\nAI Micro Drama क्या होता है?\nKorean Style Micro Drama कैसे बनाएं?\nAI से Romantic Love Story कैसे बनाएं?\nAI से Story और Script कैसे लिखें?\nAI Character और Images कैसे Generate करें?\nAI Image to Video कैसे करें?\nAI Video में Dialogue कैसे Add करें?\nMobile से Full AI Drama कैसे बनाएं?\nFree AI Tools से Micro Drama Creation\nAI Drama को Edit करके Final Video कैसे बनाएं?\nअगर आप AI Video Creation, Korean Drama, AI Love Story और YouTube के लिए नई तरह की Videos बनाना चाहते हैं, तो यह Tutorial आपके लिए बहुत Helpful होने वाला है।\n❤️ वीडियो पसंद आए तो LIKE करें, चैनल को SUBSCRIBE करें और वीडियो को अपने दोस्तों के साथ SHARE जरूर करें।\n\nSubscribe for More AI Tutorials, AI Video Creation Tips & Free AI Tools!\n\n\n🔍 Topics Covered:-\n\nAI Micro Drama Creation\nKorean Style Micro Drama\nAI Romantic Love Story\nAI Story and Script Writing\nAI Character Generation\nAI Image Generation\nAI Image to Video\nAI Dialogue Generation\nAI Video Editing\nCreate AI Drama Using Mobile\nFree AI Video Making Tools\nComplete AI Micro Drama Tutorial\nmicro drama kaise banaye ai se\ncreate viral micro drama using ai\n\n\nTags:-\n\nAI Micro Drama, How to Make Micro Drama with AI, AI Micro Drama Tutorial, Make AI Drama for Free, Korean Style Micro Drama, AI Love Story, AI Romantic Story, AI Video Creation, AI Video Making, AI Video Generator, Create AI Video Using Phone, AI Video Editing, Free AI Tools, AI Story Generator, AI Image Generator, Image to Video AI, Korean Love Story, AI Short Film, AI Drama Making Tutorial, Mobile Se AI Video Kaise Banaye, AI Se Video Kaise Banaye, Micro Drama Kaise Banaye, AI Tutorial Hindi, Full Guide\n\n\nHow to create AI micro drama videos, AI micro drama video kaise banaye, Kuku TV jaisa AI video kaise banaye, Kuku TV style micro drama, AI video kaise banaye, AI se drama video kaise banaye, AI se serial kaise banaye, Google Flow AI video tutorial Hindi, ChatGPT AI video tutorial, AI story video kaise banaye, AI short film kaise banaye, AI cinematic video, AI web series kaise banaye, AI filmmaking tutorial, AI generated drama, 90 second AI video, AI video creation tutorial Hindi.\n\n\nHashtags:-\n\n#AIMicroDrama #MicroDrama #AIVideoCreation #KoreanDrama #AILoveStory #FreeAITools #shortdrama #AIStory #AIVideoGenerator #MobileVideoEditing #AITutorial #aisevideokaisebanaye",
+      "channelId": "UCLGey4rE0bVm6g-dKErCadg",
+      "channelTitle": "Barsha Trading",
+      "thumbnail": "https://i.ytimg.com/vi/6y-TeTmt2uo/hqdefault.jpg",
+      "publishedAt": "2026-12-07T07:18:28Z",
+      "durationSeconds": 2363,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:32.429Z",
+      "lastSeenAt": "2026-12-08T09:41:32.429Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "JMpMqdvOGGg",
+      "url": "https://www.youtube.com/watch?v=JMpMqdvOGGg",
+      "title": "भिखारी समझकर जिस बुढ़िया को खिलाया खाना, वही निकली करोड़पति की मालकिन! #hindistories",
+      "description": "भिखारी समझकर जिस बुढ़िया को खिलाया खाना, वही निकली करोड़पति की मालकिन! #hindistories\n\n\n\nपल्लवी एक गरीब लेकिन बड़े दिल वाली लड़की है। एक दिन हाईवे के किनारे बैठी एक भूखी, बेसहारा बुढ़िया को देखकर वह अपना टिफ़िन उसे दे देती है। लोग उस पर हँसते हैं, ताने मारते हैं — \"भिखारियों पर तरस खाने से पेट नहीं भरता!\"\nलेकिन कोई नहीं जानता था कि वह बेसहारा दिखने वाली औरत असल में कौन है… और उसका एक छोटा-सा एहसान पल्लवी की पूरी किस्मत बदल देगा।\n\nघमंडी लोगों की साज़िश, अपमान, आँसू, सच्चा प्यार और आख़िर में ऐसा इंसाफ़ — जिसे देखकर आपकी आँखें भर आएँगी।\nपूरी कहानी अंत तक ज़रूर देखिए।\n\n❤️ कहानी अच्छी लगे तो वीडियो को Like करें, अपने परिवार के साथ Share करें और चैनल को Subscribe ज़रूर करें।\n💬 पार्ट 2 देखना है तो कमेंट में सिर्फ़ \"पार्ट 2\" लिखिए।\n\nयह कहानी पूरी तरह काल्पनिक है और सिर्फ़ मनोरंजन व अच्छी सीख के लिए बनाई गई है।\n\n#HindiKahani #EmotionalStory #HindiStory #MoralStory #KathaSagar #गरीबकीकहानी #हिंदीकहानी #DardBhariKahani #FamilyDrama #SacchiNiyat\n\n\nhindi kahani, emotional hindi story, garib ladki ki kahani, budhiya ko khana khilaya, karodpati ki kahani, hindi moral story, dard bhari kahani, emotional kahani, garib aur amir ki kahani, hindi story, new hindi kahani, family drama hindi, saas bahu kahani, sacchi kahani, heart touching story hindi, motivational story hindi, ai drama story, katha sagar, हिंदी कहानी, भावुक कहानी, गरीब लड़की की कहानी, करोड़पति कहानी",
+      "channelId": "UCTM01jHPCr4G4jxy-gviveQ",
+      "channelTitle": "Katha Sagar",
+      "thumbnail": "https://i.ytimg.com/vi/JMpMqdvOGGg/hqdefault.jpg",
+      "publishedAt": "2026-12-01T13:39:42Z",
+      "durationSeconds": 5909,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-08T09:41:32.429Z",
+      "lastSeenAt": "2026-12-08T09:41:32.429Z",
+      "lastVerifiedAt": "2026-12-08T09:41:32.429Z",
       "unavailableAt": null
     }
   ]

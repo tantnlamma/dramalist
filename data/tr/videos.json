@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:00:31.433Z",
+  "generatedAt": "2026-12-08T09:42:04.519Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -35,7 +35,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:19.741Z",
       "lastSeenAt": "2026-10-15T10:29:19.741Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -55,7 +55,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:19.741Z",
       "lastSeenAt": "2026-10-15T10:29:19.741Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -133,7 +133,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:40.363Z",
       "lastSeenAt": "2026-10-28T03:50:40.363Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:05.095Z",
       "lastSeenAt": "2026-11-03T05:12:05.095Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:15:06.679Z",
       "lastSeenAt": "2026-11-08T04:15:06.679Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -189,11 +189,11 @@
         "yapay zeka bilim kurgu filmi full",
         "yapay zeka filmi full"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-10T05:50:49.039Z",
       "lastSeenAt": "2026-11-10T05:50:49.039Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
+      "unavailableAt": "2026-12-08T09:42:04.519Z"
     },
     {
       "videoId": "xZ-lYfRwk4o",
@@ -268,7 +268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:29.772Z",
       "lastSeenAt": "2026-11-27T06:33:29.772Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -287,7 +287,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:05.023Z",
       "lastSeenAt": "2026-11-29T05:27:05.023Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -344,7 +344,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:25.634Z",
       "lastSeenAt": "2026-12-03T23:35:25.634Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     },
     {
@@ -356,14 +356,14 @@
       "channelTitle": "Harun CAN",
       "thumbnail": "https://i.ytimg.com/vi/qEwNYy3jKvY/hqdefault.jpg",
       "publishedAt": "2026-12-05T22:44:29Z",
-      "durationSeconds": 14712,
+      "durationSeconds": 14492,
       "matchedKeywords": [
         "yapay zeka drama filmi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:31.433Z",
       "lastSeenAt": "2026-12-07T06:00:31.433Z",
-      "lastVerifiedAt": "2026-12-07T06:00:31.433Z",
+      "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
       "unavailableAt": null
     }
   ]
