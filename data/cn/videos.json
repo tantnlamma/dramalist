@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:41:45.512Z",
+  "generatedAt": "2026-12-09T09:27:16.872Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -725,7 +725,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -3089,11 +3089,11 @@
       "matchedKeywords": [
         "人工智能 剧情电影"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-17T06:22:40.526Z",
       "lastSeenAt": "2026-11-17T06:22:40.526Z",
-      "lastVerifiedAt": "2026-11-17T06:22:40.526Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
+      "unavailableAt": "2026-12-09T09:27:16.872Z"
     },
     {
       "videoId": "TPRyeGvLGNw",
@@ -3168,7 +3168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -3374,11 +3374,11 @@
       "matchedKeywords": [
         "人工智能 电影 完整版"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
+      "unavailableAt": "2026-12-09T09:27:16.872Z"
     },
     {
       "videoId": "WWLGdqJA2Gg",
@@ -3394,11 +3394,11 @@
         "AI 科幻电影 完整版",
         "人工智能 电影 完整版"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
+      "unavailableAt": "2026-12-09T09:27:16.872Z"
     },
     {
       "videoId": "eWlME74RRwY",
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -3587,7 +3587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4024,7 +4024,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:45.054Z",
       "lastSeenAt": "2026-12-06T05:39:45.054Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4043,7 +4043,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:45.054Z",
       "lastSeenAt": "2026-12-06T05:39:45.054Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4062,7 +4062,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4081,7 +4081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4100,7 +4100,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4119,7 +4119,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4138,7 +4138,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4157,7 +4157,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4176,7 +4176,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4195,7 +4195,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     },
     {
@@ -4214,7 +4214,26 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-08T09:41:45.512Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "bvXyhEMPeYI",
+      "url": "https://www.youtube.com/watch?v=bvXyhEMPeYI",
+      "title": "🔥《弥寿计划》第一季完整版一口气观看！",
+      "description": "🔥 《弥寿计划 I》｜AI科幻叙事长片正式上线！\n\n全新世界观，融合科幻、怪兽、诡异生命体、未知生物与变异生物，开启一场充满未知的冒险！\n\n此次登场的四名战队成员，编号分别为01、03、05及00（编号0135）。而02与04号早已神秘消失，她们的档案也正在被封存……\n\n神秘的「弥寿质」，是一种诞生于怪兽脑部神经核中的蓝色发光原液，经过提炼后能够延长人类寿命。每只怪兽所产生的弥寿质，最多可延续50年的寿命。\n\n为了争夺这一珍贵物质，联合部署最高层与地下黑党展开了暗中博弈。\n\n当怪兽成为人类追求长生的资源，这场灾难究竟是自然变异，还是一场蓄谋已久的人为阴谋？\n\n━━━━━━━━━━━━━━━━━━\n\n🔥 The MISHOU Project I | AI Sci-Fi Feature Film\n\nEnter a brand-new universe of mysterious creatures, monstrous mutations, and unimaginable biological horrors.\n\nFour squad members emerge, while the missing members, No. 02 and No. 04, remain shrouded in mystery, their records being sealed away.\n\nA mysterious glowing blue substance extracted from the neural cores of monsters holds the power to extend human life by up to 50 years. Its discovery sparks a dangerous struggle between powerful authorities and underground factions.\n\nAre these monstrous mutations a natural disaster… or the result of a carefully engineered conspiracy?\n\n❤️ Like, comment, and subscribe for more AI cinematic stories!\n\n#弥寿计划 #AI电影 #AI长片 #科幻电影 #怪兽 #未知生物 #变异生物 #科幻悬疑 #AIFilm #SciFi #MonsterMovie #CreatureHorror #AICinema #ScienceFiction",
+      "channelId": "UCm2sOJ0CwlZK_ba4T3dWr9w",
+      "channelTitle": "AI Story Time",
+      "thumbnail": "https://i.ytimg.com/vi/bvXyhEMPeYI/hqdefault.jpg",
+      "publishedAt": "2026-12-09T09:21:30Z",
+      "durationSeconds": 4754,
+      "matchedKeywords": [
+        "AI 科幻电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-09T09:27:16.872Z",
+      "lastSeenAt": "2026-12-09T09:27:16.872Z",
+      "lastVerifiedAt": "2026-12-09T09:27:16.872Z",
       "unavailableAt": null
     }
   ]

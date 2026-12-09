@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:42:01.607Z",
+  "generatedAt": "2026-12-09T09:27:32.184Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -34,7 +34,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -53,7 +53,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -69,11 +69,11 @@
       "matchedKeywords": [
         "Android Drama Film komplett"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-15T10:29:17.706Z",
       "lastSeenAt": "2026-10-15T10:29:17.706Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
+      "unavailableAt": "2026-12-09T09:27:32.184Z"
     },
     {
       "videoId": "_XkUWOZtT2o",
@@ -262,7 +262,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:28.750Z",
       "lastSeenAt": "2026-10-22T03:08:28.750Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -301,7 +301,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -320,7 +320,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:13:01.160Z",
       "lastSeenAt": "2026-10-30T04:13:01.160Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -339,7 +339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:11.514Z",
       "lastSeenAt": "2026-11-01T04:09:11.514Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -396,7 +396,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -415,7 +415,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -472,7 +472,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:22.962Z",
       "lastSeenAt": "2026-11-04T04:42:22.962Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -510,7 +510,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -529,7 +529,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -548,7 +548,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -567,7 +567,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -587,7 +587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:52.524Z",
       "lastSeenAt": "2026-11-18T05:47:52.524Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -663,7 +663,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:16.595Z",
       "lastSeenAt": "2026-11-21T05:29:16.595Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -701,7 +701,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -796,7 +796,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:21.562Z",
       "lastSeenAt": "2026-12-01T14:05:21.562Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -834,7 +834,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:46.496Z",
       "lastSeenAt": "2026-12-04T12:49:46.496Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     },
     {
@@ -872,7 +872,26 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:02.175Z",
       "lastSeenAt": "2026-12-06T05:40:02.175Z",
-      "lastVerifiedAt": "2026-12-08T09:42:01.607Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "uf2_GoAmu-c",
+      "url": "https://www.youtube.com/watch?v=uf2_GoAmu-c",
+      "title": "Ghamand - Full Movie - Uttar Kumar Ki Film | Haryanvi Comedy | New Movie | Uttar Kumar Movie 2026",
+      "description": "#UttarKumarMovie #uttarkumarnewmovie #newharyanvimovie #dhakadchora \n\nGhamand - Full Movie - Uttar Kumar Ki Film | Haryanvi Comedy | New Movie | Uttar Kumar Movie 2026 \n\nSubscribe Our Channel : http://surl.li/cnkjc\n\nConnect with us on :\n\nCompany Contact No : +917042509060\nemail id: navharyanvi@gmail.com\n\nLike Us on Facebook :- \nhttps://www.facebook.com/navharyanvi\n\nFollow Us on Instagram :- \nhttps://www.instagram.com/navharyanvi\n\nTweet Us On :-\nhttps://twitter.com/HaryanviNav \n\n#Ghamand #GhamandFullMovie #UttarKumar #UttarKumarFilm #UttarKumarMovie #HaryanviMovie #HaryanviComedy #HaryanviFilm #HaryanviCinema #HaryanviNewMovie #NewHaryanviMovie #HaryanviComedyMovie #HaryanviEntertainment #HaryanviDesiComedy #DesiComedy #HaryanviCulture #UttarKumarComedy #UttarKumarNewMovie #GhamandMovie2026 #NewMovie2026 #HaryanviMovie2026 #HaryanviDrama #FullMovie #HaryanviHits #HaryanviSongs #HaryanviVideo #Haryana #Haryanvi कलाकार #TrendingMovie #ViralVideo #NewRelease\n\nuttar kumar new movie,\nuttar kumar new movie 2026,\nuttar kumar new movie 2025,\nuttar kumar new movie happy,\nuttar kumar new movie 2025 latest,\nuttar kumar new movie raja,\nuttar kumar new movie dhakad chhora,\nuttar kumar new movie sath part 3,\nuttar kumar new movie 2025 full hd,\nuttar kumar new movie nikamma,\nuttar kumar new movie nikhdoo,\nuttar kumar new movie akad,\nuttar kumar new movie asar,\nuttar kumar new movie all,\nuttar kumar new movie alajh palajh,\nuttar kumar new movie aasra,\nuttar kumar new movie akad 2,\nuttar kumar new movie asha,\nuttar kumar new movie asar 2,\nuttar kumar new movie adarsh,\nuttar kumar new movie aafat,\nakad uttar kumar new movie,\nall uttar kumar new movie,\naulad uttar kumar new movie,\naakhri arji uttar kumar new movie,\naasra uttar kumar new movie,\nuttar kumar aur kavita joshi ki new movie,\nuttar kumar new movie kab aayegi,\nuttar kumar new movie bhola,\nuttar kumar new movie barfi,\nuttar kumar new movie besabar,\nuttar kumar new movie bangla,\nuttar kumar new movie bhavya,\nuttar kumar new movie baap,\nuttar kumar new movie bada bhai,\nuttar kumar new movie bada,\nuttar kumar new movie bhalu,\nuttar kumar new movie bharosa,\nkavita joshi new movie,\nkavita joshi new movie 2026,\nkavita joshi new movie 2024,\nkavita joshi new movie 2020,\nkavita joshi new movie 2023,\nuttar kumar kavita joshi new movie,\nuttar kumar vs kavita joshi new movie,\npratap dhama kavita joshi new movie,\nuttar kumar aur kavita joshi new movie,\ndhakad chhora kavita joshi new movie,\nkavita joshi new movie 2025,\nkavita joshi movie asha,\nkavita joshi movies all,\nkavita joshi aditya rathi new movie,\nuttar kumar and kavita joshi new movie,\nuttar kumar and kavita joshi new movie 2022,\nuttar kumar aur kavita joshi ki new movie 2025,\nkavita joshi new film,\nuttar kumar aur kavita joshi ki new movie,\nuttar kumar aur kavita joshi ki new movie 2026,\nmovie kavita joshi uttar kumar,\ndhakad chhora kavita joshi ki new movie,\nuttar kumar dhakad chhora new movie kavita joshi,\ndhakad chhora new movie kavita joshi,\nkavita joshi movie durga,\nkavita joshi movie dehati,\nkavita joshi ki movie nai,\nnew movie dakar chora,\nuttar kumar & kavita joshi new movie,\nkavita joshi movie geeta,\nkavita joshi new haryanvi movie,\nuttar kumar kavita joshi new haryanvi movie,\nuttar kumar kavita joshi ki new haryanvi movie,\nnew haryanvi movie uttar kumar kavita joshi,\nkavita joshi movie jeet,\nkavita joshi new movie uttar kumar,\nkavita joshi ki new movie,\nkavita joshi ki new movie 2026,\nuttar kumar kavita joshi ki new movie,\nuttar kumar kavita joshi ki new movie 2026,\nutterly kumar new movie kavita joshi,\nuttar kumar new movie 2023 kavita joshi,\nuttar kumar new movie kavita joshi ke sath,\nnew natak uttar kumar,\nnew movie manoj ki,\nuttar kumar or kavita joshi new movie,\nuttar kumar or kavita joshi ki new movie,\nkavita joshi movie police wali,\nuttar kumar new movie kavita joshi police wali,\nuttar kumar new movie kavita joshi pakad,\nkavita joshi ki movie,\nnew movie rajlaxmi,\nnew movie uttar kumar,\nnew movie mannu ki,\nkavita joshi movie song,\nuttar kumar ki new movie kavita joshi ke sath,\nkavita joshi movie uttar kumar,\nkavita joshi movie uttar kumar ki,\nuttam kumar kavita joshi new movie,\nuttar kumar kavita joshi new movie 2026,\nuttar kumar new movie with kavita joshi,\nfirst movie uttar kumar,\nkavita joshi movie 2026,\nuttar kumar new movie 2022 kavita joshi,\nuttar kumar new movie katto,\nfull movie uttar kumar,\nnew full movie uttar kumar,\nnew new movie uttar kumar,",
+      "channelId": "UCJvms0hYjQPuL_ctQypFBrg",
+      "channelTitle": "Uttar Kumar Official",
+      "thumbnail": "https://i.ytimg.com/vi/uf2_GoAmu-c/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:45:22Z",
+      "durationSeconds": 7944,
+      "matchedKeywords": [
+        "künstliche Intelligenz Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-09T09:27:32.184Z",
+      "lastSeenAt": "2026-12-09T09:27:32.184Z",
+      "lastVerifiedAt": "2026-12-09T09:27:32.184Z",
       "unavailableAt": null
     }
   ]
