@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:27:23.360Z",
+  "generatedAt": "2026-12-10T12:49:42.584Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -518,7 +518,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -652,7 +652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -671,7 +671,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -766,7 +766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -786,7 +786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -843,7 +843,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1071,7 +1071,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1109,7 +1109,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:06.794Z",
       "lastSeenAt": "2026-11-21T05:29:06.794Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1147,7 +1147,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1243,7 +1243,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1319,7 +1319,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1338,7 +1338,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1358,7 +1358,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1377,7 +1377,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:12.114Z",
       "lastSeenAt": "2026-12-02T19:57:12.114Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1440,8 +1440,8 @@
     {
       "videoId": "d0cjBOAs8bM",
       "url": "https://www.youtube.com/watch?v=d0cjBOAs8bM",
-      "title": "O Caçador da Coroa - A Bruxa da mina - Filme Completo em Português",
-      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
+      "title": "Meu Melhor Amigo Me Vendeu Para a Bruxa | FILME COMPLETO",
+      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\n🐺 NOVO FILME QUINTA (10/12) ÀS 12H: O FILHO QUE ENTERRARAM, terror de lobisomem. Se inscreva e ative o sininho para ver primeiro.\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
       "channelId": "UCnwf8TU3iH3k73TZ2ftdQRw",
       "channelTitle": "Igor Piacini Tv",
       "thumbnail": "https://i.ytimg.com/vi/d0cjBOAs8bM/hqdefault.jpg",
@@ -1453,7 +1453,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1472,7 +1472,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1529,7 +1529,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1548,13 +1548,13 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:52.446Z",
       "lastSeenAt": "2026-12-08T09:41:52.446Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
       "videoId": "1QAIzNPT_Yk",
       "url": "https://www.youtube.com/watch?v=1QAIzNPT_Yk",
-      "title": "O Papai Noel do Corredor B | Filme de Natal Completo Dublado (2026)",
+      "title": "\"Papai Noel, Eu Quero Um Pai Pra Casar Com a Minha Mãe\" | Filme de Natal Completo Dublado (2026)",
       "description": "Uma menina senta no colo do Papai Noel do shopping e faz um pedido: \"Eu quero um pai pra mim. Pra casar com a minha mãe.\"\nO que ela não sabe é que, debaixo da barba, está o milionário que vai fechar a lojinha de doces da mãe dela.\n\nO Papai Noel do Corredor B é um filme de Natal completo, em português, sobre gentileza, segundas chances e um caderno de pedidos guardado há 31 anos.\n\nE você, o que pediria ao Papai Noel? Conta aqui nos comentários.\n\nCapítulos\n0:00 O pedido\n1:24 Três dias antes\n10:12 O Papai Noel de relógio suíço\n17:22 A assistente\n24:19 Ela recusa\n28:31 O moço do terno\n34:20 O caderno\n38:13 Regra dois\n42:59 Ceia da firma\n50:10 A verdade errada\n56:59 O trono vazio\n61:37 Cláusula 14.3\n67:02 O conselho\n71:53 A mesma página\n77:55 Um ano depois\n\nEsta é uma obra de ficção feita com inteligência artificial. Personagens, lugares e acontecimentos são inventados; qualquer semelhança com pessoas reais é coincidência.\n\n#filmedenatal #filmecompleto #filmedublado",
       "channelId": "UCZtCW5vcJX4HgPDN0AWug8Q",
       "channelTitle": "Sessão Aconchego",
@@ -1586,7 +1586,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:23.360Z",
       "lastSeenAt": "2026-12-09T09:27:23.360Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     },
     {
@@ -1605,7 +1605,64 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:23.360Z",
       "lastSeenAt": "2026-12-09T09:27:23.360Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "E7E1zE_OvTc",
+      "url": "https://www.youtube.com/watch?v=E7E1zE_OvTc",
+      "title": "Nove Babás Desistiram Do Milionário Viúvo. A Décima Ficou... | FILME COMPLETO",
+      "description": "Nove babás passaram por aquela mansão em Gramado. Todas foram embora antes do Natal.\n\nFernando, um empresário viúvo, proibiu árvore, música e festa desde que perdeu a esposa. Alice, de seis anos, escreve toda noite uma carta pra mãe e espera que ela volte na véspera de Natal. Até que Débora, uma moça que trabalhava de Mamãe Noel no shopping, aceita o emprego que ninguém aguentava.\n\nUma árvore pequenininha no sótão, uma correntinha com estrela de prata e um advogado que sabe demais. Neste Natal, alguém vai ficar.\n\n⏱️ Capítulos:\n00:00 Nove babás desistiram\n00:30 A Mamãe Noel demitida\n05:30 As cinco regras\n10:52 A árvore escondida\n15:26 As cartas da caixa azul\n19:24 O papai voltou pra casa\n24:42 A acusação\n29:17 A noite de Natal\n33:43 Para sempre\n\n🎬 Filme completo dublado em português. História de ficção, com personagens e cenas criados com inteligência artificial.\n\nSe essa história tocou seu coração, deixe seu like, se inscreva no canal e conte nos comentários: de onde você está assistindo?\n\n#filmecompleto #natal #filmedenatal #historiasemocionantes #babá #milionário",
+      "channelId": "UCueZxxljIzbU2yBDusJJpJw",
+      "channelTitle": "Ela Ficou - Filmes",
+      "thumbnail": "https://i.ytimg.com/vi/E7E1zE_OvTc/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:50:47Z",
+      "durationSeconds": 2246,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:42.584Z",
+      "lastSeenAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "_lx7V7t9Q5M",
+      "url": "https://www.youtube.com/watch?v=_lx7V7t9Q5M",
+      "title": "DJANGO: ALGUMAS DÍVIDAS não se pagam com dinheiro | Faroeste Completo Dublado em Português",
+      "description": "Passaram-se vinte anos. Manuel Vasquez finalmente encontra o homem que destruiu sua família... e a vingança chega vazia. Enquanto isso, Django, um pistoleiro solitário, cavalga na direção dele por causa de uma mulher que não voltou. Um faroeste de vingança, culpa e despedida.\n\nNeste filme:\n• O cerco à fazenda e a confissão que ninguém queria ouvir\n• O aviso de que Django está vivo\n• O pistoleiro, o fiel Fidelio e a promessa de Mijanou\n• O duelo ao amanhecer no pátio\n• A estrada, o deserto e o fade para o preto\n\n⏱️ CAPÍTULOS\n0:00 Vinte anos de ódio\n3:00 O cerco à fazenda de Mendoza\n7:00 \"Era só negócio\"\n10:00 O aviso: Django está vivo\n13:00 O pistoleiro e Fidelio\n17:00 Mijanou\n21:00 O portão ao amanhecer\n24:00 O duelo no pátio\n27:00 \"Deixa pra lá\"\n29:00 A estrada e o deserto\n\n💬 Para você: a vingança de Manuel valeu a pena? E Django, fez a escolha certa? Conta nos comentários.\n\n🤖 SOBRE ESTE VÍDEO\nFilme de faroeste dublado em português, com imagens e vozes criadas com inteligência artificial. Todas as cenas são ficcionais.\n\nInscreva-se no Faroeste Selvagem para mais faroestes completos dublados.\n\n#FaroesteCompleto #FaroesteDublado #Django #FaroesteSelvagem #FilmeDeFaroeste\n\n© Faroeste Selvagem. Todos os direitos reservados.",
+      "channelId": "UCjinyf9WhdSDiqj7Y3NW3hA",
+      "channelTitle": "Faroeste Selvagem",
+      "thumbnail": "https://i.ytimg.com/vi/_lx7V7t9Q5M/hqdefault.jpg",
+      "publishedAt": "2026-12-09T19:43:21Z",
+      "durationSeconds": 1813,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:42.584Z",
+      "lastSeenAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "TH6U-8bprCs",
+      "url": "https://www.youtube.com/watch?v=TH6U-8bprCs",
+      "title": "🍿 PÂNICO NA FLORESTA DOS CANIBAIS! Messi, Neymar e CR7 (Filme Completo)",
+      "description": "🌲 O QUE ERA PARA SER UMA SIMPLES VIAGEM SE TRANSFORMOU EM UM PESADELO!\n\nMessi, Cristiano Ronaldo, Neymar, Haaland, Mbappé e Lamine Yamal acabam presos em uma floresta dominada por uma misteriosa família de canibais!\n\nCercados de armadilhas e sem comunicação, os craques precisam lutar pela própria sobrevivência. Cada passo pode ser o último... 😱\n\n🔥 Um filme completo de ação, terror, suspense, pancadaria, humor e reviravoltas surpreendentes!\n\n🍿 Assista até o final e descubra quem conseguirá sobreviver!\n\n🎬 PRODUÇÃO ORIGINAL E OFICIAL DO FOOTFLASH89\n\nEste conteúdo foi criado, desenvolvido, dirigido e editado por mim, criador do canal Footflash89, com auxílio de inteligência artificial.\n\n⚠️ AVISO DE FICÇÃO: Este filme é uma obra totalmente fictícia. Os acontecimentos, diálogos e situações foram inventados exclusivamente para entretenimento. O conteúdo não representa acontecimentos reais e não possui vínculo oficial com os jogadores retratados.\n\n🔒 Não autorizo a cópia ou republicação integral deste conteúdo sem minha permissão.\n\n❤️ Deixe seu like e inscreva-se no canal para acompanhar nossas próximas produções!\n\n#Footflash89 #Messi #Neymar #CristianoRonaldo #Haaland #Mbappe #Yamal #Canibais #Terror #FilmeCompleto #Animação #Futebol",
+      "channelId": "UC4QrKf2IR8JWUoIKZ5SCRoA",
+      "channelTitle": "FootFlash ⚡",
+      "thumbnail": "https://i.ytimg.com/vi/TH6U-8bprCs/hqdefault.jpg",
+      "publishedAt": "2026-12-08T21:42:16Z",
+      "durationSeconds": 3425,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:42.584Z",
+      "lastSeenAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:27:36.263Z",
+  "generatedAt": "2026-12-10T12:49:56.322Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -1424,7 +1424,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -1728,7 +1728,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2451,7 +2451,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2470,7 +2470,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2641,7 +2641,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2660,7 +2660,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2736,7 +2736,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2756,7 +2756,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:50.673Z",
       "lastSeenAt": "2026-11-20T05:35:50.673Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -2966,7 +2966,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:56.138Z",
       "lastSeenAt": "2026-11-22T04:54:56.138Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3023,7 +3023,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3270,7 +3270,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3289,7 +3289,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3403,7 +3403,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3460,7 +3460,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3479,7 +3479,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3612,7 +3612,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3669,7 +3669,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3707,7 +3707,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3726,7 +3726,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-07T06:00:33.745Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3859,7 +3859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:52.598Z",
       "lastSeenAt": "2026-12-04T12:49:52.598Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3897,7 +3897,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:06.870Z",
       "lastSeenAt": "2026-12-06T05:40:06.870Z",
-      "lastVerifiedAt": "2026-12-06T05:40:06.870Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3916,7 +3916,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:06.870Z",
       "lastSeenAt": "2026-12-06T05:40:06.870Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -3954,7 +3954,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-07T06:00:33.745Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -4011,7 +4011,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -4030,7 +4030,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -4049,7 +4049,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -4106,7 +4106,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     },
     {
@@ -4125,7 +4125,102 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:36.263Z",
       "lastSeenAt": "2026-12-09T09:27:36.263Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "yFzJP5BQclc",
+      "url": "https://www.youtube.com/watch?v=yFzJP5BQclc",
+      "title": "Mission Pandora: First Snow. A New Year Fantasy | Full AI Sci-Fi Movie",
+      "description": "The ark Pandora is flying through deep space, and the crew decide to celebrate the first snow on board. The old robots are ordered to build a winter park, and the party gets a few guests nobody was expecting.\n\nA surreal New Year fantasy based on the Mission Pandora series.\n\n0:00 Prologue\n2:55 The big meeting\n5:42 The robots watch the recording\n7:17 Hana's cabin\n9:04 The warehouse and the build\n14:14 The plan from the flash drive\n15:09 The forge\n16:09 Practice on the ice\n17:20 The figure skater\n20:08 The party begins\n24:04 The duet\n27:36 The DJs\n30:14 The teams come out\n31:28 Hockey\n34:30 After the party\n37:24 Grandpa goes fishing\n37:55 The alien ship\n38:25 Finale\n\nMusic from the film, 15 MP3 tracks — listen and download: https://drive.google.com/drive/folders/1TJUa3rDepFJbVaRFPZY0_awbxbQwISDM\n\nThe visuals and audio in this video were generated with artificial intelligence.",
+      "channelId": "UCNJXg4qt2kp53fzx-4xZOdQ",
+      "channelTitle": "Mission Pandora",
+      "thumbnail": "https://i.ytimg.com/vi/yFzJP5BQclc/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:27:28Z",
+      "durationSeconds": 2319,
+      "matchedKeywords": [
+        "film fiksi ilmiah AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:56.322Z",
+      "lastSeenAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "pwrEJL23fbw",
+      "url": "https://www.youtube.com/watch?v=pwrEJL23fbw",
+      "title": "BARIKA (Full Zimbabwean Ai Movie)",
+      "description": "BARIKA (Full Zimbabwean Ai Movie)",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/pwrEJL23fbw/hqdefault.jpg",
+      "publishedAt": "2026-12-09T06:27:03Z",
+      "durationSeconds": 5260,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:56.322Z",
+      "lastSeenAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "JmpLsPP5GL4",
+      "url": "https://www.youtube.com/watch?v=JmpLsPP5GL4",
+      "title": "The Wrong Merman, the Right Mate#drama#ai#ShortMax",
+      "description": "Watch more episodes! 👇\n🔗 Click here:\nhttps://cps-front.shorttv.live/app-api/sp/new/20261208nDSbjibbKi\n📱 Or open ShortMax\n🔍 Search: gyr14978\nHazel Bennett thought her assigned merman mate would finally give her a family. Instead, Caspian flinches at her touch, avoids her eyes, and fills his workbook with three devastating words: “I hate Hazel.” Then the Shifter Registry calls. There’s been a mistake—Caspian was meant for a wealthy beauty, and Hazel’s real mate is waiting. Heartbroken, Hazel decides to let him go. But the moment she tells Caspian she’s sending him back, the\n\n#BillionaireRomance #HiddenIdentity #RevengeDrama #StrongFemaleLead #ShortDrama\n\nChannel Statement:\nThis channel publishes officially licensed mini dramas for entertainment purposes. All stories are fictional, and we support the original creators and copyright holders.",
+      "channelId": "UCqkQNIxLtHlP9bAVnQJ-_lQ",
+      "channelTitle": "映画ネコ クラッカー",
+      "thumbnail": "https://i.ytimg.com/vi/JmpLsPP5GL4/hqdefault.jpg",
+      "publishedAt": "2026-12-08T03:01:04Z",
+      "durationSeconds": 4301,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:56.322Z",
+      "lastSeenAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "xMhcBafZp_8",
+      "url": "https://www.youtube.com/watch?v=xMhcBafZp_8",
+      "title": "Always You - Ai drama",
+      "description": "Hey friends, this film holds a place in my heart. As someone who has been in a relationship that was emotionally abusive. \nAbuse isn’t always physical!! \n\nI want to to say, leaving doesn’t mean you’ve failed. It means you are strong. \n\nYOU ARE NOT ALONE. \n\nHelp is available.\n\nNational Domestic Violence Hotline (U.S.)\n\nCall: 1-800-799-SAFE (7233)\n\nText: START to 88788\n\nVisit: www.thehotline.org\n\nFree, confidential support is available 24/7.\n\nIf you are in immediate danger, call 911.\n\n*disclaimer: this film is Ai generated. These are not real people. There may be some inconsistencies in the film due to the generation.",
+      "channelId": "UCUa3e-cLfC7OsRI-3Q0DDHw",
+      "channelTitle": "Caitlin",
+      "thumbnail": "https://i.ytimg.com/vi/xMhcBafZp_8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T15:58:25Z",
+      "durationSeconds": 3296,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:56.322Z",
+      "lastSeenAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "mlqOp3K0zxI",
+      "url": "https://www.youtube.com/watch?v=mlqOp3K0zxI",
+      "title": "TU Haan Kar Ya Na kar | Soul Met Love Story#ai #aivideo #aicinematic #aistories ",
+      "description": "",
+      "channelId": "UC1J-CWneuvXDWl0wzouAf5g",
+      "channelTitle": "I Tel CineFlix",
+      "thumbnail": "https://i.ytimg.com/vi/mlqOp3K0zxI/hqdefault.jpg",
+      "publishedAt": "2026-12-05T11:10:46Z",
+      "durationSeconds": 2048,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:56.322Z",
+      "lastSeenAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
       "unavailableAt": null
     }
   ]

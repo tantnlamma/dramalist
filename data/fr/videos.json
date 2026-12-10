@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:27:27.735Z",
+  "generatedAt": "2026-12-10T12:49:47.004Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -301,7 +301,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -320,7 +320,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -378,7 +378,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -397,7 +397,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -416,7 +416,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -437,7 +437,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:53:03.073Z",
       "lastSeenAt": "2026-10-18T02:53:03.073Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -762,7 +762,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:58.897Z",
       "lastSeenAt": "2026-10-20T03:14:58.897Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1049,11 +1049,11 @@
         "drame IA film complet",
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-22T03:08:24.073Z",
       "lastSeenAt": "2026-10-22T03:08:24.073Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
+      "unavailableAt": "2026-12-10T12:49:47.004Z"
     },
     {
       "videoId": "HBYnB0XlQ1s",
@@ -1128,7 +1128,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:58.281Z",
       "lastSeenAt": "2026-10-23T03:13:58.281Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:10.144Z",
       "lastSeenAt": "2026-10-24T03:08:10.144Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1285,7 +1285,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:03:02.619Z",
       "lastSeenAt": "2026-10-25T03:03:02.619Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1363,7 +1363,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1420,7 +1420,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1479,7 +1479,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:34:06.549Z",
       "lastSeenAt": "2026-10-27T03:34:06.549Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1521,7 +1521,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1579,7 +1579,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -1807,11 +1807,11 @@
       "matchedKeywords": [
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-31T03:54:57.448Z",
       "lastSeenAt": "2026-10-31T03:54:57.448Z",
-      "lastVerifiedAt": "2026-11-29T05:26:57.338Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
+      "unavailableAt": "2026-12-10T12:49:47.004Z"
     },
     {
       "videoId": "2zUhg3UKQEo",
@@ -2039,7 +2039,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:57:00.164Z",
       "lastSeenAt": "2026-11-06T04:57:00.164Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -2464,7 +2464,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:54.890Z",
       "lastSeenAt": "2026-11-11T04:32:54.890Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -2503,7 +2503,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:05.235Z",
       "lastSeenAt": "2026-11-12T05:38:05.235Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -2580,7 +2580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -2599,7 +2599,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -2676,7 +2676,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:00.709Z",
       "lastSeenAt": "2026-11-15T04:40:00.709Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3062,7 +3062,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:11.521Z",
       "lastSeenAt": "2026-11-21T05:29:11.521Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:46.198Z",
       "lastSeenAt": "2026-11-22T04:54:46.198Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3330,7 +3330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3427,7 +3427,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:12.435Z",
       "lastSeenAt": "2026-11-26T06:42:12.435Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3466,7 +3466,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:12.435Z",
       "lastSeenAt": "2026-11-26T06:42:12.435Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3524,7 +3524,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3544,7 +3544,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3946,7 +3946,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:16.913Z",
       "lastSeenAt": "2026-12-02T19:57:16.913Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -3965,7 +3965,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:16.913Z",
       "lastSeenAt": "2026-12-02T19:57:16.913Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4022,7 +4022,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:16.949Z",
       "lastSeenAt": "2026-12-03T23:35:16.949Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4060,7 +4060,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:16.949Z",
       "lastSeenAt": "2026-12-03T23:35:16.949Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4079,7 +4079,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:16.949Z",
       "lastSeenAt": "2026-12-03T23:35:16.949Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4136,7 +4136,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4156,7 +4156,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4175,7 +4175,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4195,7 +4195,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4214,7 +4214,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4233,7 +4233,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4252,14 +4252,14 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
       "videoId": "YFBn_cWi8lI",
       "url": "https://www.youtube.com/watch?v=YFBn_cWi8lI",
       "title": "RAVAGEURS — Film de science-fiction complet (4K)",
-      "description": "La base lunaire LUNA HAB-01 ne répond plus.\nDerrière Mars, les télescopes repèrent une structure géante dont personne ne voit la fin.\n\nIls ne viennent pas pour conquérir. Comme une nuée de criquets, ils passent de planète en planète, prennent tout… et repartent.\n\nFace à eux, des gens qui ne se connaissent pas, aux quatre coins du monde. Un magnat de l'espace. Des astronomes au bout du monde. Des pilotes de chasse. Un Président qui doit choisir. Et deux inconnus qui en savent beaucoup plus qu'ils ne le disent.\n\nQuand toutes les armes de la Terre ont échoué, il ne reste qu'une dernière carte.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎬 Un film réalisé par Michaël Riccardi\n\nRavageurs est un film indépendant, fait seul, de l'écriture au montage, en trois mois.\nPlus de la moitié des scènes ont d'abord été mises en scène en 3D dans Blender : chaque caméra, chaque déplacement a été placé à la main, avant de diriger l'image avec l'intelligence artificielle. La 3D ne se voit pas à l'écran, elle sert à orchestrer la scène.\n\n🛠️ Outils : Blender, Seedance, After Effects, Premiere Pro, Suno, ElevenLabs, Topaz (4K)\n\n🎞️ Format cinéma scope — 4K\n\nSi le film vous a plu, un pouce, un commentaire ou un partage aide énormément un film indépendant à exister. Merci !\n\n-------------------------------------------------------------------------------\n\nSITE INTERNET   --- COLORMAX \n\n🎬 Vous avez aimé Ravageurs ? Retrouvez mes films, mes clips et mon univers créatif sur COLORMAX :\n👉 https://cinemax123.pages-perso.free.fr/\n\nGardez le site dans vos favoris pour découvrir mes prochaines créations. Et si mon travail vous plaît, partager le lien est un beau coup de pouce à un créateur indépendant. Merci ! 🙏\n\n-------------------------------------------------------------------------------\n\n\n#Ravageurs #SciFi #FilmComplet #ScienceFiction #FilmIndépendant #InvasionExtraterrestre #4K #CinémaIA #Blender",
+      "description": "🇬🇧 Now available in English!\nRavageurs has been fully dubbed in English, with every character keeping their own voice.\n🎧 To switch: ⚙️ Settings → Audio track → English\n------------------------------------------------------------------------\nLa base lunaire LUNA HAB-01 ne répond plus.\nDerrière Mars, les télescopes repèrent une structure géante dont personne ne voit la fin.\n\nIls ne viennent pas pour conquérir. Comme une nuée de criquets, ils passent de planète en planète, prennent tout… et repartent.\n\nFace à eux, des gens qui ne se connaissent pas, aux quatre coins du monde. Un magnat de l'espace. Des astronomes au bout du monde. Des pilotes de chasse. Un Président qui doit choisir. Et deux inconnus qui en savent beaucoup plus qu'ils ne le disent.\n\nQuand toutes les armes de la Terre ont échoué, il ne reste qu'une dernière carte.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎬 Un film réalisé par Michaël Riccardi\n\nRavageurs est un film indépendant, fait seul, de l'écriture au montage, en trois mois.\nPlus de la moitié des scènes ont d'abord été mises en scène en 3D dans Blender : chaque caméra, chaque déplacement a été placé à la main, avant de diriger l'image avec l'intelligence artificielle. La 3D ne se voit pas à l'écran, elle sert à orchestrer la scène.\n\n🛠️ Outils : Blender, Seedance, After Effects, Premiere Pro, Suno, ElevenLabs, Topaz (4K)\n\n🎞️ Format cinéma scope — 4K\n\nSi le film vous a plu, un pouce, un commentaire ou un partage aide énormément un film indépendant à exister. Merci !\n\n-------------------------------------------------------------------------------\n\nSITE INTERNET   --- COLORMAX \n\n🎬 Vous avez aimé Ravageurs ? Retrouvez mes films, mes clips et mon univers créatif sur COLORMAX :\n👉 https://cinemax123.pages-perso.free.fr/\n\nGardez le site dans vos favoris pour découvrir mes prochaines créations. Et si mon travail vous plaît, partager le lien est un beau coup de pouce à un créateur indépendant. Merci ! 🙏\n\n-------------------------------------------------------------------------------\n\n\n#Ravageurs #SciFi #FilmComplet #ScienceFiction #FilmIndépendant #InvasionExtraterrestre #4K #CinémaIA #Blender",
       "channelId": "UC1XeBFGVaBkcB_11yfCB1ow",
       "channelTitle": "Michael Riccardi",
       "thumbnail": "https://i.ytimg.com/vi/YFBn_cWi8lI/hqdefault.jpg",
@@ -4273,7 +4273,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4292,7 +4292,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4311,7 +4311,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4330,7 +4330,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4349,7 +4349,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4368,7 +4368,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4406,7 +4406,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-08T09:41:56.828Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4425,7 +4425,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:56.828Z",
       "lastSeenAt": "2026-12-08T09:41:56.828Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4444,7 +4444,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:56.828Z",
       "lastSeenAt": "2026-12-08T09:41:56.828Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4464,7 +4464,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:27.735Z",
       "lastSeenAt": "2026-12-09T09:27:27.735Z",
-      "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     },
     {
@@ -4484,6 +4484,63 @@
       "discoveredAt": "2026-12-09T09:27:27.735Z",
       "lastSeenAt": "2026-12-09T09:27:27.735Z",
       "lastVerifiedAt": "2026-12-09T09:27:27.735Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "RJBew4RbNn8",
+      "url": "https://www.youtube.com/watch?v=RJBew4RbNn8",
+      "title": "Vivre Libre | Film Complet | Virginia McKenna | Bill Travers | Aventure | SPF",
+      "description": "Au Kenya dans une réserve d'animaux, George Adamson tue une lionne dans un acte d'autodéfense. George Adamson et sa femme Joy recueillent trois lionceaux, que la lionne voulait protéger et qui sont destinés à un zoo. Mais Joy s'attendrit sur Elsa, la petite lionne et décide de l'adopter. Mais les choses se compliquent lorsqu'une fois devenue adulte, Elsa doit être remise en liberté. Incapable de se débrouiller seule, George et Joy décident de lui apprendre à vivre libre... Après bien des tentatives infructueuses, Elsa finalement rencontre un lion avec qui elle forme un couple. Rendue à la vie sauvage, elle retrouve chaque année George et Joy à un lieu de rendez-vous dans la brousse.\n\n👉 Abonnez-vous à Ciné Gold pour découvrir les grands classiques du cinéma 🎬 https://shorturl.at/fJ3Q3\n\nUn film de James Hill \nAvec Virginia McKenna, Bill Travers, Geoffrey Keen\n© Sony Pictures France - Tous droits réservés\n\n#VivreLibre #BornFree #JamesHill #VirginiaMcKenna #BillTravers #ElsaLaLionne #FilmAnimalier #Aventure #CinemaClassique #FilmDesAnnees60\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UClLH-7AYjEV89YIdwUlhE-g",
+      "channelTitle": "CINE GOLD",
+      "thumbnail": "https://i.ytimg.com/vi/RJBew4RbNn8/hqdefault.jpg",
+      "publishedAt": "2026-12-09T17:00:24Z",
+      "durationSeconds": 5762,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:47.004Z",
+      "lastSeenAt": "2026-12-10T12:49:47.004Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "GLv0hLMD9es",
+      "url": "https://www.youtube.com/watch?v=GLv0hLMD9es",
+      "title": "La Ligne de Feu | Leur sacrifice a sauvé Moscou | Film Complet | Guerre & Action | PS",
+      "description": "En octobre 1941, les forces allemandes progressent vers Moscou. Pour ralentir leur avancée en attendant l’arrivée des renforts, des milliers de jeunes élèves-officiers de l’école militaire de Podolsk sont envoyés défendre la ligne Ilyinsky.\n\n👉 Les films complet ? Ils sont ICI 👉 https://shorturl.at/QEZxz 👈 Abonnez vous 🙏\n\nUn film de Vadim Chmeliov\nAvec Artyom Gubin, Lubov Konstantinova, Sergueï Bezroukov\n© Program Store - Tous droits réservés\n\n#filmcomplet #filmdeguerre #SecondeGuerreMondiale #histoire #filmcompletenfrançais #cinema\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCSBhm8415diORi1meGxF_Qw",
+      "channelTitle": "CINE PULSE",
+      "thumbnail": "https://i.ytimg.com/vi/GLv0hLMD9es/hqdefault.jpg",
+      "publishedAt": "2026-12-09T17:00:35Z",
+      "durationSeconds": 8131,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:47.004Z",
+      "lastSeenAt": "2026-12-10T12:49:47.004Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "z5ArKG_3ryE",
+      "url": "https://www.youtube.com/watch?v=z5ArKG_3ryE",
+      "title": "Le Gardien des Mondes | Les mondes parallèles | Science Fiction | PS",
+      "description": "Du jour au lendemain, Kirill découvre que ses proches ne le reconnaissent plus et que toute trace de son existence a disparu. Il apprend alors qu’il a été choisi pour devenir le gardien de passages reliant plusieurs mondes parallèles. Pour comprendre ce qui lui arrive, il devra explorer ces univers et affronter ceux qui les contrôlent.\n\n👉 Les films complet ? Ils sont ICI 👉 https://shorturl.at/QEZxz 👈 Abonnez vous 🙏\n\nUn film de Sergueï Mokritski\nAvec Nikita Volkov, Evgueni Tsyganov, Severija Janušauskaitė\n© Program Store - Tous droits réservés\n\n#filmcomplet #sciencefiction #fantastique #mondesparalleles #aventure #filmcompletenfrançais\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCSBhm8415diORi1meGxF_Qw",
+      "channelTitle": "CINE PULSE",
+      "thumbnail": "https://i.ytimg.com/vi/z5ArKG_3ryE/hqdefault.jpg",
+      "publishedAt": "2026-12-07T17:00:17Z",
+      "durationSeconds": 6670,
+      "matchedKeywords": [
+        "film science fiction IA complet"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-10T12:49:47.004Z",
+      "lastSeenAt": "2026-12-10T12:49:47.004Z",
+      "lastVerifiedAt": "2026-12-10T12:49:47.004Z",
       "unavailableAt": null
     }
   ]
