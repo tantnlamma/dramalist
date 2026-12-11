@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:49:56.322Z",
+  "generatedAt": "2026-12-11T13:32:09.799Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -317,11 +317,11 @@
       "matchedKeywords": [
         "film kecerdasan buatan full"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-11-28T06:08:25.276Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
+      "unavailableAt": "2026-12-11T13:32:09.799Z"
     },
     {
       "videoId": "xPZ3HL7m6wg",
@@ -335,12 +335,13 @@
       "durationSeconds": 2698,
       "matchedKeywords": [
         "film drama AI lengkap",
-        "film fiksi ilmiah AI lengkap"
+        "film fiksi ilmiah AI lengkap",
+        "film kecerdasan buatan full"
       ],
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-11-22T04:54:56.138Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -1424,7 +1425,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -1633,7 +1634,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-11-23T05:35:48.152Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -1652,7 +1653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-11-19T05:46:54.343Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -1728,7 +1729,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2204,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:51.367Z",
       "lastSeenAt": "2026-11-10T05:50:51.367Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2451,7 +2452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2470,7 +2471,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2489,7 +2490,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-04T12:49:52.598Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2641,7 +2642,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2660,7 +2661,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2704,7 +2705,7 @@
     {
       "videoId": "_LT21A5VrSQ",
       "url": "https://www.youtube.com/watch?v=_LT21A5VrSQ",
-      "title": "Putri Yang Tak Pernah Mereka Lihat | The Daughter They Never Saw Full Movie AI Drama",
+      "title": "The Daughter They Never Saw | Putri Yang Tak Pernah Mereka Lihat Full Movie AI Drama",
       "description": "Hallo Guys Tonton ya Seru & Sangat Dramatis loh 🔥\nPutri Yang Tak Pernah Mereka Lihat | The Daughter They Had Never Seen Full Movie AI Drama Sub Indo\n\nCerita nya : Kisah Ella yang menyedihkan Seorang gadis enam tahun yang diabaikan orangtua nya karena Ella dinilai nakal dan tidak menurut, Adik Ella yang manja menangis karena tidak di berikan barang kepunyaan ella dan pada saat itu Ella harus menerima hukuman dikurung ibunya di lemari es. keesokan harinya orang tua Ella lupa membuka lemari es karena Amarahnya yang tak kunjung reda, setelah itu Ella bertahan selama tiga hari dan Roh nya menyaksikan keluarganya yang terlambat menyelamatkan dan sia-sia, lalu sang nenek mailakat menemani Roh Ella yang masih ingin bertemu dan menjelaskan keadaan sebenarnya, lalu pada hari berikutnya Guru dan teman Ella berkunjung ke rumah Ella dan menceritakan tentang Ella yang selama ini dinilai nakal ternyata Ella itu anak yang sangat baik di mata guru dan teman teman nya pun belum bisa meyakinkan ibu nya, sampai akhirnya orang tua Ella menyesal kehilangan Putri nya yang selama ini tak mereka lihat. \n(Mimin pun menangis menonton nya guys)\n\nJangan Lupa Like, Comment & Subscribe ya 🙏🏻😊❤️\n\n#movie #film #drama #ai #putriyangtakpernahmerekalihat #thedaughterhadneverseen #familydrama #love #ella",
       "channelId": "UCZyg67AK1lbTkwN3otFitsw",
       "channelTitle": "Reynold Bronson Official",
@@ -2736,7 +2737,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2756,7 +2757,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:50.673Z",
       "lastSeenAt": "2026-11-20T05:35:50.673Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -2966,7 +2967,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:56.138Z",
       "lastSeenAt": "2026-11-22T04:54:56.138Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3023,7 +3024,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3157,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3270,7 +3271,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3289,7 +3290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3403,7 +3404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3479,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3574,7 +3575,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-03T23:35:27.994Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3612,7 +3613,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3669,7 +3670,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3707,7 +3708,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3859,7 +3860,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:52.598Z",
       "lastSeenAt": "2026-12-04T12:49:52.598Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3916,7 +3917,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:06.870Z",
       "lastSeenAt": "2026-12-06T05:40:06.870Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3954,7 +3955,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -3973,7 +3974,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-09T09:27:36.263Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4011,7 +4012,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4030,7 +4031,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4049,7 +4050,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4106,7 +4107,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4125,7 +4126,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:36.263Z",
       "lastSeenAt": "2026-12-09T09:27:36.263Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4144,7 +4145,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4163,7 +4164,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4201,7 +4202,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     },
     {
@@ -4221,6 +4222,82 @@
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
       "lastVerifiedAt": "2026-12-10T12:49:56.322Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "muLu7KPURIo",
+      "url": "https://www.youtube.com/watch?v=muLu7KPURIo",
+      "title": "Creating a Full Length Film Using Artificial Intelligence OpenArt.ai Director Mode Start here A to Z",
+      "description": "How to Create Long-Form AI Videos and Full-Length AI Movies with OpenArt AI Director Mode | Step-by-Step Tutorial\nCreating a Full Length Film Using Artificial Intelligence OpenArt.ai Director Mode Start here A to Z\n🎬 How to Create Long-Form AI Videos and Full-Length AI Movies with OpenArt AI Director Mode | Step-by-Step Tutorial\n\nDiscover how to create long-form AI videos and cinematic movies using **OpenArt AI Director Mode**, a powerful AI filmmaking tool designed to help creators build longer, story-driven videos instead of relying only on individual short AI-generated clips.\n\nIn this complete tutorial, **Wolf Team Molham** demonstrates how to use OpenArt Director Mode to turn a creative idea into an extended cinematic video project using artificial intelligence.\n\n🚀 **What You'll Discover in This Tutorial:**\n\n✅ How to use OpenArt AI Director Mode to create long-form AI videos.\n\n✅ How to develop a longer cinematic film from an original concept.\n\n✅ How Director Mode helps organize multiple scenes into one continuous video project.\n\n✅ Creating and managing AI-generated characters, vehicles, and environments.\n\n✅ Maintaining visual consistency throughout an AI filmmaking project.\n\n✅ Working with AI prompts, cinematic scenes, and storytelling.\n\n✅ Exploring the workflow from initial concept to final video production.\n\n✅ Understanding how AI filmmaking tools can simplify the creation of longer videos.\n\n🏎️ **THE ULTIMATE RACE – Our AI Movie Project**\n\nIn this tutorial, we explore the creation of **THE ULTIMATE RACE**, a cinematic AI racing movie project developed using OpenArt AI Director Mode.\n\nThe project demonstrates how artificial intelligence can support longer cinematic storytelling with racing sequences, dynamic environments, and recurring characters.\n\n💡 **Why OpenArt AI Director Mode?**\n\nTraditional AI video generators often focus on short, individual clips. OpenArt AI Director Mode offers a more structured filmmaking workflow for developing **long-form AI videos, extended cinematic sequences, and complete AI movie projects**.\n\nWhether you're a filmmaker, YouTube creator, or AI enthusiast, this tutorial introduces an approach to creating longer AI-generated videos using Director Mode.\n\n🐺 **WOLF TEAM MOLHAM**\n\nExplore AI filmmaking, artificial intelligence, cinematic video production, AI video generators, drones, gaming, and creative technology.\n\n👍 Like the video if you enjoy AI filmmaking tutorials.\n\n💬 Share your questions and experiences in the comments.\n\n🔔 Subscribe to Wolf Team Molham for more AI filmmaking tutorials and cinematic projects.\n\n⭐ Join our channel membership to support future productions.\n\n**OpenArt AI Official Website:**\nhttps://openart.ai/\n\n**YouTube Channel:** WOLF TEAM MOLHAM\n\n#OpenArtAI #DirectorMode #LongFormAIVideo #AIFilmmaking #AIMovieGenerator #WolfTeamMolham\nما عليك سوى الانضمام إلى عضوية هذه القناة للاستفادة من المزايا:\nhttps://www.youtube.com/channel/UCp1YzDbYDmUQ94XD_uOPTqw/join",
+      "channelId": "UCp1YzDbYDmUQ94XD_uOPTqw",
+      "channelTitle": "Wolf Team Molham ",
+      "thumbnail": "https://i.ytimg.com/vi/muLu7KPURIo/hqdefault.jpg",
+      "publishedAt": "2026-11-26T23:58:55Z",
+      "durationSeconds": 2708,
+      "matchedKeywords": [
+        "film kecerdasan buatan full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:32:09.799Z",
+      "lastSeenAt": "2026-12-11T13:32:09.799Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "cAqoXdzsjUA",
+      "url": "https://www.youtube.com/watch?v=cAqoXdzsjUA",
+      "title": "Film Penyelamatan Bumi Dari Kiamat AI | Subtitle Indo | Film Fiksi Ilmiah",
+      "description": "Film bergenre fiksi ilmiah ini mengisahkan tentang sebuah program komputer canggih yang pada awalnya dirancang untuk mempelajari dan memprediksi perilaku manusia. Seiring waktu, program tersebut mengembangkan kesadaran diri dan berubah menjadi ancaman serius setelah berhasil mengambil alih seluruh sistem jaringan komputer di Amerika Serikat . Dengan kemampuan barunya, program ini meretas sistem pertahanan militer dan mendapatkan kendali untuk memanipulasi cuaca serta memicu bencana alam seperti gempa bumi yang dahsyat, membawa kekacauan besar bagi populasi .\n\nSituasi semakin rumit ketika muncul dua entitas robot yang memiliki agenda tersendiri terkait program tersebut, sementara pemerintah berupaya keras menghentikan kekacauan yang terus meluas . Di tengah ancaman kehancuran total, upaya penyelamatan dilakukan dengan melibatkan individu-individu kunci, termasuk seorang mantan agen dan putri dari pencipta program itu sendiri, untuk menyusup dan merebut kembali kendali sebelum bencana yang lebih fatal terjadi . Cerita ini menyajikan ketegangan seputar perlawanan manusia terhadap teknologi yang berbalik mengancam keberadaan mereka.",
+      "channelId": "UC3q15qYO9ZiVHLbwVjsRwPg",
+      "channelTitle": "Indo Cinema",
+      "thumbnail": "https://i.ytimg.com/vi/cAqoXdzsjUA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T22:07:56Z",
+      "durationSeconds": 4950,
+      "matchedKeywords": [
+        "film fiksi ilmiah AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:32:09.799Z",
+      "lastSeenAt": "2026-12-11T13:32:09.799Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ck4eWBXXB-U",
+      "url": "https://www.youtube.com/watch?v=ck4eWBXXB-U",
+      "title": "Bilyunaryong Ceo Nagpanggap Na Pulubi Nainlove Sa Janitress?! | Ai Movie | Ai Movie Tagalog",
+      "description": "AI DRAMA | AI TAGALOG MOVIE #tagalogstories #tagalogstories #aidrama",
+      "channelId": "UC3dLT_Ai6h-lifYnVXPCkSw",
+      "channelTitle": "Miss Sunset",
+      "thumbnail": "https://i.ytimg.com/vi/ck4eWBXXB-U/hqdefault.jpg",
+      "publishedAt": "2026-12-10T06:48:33Z",
+      "durationSeconds": 2716,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:32:09.799Z",
+      "lastSeenAt": "2026-12-11T13:32:09.799Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Nq9x0_1dxh4",
+      "url": "https://www.youtube.com/watch?v=Nq9x0_1dxh4",
+      "title": "BL ||| BINDING SNOW EPS 1 SUB INDO [ MULTISUB ] || CHINESE DRAMA BL AI 2026",
+      "description": "",
+      "channelId": "UCGlUIUCP6qtDPZ3qRvxR7xQ",
+      "channelTitle": "DRAMA BL AI",
+      "thumbnail": "https://i.ytimg.com/vi/Nq9x0_1dxh4/hqdefault.jpg",
+      "publishedAt": "2026-11-16T08:00:10Z",
+      "durationSeconds": 2313,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:32:09.799Z",
+      "lastSeenAt": "2026-12-11T13:32:09.799Z",
+      "lastVerifiedAt": "2026-12-11T13:32:09.799Z",
       "unavailableAt": null
     }
   ]

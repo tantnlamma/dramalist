@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:49:54.308Z",
+  "generatedAt": "2026-12-11T13:32:07.566Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -35,7 +35,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:19.741Z",
       "lastSeenAt": "2026-10-15T10:29:19.741Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {
@@ -55,7 +55,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:19.741Z",
       "lastSeenAt": "2026-10-15T10:29:19.741Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {
@@ -133,7 +133,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:40.363Z",
       "lastSeenAt": "2026-10-28T03:50:40.363Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:15:06.679Z",
       "lastSeenAt": "2026-11-08T04:15:06.679Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {
@@ -268,7 +268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:29.772Z",
       "lastSeenAt": "2026-11-27T06:33:29.772Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {
@@ -287,7 +287,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:05.023Z",
       "lastSeenAt": "2026-11-29T05:27:05.023Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {
@@ -344,7 +344,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:25.634Z",
       "lastSeenAt": "2026-12-03T23:35:25.634Z",
-      "lastVerifiedAt": "2026-12-10T12:49:54.308Z",
+      "lastVerifiedAt": "2026-12-11T13:32:07.566Z",
       "unavailableAt": null
     },
     {

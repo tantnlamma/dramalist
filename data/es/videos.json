@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:49:38.407Z",
+  "generatedAt": "2026-12-11T13:31:50.638Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -131,7 +131,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -150,7 +150,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -417,7 +417,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -493,7 +493,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -629,7 +629,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -648,7 +648,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -702,11 +702,11 @@
       "matchedKeywords": [
         "película robot completa en español"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": "2026-12-11T13:31:50.638Z"
     },
     {
       "videoId": "jlKkh0jOEvg",
@@ -759,11 +759,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-26T03:01:55.530Z",
       "lastSeenAt": "2026-10-26T03:01:55.530Z",
-      "lastVerifiedAt": "2026-11-05T04:57:10.137Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": "2026-12-11T13:31:50.638Z"
     },
     {
       "videoId": "BjeeAGRfQCQ",
@@ -778,11 +778,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-11-27T06:33:13.902Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": "2026-12-11T13:31:50.638Z"
     },
     {
       "videoId": "EW-k1yTjrMs",
@@ -800,7 +800,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-11-29T05:26:47.892Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -820,7 +820,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -858,7 +858,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -937,7 +937,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -975,7 +975,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -995,7 +995,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1090,7 +1090,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1109,7 +1109,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1128,7 +1128,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1147,7 +1147,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1225,7 +1225,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1454,7 +1454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1475,7 +1475,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1572,7 +1572,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-07T06:00:14.589Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1607,11 +1607,11 @@
       "matchedKeywords": [
         "película de ciencia ficción IA completa"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-11-27T06:33:13.902Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": "2026-12-11T13:31:50.638Z"
     },
     {
       "videoId": "wwXj2aC3GkA",
@@ -1781,7 +1781,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-04T12:49:30.010Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1801,7 +1801,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1839,7 +1839,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1935,7 +1935,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-09T09:27:19.576Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -1992,7 +1992,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2011,7 +2011,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:30.010Z",
       "lastSeenAt": "2026-12-04T12:49:30.010Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2049,7 +2049,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2063,12 +2063,13 @@
       "publishedAt": "2026-12-04T14:00:06Z",
       "durationSeconds": 3796,
       "matchedKeywords": [
+        "drama IA película completa",
         "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2087,7 +2088,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2106,7 +2107,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2122,11 +2123,11 @@
       "matchedKeywords": [
         "drama IA película completa"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": "2026-12-11T13:31:50.638Z"
     },
     {
       "videoId": "FtSlL3NxYyU",
@@ -2163,7 +2164,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2182,7 +2183,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2220,7 +2221,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:38.407Z",
       "lastSeenAt": "2026-12-10T12:49:38.407Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2239,7 +2240,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:38.407Z",
       "lastSeenAt": "2026-12-10T12:49:38.407Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     },
     {
@@ -2258,7 +2259,46 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:38.407Z",
       "lastSeenAt": "2026-12-10T12:49:38.407Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "6KCad1YSTSA",
+      "url": "https://www.youtube.com/watch?v=6KCad1YSTSA",
+      "title": "CLAUSURA | Película completa · Drama de época en un convento · Hecha con IA",
+      "description": "Una novicia entra en un convento de carmelitas diciendo que la obliga su familia. En realidad busca a su hermana desaparecida. Y quien sabe la verdad es la monja encargada de vigilarla.\n\nCLAUSURA, película completa (30 min). Un drama de época en la Cuenca del siglo XVII sobre el deseo, los secretos y lo que nunca salía en los informes de un convento.\n\nPelícula hecha íntegramente con inteligencia artificial: dirigida, generada y montada por Sandra Botella Ortiz. Malasandra Visuals. Imágenes y voces generadas con IA.\n\nContiene escenas de violencia y encierro.\n\n🇬🇧 CLAUSURA · Full film. A novice enters a convent to find her missing sister. A period drama made entirely with AI. Spanish audio.\n\n#CineConIA #PeliculaIA #CineLGTBI",
+      "channelId": "UCmdpkyNXwse9gnklSRixa0Q",
+      "channelTitle": "MALASANDRA VISUAL",
+      "thumbnail": "https://i.ytimg.com/vi/6KCad1YSTSA/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:39:51Z",
+      "durationSeconds": 1806,
+      "matchedKeywords": [
+        "drama IA película completa",
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:50.638Z",
+      "lastSeenAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "P-vviGHxaag",
+      "url": "https://www.youtube.com/watch?v=P-vviGHxaag",
+      "title": "Mazinger Z, el robot de las estrellas (1974) · Película completa castellano ·",
+      "description": "Esta película no está relacionada con los personajes creados por Gô Nagai, sino con una serie de televisión de imagen real titulada Super Robot Mach Baron (1974-75) de nacionalidad japonesa. Los productores taiwaneses de The Iron Man compraron los derechos de la serie nipona para hacer un remontaje con destino a su exhibición cinematográfica. El remontaje tomaba escenas de los robots en combate y añadía a los actores taiwaneses ataviados como los japoneses en la serie cuando éstos eran identificables. Aunque la película sigue más o menos fielmente la trama original de varios episodios de la serie, algunos datos irrelevantes, especialmente los nombres de los personajes, fueron cambiados. (FILMAFFINITY)",
+      "channelId": "UCo191mno-r3279squXSykFw",
+      "channelTitle": "JUNNO",
+      "thumbnail": "https://i.ytimg.com/vi/P-vviGHxaag/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:55:25Z",
+      "durationSeconds": 4611,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:50.638Z",
+      "lastSeenAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
       "unavailableAt": null
     }
   ]

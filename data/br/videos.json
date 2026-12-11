@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:49:42.584Z",
+  "generatedAt": "2026-12-11T13:31:55.129Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -498,7 +498,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-09T09:27:23.360Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -518,7 +518,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -652,7 +652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -671,7 +671,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -766,7 +766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -786,7 +786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -843,7 +843,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1071,7 +1071,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1109,7 +1109,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:06.794Z",
       "lastSeenAt": "2026-11-21T05:29:06.794Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1147,7 +1147,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1243,7 +1243,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1262,7 +1262,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1281,7 +1281,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-04T12:49:34.720Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1319,7 +1319,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1338,7 +1338,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1358,7 +1358,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1377,7 +1377,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:12.114Z",
       "lastSeenAt": "2026-12-02T19:57:12.114Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1453,7 +1453,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1472,7 +1472,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1529,7 +1529,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1586,7 +1586,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:23.360Z",
       "lastSeenAt": "2026-12-09T09:27:23.360Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1624,7 +1624,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1643,7 +1643,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     },
     {
@@ -1662,7 +1662,26 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "NyIo4P74xzI",
+      "url": "https://www.youtube.com/watch?v=NyIo4P74xzI",
+      "title": "Me Enterraram Quando Eu Era Bebê… e Eu Voltei Lobisomem | FILME COMPLETO",
+      "description": "Enterraram o bebê que nasceu com a marca da lua… vinte anos depois, ele voltou acorrentado numa jaula.\n\nInverno de 1904, no alto da serra. Há trinta invernos, nas noites de lua cheia, alguém some na mata e volta em pedaços.\n\nO velho Padre Cosme guarda uma criatura acorrentada numa jaula, na cripta da capela. Quando ele aparece morto ao lado da jaula trancada, a vila decide queimar a fera ao nascer do sol. Mas Helena, a parteira, vê o que ninguém viu: ao amanhecer, a fera vira homem. E no ombro dele está a mesma mancha de lua que ela viu vinte anos atrás, num recém-nascido que o coronel mandou enterrar.\n\nAgora Helena precisa esconder a criatura que a vila quer queimar, descobrir quem está matando na serra e chegar viva à noite da lua de sangue, quando dois lobos do mesmo sangue vão se encontrar.\n\nO FILHO QUE ENTERRARAM é um filme de terror e fantasia sombria. Aqui ele está completo, do início ao fim.\n\nUma produção Igor Piacini Tv, criada com inteligência artificial.\n\n#terror #lobisomem #filmedeterror #fantasiasombria #terrorbrasileiro\n\n🔔 Se inscreva e ative o sininho: toda semana um filme novo completo no canal.\n🎬 Assista também O CAÇADOR DA COROA, filme completo: https://youtu.be/d0cjBOAs8bM\n💬 Você queimaria a fera ou abriria a jaula? Conta aqui nos comentários 👇",
+      "channelId": "UCnwf8TU3iH3k73TZ2ftdQRw",
+      "channelTitle": "Igor Piacini Tv",
+      "thumbnail": "https://i.ytimg.com/vi/NyIo4P74xzI/hqdefault.jpg",
+      "publishedAt": "2026-12-10T15:00:25Z",
+      "durationSeconds": 1959,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:55.129Z",
+      "lastSeenAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
       "unavailableAt": null
     }
   ]

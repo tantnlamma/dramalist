@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:49:29.389Z",
+  "generatedAt": "2026-12-11T13:31:42.370Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -546,7 +546,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1322,11 +1322,11 @@
       "matchedKeywords": [
         "人工知能 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-06T04:56:41.392Z",
-      "lastSeenAt": "2026-11-06T04:56:41.392Z",
-      "lastVerifiedAt": "2026-12-02T19:57:01.140Z",
-      "unavailableAt": "2026-12-02T19:57:01.140Z"
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
     },
     {
       "videoId": "imJs__X4y-s",
@@ -1358,14 +1358,15 @@
       "publishedAt": "2026-11-07T06:00:05Z",
       "durationSeconds": 5918,
       "matchedKeywords": [
+        "AI ドラマ 映画",
         "AI 映画 フル",
         "人工知能 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
-      "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-02T19:57:01.140Z",
-      "unavailableAt": "2026-12-02T19:57:01.140Z"
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
     },
     {
       "videoId": "Np782rZMdNE",
@@ -1404,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1561,7 +1562,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:46.885Z",
       "lastSeenAt": "2026-11-12T05:37:46.885Z",
-      "lastVerifiedAt": "2026-11-23T05:35:20.721Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1580,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1639,7 +1640,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1678,7 +1679,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:29.896Z",
       "lastSeenAt": "2026-11-16T04:36:29.896Z",
-      "lastVerifiedAt": "2026-12-09T09:27:12.668Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -1872,11 +1873,11 @@
       "matchedKeywords": [
         "人工知能 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-20T05:35:22.785Z",
-      "lastSeenAt": "2026-12-04T12:49:21.378Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
-      "unavailableAt": "2026-12-06T05:39:39.195Z"
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
     },
     {
       "videoId": "TRp6Q-FHLwk",
@@ -1895,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -2148,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -2724,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -2858,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -2934,7 +2935,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:21.378Z",
       "lastSeenAt": "2026-12-04T12:49:21.378Z",
-      "lastVerifiedAt": "2026-12-09T09:27:12.668Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3013,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3051,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3070,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3110,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3206,7 +3207,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:40.875Z",
       "lastSeenAt": "2026-12-08T09:41:40.875Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3282,7 +3283,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3303,7 +3304,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3317,12 +3318,13 @@
       "publishedAt": "2026-12-10T09:00:03Z",
       "durationSeconds": 3566,
       "matchedKeywords": [
+        "AI 映画 フル",
         "人工知能 映画 フル"
       ],
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3341,7 +3343,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     },
     {
@@ -3361,6 +3363,180 @@
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
       "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "9ewozWKQlEg",
+      "url": "https://www.youtube.com/watch?v=9ewozWKQlEg",
+      "title": "A Billionaire CEO, a Single Father & a Christmas Miracle | AI Full Movie 2026",
+      "description": "She built an empire to keep love out. Then a little girl called her Miss LeeLee. ❤️\n\nThis Christmas, the greatest gift isn't something money can buy.\n\nEllease Mosley is a powerful billionaire hotel CEO who has everything money can afford—but a heart guarded against love. Pharaoh Ellis is a devoted single father whose life has been shattered by betrayal, leaving him fighting to rebuild his future while caring for his precious daughter, Zuri.\n\nWhen their worlds unexpectedly collide, an innocent little girl begins breaking down walls that neither of them thought could ever fall. But buried secrets, stolen dreams, unexpected revelations, and a heartbreaking medical crisis threaten to change everything.\n\nWith Christmas approaching, two wounded hearts must discover whether love is worth the risk—and whether miracles really do happen.\n\n**A Heart Before Christmas** is an unforgettable Black Christmas romance drama filled with love, betrayal, heartbreak, family, redemption, and second chances.\n\nGet comfortable, grab your favorite blanket, and keep those tissues close. This one is going to touch your heart. 🎄❤️\n\n🎬 An Original KHELNOIR Productions Film\n\nIf you enjoyed this movie:\n\n❤️ LIKE this video\n💬 COMMENT your favorite moment\n📲 SHARE with someone who loves a good love story\n🔔 SUBSCRIBE and turn on notifications for more original movies and upcoming series.\n\nLet us know where you're watching from!\n\nThis independent film features AI-assisted cinematic production, original storytelling, and music.\n\n**KHELNOIR PRODUCTIONS**\nStories That Don't Behave.\n\n© 2026 KHELNOIR Productions. All rights reserved.\n\n#AHeartBeforeChristmas #BlackChristmasMovie #BlackLove #ChristmasMovie #FullMovie #RomanceDrama #BlackCinema #ChristmasRomance #KHELNOIRProductions #AIMovie #BlackLoveStories #HolidayMovies",
+      "channelId": "UCdTkXU4JgQaN6EfViuMn--A",
+      "channelTitle": "Khelnoir Productions ",
+      "thumbnail": "https://i.ytimg.com/vi/9ewozWKQlEg/hqdefault.jpg",
+      "publishedAt": "2026-12-10T16:00:39Z",
+      "durationSeconds": 3455,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "8Jl_bfm26cw",
+      "url": "https://www.youtube.com/watch?v=8Jl_bfm26cw",
+      "title": "AI Fantasy Film: PARLA – The Full Movie (Parts I–IV)",
+      "description": "In a distant future, Parla – a winged warrior known only as \"the Free One\" – fights in arenas for money, despised by the very people whose villages she protects. When her wing is torn just before the Tournament of the Eight Thrones, only one person can mend it: Maren, a blacksmith who can't stand her kind – and whose daughter is dying.\n\nEight thrones. One wish. A warrior no one wanted.\n\nAll four parts in one film – including the finale, Part IV, released here for the first time.\n\nChapters\n0:00 Part I – The Eight Thrones\n8:59 Part II – The Ruined City\n18:01 Part III – The Great Arena\n26:45 Part IV – The Last Wish\n\nMade by Prompted Productions with AI video tools.\nIf you enjoyed PARLA, subscribe for more films.\n\n#AIFilm #SciFiFantasy #ShortFilm #Fantasyfilm",
+      "channelId": "UCjJRaOijLKffWRHlporZ_YA",
+      "channelTitle": "Prompted Productions",
+      "thumbnail": "https://i.ytimg.com/vi/8Jl_bfm26cw/hqdefault.jpg",
+      "publishedAt": "2026-12-10T12:45:12Z",
+      "durationSeconds": 2211,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "yCOyWlfpwKg",
+      "url": "https://www.youtube.com/watch?v=yCOyWlfpwKg",
+      "title": "영혼을 갈아 만든 미쉘 & 발키리 — 남겨진 의미 | FULL MOVIE [AI 영화]",
+      "description": "모든 것을 잃은 미쉘.\n\n그녀의 곁에 남아 있던 작은 곰인형, 그리고 그녀의 삶에 들어온 발키리.\n\n상처와 복수, 그 사이에서 시작된 두 사람의 이야기를 만나보세요.\n\n《미쉘 & 발키리》는 많은 분께서 다시 보고 싶다고 말씀해 주신 미쉘의 이야기, 《남겨진 의미》를 한 편의 영화로 새롭게 담아낸 작품입니다. 처음 보시는 분들도 이번 영화부터 함께해 주세요.\n\n정규 시리즈를 만드는 틈틈이 밤잠을 줄여가며, 장면 하나하나에 마음을 담았습니다.\n\n혼자 상상하던 이야기를 함께 봐주시고, 다음 이야기를 기다려 주시는 여러분께 진심으로 감사드립니다.\n\n미쉘과 발키리의 이야기가 여러분께 즐거운 시간이 되었으면 좋겠습니다.\n\n🎬 마지막까지 꼭 봐주세요. 쿠키 영상도 준비했습니다!\n\n재미있게 보셨다면 좋아요와 구독, 그리고 감상을 댓글로 남겨주세요. 여러분의 응원이 다음 이야기를 만드는 큰 힘이 됩니다.\n\n#미쉘앤발키리 #남겨진의미 #AI영화 #판타지영화 #미완성\n\n\n🎬 제작 및 창작 안내\n본 영상은 직접 기획한 오리지널 세계관과 스토리를 기반으로 제작한 AI 판타지 드라마입니다.\n스토리와 캐릭터 설정, 대사, 장면 구성, 카메라 연출, 액션 및 감정 연출을 직접 설계하고 있으며, AI 영상 생성 도구는 이러한 기획을 시각화하기 위한 제작 과정의 일부로 활용하고 있습니다.\n각 장면은 캐릭터의 외형과 의상, 장소, 행동, 표정, 카메라 구도, 조명, 음성 및 효과음 등을 개별적으로 설계하여 제작하며, 생성된 결과물을 직접 선별·수정한 뒤 컷 편집, 음향, 자막, 장면 연결 작업을 거쳐 최종 영상을 완성합니다.\n단순 자동 생성 영상이 아닌, 하나의 연속된 이야기와 세계관을 가진 오리지널 시리즈 제작을 목표로 하고 있습니다.",
+      "channelId": "UC1XX7DdB9RX5UhRNH77iXig",
+      "channelTitle": "미완성",
+      "thumbnail": "https://i.ytimg.com/vi/yCOyWlfpwKg/hqdefault.jpg",
+      "publishedAt": "2026-12-08T12:00:37Z",
+      "durationSeconds": 3792,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "muPxVWK22yw",
+      "url": "https://www.youtube.com/watch?v=muPxVWK22yw",
+      "title": "டீக்கடை கேங்ஸ்டர் | FULL MOVIE 🔥 | Tamil AI Animated Movie",
+      "description": "🔥 டீக்கடை கேங்ஸ்டர் – FULL MOVIE 🔥\n\nஒரு சாதாரண டீக்கடை... அதன் பின்னால் மறைந்திருக்கும் ஒரு மிகப்பெரிய கேங்ஸ்டர் வரலாறு! ஒரு காலத்தில் அனைவரும் பயந்து நடுங்கிய ஷேரு பாய், தனது பழைய வாழ்க்கையை விட்டுவிட்டு அமைதியாக டீக்கடை நடத்தத் தொடங்குகிறார். ஆனால் கடந்த காலம் அவரை அவ்வளவு எளிதாக விட்டுவிடுமா?\n\n🐯 ஷேரு பாய் – அமைதிக்குப் பின்னால் மறைந்திருக்கும் வெள்ளை வேங்கை!\n\nஇந்த முழுப் படத்தில் நீங்கள் பார்க்கப்போவது ஒரு சாதாரண கதையல்ல. நட்பு, துரோகம், ரகசியம், அதிகாரம், நம்பிக்கை, மன்னிப்பு எனப் பல உணர்வுகளைக் கொண்ட ஒரு சினிமாட்டிக் AI அனிமேஷன் பயணம்.\n\n🎬 கதையின் தொடக்கம்:\n\nஷேரு பாய் தனது நண்பர்களான பாலு, கிட்டு, புஸ்ஸி ஆகியோருடன் ஒரு சிறிய டீக்கடையை நடத்தி வருகிறார். அவருடைய அமைதியான வாழ்க்கையில் திடீரென காலா டானும் மாஸ்டர் நரியும் நுழைகிறார்கள். டீக்கடையைச் சுற்றி தொடங்கும் பிரச்சனை, ஷேருவின் பழைய வாழ்க்கையை மீண்டும் வெளிச்சத்துக்குக் கொண்டுவருகிறது.\n\n🔥 கதையின் முக்கியத் திருப்பங்கள்:\n\n• ஷேரு பாயின் மறைக்கப்பட்ட கேங்ஸ்டர் வாழ்க்கை!\n• காலா டானின் பொறாமையும் பழைய நட்பின் முறிவும்!\n• மாஸ்டர் நரியின் மர்மமான சூழ்ச்சிகள்!\n• பழைய கிடங்கில் கண்டுபிடிக்கப்படும் ரகசிய ஆவணங்கள்!\n• பல வருடங்களாக மறைக்கப்பட்ட உண்மைகள்!\n• ஷேரு மற்றும் காலாவின் நட்புக்குப் பின்னால் இருக்கும் உண்மையான கதை!\n• துரோகத்திற்குப் பின்னால் இருக்கும் அதிர்ச்சியான ரகசியம்!\n• இறுதியில் ஷேரு பாய்க்கு வரும் மர்மமான தொலைபேசி அழைப்பு!\n\n🐻 பாலு – ஷேருவின் நம்பிக்கையான நண்பன்.\n\n🐒 கிட்டு – நகைச்சுவையும் புத்திசாலித்தனமும் நிறைந்த உதவியாளர்.\n\n🐱 புஸ்ஸி – உண்மையை வெளிக்கொண்டு வரும் துணிச்சலான தோழி.\n\n🐺 காலா டான் – பழைய நட்புக்கும் பொறாமைக்கும் இடையில் சிக்கிய கேங்ஸ்டர்.\n\n🦊 மாஸ்டர் நரி – கதையின் முக்கியமான ரகசியங்களுக்குப் பின்னால் இருக்கும் சூழ்ச்சிக்காரன்.\n\n👑 ஷேரு பாய் – அமைதியாக வாழ நினைத்தாலும், தனது கடந்த காலத்தை எதிர்கொள்ள வேண்டிய தலைவன்!\n\nஇந்த முழுப் படத்தையும் இறுதிவரை பாருங்கள். ஒவ்வொரு திருப்பத்திலும் புதிய உண்மை காத்திருக்கிறது!\n\n❤️ உங்களுக்கு இந்தப் படம் பிடித்திருந்தால்:\n👍 Like செய்யுங்கள்.\n🔔 ARUN UZUMAKI சேனலை Subscribe செய்யுங்கள்.\n💬 உங்களுக்குப் பிடித்த கதாபாத்திரம் யார் என்று Comment செய்யுங்கள்.\n📲 உங்கள் நண்பர்களுடன் இந்தப் படத்தைப் பகிருங்கள்.\n\n━━━━━━━━━━━━━━━━━━\n\n🎥 படைப்பு: ARUN UZUMAKI\n\n🎬 வகை: தமிழ் AI அனிமேஷன் / கேங்ஸ்டர் / காமெடி / ஆக்ஷன் டிராமா\n\n🐾 கதாபாத்திரங்கள்: ஷேரு பாய், பாலு, கிட்டு, புஸ்ஸி, காலா டான், மாஸ்டர் நரி.\n\n⚠️ Disclaimer: இந்தப் படம் முழுக்க முழுக்க கற்பனையான AI அனிமேஷன் பொழுதுபோக்குப் படைப்பு. இதில் வரும் கதாபாத்திரங்கள், சம்பவங்கள் மற்றும் இடங்கள் கற்பனையானவை. உண்மையான நபர்கள் அல்லது சம்பவங்களுடன் ஏதேனும் ஒற்றுமை இருந்தால் அது தற்செயலானது.\n\n🙏 உங்கள் அன்புக்கும் ஆதரவுக்கும் நன்றி!\n\nARUN UZUMAKI – தமிழ் AI அனிமேஷன் உலகம்!\n\n\n#டீக்கடை கேங்ஸ்டர் #TeaKadaiGangster #TamilFullMovie #FullMovie #TamilAIAnimation #TamilAnimation #SheruBhai #TamilStories #AnimalGangster #AIAnimatedMovie #TamilEntertainment #ArunUzumaki",
+      "channelId": "UCfeZTtlEzkuv2-frdb7dobA",
+      "channelTitle": "Arun Uzumaki",
+      "thumbnail": "https://i.ytimg.com/vi/muPxVWK22yw/hqdefault.jpg",
+      "publishedAt": "2026-12-06T14:30:21Z",
+      "durationSeconds": 3613,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zzXapcicqcA",
+      "url": "https://www.youtube.com/watch?v=zzXapcicqcA",
+      "title": "They Reached a New Earth. They Awakened a Civilization of Machines | NEW EDEN | Full Sci-Fi Movie",
+      "description": "An alien civilization wants her alive. The truth about her could change humanity’s future.\n\nForty thousand colonists cross the stars searching for a new Earth. They reach Vael—a breathtaking alien planet of turquoise oceans, floating mountains and towering waterfalls. But this paradise is already home to living machines and the remains of an ancient civilization.\n\nFor Saino, the expedition becomes something far more personal. Hunted by mechanical warriors, she discovers a connection to the planet’s technology that she cannot explain. Why do its enemies need her alive? And what did humanity’s missing first expedition uncover thirty years ago?\n\nAs Commander Devran and his crew struggle to survive, an android’s loyalty, a mysterious guardian and a betrayal from within threaten to change everything they believe about humanity.\n\nNEW EDEN is a complete, hour-long science-fiction movie in English—an original space adventure about first contact, alien civilizations, artificial intelligence and the search for a new home.\n\nExplore a world of ancient alien technology, living spacecraft and hidden secrets in a cinematic sci-fi story about survival, identity and the family we choose.\n\n🎬 The complete story in one film.\n🌌 Genre: Science Fiction · Space Adventure · Mystery · Survival\n🔊 Language: English\n🎥 Presented by: The Erebus Protocol\n\nWould you trust the machines - or the humans who sent you there? Share your thoughts in the comments.\n\nSubscribe to The Erebus Protocol for more original sci-fi films and alien-world adventures.\n\nCreated using AI-generated visuals and synthetic voices. All characters and events are fictional.\n\n#NewEden #SciFiMovie #FullMovie #ScienceFiction #AIFilm",
+      "channelId": "UCEND2g1HiEF7VfVUe_GI_vA",
+      "channelTitle": "The Erebus Protocol",
+      "thumbnail": "https://i.ytimg.com/vi/zzXapcicqcA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:15:07Z",
+      "durationSeconds": 4001,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "muLu7KPURIo",
+      "url": "https://www.youtube.com/watch?v=muLu7KPURIo",
+      "title": "Creating a Full Length Film Using Artificial Intelligence OpenArt.ai Director Mode Start here A to Z",
+      "description": "How to Create Long-Form AI Videos and Full-Length AI Movies with OpenArt AI Director Mode | Step-by-Step Tutorial\nCreating a Full Length Film Using Artificial Intelligence OpenArt.ai Director Mode Start here A to Z\n🎬 How to Create Long-Form AI Videos and Full-Length AI Movies with OpenArt AI Director Mode | Step-by-Step Tutorial\n\nDiscover how to create long-form AI videos and cinematic movies using **OpenArt AI Director Mode**, a powerful AI filmmaking tool designed to help creators build longer, story-driven videos instead of relying only on individual short AI-generated clips.\n\nIn this complete tutorial, **Wolf Team Molham** demonstrates how to use OpenArt Director Mode to turn a creative idea into an extended cinematic video project using artificial intelligence.\n\n🚀 **What You'll Discover in This Tutorial:**\n\n✅ How to use OpenArt AI Director Mode to create long-form AI videos.\n\n✅ How to develop a longer cinematic film from an original concept.\n\n✅ How Director Mode helps organize multiple scenes into one continuous video project.\n\n✅ Creating and managing AI-generated characters, vehicles, and environments.\n\n✅ Maintaining visual consistency throughout an AI filmmaking project.\n\n✅ Working with AI prompts, cinematic scenes, and storytelling.\n\n✅ Exploring the workflow from initial concept to final video production.\n\n✅ Understanding how AI filmmaking tools can simplify the creation of longer videos.\n\n🏎️ **THE ULTIMATE RACE – Our AI Movie Project**\n\nIn this tutorial, we explore the creation of **THE ULTIMATE RACE**, a cinematic AI racing movie project developed using OpenArt AI Director Mode.\n\nThe project demonstrates how artificial intelligence can support longer cinematic storytelling with racing sequences, dynamic environments, and recurring characters.\n\n💡 **Why OpenArt AI Director Mode?**\n\nTraditional AI video generators often focus on short, individual clips. OpenArt AI Director Mode offers a more structured filmmaking workflow for developing **long-form AI videos, extended cinematic sequences, and complete AI movie projects**.\n\nWhether you're a filmmaker, YouTube creator, or AI enthusiast, this tutorial introduces an approach to creating longer AI-generated videos using Director Mode.\n\n🐺 **WOLF TEAM MOLHAM**\n\nExplore AI filmmaking, artificial intelligence, cinematic video production, AI video generators, drones, gaming, and creative technology.\n\n👍 Like the video if you enjoy AI filmmaking tutorials.\n\n💬 Share your questions and experiences in the comments.\n\n🔔 Subscribe to Wolf Team Molham for more AI filmmaking tutorials and cinematic projects.\n\n⭐ Join our channel membership to support future productions.\n\n**OpenArt AI Official Website:**\nhttps://openart.ai/\n\n**YouTube Channel:** WOLF TEAM MOLHAM\n\n#OpenArtAI #DirectorMode #LongFormAIVideo #AIFilmmaking #AIMovieGenerator #WolfTeamMolham\nما عليك سوى الانضمام إلى عضوية هذه القناة للاستفادة من المزايا:\nhttps://www.youtube.com/channel/UCp1YzDbYDmUQ94XD_uOPTqw/join",
+      "channelId": "UCp1YzDbYDmUQ94XD_uOPTqw",
+      "channelTitle": "Wolf Team Molham ",
+      "thumbnail": "https://i.ytimg.com/vi/muLu7KPURIo/hqdefault.jpg",
+      "publishedAt": "2026-11-26T23:58:55Z",
+      "durationSeconds": 2708,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "nT1YlcXFQFk",
+      "url": "https://www.youtube.com/watch?v=nT1YlcXFQFk",
+      "title": "DEADLY INHERITANCE IN CHARLOTTE, NORTH CAROLINA | FULL MOVIE | Action Thriller",
+      "description": "DEADLY INHERITANCE IN CHARLOTTE, NORTH CAROLINA | FULL MOVIE | Action Thriller\n\nShe came as a nurse, but became his last line of defense.\n\nIn the heart of Charlotte, North Carolina, Gracia, a compassionate nurse with extraordinary fighting skills, finds herself trapped in a dangerous family conflict where greed, betrayal, and the thirst for power threaten innocent lives.\n\nWhen Richard, a wealthy businessman under her care, becomes the target of his own son's ambitions, Gracia discovers that behind the family's luxurious lifestyle lies a deadly conspiracy.\n\nDetermined to seize his father's fortune, Michael will stop at nothing to eliminate anyone standing in his way. But he has underestimated the woman he is hunting.\n\nAs assassination attempts escalate and innocent lives are threatened, Gracia must confront a ruthless criminal organization, protect those she loves, and fight for justice.\n\nWith the help of unexpected allies, she transforms from the hunted into the hunter.\n\n“You are no longer hunting me. Now, I am your hunter.”\n\nExperience the complete story in this full-length AI cinematic movie, featuring intense action, emotional drama, family betrayal, suspense, and an unforgettable battle for survival.\n\n🎬 Title: Deadly Inheritance in Charlotte, North Carolina\n🎭 Genre: Action | Thriller | Crime | Family Drama\n📍 Setting: Charlotte, North Carolina, USA\n🎥 Production: AI-generated cinematic storytelling\n🍿 Edition: Full Movie\n\nIf you enjoy action movies, powerful female protagonists, crime thrillers, and emotional stories, this movie is for you.\n\nSubscribe, like, comment, and share to support our channel and help us create more original AI movies.\n\nThis movie is a fictional story created using artificial intelligence and creative storytelling. Any resemblance to actual persons or events is coincidental.\n\n#DeadlyInheritance #FullMovie #ActionMovie #AIMovie #CharlotteNC #NorthCarolina #ActionThriller #CrimeMovie #FamilyBetrayal #FemaleActionHero #FullActionMovie #AIFilm #EnglishMovie #CinematicMovie",
+      "channelId": "UCvveXJ4bWylwUGxNtx12fXA",
+      "channelTitle": "hortence stories",
+      "thumbnail": "https://i.ytimg.com/vi/nT1YlcXFQFk/hqdefault.jpg",
+      "publishedAt": "2026-11-26T13:33:38Z",
+      "durationSeconds": 5172,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "FZ74rCbkNXI",
+      "url": "https://www.youtube.com/watch?v=FZ74rCbkNXI",
+      "title": "【吹き替え】抹殺者 | The Body (サスペンス, アントニオ・バンデラス, イスラエル,  陰謀論, ミステリー, 洋画, 無料フル)",
+      "description": "🌍 世界中の映画と出会おう！毎週、名作をフルで配信中！https://bit.ly/MoviedomeJP-SUB\n🔔 エルサレムで発見された古代の遺骨は、イエス・キリストのものなのか!? 世界の宗教と政治を揺るがす秘密をめぐり、バチカンの神父が巨大な陰謀に巻き込まれる！\n\n抹殺者 (2001)\n原題: The Body\n出演: Antonio Banderas（アントニオ・バンデラス）Olivia Williams（オリヴィア・ウィリアムズ）John Shrapnel（ジョン・シュラプネル）\n監督: Jonas McCord（ジョナス・マッコード）\n年齢制限: PG-13\n\n概要: エルサレムの古い墓地で、考古学者シャロン・ゴルバンは約2000年前のものとみられる遺骨を発見する。埋葬された状況や遺骨に残された痕跡から、それがイエス・キリストの遺体ではないかという疑惑が浮上。もし本物であれば、キリストの復活を信じる教会の教義を根底から揺るがす大発見となる。事態を重く見たバチカンは、元軍人の神父マット・グティエレスを現地へ派遣する。調査を進めるマットは、シャロンとともに遺骨の正体を追うが、宗教勢力や政治組織の思惑が複雑に絡み合い、次第に命を狙われる危険な状況へと追い込まれていく。果たして遺骨の正体は何なのか。そして、真実を隠そうとする者たちの目的とは？\n\n#MoviedomeJP #フルムービー #洋画\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UC_RKuoBMRI_Ut0SCOcBIaoQ",
+      "channelTitle": "Moviedome JP みんなのホームエンタメ ",
+      "thumbnail": "https://i.ytimg.com/vi/FZ74rCbkNXI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T01:00:30Z",
+      "durationSeconds": 6531,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "sKQbWdVxCtE",
+      "url": "https://www.youtube.com/watch?v=sKQbWdVxCtE",
+      "title": "【FULL MOVIE】致命AI军团复活！被封禁的AI实验彻底失控，人类沦为猎物！",
+      "description": "#robotno82022 #movie\n💕【正版授权】All videos of this channel are licensed. \n\n🙌订阅我们，更多奇幻好剧抢先看！一起追剧吧~ #中国电视剧 #国剧 \n🙌Subscribe to us to watch more martial arts dramas first! Let's watch the drama \n\n#妖侠放映厅  #ChineseKungfu #中國功夫 #中国电视剧 #action #奇幻 #蛇 #动作 #灾难 #冒险 #电影 #movie #action  #martialarts #动作电影  #actionmovie #kungfu #gunfu #动作电影 #动作 #动作片 #武打 #功夫 #movie #chinesedrama  #怪兽电影 #冒险电影 #python  #Monstersister #monstermovies #adventuremovies #终极笔记 #snake #horror  #中国电影 #免费电影 #犯罪电影 #动作电影 #actionmovies #动作 #movie #film #大陆剧 #电视剧 #中国电视剧 #中国刑事大案 #刑侦 #刑侦剧 #破案 #悬疑 #犯罪 #侦探 #警察 #gunfighters #antifurry #chinese #kungfu #tactic #master  #chinesekungfu #chinesedrama #antijapanesewar #ChineseKungfu #恐怖 #惊悚 #志怪 #武侠 #玄幻#DramaSeriesUSA#UKTV#USADrama#ActionSeries #MustWatch #成龙#JackieChan #甄子丹#刘亦菲#赵文卓#李连杰",
+      "channelId": "UClSSiRwrByqzQMN-cyJpC2g",
+      "channelTitle": "妖侠放映厅",
+      "thumbnail": "https://i.ytimg.com/vi/sKQbWdVxCtE/hqdefault.jpg",
+      "publishedAt": "2026-10-14T10:00:19Z",
+      "durationSeconds": 4040,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-11T13:31:42.370Z",
+      "lastSeenAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
       "unavailableAt": null
     }
   ]
