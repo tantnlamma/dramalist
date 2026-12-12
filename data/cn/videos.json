@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:31:47.716Z",
+  "generatedAt": "2026-12-12T13:34:00.813Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3168,7 +3168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3587,7 +3587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-10T12:49:35.080Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3929,7 +3929,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4043,7 +4043,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:45.054Z",
       "lastSeenAt": "2026-12-06T05:39:45.054Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4062,7 +4062,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4081,7 +4081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4119,7 +4119,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-10T12:49:35.080Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4138,7 +4138,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4157,7 +4157,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4233,7 +4233,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:16.872Z",
       "lastSeenAt": "2026-12-09T09:27:16.872Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4271,7 +4271,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4291,7 +4291,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
@@ -4310,14 +4310,14 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     },
     {
       "videoId": "UtB_e0E2P2M",
       "url": "https://www.youtube.com/watch?v=UtB_e0E2P2M",
       "title": "Anjaan Mohabbat — Complete Drama ❤️ #pakistanidrama #romantic #ai #Anjaanmohabbat ",
-      "description": "❤️ ANJAAN MOHABBAT | COMPLETE PAKISTANI ROMANTIC DRAMA | 1 HOUR FULL DRAMA\n\nWhat happens when a wedding meant for one sister changes the destiny of another?\n\nEylul never imagined that one unexpected decision would turn her entire life upside down. When her elder sister Mehmal disappears on her wedding day, Eylul is left to take her place and marry Burhan—a powerful, successful CEO who never wanted this marriage to happen.\n\nBound together by an unexpected relationship, Eylul and Burhan begin their journey as two strangers living under the same roof. His coldness, her quiet strength, and the misunderstandings between them create a distance neither knows how to overcome.\n\nBut behind Burhan’s silence lies a truth Eylul never expected. A love hidden beneath pride, a heart broken by misunderstandings, and a confession that changes everything.\n\nWill Eylul and Burhan find their way to each other, or will the secrets of the past keep them apart forever?\n\nWatch Anjaan Mohabbat, a complete emotional love story filled with unexpected marriage, family drama, heartbreak, jealousy, hidden feelings, and a love that was never truly unknown.\n\n✨ A story of two strangers who were destined to become each other’s home.\n\n🎬 Drama: Anjaan Mohabbat\n⏳ Duration: 1 Hour\n❤️ Genre: Romantic Drama | Pakistani Family Drama | Emotional Love Story\n✍️ Original Story & Lyrics: Sarosh Abbasi\n\nThank you for watching and being part of Eylul and Burhan’s beautiful journey.\n\n#AnjaanMohabbat #CompleteDrama #PakistaniDrama #RomanticDrama #FullDrama #EylulAndBurhan #LoveStory #DramaFinale",
+      "description": "© All Rights Reserved | Sarcasm Clashes\n\nThis is my original content. Re-uploading, copying, or using any part of this video without my permission is strictly prohibited. Please respect my creativity and hard work.",
       "channelId": "UCUagVg50r4cJ8OX6uGINJgg",
       "channelTitle": "sarcasm clashes ",
       "thumbnail": "https://i.ytimg.com/vi/UtB_e0E2P2M/hqdefault.jpg",
@@ -4329,7 +4329,124 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-11T13:31:47.716Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "qT6T-oVVVsM",
+      "url": "https://www.youtube.com/watch?v=qT6T-oVVVsM",
+      "title": "They Created the Perfect Girl… But She Wasn’t Human! | Full Sci-Fi Movie",
+      "description": "一个完美的女孩，竟然不是人类？！\n\n人类创造了一个拥有美丽外表和惊人智慧的机器人女孩。她看起来与普通人类毫无区别，但她的身体里隐藏着一个巨大的秘密。\n\n随着故事的发展，意想不到的事情接连发生。当人工智能开始拥有自己的意识，一切都将发生改变……\n\n一部充满悬念、科技、情感与惊喜的科幻电影。准备好见证机器人与人类之间不可思议的故事了吗？\n\n🎬 欢迎观看完整科幻电影！\n\n#科幻电影 #人工智能 #机器人 #机器人女孩 #未来科技 #AI电影 #科幻故事 #人类与机器人 #未来世界 #科技冒险 #电影完整版 #科幻剧情 #AI机器人 #电影推荐 #ScienceFiction",
+      "channelId": "UCNJk80KtTsKijvMD4pi1SuQ",
+      "channelTitle": "Ravenmark Chronicles",
+      "thumbnail": "https://i.ytimg.com/vi/qT6T-oVVVsM/hqdefault.jpg",
+      "publishedAt": "2026-12-12T10:19:57Z",
+      "durationSeconds": 6928,
+      "matchedKeywords": [
+        "AI 科幻电影 完整版",
+        "人工智能 电影 完整版",
+        "机器人 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:00.813Z",
+      "lastSeenAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DNoduc_wvqI",
+      "url": "https://www.youtube.com/watch?v=DNoduc_wvqI",
+      "title": "《末世》EP01-12 全集完整版｜77分鐘一口氣看完末日喪屍浩劫！絕境求生與最後希望｜高燃AI科幻電影",
+      "description": "喪屍狂潮席捲末日廢土，人類文明瀕臨崩塌！77分鐘高能末日科幻AI大劇《末世》EP01-12 全集完整版一口氣看個過癮！\n在危機四伏的廢墟世界中，倖存者小隊直面變異屍潮與人性考驗，於絕望深淵裡拼死守住最後一線希望，全程高能反轉不斷！\n\n📌 影片看點：\n• EP01–12 完整大合集（1小時17分），無縫追完末日危機與高燃大戰\n• 電影級末日災難視效＋緊湊節奏，爽感與懸疑雙雙拉滿\n• AI 科幻影視創作，建議全螢幕高畫質一口氣觀看\n\n🎵 音樂授權標示：\nKevin MacLeod的《Hitman》，取得「Creative Commons 姓名標示 4.0」授權。 https://creativecommons.org/licenses/by/4.0/\nKevin MacLeod的《Dark Walk》，取得「Creative Commons 姓名標示 4.0」授權。 https://creativecommons.org/licenses/by/4.0/\n\n🔔 喜歡末日科幻與超長完整版 AI 電影嗎？歡迎訂閱「Off Topic 跑題」開啟小鈴鐺，按讚留言告訴我們你想看哪部大合集！\n\n#末世 #末日科幻 #AI電影",
+      "channelId": "UCM_ljhsxddWjUsbvKKX7Xpw",
+      "channelTitle": "Off Topic 跑题",
+      "thumbnail": "https://i.ytimg.com/vi/DNoduc_wvqI/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:59:41Z",
+      "durationSeconds": 4623,
+      "matchedKeywords": [
+        "AI 科幻电影 完整版",
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:00.813Z",
+      "lastSeenAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "AuOt3GFw4Ss",
+      "url": "https://www.youtube.com/watch?v=AuOt3GFw4Ss",
+      "title": "《渡亡紀・古寺殘鈴》完整版｜晚唐會昌滅佛詭夜！荒寺佛台鈴響，行腳僧揭開驚天志怪謎案｜中式古裝AI電影",
+      "description": "晚唐會昌五年天下滅佛，荒寺午夜佛台之下突傳詭異鈴聲！31分鐘高分中式志怪AI電影《渡亡紀・古寺殘鈴》完整版一次看爽！\n寺廟破敗、僧眾流離之際，行腳僧陳無著夜宿古剎，卻撞見一段塵封百年的佛道因果與人妖恩怨。天下滅佛，但有些執念與真相，終究滅不了。\n\n📌 影片看點：\n• 31 分鐘完整未刪減版，晚唐古剎氛圍拉滿、中式志怪美學電影級呈現\n• 懸疑反轉層層遞進，荒寺鈴聲背後的真相令人拍案叫絕\n• AI 影視匠心創作，全程高能無冷場\n\n🔔 喜歡中式志怪與奇幻 AI 電影嗎？歡迎訂閱「Off Topic 跑題」開啟小鈴鐺，並按讚留言分享你最震撼的一幕！\n\n#渡亡紀 #中式志怪 #AI電影",
+      "channelId": "UCM_ljhsxddWjUsbvKKX7Xpw",
+      "channelTitle": "Off Topic 跑题",
+      "thumbnail": "https://i.ytimg.com/vi/AuOt3GFw4Ss/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:59:24Z",
+      "durationSeconds": 1910,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:00.813Z",
+      "lastSeenAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "hApwL2N8_GU",
+      "url": "https://www.youtube.com/watch?v=hApwL2N8_GU",
+      "title": "【錢線百分百】20261211完整版(中集)《AI泡沫?都是藉口?全球股市\"變臉\"真相? 台達電破千元.千金股躺平! 誰破底?誰帶頭衝?》│非凡財經新聞│",
+      "description": "※下載非凡新聞ＡＰＰ看更多：https://reurl.cc/x3ZRO4\n※下載非凡商業ＡＰＰ學理財：https://reurl.cc/ekxrmx\n00:00 ◎AI泡沫?都是藉口?全球股市\"變臉\"真相?\n16:24 ◎台達電破千元.千金股躺平! 誰破底?誰帶頭衝?\n33:29 ◎營收月減vs.產能搶翻 台積電們攻略2.0出擊!\n\n\n非凡新聞台、台視財經台【錢線百分百】週一～週五 晚間21點(首播) 晚間12點半(重播)\n\n#20261211錢線影片#陳龍#許博傑#陳智霖#劉佩真  \n\n\n\n更多內容 敬請鎖定 【非凡新聞台】【非凡商業台】\n錢線百分百粉絲團\nhttps://www.facebook.com/ustv.money100\n非凡電視台粉絲團\nhttps://www.facebook.com/ustv.fans\n非凡電視台YouTube頻道\nhttps://www.youtube.com/user/ustv\n非凡電視台官網\nhttp://www.ustv.com.tw\n台灣大時代YouTube頻道 \nhttps://www.youtube.com/@user-qv6zm1wf6r",
+      "channelId": "UC_ObC9O0ZQ2FhW6u9_iFlZA",
+      "channelTitle": "錢線百分百",
+      "thumbnail": "https://i.ytimg.com/vi/hApwL2N8_GU/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:00:30Z",
+      "durationSeconds": 2914,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:00.813Z",
+      "lastSeenAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "hPTEAVnYHdM",
+      "url": "https://www.youtube.com/watch?v=hPTEAVnYHdM",
+      "title": "【錢線百分百】20261211完整版(中集)《AI泡沫?都是藉口?全球股市\"變臉\"真相? 台達電破千元.千金股躺平! 誰破底?誰帶頭衝?》│非凡財經新聞│",
+      "description": "※下載非凡新聞ＡＰＰ看更多：https://reurl.cc/x3ZRO4\n※下載非凡商業ＡＰＰ學理財：https://reurl.cc/ekxrmx\n00:00 ◎AI泡沫?都是藉口?全球股市\"變臉\"真相?\n16:24 ◎台達電破千元.千金股躺平! 誰破底?誰帶頭衝?\n33:29 ◎營收月減vs.產能搶翻 台積電們攻略2.0出擊!\n\n\n非凡新聞台、台視財經台【錢線百分百】週一～週五 晚間21點(首播) 晚間12點半(重播)\n\n#20261211錢線影片#陳龍#許博傑#陳智霖#劉佩真  \n\n\n\n更多內容 敬請鎖定 【非凡新聞台】【非凡商業台】\n錢線百分百粉絲團\nhttps://www.facebook.com/ustv.money100\n非凡電視台粉絲團\nhttps://www.facebook.com/ustv.fans\n非凡電視台YouTube頻道\nhttps://www.youtube.com/user/ustv\n非凡電視台官網\nhttp://www.ustv.com.tw\n台灣大時代YouTube頻道 \nhttps://www.youtube.com/@user-qv6zm1wf6r",
+      "channelId": "UCYIVkruUoN04UjV9pkBTswg",
+      "channelTitle": "USTV 非凡電視",
+      "thumbnail": "https://i.ytimg.com/vi/hPTEAVnYHdM/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:00:25Z",
+      "durationSeconds": 2914,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:00.813Z",
+      "lastSeenAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vynC1U_b71I",
+      "url": "https://www.youtube.com/watch?v=vynC1U_b71I",
+      "title": "AI 短劇製作完整教學！從劇本、角色、場景到影片生成，打造自己的末日科幻電影｜Higgsfield Short Drama #ai短劇 #aivideo",
+      "description": "🔥 Black Friday Sale, get up to 65% off Higgsfield plans \n👉 https://higgsfield.ai/s/higgsfield-ai-short-drama-yt-kenji5427-fuaUlu\n🔥 Higgsfield 黑五優惠｜最高 65% OFF\n\n⚠️ 小提醒 Higgsfield 目前沒有手機 App，請從官方網站使用。\n\n————————————————————————————\n▼▼ Follow Us ▼▼\n訂閱 肯吉老王：https://reurl.cc/7p9vx9\nInstagram：https://www.instagram.com/kenjiwang5427/\nFB：https://www.facebook.com/kenjiphotography\n可開啟小鈴噹，就不會錯過每一集新影片哦！\n————————————————————————————\n\n📝 我的劇本架構（給你參考怎麼寫）：https://reurl.cc/aEQo84\n\n你有想過，一個人也能用 AI 製作一部有劇情、有角色，甚至有電影感的科幻短劇嗎？這次我挑戰用 AI 製作一部末日科幻短劇《最後的陪伴》，故事發生在 AI 改變世界的三年後，台北成為一座荒廢的城市，而主角遇見了一位神祕女子……\n這支影片不只是展示 AI 生成的成果，我會帶大家了解一部 AI 短劇從零開始的製作流程，從故事構思、劇本設計、角色與場景建立，到分鏡規劃與影片生成，一步一步分享我的製作方法。\n\n\n————————————————————————————\nKenji&橘子的雲端餐飲品牌「斑馬食驗室」\nhttps://www.facebook.com/zebrawalk/\n————————————————————————————\n\n⏱️ 本集內容：\n00:00 為什麼現在該關注 AI 短劇\n01:47 我的自製 AI 短劇《最後的陪伴》精彩片段分享\n03:59 動手前要準備什麼 先準備好劇本\n09:07 Higgsfield Short Drama 應用教學\n18:06  AI 短劇《最後的陪伴》成品分享\n21:19 怎麼用 Claude 連 MCP 來做短劇\n24:13  AI 短劇《最後的陪伴》 MCP 版成品 分享\n26:59 連載劇該選網頁版還是 MCP？\n28:35 黑五 Ultra 方案 超划算\n\n————————————————————————————\n🎞️ 更多系列影片\n肯吉說攝影：https://reurl.cc/blZmK6\n機車旅行系列：https://reurl.cc/L6vnkX\n歐洲自助旅行：https://reurl.cc/m0WYmj\n\n#seedance #higgsfield #aivideo #ai影片生成 #higgsfieldmcp #claudemcp #chatgpt #higgsfield #紅果短劇 #drema",
+      "channelId": "UCW9zOGmA0duYSIW3LJJg9kw",
+      "channelTitle": "肯吉老王",
+      "thumbnail": "https://i.ytimg.com/vi/vynC1U_b71I/hqdefault.jpg",
+      "publishedAt": "2026-11-23T17:20:12Z",
+      "durationSeconds": 1862,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:00.813Z",
+      "lastSeenAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:31:42.370Z",
+  "generatedAt": "2026-12-12T13:33:56.248Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -546,7 +546,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1365,7 +1365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1562,7 +1562,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:46.885Z",
       "lastSeenAt": "2026-11-12T05:37:46.885Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1581,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1640,7 +1640,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -1896,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -2149,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -2187,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -2630,7 +2630,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-09T09:27:12.668Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -2725,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -2859,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -2962,7 +2962,7 @@
       "videoId": "VmzMQlTHVdU",
       "url": "https://www.youtube.com/watch?v=VmzMQlTHVdU",
       "title": "BEFORE MY BLOODLINE | Dark Fantasy AI Full Movie | Original Story - SUB",
-      "description": "A war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
+      "description": "☕ Support my work on Ko-fi: https://ko-fi.com/bluu_lore\n\nA war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
       "channelId": "UCuFFpGOYksdpiTpTwygrFLQ",
       "channelTitle": "Bluu Lore",
       "thumbnail": "https://i.ytimg.com/vi/VmzMQlTHVdU/hqdefault.jpg",
@@ -2975,7 +2975,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-10T12:49:29.389Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3014,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3052,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3071,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3111,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3195,7 +3195,7 @@
       "videoId": "UtB_e0E2P2M",
       "url": "https://www.youtube.com/watch?v=UtB_e0E2P2M",
       "title": "Anjaan Mohabbat — Complete Drama ❤️ #pakistanidrama #romantic #ai #Anjaanmohabbat ",
-      "description": "❤️ ANJAAN MOHABBAT | COMPLETE PAKISTANI ROMANTIC DRAMA | 1 HOUR FULL DRAMA\n\nWhat happens when a wedding meant for one sister changes the destiny of another?\n\nEylul never imagined that one unexpected decision would turn her entire life upside down. When her elder sister Mehmal disappears on her wedding day, Eylul is left to take her place and marry Burhan—a powerful, successful CEO who never wanted this marriage to happen.\n\nBound together by an unexpected relationship, Eylul and Burhan begin their journey as two strangers living under the same roof. His coldness, her quiet strength, and the misunderstandings between them create a distance neither knows how to overcome.\n\nBut behind Burhan’s silence lies a truth Eylul never expected. A love hidden beneath pride, a heart broken by misunderstandings, and a confession that changes everything.\n\nWill Eylul and Burhan find their way to each other, or will the secrets of the past keep them apart forever?\n\nWatch Anjaan Mohabbat, a complete emotional love story filled with unexpected marriage, family drama, heartbreak, jealousy, hidden feelings, and a love that was never truly unknown.\n\n✨ A story of two strangers who were destined to become each other’s home.\n\n🎬 Drama: Anjaan Mohabbat\n⏳ Duration: 1 Hour\n❤️ Genre: Romantic Drama | Pakistani Family Drama | Emotional Love Story\n✍️ Original Story & Lyrics: Sarosh Abbasi\n\nThank you for watching and being part of Eylul and Burhan’s beautiful journey.\n\n#AnjaanMohabbat #CompleteDrama #PakistaniDrama #RomanticDrama #FullDrama #EylulAndBurhan #LoveStory #DramaFinale",
+      "description": "© All Rights Reserved | Sarcasm Clashes\n\nThis is my original content. Re-uploading, copying, or using any part of this video without my permission is strictly prohibited. Please respect my creativity and hard work.",
       "channelId": "UCUagVg50r4cJ8OX6uGINJgg",
       "channelTitle": "sarcasm clashes ",
       "thumbnail": "https://i.ytimg.com/vi/UtB_e0E2P2M/hqdefault.jpg",
@@ -3207,7 +3207,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:40.875Z",
       "lastSeenAt": "2026-12-08T09:41:40.875Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3283,7 +3283,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3304,7 +3304,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3343,7 +3343,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:29.389Z",
       "lastSeenAt": "2026-12-10T12:49:29.389Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3382,7 +3382,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3402,7 +3402,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3422,7 +3422,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3441,7 +3441,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3460,7 +3460,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3479,7 +3479,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3498,7 +3498,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     },
     {
@@ -3536,7 +3536,83 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-11T13:31:42.370Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YMqjo1GBi3Q",
+      "url": "https://www.youtube.com/watch?v=YMqjo1GBi3Q",
+      "title": "🚩BHAKTA SEASON 2 Full AI Series All Episodes | Indian Devotional Superhero Al Movie !",
+      "description": "The battle between divine power and darkness begins again.\n\nWhen a powerful evil force rises to destroy humanity, Bhakta must face dangerous villains, terrifying creatures and an ancient enemy. With the blessings of Shri Hanuman Ji, Bhakta enters the greatest war of his life.\n\nWill Bhakta protect the world from destruction? Watch BHAKTA SEASON 2 to experience an epic journey filled with devotion, mythology, action, emotion, sacrifice and powerful cinematic battles.\n\n#Bhakta #BhaktaSeason2 #FullAIMovie #JaiHanuman #JaiShreeRam #IndianSuperhero #MythologicalMovie #AlMovie #SangameshWaleBidar\n\nBhakta\nBhakta song\nBhakta devotional\nBhakta music\nHindu Bhakta\nBhakta Katha\nBhakta story\nBhakta podcast\nBhakta status\nBhakta bhajan\nBhakta bhakti\nBhakta meditation\nspiritual Bhakta\nBhakta video\nBhakta season 1 \nBhakta season 2 \nBhakta season 3 \nBhakta season 4",
+      "channelId": "UCo_D_d5b8FGkW-8JlkVzrQg",
+      "channelTitle": "महा सम्राट",
+      "thumbnail": "https://i.ytimg.com/vi/YMqjo1GBi3Q/hqdefault.jpg",
+      "publishedAt": "2026-12-11T02:26:07Z",
+      "durationSeconds": 3542,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:33:56.248Z",
+      "lastSeenAt": "2026-12-12T13:33:56.248Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ti2LuEE2EH4",
+      "url": "https://www.youtube.com/watch?v=ti2LuEE2EH4",
+      "title": "ジェノサイド004 | Monsters of Man (2020) SFアクション, AI, 殺人ロボット, 人工知能, 軍事兵器, 無料フル",
+      "description": "🍿 SF映画ファン必見！宇宙映画や近未来映画を厳選公開中。https://bit.ly/Utopja-JP\n🛸 極秘軍事実験で投入された4体のAI搭載型戦闘ロボットが殺戮を開始し、ジャングルに取り残された人々が最先端の殺人兵器を相手に決死のサバイバルを繰り広げるSFアクション。\n\nジェノサイド004 (2020)\n原題: Monsters of Man\n出演: Neal McDonough（ニール・マクドノー）Brett Tutor（ブレット・チューター）Jose Rosete（ホセ・ロセット）\n監督: Mark Toia（マーク・トイア）\n年齢制限: R\n\n概要: 東南アジアのジャングルで、ロボット開発企業とCIAの関係者による極秘軍事実験が開始される。実戦能力を検証するために投入されたのは、最先端の人工知能を搭載した4体の戦闘ロボット。圧倒的な戦闘能力を持つロボットたちは、標的となった村の住民を容赦なく襲撃する。偶然その惨劇を目撃した医療ボランティアの一行は、元特殊部隊員の男とともにジャングルへ逃げ込む。しかし、機密作戦の発覚を恐れる関係者たちは、目撃者の抹殺を図る。人間を追い詰める冷酷な殺人兵器を相手に、絶望的な生存競争が始まる。\n\n#UtopiaJP #SF映画 #宇宙映画\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UCLZEQXFWWA7ZHW8lc9jOgWA",
+      "channelTitle": "Utopja JP | 未知なるSF映画の世界へ",
+      "thumbnail": "https://i.ytimg.com/vi/ti2LuEE2EH4/hqdefault.jpg",
+      "publishedAt": "2026-12-12T06:00:07Z",
+      "durationSeconds": 7915,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:33:56.248Z",
+      "lastSeenAt": "2026-12-12T13:33:56.248Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "b9FTzfzjIkM",
+      "url": "https://www.youtube.com/watch?v=b9FTzfzjIkM",
+      "title": "【ブラックタイガー 】1話〜4話 一気見 #AIドラマ",
+      "description": "お金にならない依頼でも、悪党の金は受け取らない。\n痛快アクションドラマ「ブラックタイガー」シリーズ。\nチャンネル登録で次回もお見逃しなく！\n\n※本作品はフィクションです。登場する人物・団体・事件は実在のものとは関係ありません。\n※本チャンネルのドラマは、AI映像技術を使って制作しています。\n\n#ブラックタイガー #タケミオ劇場 #AIドラマ #AI映画 #AI実写 #ドラマ #映画 #日本ドラマ #アクションドラマ #アクション #スカッと #スカッとする話 #スカッとドラマ #成敗 #悪党成敗 #ざまぁ #勧善懲悪 #因果応報 #復讐劇 #ヤクザ #AIDrama #AIMovie #JDrama #JapaneseDrama #ActionDrama",
+      "channelId": "UCd6Cb6JP76CH8nSxjyIbjYA",
+      "channelTitle": "タケミオ劇場",
+      "thumbnail": "https://i.ytimg.com/vi/b9FTzfzjIkM/hqdefault.jpg",
+      "publishedAt": "2026-12-12T09:00:23Z",
+      "durationSeconds": 2500,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:33:56.248Z",
+      "lastSeenAt": "2026-12-12T13:33:56.248Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "l8o6joFOVMw",
+      "url": "https://www.youtube.com/watch?v=l8o6joFOVMw",
+      "title": "The Prince Pretended to Be Blind to Find True Love | Full Movie",
+      "description": "A royal prince pretends to be blind to find true love—but what he discovers inside his palace puts his life in danger.\n\nWhen Prince Nathaniel regains his sight, he keeps it a secret. Behind his dark glasses, he watches his fiancée, Victoria, reveal a side of herself he never expected.\n\nBut Clara, a palace maid with nothing to gain, treats him with kindness. As jealousy grows and a cup of tea becomes a deadly threat, Nathaniel must decide whom he can trust before his wedding day.\n\nEnjoy this Nigerian palace romance filled with betrayal, royal family drama, suspense and an emotional search for genuine love.\n\nWould you forgive someone who pretended to be blind to test your love? Share your answer in the comments.\n\nSubscribe for more African stories and dramatic love stories.\n\n#AfricanStories #RoyalRomance #nigeriandrama \n\nthe prince pretended to be blind, prince pretends to be blind to find true love, blind prince movie, royal prince love story, African stories, African love stories, Nigerian palace drama, royal romance, prince and maid love story, palace maid, true love story, betrayal and love, emotional African movie, Nigerian romantic drama, royal family drama, palace drama, African storytelling, AI movie, full movie",
+      "channelId": "UCSGNZSYdPpwszXR00gtlcgA",
+      "channelTitle": "African tales by favourite:  2500M views ",
+      "thumbnail": "https://i.ytimg.com/vi/l8o6joFOVMw/hqdefault.jpg",
+      "publishedAt": "2026-10-11T18:00:46Z",
+      "durationSeconds": 2842,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:33:56.248Z",
+      "lastSeenAt": "2026-12-12T13:33:56.248Z",
+      "lastVerifiedAt": "2026-12-12T13:33:56.248Z",
       "unavailableAt": null
     }
   ]

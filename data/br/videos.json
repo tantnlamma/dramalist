@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:31:55.129Z",
+  "generatedAt": "2026-12-12T13:34:08.606Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -498,7 +498,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -518,7 +518,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -652,7 +652,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -671,7 +671,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -766,7 +766,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -786,7 +786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -843,7 +843,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -973,11 +973,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-12T05:38:00.068Z",
       "lastSeenAt": "2026-11-12T05:38:00.068Z",
-      "lastVerifiedAt": "2026-11-14T04:48:28.004Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
+      "unavailableAt": "2026-12-12T13:34:08.606Z"
     },
     {
       "videoId": "6L2B-9j0aS0",
@@ -1071,7 +1071,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1109,7 +1109,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:06.794Z",
       "lastSeenAt": "2026-11-21T05:29:06.794Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1147,7 +1147,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1243,7 +1243,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1262,7 +1262,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1281,7 +1281,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1319,7 +1319,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1338,7 +1338,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1358,7 +1358,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1377,7 +1377,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:12.114Z",
       "lastSeenAt": "2026-12-02T19:57:12.114Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1441,7 +1441,7 @@
       "videoId": "d0cjBOAs8bM",
       "url": "https://www.youtube.com/watch?v=d0cjBOAs8bM",
       "title": "Meu Melhor Amigo Me Vendeu Para a Bruxa | FILME COMPLETO",
-      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\n🐺 NOVO FILME QUINTA (10/12) ÀS 12H: O FILHO QUE ENTERRARAM, terror de lobisomem. Se inscreva e ative o sininho para ver primeiro.\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
+      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\n🐺 NOVO FILME JÁ DISPONÍVEL: O FILHO QUE ENTERRARAM, terror de lobisomem → https://youtu.be/NyIo4P74xzI\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
       "channelId": "UCnwf8TU3iH3k73TZ2ftdQRw",
       "channelTitle": "Igor Piacini Tv",
       "thumbnail": "https://i.ytimg.com/vi/d0cjBOAs8bM/hqdefault.jpg",
@@ -1453,7 +1453,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1472,7 +1472,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1491,7 +1491,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-07T06:00:19.116Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1529,7 +1529,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1624,7 +1624,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1643,7 +1643,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1662,7 +1662,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,45 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:55.129Z",
       "lastSeenAt": "2026-12-11T13:31:55.129Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zuf1byo79jg",
+      "url": "https://www.youtube.com/watch?v=zuf1byo79jg",
+      "title": "Ultraman Geed The Movie (2018) | Filme Completo Restaurado em 4K (Leg)",
+      "description": "Uma inteligência artificial destruidora de planetas, a busca pelo pedaço de reduto ancestral e a união dos heróis Ultraman! 🎬💥🐉 Assista ao filme completo \"Ultraman Geed The Movie: Connect The Wishes!\" (2018), uma emocionante aventura de tokusatsu dirigida por Koichi Sakamoto. Estrelando Tatsuomi Hamada, Tatsuya Isiguro e Mayu Hasegawa, restaurado em impressionante qualidade 4K Ultra HD (2160p)!\n\n\nO ENREDO:\n\nUma terrível ameaça mecânica conhecida como Gillbaris envia seu exército de Cyber-Monstros para a Terra com o objetivo de erradicar toda a vida orgânica e obter o misterioso \"Pedra Vermelha\". Para conter a destruição iminente, Riku Asakura (Ultraman Geed) viaja até Okinawa ao lado de seus fiéis aliados.\n\nEm uma corrida contra o tempo, Riku precisará superar suas próprias dúvidas e unir forças com Ultraman Orb e Ultraman Zero. Apenas conectando os desejos e a determinação de todos os heróis eles conseguirão despertar o poder supremo capaz de salvar o universo da aniquilação total.\n\n\nUMA AVENTURA ÉPICA DE TOKUSATSU EM 4K ULTRA HD:\n\nDirigido por Koichi Sakamoto, \"Ultraman Geed The Movie: Connect The Wishes!\" traz sequências de ação espetaculares, combates dinâmicos e efeitos visuais impressionantes do universo Tokusatsu. Vivencie cada transformação e batalha gigante com detalhes incríveis nesta versão restaurada em 4K Ultra HD.\n\n\n💥 Você é fã do universo Ultraman, heróis japoneses e batalhas de monstros gigantes? Deixe seu LIKE, comente seu momento favorito e INSCREVA-SE NO CANAL (🔔) para não perder os próximos filmes completos em 4K!\n\n\n⏱️ CAPÍTULOS DO FILME (TIMESTAMPS):\n\n00:00:00 - Início: O ataque do exército de Gillbaris (4K UHD)\n00:11:45 - A missão em Okinawa e a busca pela Pedra Vermelha\n00:24:30 - A chegada de Ultraman Orb e novos aliados\n00:38:15 - Conflitos e as dúvidas de Riku Asakura\n00:52:10 - Invasão dos Cyber-Monstros e caos na cidade\n01:06:40 - Unindo os desejos: O despertar do poder supremo\n01:19:15 - O confronto final contra Gillbaris\n01:28:00 - Fim e Créditos Finais em 4K\n\n\nESPECIFICAÇÕES TÉCNICAS E ELENCO:\n\n- Título Original: Ultraman Geed The Movie: Connect The Wishes! (Gekijōban Ultraman Jīdo Tsunagugu Ze! Kizuna!!)\n- Ano de Lançamento: 2018 (Edição Restaurada 4K: 2026)\n- Direção: Koichi Sakamoto\n- Roteiro: Takao Nakano\n- Gênero: Ação / Tokusatsu / Ficção Científica / Super-heróis\n- Qualidade de Vídeo: 4K Ultra HD (2160p)\n- Duração: Aprox. 75 minutos\n- Áudio/Legendas: Áudio Original / Múltiplas Legendas Disponíveis\n\nElenco Principal:\nTatsuomi Hamada (Riku Asakura / Ultraman Geed)\nMayu Hasegawa (Laiha Toba)\nYuta Ozawa (Leito Iguri / Ultraman Zero)\nHideo Ishiguro (Gai Kurenai / Ultraman Orb)\n\n\nTAGS E PALAVRAS-CHAVE (SEO MAX 8):\nultraman geed o filme, ultraman geed connect the wishes 4k, koichi sakamoto, tatsuomi hamada, tokusatsu filme completo, ultraman geed dublado legendado, filme de monstros gigantes 4k, filmes gratis em hd 4k.\n\n\nHASHTAGS:\n#UltramanGeed #Ultraman #ConnectTheWishes #Tokusatsu #KoichiSakamoto #TatsuomiHamada #FilmeCompleto #4KUltraHD #FreeMovies #WatchNow #FilmAndClipscd",
+      "channelId": "UCTWLHAAONOeQQz6OwnfBv6Q",
+      "channelTitle": "Casa do Filme",
+      "thumbnail": "https://i.ytimg.com/vi/zuf1byo79jg/hqdefault.jpg",
+      "publishedAt": "2026-12-12T02:30:16Z",
+      "durationSeconds": 4343,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:08.606Z",
+      "lastSeenAt": "2026-12-12T13:34:08.606Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Ayrec1BxqJ0",
+      "url": "https://www.youtube.com/watch?v=Ayrec1BxqJ0",
+      "title": "Nenhuma Babá Aguentava o Filho da Milionária Viúva, Até Que Ele Chegou... - FILME COMPLETO",
+      "description": "Desde que o pai morreu, o pequeno Theo não fala uma palavra. Doze babás foram embora da mansão em Jardim Europa. A mãe, Helena, viúva e dona de uma grande empresa, já não sabe mais o que fazer. 💔\n\nAté que chega o décimo terceiro: Dani, um babá homem, com uma mochila velha e uma bola de couro. ⚽\n\nA governanta manda ele comer na garagem. O tio do menino joga a bola dele na piscina e chama de piada. E alguém está colocando alguma coisa no suco de laranja do Theo toda tarde…\n\nNinguém naquela casa sabia quem ele era de verdade. 🙏\n\nAssista até o fim! ❤️\n\n00:00 Abertura\n00:38 A décima segunda babá\n05:28 O babá\n10:16 A bola\n15:18 O suco de laranja\n20:19 A psicóloga\n25:18 O relógio\n30:12 Sem ele\n35:35 O conselho\n40:39 A conta\n45:17 Ele chegou\n\nVocê acredita que bondade sempre volta? Conte nos comentários de qual cidade você está assistindo. 🙏\nInscreva-se no Ele Era o Dono e ative o sininho para uma nova história toda semana.\n\n※ História de ficção. Personagens, imagens e vozes foram criados com inteligência artificial. Qualquer semelhança com pessoas reais é coincidência.\n\n#eleeraodono #bilionáriodisfarçado #filmecompleto #históriaemocionante #novela",
+      "channelId": "UCU8ql8mBk-7VwROAYIYw9Cw",
+      "channelTitle": "Virada do Destino",
+      "thumbnail": "https://i.ytimg.com/vi/Ayrec1BxqJ0/hqdefault.jpg",
+      "publishedAt": "2026-12-02T15:58:43Z",
+      "durationSeconds": 2996,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:08.606Z",
+      "lastSeenAt": "2026-12-12T13:34:08.606Z",
+      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
       "unavailableAt": null
     }
   ]

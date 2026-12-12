@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:31:50.638Z",
+  "generatedAt": "2026-12-12T13:34:03.980Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -126,12 +126,13 @@
       "durationSeconds": 2992,
       "matchedKeywords": [
         "drama IA película completa",
-        "película completa inteligencia artificial"
+        "película completa inteligencia artificial",
+        "película de ciencia ficción IA completa"
       ],
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -150,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -417,7 +418,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -493,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -629,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -648,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -800,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -820,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -858,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -892,12 +893,13 @@
       "durationSeconds": 3403,
       "matchedKeywords": [
         "drama IA película completa",
+        "película completa inteligencia artificial",
         "película de ciencia ficción IA completa"
       ],
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-03T23:35:06.751Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -975,7 +977,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -995,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1090,7 +1092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1109,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1128,7 +1130,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1144,11 +1146,11 @@
       "matchedKeywords": [
         "película de ciencia ficción IA completa"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-04T04:42:06.494Z",
       "lastSeenAt": "2026-11-04T04:42:06.494Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "unavailableAt": "2026-12-12T13:34:03.980Z"
     },
     {
       "videoId": "iL3k9DIGy3g",
@@ -1173,7 +1175,7 @@
       "videoId": "hQabBU3TzXU",
       "url": "https://www.youtube.com/watch?v=hQabBU3TzXU",
       "title": "DRAGON BALL AF: SAGA DE ZAIKO. TEMPORADA 1 COMPLETA EDICIÓN DEFINITIVA. ESPAÑOL LATINO AI FAN SERIES",
-      "description": "Primera temporada completa de esta serie fan animada con IA, homenaje al clásico estilo Toei Animation de los 90. \nEsta es la historia de Zaiko, Gohan, Uub, y nuevos enemigos que amenazan el equilibrio del universo contada como nunca antes habías visto. \n\n🎬 Dale vida a tus historias y animaciones en minutos.\nRegístrate y prueba PixVerse totalmente gratis con mi enlace:\n👉 motivaiprivatelimited.sjv.io/DWm2N2\n\nHecho con herramientas de IA, animación generativa, edición de sonido y video 100% manual y mucho amor por Dragon Ball. \n¡Suscríbete para apoyar el proyecto y no perderte los próximos capítulos!\n¿Te gusta esta serie? \nSi quieres puedes invitarme a un café. \n☕ https://ko-fi.com/traceurspathstudio\n💙 https://www.paypal.com/paypalme/Traceurspath\n🌀 Patreon: https://patreon.com/TraceursPathStudio?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink\n\nTwitter: https://x.com/TraceursPathAF      \n💥 Capítulo 1: https://youtu.be/_xTdxKfMlb0?si=K86PwAl4Q1QzFR30\n💥 Capítulo 2: https://youtu.be/N8T5K7ofP5o?si=gM5gfZFcZzlSbGqG\n💥 Capítulo 3: https://www.youtube.com/watch?v=gbPYtB_8Hoo\n💥 Capítulo 4: https://www.youtube.com/watch?v=GEdcaiCFneY\n💥 Capítulo 5: https://www.youtube.com/watch?v=Rl0RN34mQto&t=12s\n💥 Capítulo 6: https://www.youtube.com/watch?v=6gK-eUT3Kdc\n💥 Capítulo 7: https://www.youtube.com/watch?v=Uw5bVv5MUZ4\n💥 Capítulo 8: https://www.youtube.com/watch?v=yWTSS74L5_M&t=1099s\n🎵 Opening : https://youtu.be/qhFVwJ446mM?si=JRzwD_Q7s33Ovrh6\n🎵 Opening FULL : https://www.youtube.com/watch?v=qN395Kvna8A\n🎵 Ending : https://youtu.be/1rgmqlhE_Vc?si=UHhpG8Olm1TC4GOU\n\n\n#DragonBallAF #capítulo6 #capitulo6 #capítulo7 #capitulo7 #capítulo8 #capitulo8  #EspañolLatino #FanAnimation #IA #dragonball #dragonballafai #dragonballz #dragonballsuper #DRAGONBALLGT #goku #supersaiyan #supersaiyan4 #zaiko #xicor #anime #dragonballsuper #goku #gokublack #dragonball #jiren #primeratemporada #temporadacompleta",
+      "description": "🐉 Descubre Dragon Ball AF en YouArt Originals: episodios, personajes y mucho más.\nhttps://youart.ai/es/originals/dragon-ball-af\n\nPrimera temporada completa de esta serie fan animada con IA, homenaje al clásico estilo Toei Animation de los 90. \nEsta es la historia de Zaiko, Gohan, Uub, y nuevos enemigos que amenazan el equilibrio del universo contada como nunca antes habías visto. \n\n🎬 Dale vida a tus historias y animaciones en minutos.\nRegístrate y prueba PixVerse totalmente gratis con mi enlace:\n👉 motivaiprivatelimited.sjv.io/DWm2N2\n\nHecho con herramientas de IA, animación generativa, edición de sonido y video 100% manual y mucho amor por Dragon Ball. \n¡Suscríbete para apoyar el proyecto y no perderte los próximos capítulos!\n¿Te gusta esta serie? \nSi quieres puedes invitarme a un café. \n☕ https://ko-fi.com/traceurspathstudio\n💙 https://www.paypal.com/paypalme/Traceurspath\n🌀 Patreon: https://patreon.com/TraceursPathStudio?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink\n\nTwitter: https://x.com/TraceursPathAF      \n💥 Capítulo 1: https://youtu.be/_xTdxKfMlb0?si=K86PwAl4Q1QzFR30\n💥 Capítulo 2: https://youtu.be/N8T5K7ofP5o?si=gM5gfZFcZzlSbGqG\n💥 Capítulo 3: https://www.youtube.com/watch?v=gbPYtB_8Hoo\n💥 Capítulo 4: https://www.youtube.com/watch?v=GEdcaiCFneY\n💥 Capítulo 5: https://www.youtube.com/watch?v=Rl0RN34mQto&t=12s\n💥 Capítulo 6: https://www.youtube.com/watch?v=6gK-eUT3Kdc\n💥 Capítulo 7: https://www.youtube.com/watch?v=Uw5bVv5MUZ4\n💥 Capítulo 8: https://www.youtube.com/watch?v=yWTSS74L5_M&t=1099s\n🎵 Opening : https://youtu.be/qhFVwJ446mM?si=JRzwD_Q7s33Ovrh6\n🎵 Opening FULL : https://www.youtube.com/watch?v=qN395Kvna8A\n🎵 Ending : https://youtu.be/1rgmqlhE_Vc?si=UHhpG8Olm1TC4GOU\n\n\n#DragonBallAF #capítulo6 #capitulo6 #capítulo7 #capitulo7 #capítulo8 #capitulo8  #EspañolLatino #FanAnimation #IA #dragonball #dragonballafai #dragonballz #dragonballsuper #DRAGONBALLGT #goku #supersaiyan #supersaiyan4 #zaiko #xicor #anime #dragonballsuper #goku #gokublack #dragonball #jiren #primeratemporada #temporadacompleta",
       "channelId": "UCNpsO8vJHmnQu_79uFUWlTw",
       "channelTitle": "Traceur’s Path Studio",
       "thumbnail": "https://i.ytimg.com/vi/hQabBU3TzXU/hqdefault.jpg",
@@ -1225,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1454,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1475,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1572,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1591,7 +1593,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-08T09:41:48.456Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1781,7 +1783,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1801,7 +1803,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1839,7 +1841,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1935,7 +1937,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -1992,7 +1994,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2049,7 +2051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2069,7 +2071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2088,7 +2090,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2107,7 +2109,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2164,7 +2166,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2183,7 +2185,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2202,13 +2204,13 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:19.576Z",
       "lastSeenAt": "2026-12-09T09:27:19.576Z",
-      "lastVerifiedAt": "2026-12-10T12:49:38.407Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
       "videoId": "-mSUFQr54fk",
       "url": "https://www.youtube.com/watch?v=-mSUFQr54fk",
-      "title": "ESTERNO MEJOR PELICULAS DE ACCION Pelicula, Completa en Espanol #estreno #1",
+      "title": "TERMINATOR : The Legendary Movie",
       "description": "🤖 **TERMINATOR: ANÁLISIS Y EXPLICACIÓN DE UNA DE LAS SAGAS MÁS ICÓNICAS DE LA CIENCIA FICCIÓN**\n\nEn este vídeo exploramos el universo de **TERMINATOR**, una de las franquicias más fascinantes e influyentes de la historia del cine.\n\nDescubre la historia detrás de las máquinas asesinas, el origen de Skynet, la guerra entre humanos e inteligencia artificial y el destino de la humanidad frente a un futuro dominado por las máquinas.\n\n🎬 Analizaremos los momentos más importantes de la película, sus personajes, sus secretos, sus escenas más impactantes y los mensajes que se esconden detrás de esta historia futurista.\n\n🔍 **¿Qué representa realmente Terminator?**\n- El nacimiento de Skynet y la rebelión de las máquinas.\n- La misión del Terminator y su objetivo.\n- La lucha por cambiar el futuro de la humanidad.\n- El impacto de la inteligencia artificial en nuestra sociedad.\n- Las ideas y predicciones tecnológicas que siguen siendo actuales.\n\n🔥 Una película que no solo revolucionó el cine de acción y ciencia ficción, sino que también nos hizo reflexionar sobre los peligros de una inteligencia artificial fuera de control.\n\n💬 **¿Crees que algún día la inteligencia artificial podría convertirse en una amenaza para la humanidad?** Déjanos tu opinión en los comentarios.\n\n👍 Si te gusta el cine, la ciencia ficción y los análisis cinematográficos, suscríbete al canal, activa la campanita 🔔 y acompáñanos en este viaje por el mundo del cine.\n\n#Terminator #Skynet #ArnoldSchwarzenegger #CienciaFiccion #AnalisisDePeliculas #InteligenciaArtificial #Cine #PeliculasLegendarias",
       "channelId": "UCtrrq8l7MiOsgAQF2pIriXQ",
       "channelTitle": "Jack Minisita",
@@ -2279,7 +2281,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     },
     {
@@ -2298,7 +2300,102 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "dMpjI4bmNDY",
+      "url": "https://www.youtube.com/watch?v=dMpjI4bmNDY",
+      "title": "Echó a su Padre Pobre de su Boda en Nochebuena… El Viejo Era el Dueño del Hotel",
+      "description": "\"Mi papá está muerto. A este viejo no lo conozco.\" En plena boda de Nochebuena, Mauricio echó a su propio padre delante de todos los invitados, porque le daba vergüenza su sombrero viejo. Solo Alma, una camarera del hotel, se puso delante para defenderlo. Nadie sabía que Don Julián, el carpintero pobre, era el fundador y único dueño de los Hoteles Aurora… y que esa noche venía a regalarle todo a su hijo.\n\n🎬 Película completa en 14 capítulos.\n💬 ¿Tú perdonarías a este hijo? Comenta SÍ o NO 👇\n🔔 Suscríbete: cada semana, una película nueva.\n\nCapítulos:\n0:00 La boda de Nochebuena\n0:27 Cap. 1 – Cinco días antes\n2:57 Cap. 2 – El hotel Aurora\n6:29 Cap. 3 – La cena del sótano\n9:17 Cap. 4 – Los anillos\n12:34 Cap. 5 – El nacimiento\n15:22 Cap. 6 – La novia\n18:24 Cap. 7 – Los papeles\n21:12 Cap. 8 – El asilo\n23:59 Cap. 9 – La casa de Alma\n26:46 Cap. 10 – La boda\n30:13 Cap. 11 – El dueño\n33:01 Cap. 12 – Las pruebas\n36:48 Cap. 13 – El hijo\n39:06 Cap. 14 – La paloma\n\nHistoria de ficción creada con inteligencia artificial. Personajes, lugares y empresas son inventados.\n\n#Millonario #Telenovela #Navidad #PadreEHijo #DramaIA #PelículaCompleta #HistoriaDeVida",
+      "channelId": "UCSLoiiEZ8clLhQoIjgtPQWg",
+      "channelTitle": "Ponto Final tv",
+      "thumbnail": "https://i.ytimg.com/vi/dMpjI4bmNDY/hqdefault.jpg",
+      "publishedAt": "2026-12-11T00:30:00Z",
+      "durationSeconds": 2476,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:03.980Z",
+      "lastSeenAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "r7VxDux39mY",
+      "url": "https://www.youtube.com/watch?v=r7VxDux39mY",
+      "title": "La Corona de los Reinos | Película Completa 4K | Película de Fantasía Épica",
+      "description": "LaCoronaDeLosReinos #PeliculasCompletas #películasdefantasía \nLa Corona de los Reinos | Película Completa 4K | Película de Fantasía Épica\n\nUna antigua corona. Dos destinos unidos. Una guerra que amenaza con cambiar el futuro de todos los reinos.\n\nCuando la poderosa hechicera Morgana desata una guerra contra los hombres y los elfos, una antigua reliquia se convierte en la última esperanza de un mundo amenazado por la oscuridad.\n\nKael, un valiente guerrero, y Serenya, una princesa élfica guardiana de un extraordinario secreto, deberán unir sus fuerzas para enfrentarse a un enemigo cuyo verdadero objetivo va mucho más allá de la conquista.\n\nEjércitos de orcos, criaturas legendarias y poderes ancestrales convergen en una aventura donde la valentía, la lealtad y el sacrificio marcarán el destino de los protagonistas.\n\nPero la corona que podría salvar los reinos también podría convertirse en su mayor amenaza.\n\n👑 Una reliquia ancestral que esconde un poder extraordinario.\n⚔️ Una alianza entre hombres y elfos.\n🏰 Reinos legendarios amenazados por la oscuridad.\n🐉 Dragones y criaturas de un mundo fantástico.\n🛡️ Grandes batallas por el futuro de una civilización.\n✨ Magia, secretos y decisiones que cambiarán el destino de los protagonistas.\n\nEl verdadero poder no reside en poseer la corona, sino en decidir qué hacer con ella.\n\n🎬 Disfruta de LA CORONA DE LOS REINOS, una aventura cinematográfica de fantasía épica que reúne las dos partes de la historia en una única película completa.\n\nUna historia de fantasía creada desde la imaginación.\n\nEsta película contiene imágenes generadas por inteligencia artificial y voces sintéticas.\n\n💬 ¿Qué harías si tuvieras en tus manos el poder de decidir el destino de todos los reinos?\n\nCuéntamelo en los comentarios 👇\n\n🎬 UN ORIGINAL DE REINO DE LEYENDAS STUDIOS\nDonde cada historia se convierte en leyenda.\n\nSuscríbete para descubrir nuevas películas completas de fantasía, ciencia ficción, aventuras y mundos extraordinarios.\n\n🔔 Activa las notificaciones para no perderte nuestros próximos estrenos.\n\n#LaCoronaDeLosReinos #ReinoDeLeyendas #PeliculasCompletas #FantasiaEpica #PeliculasDeFantasia #CineFantastico #Dragones #Orcos #Elfos #Magia #Aventura #CineEnEspañol #Peliculas4K",
+      "channelId": "UCBkQam0nOiMEhSjXRIG7vog",
+      "channelTitle": "Palomitas Studios",
+      "thumbnail": "https://i.ytimg.com/vi/r7VxDux39mY/hqdefault.jpg",
+      "publishedAt": "2026-12-10T15:15:07Z",
+      "durationSeconds": 2238,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:03.980Z",
+      "lastSeenAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "kffMbdiwfTM",
+      "url": "https://www.youtube.com/watch?v=kffMbdiwfTM",
+      "title": "Behemoth | Action English Free HD Movie | Giant Ape vs AI Robot, Epic Monster Battle & Survival",
+      "description": "BEHEMOTH – Action English Free HD Movie | Hollywood Sci-Fi Action | Giant Ape vs AI Robot\n\nTHE ULTIMATE MONSTER BATTLE IS ABOUT TO BEGIN!\n\nWhen the military discovers the incredible power of a captured giant ape, they decide to create their own battle-ready artificial intelligence robot to control the ultimate fighting machine.\n\nBut the experiment goes terribly wrong, turning a powerful military creation into an uncontrollable threat. With the situation spiraling out of control, the military has no choice but to release the giant ape to stop the deadly robot.\n\nNow, two powerful forces are heading toward an explosive showdown. Who will dominate the ultimate battle between nature and advanced technology?\n\n🔥 Giant Ape vs Giant AI Robot\n💥 Epic Monster Battles\n⚡ Advanced Military Technology\n🚨 Dangerous AI Experiment\n🎯 Massive Action and Destruction\n🤖 Man vs Machine Showdown\n\nIf you enjoy Hollywood Action Movies, Giant Monster Movies, Sci-Fi Adventures, Robot Battles, Creature Action and explosive survival stories, this movie is for you!\n\n🎬 Movie Title: Behemoth\n🎭 Genre: Action, Sci-Fi, Fantasy\n🌎 Language: English\n🎥 Quality: Full HD\n🍿 Category: Hollywood English Full Movie\n\nNature versus technology. One ultimate battle. Who will win?\n\nWatch till the end for an epic action-packed showdown!\n\nSubscribe for more Hollywood Action Movies, English Full HD Movies, Sci-Fi Adventures and Monster Battle Films.\n\n#Behemoth #ActionMovie #EnglishMovie #FreeHDMovie #HollywoodAction #GiantApe #MonsterBattle #RobotBattle #SciFiMovie #FullMovie",
+      "channelId": "UCDgnvd9x3wkcGSUMGCN_5Lg",
+      "channelTitle": "Bengali Overseas",
+      "thumbnail": "https://i.ytimg.com/vi/kffMbdiwfTM/hqdefault.jpg",
+      "publishedAt": "2026-12-11T10:00:25Z",
+      "durationSeconds": 5083,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:03.980Z",
+      "lastSeenAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ceWVITy6zL4",
+      "url": "https://www.youtube.com/watch?v=ceWVITy6zL4",
+      "title": "La Pequeña Princesa de Guigu (ANIMACIÓN COMPLETA 2026) En Español （ANIME DE IA）",
+      "description": "**¿Quieres Motion Comic de alta calidad? ¡Aquí tienes todas series originales con licencia completa, con escenas clásicas que no dejan de desarrollarse!**\n\nLuchar por un amigo, desafiar al destino, levantarse desde una situación desesperada...\n\nCada episodio ofrece tramas apasionantes que no puedes dejar de ver, imposibles de soltar.",
+      "channelId": "UCnjmS-TKzh3J_ztS5KzOEPQ",
+      "channelTitle": "Hongguo Studio de Dramas",
+      "thumbnail": "https://i.ytimg.com/vi/ceWVITy6zL4/hqdefault.jpg",
+      "publishedAt": "2026-12-08T10:11:02Z",
+      "durationSeconds": 8151,
+      "matchedKeywords": [
+        "drama IA película completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:03.980Z",
+      "lastSeenAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "6bmhPGJ5Dmg",
+      "url": "https://www.youtube.com/watch?v=6bmhPGJ5Dmg",
+      "title": "HUITZILOPOCHTLI | El Nacimiento del Dios de la Guerra y el Éxodo Azteca | Película Completa 4K",
+      "description": "Sus 400 hijos subieron a Coatépec para acabar con su propia madre. No sabían que en su vientre llevaba al dios de la guerra.\n\nHUITZILOPOCHTLI: el nacimiento del dios de la guerra azteca y el éxodo desde Aztlán. Una película hablada completamente en náhuatl, con subtítulos en español.\n\nEn Aztlán, un pueblo entero sube a sus canoas cargando el tlaquimilolli de Huitzilopochtli. En Coatépec, Coyolxauhqui prepara a sus hermanos para la rebelión. Entre los dos caminos: una tierra sin sol, los tzitzimimeh, los nahuales de Teotihuacán y la venganza de Malinalxóchitl, la hermana a la que dejaron dormida en el bosque. Al final, la señal prometida: el águila sobre el nopal.\n\nEsta historia está inspirada en el mito tal como lo registran el Códice Florentino, la Tira de la Peregrinación, la Crónica Mexicáyotl y Chimalpahin. Sin embargo, los diálogos, las escenas y muchas partes de la historia son invención del creador del canal y no aparecen en las fuentes: las batallas de los nahuales, los poderes y la forma de los combates entre dioses, el enfrentamiento con Copil en Teotihuacán, cómo capturan a los mimixcoa y el ataque de las cihuateteo y los tzitzimimeh, entre otras. Por eso, no debe considerarse un documental histórico, sino una ficción o epopeya mitológica.\n\nLa pronunciación del náhuatl que se escucha en la película tiene errores notables. Muchas palabras no están bien pronunciadas, porque la inteligencia artificial no está entrenada para hablar este idioma. Intenté hacerla hablar escribiendo los diálogos con fonética, pero aun así muchas palabras no se pudieron pronunciar correctamente. Si hablas náhuatl, cuéntanos en los comentarios cómo se pronuncian bien.\n\nGracias a los mecenas del canal en YouTube y Facebook, que hicieron posible esta película. Únete: https://www.youtube.com/channel/UCVNygohtJSS3PEZ-i5rIgGA/join\n\nCreated with Higgsfield, with support from the Higgsfield Creator Partnership Program.\n\nUna producción de Sociedad Estoica.\n© 2026 Sociedad Estoica. Todos los derechos reservados. Prohibida su resubida total o parcial.\n\n#Huitzilopochtli #MitologíaAzteca #Aztecas #Mexico #DiadeMuertos #higgsfield",
+      "channelId": "UCVNygohtJSS3PEZ-i5rIgGA",
+      "channelTitle": "Sociedad Estoica",
+      "thumbnail": "https://i.ytimg.com/vi/6bmhPGJ5Dmg/hqdefault.jpg",
+      "publishedAt": "2026-10-31T02:00:06Z",
+      "durationSeconds": 4624,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-12T13:34:03.980Z",
+      "lastSeenAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
       "unavailableAt": null
     }
   ]
