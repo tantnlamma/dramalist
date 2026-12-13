@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:33:37.747Z",
+  "generatedAt": "2026-12-13T11:30:24.134Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -383,7 +383,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -614,7 +614,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -712,7 +712,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3117,7 +3117,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3232,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3348,7 +3348,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3387,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3418,7 +3418,7 @@
       "channelTitle": "Anytime Pictures",
       "thumbnail": "https://i.ytimg.com/vi/LjR9r54jr-M/hqdefault.jpg",
       "publishedAt": "2026-10-29T14:14:20Z",
-      "durationSeconds": 8058,
+      "durationSeconds": 8002,
       "matchedKeywords": [
         "robot android drama full movie"
       ],
@@ -3444,7 +3444,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -3616,7 +3616,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -4173,7 +4173,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -4327,7 +4327,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -4537,7 +4537,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -4577,7 +4577,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -4654,7 +4654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -4694,7 +4694,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5056,7 +5056,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-11T13:31:23.631Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5114,7 +5114,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5191,7 +5191,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:07.358Z",
       "lastSeenAt": "2026-11-20T05:35:07.358Z",
-      "lastVerifiedAt": "2026-11-21T05:28:39.111Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5229,7 +5229,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5287,7 +5287,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5706,7 +5706,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5782,7 +5782,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5840,7 +5840,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5935,7 +5935,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -5973,7 +5973,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6011,7 +6011,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-11T13:31:23.631Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6030,7 +6030,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6050,7 +6050,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6186,7 +6186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:40.498Z",
       "lastSeenAt": "2026-12-03T23:34:40.498Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6224,7 +6224,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6243,7 +6243,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-09T09:26:56.751Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6396,7 +6396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6453,7 +6453,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6510,7 +6510,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6548,7 +6548,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6567,7 +6567,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     },
     {
@@ -6586,7 +6586,83 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:37.747Z",
       "lastSeenAt": "2026-12-12T13:33:37.747Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "aMZRV7KjMbs",
+      "url": "https://www.youtube.com/watch?v=aMZRV7KjMbs",
+      "title": "ALIEN INVASION: THE LAST HUMAN | Full Sci-Fi Movie (4K Cinematic Experience)",
+      "description": "ALIEN INVASION: THE LAST HUMAN\n\nWhat happens when humanity faces an invasion from an unknown civilization?\n\nWhen a massive alien mothership arrives above Earth, the world is pushed to the edge of an unimaginable crisis. Amid the chaos, one man named Jack O’Connor refuses to give up.\n\nTogether with Daniel Reed, Jack faces an extraordinary threat that could determine the future of humanity.\n\nExperience a cinematic science-fiction story filled with mystery, suspense, emotional moments, and an unforgettable ending.\n\n🎬 GENRE: Science Fiction | Alien Invasion | Action | Drama\n🌎 SETTING: Modern Earth\n🎥 FORMAT: Full-Length AI-Generated Cinematic Movie\n🔊 AUDIO: English Dialogue\n\nThis is an original fictional AI-generated film project created for entertainment.\n\nIf you enjoy science-fiction movies, alien invasion stories, futuristic worlds, and cinematic storytelling, don't forget to LIKE, COMMENT, and SUBSCRIBE.\n\nHumanity's final chapter begins here.\n\nHashtags:\n#AlienInvasion #TheLastHuman #SciFiMovie #ScienceFiction #FullMovie #AlienMovie #SciFiFilm #AlienMothership #CinematicMovie #AIgeneratedMovie #HollywoodStyle #EndOfTheWorld #Humanity #SciFiAdventure #Movie2026 #Movie2027 \n\nKeywords:\nalien invasion movie, the last human movie, full sci fi movie, science fiction full movie, alien invasion full movie, alien mothership, humanity last stand, end of the world movie, futuristic alien movie, cinematic sci fi film, AI generated sci fi movie, Hollywood style science fiction, alien civilization, survival science fiction, earth under attack, sci fi action drama, original AI movie, full length science fiction film, upcoming 2027 movie\n\nTags:\nAlien Invasion, The Last Human, Sci Fi Movie, Science Fiction Movie, Alien Movie, Full Sci Fi Film, Alien Mothership, Last Man on Earth, Humanity Survival, Earth Invasion, Cinematic Sci Fi, AI Movie, AI Generated Film, Sci Fi Action, Sci Fi Drama",
+      "channelId": "UCPFV_r2xk4RkEZL9bHLP39A",
+      "channelTitle": "Yuzzzril",
+      "thumbnail": "https://i.ytimg.com/vi/aMZRV7KjMbs/hqdefault.jpg",
+      "publishedAt": "2026-12-13T06:22:08Z",
+      "durationSeconds": 4207,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:24.134Z",
+      "lastSeenAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "232I06-VpvY",
+      "url": "https://www.youtube.com/watch?v=232I06-VpvY",
+      "title": "🦖 I Am Kaiju | Full Movie 2026",
+      "description": "🦖 I Am Kaiju | Full Movie 2026\n\nGet ready for an exciting monster adventure with I Am Kaiju Full Movie 2026! Enter a world of giant creatures, incredible power, intense action, dangerous challenges, and unexpected twists. Discover an exciting story filled with kaiju, destruction, survival, mystery, and thrilling moments.\n\nIf you enjoy giant monster movies, powerful creatures, epic battles, and action-packed adventures, this movie is for you!\n\n🎬 MOVIE DETAILS\n\nMovie Title: I Am Kaiju\n\nYear: 2026\n\nLanguage: English\n\nGenre: Kaiju, Monster, Action, Sci-Fi, Fantasy, Adventure\n\nVideo Type: Full Movie / Complete Story\n\n🔥 TRENDING FULL MOVIE 2026\n\nI Am Kaiju Full Movie 2026\n\nI Am Kaiju Full Movie English\n\nI Am Kaiju Full Episodes\n\nI Am Kaiju All Episodes\n\nI Am Kaiju Complete Story\n\nI Am Kaiju Full Series\n\nI Am Kaiju Monster Movie\n\nI Am Kaiju Giant Monster Drama\n\nI Am Kaiju Action Adventure\n\n📖 STORY-BASED SEO KEYWORDS\n\nI Am Kaiju movie, giant monster story, kaiju action drama, powerful monster, giant creature adventure, monster transformation, epic monster battle, mysterious creature, sci-fi monster movie, fantasy action story, monster survival adventure, giant beast, supernatural power, kaiju universe, thrilling creature story, monster action full movie, giant monster fantasy.\n\n📺 FULL EPISODES & ALL EPISODES SEARCHES\n\nI Am Kaiju Full Movie\n\nI Am Kaiju Full Episodes\n\nI Am Kaiju All Episodes\n\nI Am Kaiju Complete Series\n\nI Am Kaiju Episode 1 to 50\n\nI Am Kaiju Full Story\n\nI Am Kaiju English Subtitles\n\nI Am Kaiju English Dubbed\n\nI Am Kaiju Complete Movie Version\n\nI Am Kaiju Watch Full Movie\n\n🔍 QUESTION-BASED SEARCH QUERIES\n\nWhat is I Am Kaiju about?\n\nWhere can I watch I Am Kaiju Full Movie?\n\nIs I Am Kaiju a monster action movie?\n\nWhat happens in I Am Kaiju?\n\nWhere can I watch all episodes of I Am Kaiju?\n\nHow can I watch the complete I Am Kaiju story?\n\n🏷️ SEO TAGS\n\nI Am Kaiju, I Am Kaiju Full Movie, I Am Kaiju 2026, I Am Kaiju Full Episodes, I Am Kaiju All Episodes, I Am Kaiju Complete Series, I Am Kaiju English, I Am Kaiju English Subtitles, I Am Kaiju English Dubbed, kaiju movie, giant monster movie, monster action movie, giant creature, monster adventure, sci fi movie, fantasy action, kaiju full movie, giant beast, monster transformation, action adventure movie, trending full movie 2026\n\n#️⃣ HASHTAGS\n\n#IAmKaiju #Kaiju #KaijuMovie #MonsterMovie #GiantMonster #MonsterAction #SciFiMovie #FantasyMovie #ActionAdventure #FullMovie #FullEpisodes #AllEpisodes #2026Movies #TrendingMovie TEXT KUCH CHANGAES MAAT KARO BASS EMOJI LAGAKE [PRO KARO\n…\n🦖 I Am Kaiju | Full Movie 2026 🍿🔥\n\nGet ready for an exciting monster adventure with I Am Kaiju Full Movie 2026! 🌋 Enter a world of giant creatures, incredible power, intense action, dangerous challenges, and unexpected twists. Discover an exciting story filled with kaiju, destruction, survival, mystery, and thrilling moments. ⚡🦖\n\nIf you enjoy giant monster movies, powerful creatures, epic battles, and action-packed adventures, this movie is for you! 💥🎬\n\n🎬 MOVIE DETAILS\n\n🎥 Movie Title: I Am Kaiju\n\n📅 Year: 2026\n\n🌍 Language: English\n\n🎭 Genre: Kaiju, Monster, Action, Sci-Fi, Fantasy, Adventure\n\n📺 Video Type: Full Movie / Complete Story\n\n🔥 TRENDING FULL MOVIE 2026\n\n🔹 I Am Kaiju Full Movie 2026\n\n🔹 I Am Kaiju Full Movie English\n\n🔹 I Am Kaiju Full Episodes\n\n🔹 I Am Kaiju All Episodes\n\n🔹 I Am Kaiju Complete Story\n\n🔹 I Am Kaiju Full Series\n\n🔹 I Am Kaiju Monster Movie\n\n🔹 I Am Kaiju 2026\n\n📖 STORY-BASED SEO KEYWORDS\n\n🦖 I Am Kaiju movie, giant monster story, kaiju action drama, powerful monster, giant creature adventure, monster transformation, epic monster battle, mysterious creature, sci-fi monster movie, fantasy action story, monster survival adventure, giant beast, supernatural power, kaiju universe, thrilling creature story, monster action full movie, giant monster fantasy.\n\n#SciFiMovie #Mecha #TheOddguard #RebornMechBeasts #SciFiAction #ScienceFiction #AlienInvasion #AlienMutation #MutantArmy #MonsterMovie #Mutation #GeneticExperiment #MadScientist #HumanEnhancement #LivingArmor #BiomechanicalArmor #PowerArmor #HeroTransformation #TimeStop #CyberneticAnimals #MechCat #Cyborg #RobotAnimals #MechBeasts #AlienTechnology #EnergyCore #SpaceMystery #FoundFamily #AIMovie #FullMovie\n\n\n🔍 QUESTION-BASED SEARCH QUERIES\n❓ What is I Am Kaiju about?\n❓ Where can I watch I Am Kaiju Full Movie?\n❓ Is I Am Kaiju a monster action movie?\n❓ What happens in I Am Kaiju?\n❓ Where can I watch all episodes of I Am Kaiju?\n❓ How can I watch the complete I Am Kaiju story?\n\n0:00 From Cadet to Kaiju\n1:22 Humanity's Last Stand\n2:41 Academy Under Siege\n5:03 Unleashing the Hidden Strength\n8:24 Betrayal and Broken Bonds\n11:24 Infiltrating the Enemy\n17:27 The Tournament Begins\n25:50 A Shocking Substitution\n42:35 The City Under Full Invasion\n\n#IAmKaiju #Kaiju #KaijuMovie #MonsterMovie #GiantMonster #MonsterAction #SciFiMovie #FantasyMovie #ActionAdventure #FullMovie #FullEpisodes #AllEpisodes #2026Movies #TrendingMovie 🦖🔥",
+      "channelId": "UCLggYNHTcX6Bi4P2pDEXl7w",
+      "channelTitle": "Rajmona World ",
+      "thumbnail": "https://i.ytimg.com/vi/232I06-VpvY/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:42:17Z",
+      "durationSeconds": 7913,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:24.134Z",
+      "lastSeenAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "5Qk8en_nJCk",
+      "url": "https://www.youtube.com/watch?v=5Qk8en_nJCk",
+      "title": "[물 밖에서] SEASON 1 FULL MOVIE | EP.01–07 몰아보기 | AI BL DRAMA",
+      "description": "🌊 《물 밖에서》 SEASON 1 | FULL MOVIE\n\nEP.01 부터 07까지 편집 오프닝, 엔딩 타이틀 제거하여 합본으로 붙여보았습니다. \n\n처음 《물 밖에서》를 만나시는 분들께도, 지금까지 두 사람의 이야기를 함께해 주신 분들께도 즐거운 감상 시간이 되기를 바랍니다.\n\n🌊 SEASON 1 | EP.01–07\n\n🌊 SEASON 2 | EP.08\n2026.12.12 SAT. 8 PM (KST)\n유튜브 및 노벨라플레이 동시 공개\n\n---\n\n《물 밖에서》는 MOVEND Studios의 오리지널 각본과 기획을 바탕으로 AI 기술을 활용해 제작한 오리지널 AI BL 드라마입니다.\n\n© MOVEND Studios. All Rights Reserved.\n\n#물밖에서 #OutOfTheWater #BL #BLDrama #AIBL #AIDrama #MOVENDStudios",
+      "channelId": "UCiuKOzDfFKupxojUDA1o6pg",
+      "channelTitle": "MOVENDstudios",
+      "thumbnail": "https://i.ytimg.com/vi/5Qk8en_nJCk/hqdefault.jpg",
+      "publishedAt": "2026-12-10T14:16:21Z",
+      "durationSeconds": 4315,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:24.134Z",
+      "lastSeenAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "1hfhAXc8bdA",
+      "url": "https://www.youtube.com/watch?v=1hfhAXc8bdA",
+      "title": "Phans Gya Professor |  | Complete Pakistani Drama | Ai Stories | Pakistani Serial | Ai | Ai Drama",
+      "description": "phans Gaya Professor | AI Drama\n\nWelcome to AI Drama! 🎬\n\nGet ready to watch an emotional and entertaining Pakistani AI drama, phans Gaya Professor, featuring a story of love, misunderstandings, unexpected marriage, and a journey from hatred to heartfelt affection.\n\nMeet Shahzaib, a serious and proud university professor whose peaceful life takes an unexpected turn when he gets caught in a scandal involving Munt, the wealthy and rebellious daughter of a powerful businessman, Mustafa Zaidi.\n\nAfter a misunderstanding and a series of unexpected events, Shahzaib and Munt are forced into a marriage neither of them wanted. Shahzaib struggles to accept Munt as his wife, while Munt secretly falls in love with him and tries to win his heart.\n\nBut can Munt's love break through Shahzaib's anger and pride? Will he ever understand her true feelings and give her the love and respect she deserves?\n\nFrom emotional moments and family drama to unexpected twists and a beautiful romantic journey, this story will keep you watching until the very end. ❤️\n\nWatch this complete AI-generated Urdu romantic drama and discover how an unwanted marriage can turn into a beautiful love story.\n\n✨ If you enjoy Pakistani dramas, emotional Urdu stories, romantic love stories, and AI-generated cinematic dramas, this video is for you!\n\n👍 Like the video\n💬 Share your thoughts in the comments\n🔔 Subscribe to AI Drama for more amazing AI-generated Pakistani dramas and Urdu love stories.\n\nThank you for watching! ❤️\n\n#AIDrama #PakistaniDrama #UrduDrama #RomanticDrama #LoveStory #AiStories #AIStory #DramaSeries #UrduLoveStory #Pakistaniserial #CompletePakistaniDrama #DramaPAkistani #HindiDrama",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/1hfhAXc8bdA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:30:32Z",
+      "durationSeconds": 2369,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:24.134Z",
+      "lastSeenAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
       "unavailableAt": null
     }
   ]

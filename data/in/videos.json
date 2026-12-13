@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:33:45.778Z",
+  "generatedAt": "2026-12-13T11:30:30.996Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -1647,7 +1647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -2746,7 +2746,7 @@
       "channelTitle": "Anytime Pictures",
       "thumbnail": "https://i.ytimg.com/vi/LjR9r54jr-M/hqdefault.jpg",
       "publishedAt": "2026-10-29T14:14:20Z",
-      "durationSeconds": 8058,
+      "durationSeconds": 8002,
       "matchedKeywords": [
         "रोबोट फिल्म पूरी हिंदी"
       ],
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3522,7 +3522,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:02.221Z",
       "lastSeenAt": "2026-11-24T08:13:02.221Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3829,7 +3829,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3945,7 +3945,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -3964,7 +3964,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4002,7 +4002,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4212,7 +4212,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4270,7 +4270,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T05:59:56.750Z",
       "lastSeenAt": "2026-12-07T05:59:56.750Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4308,7 +4308,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:32.429Z",
       "lastSeenAt": "2026-12-08T09:41:32.429Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4346,7 +4346,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:32.429Z",
       "lastSeenAt": "2026-12-08T09:41:32.429Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4419,12 +4419,13 @@
       "publishedAt": "2026-12-07T17:31:15Z",
       "durationSeconds": 3759,
       "matchedKeywords": [
-        "AI drama movie hindi full"
+        "AI drama movie hindi full",
+        "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:20.235Z",
       "lastSeenAt": "2026-12-10T12:49:20.235Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4482,7 +4483,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-11T13:31:30.719Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4541,7 +4542,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4560,7 +4561,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4598,7 +4599,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4618,7 +4619,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4656,7 +4657,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     },
     {
@@ -4675,7 +4676,45 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YMqjo1GBi3Q",
+      "url": "https://www.youtube.com/watch?v=YMqjo1GBi3Q",
+      "title": "🚩BHAKTA SEASON 2 Full AI Series All Episodes | Indian Devotional Superhero Al Movie !",
+      "description": "The battle between divine power and darkness begins again.\n\nWhen a powerful evil force rises to destroy humanity, Bhakta must face dangerous villains, terrifying creatures and an ancient enemy. With the blessings of Shri Hanuman Ji, Bhakta enters the greatest war of his life.\n\nWill Bhakta protect the world from destruction? Watch BHAKTA SEASON 2 to experience an epic journey filled with devotion, mythology, action, emotion, sacrifice and powerful cinematic battles.\n\n#Bhakta #BhaktaSeason2 #FullAIMovie #JaiHanuman #JaiShreeRam #IndianSuperhero #MythologicalMovie #AlMovie #SangameshWaleBidar\n\nBhakta\nBhakta song\nBhakta devotional\nBhakta music\nHindu Bhakta\nBhakta Katha\nBhakta story\nBhakta podcast\nBhakta status\nBhakta bhajan\nBhakta bhakti\nBhakta meditation\nspiritual Bhakta\nBhakta video\nBhakta season 1 \nBhakta season 2 \nBhakta season 3 \nBhakta season 4",
+      "channelId": "UCo_D_d5b8FGkW-8JlkVzrQg",
+      "channelTitle": "महा सम्राट",
+      "thumbnail": "https://i.ytimg.com/vi/YMqjo1GBi3Q/hqdefault.jpg",
+      "publishedAt": "2026-12-11T02:26:07Z",
+      "durationSeconds": 3542,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:30.996Z",
+      "lastSeenAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "0FVBbO5IdDM",
+      "url": "https://www.youtube.com/watch?v=0FVBbO5IdDM",
+      "title": "JESUS – The Movie (2026) | The Son of God | Full Biblical Movie in 4K",
+      "description": "JESUS – The Movie (2026) | The Son of God | Full Biblical Movie in 4K\n\nOn the night they came for him with torches and swords, he did not run.\n\nA young woman in Nazareth hears the words of an angel and says yes. A child is born in Bethlehem under a king who wants him dead. Thirty years later a carpenter walks down to the Jordan, and a voice from heaven says: \"This is my beloved Son.\"\n\nFrom that day, nothing in Galilee stays the same. Fishermen leave their nets. The blind see, the lame walk, a dead girl opens her eyes. He eats with the people everyone else avoids, forgives what no one else can forgive, and tells the powerful the truth to their faces. Crowds want to make him king. The rulers want him silenced.\n\nJESUS follows the whole road: the manger, the wilderness, the mountain, the storm on the lake, the tomb of Lazarus, the palms at the gates of Jerusalem, the last supper with his friends, the garden, the trial, the cross.\n\nAnd the morning of the third day, when the stone was already rolled away.\n\n\"I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live.\"\n\nThis feature-length film is based on the four Gospels: Matthew, Mark, Luke and John. Some scenes and dialogue are dramatized for the screen.\n\nIf this film moved you, leave a Like, share it with someone you love, and subscribe to Ninth Hour. It helps us make the next film.\n\nMay God bless you and your family.\n\n**VIEWER DISCRETION**\nThis film contains scenes of violence, including scourging and crucifixion, which some viewers may find distressing. \n\nHOW THIS FILM WAS MADE\nThe images and voices in this film are AI-generated. Every scene was planned, directed and edited with great care and many hours of work. We say this openly because you deserve to know how it was made.\n\nCOPYRIGHT\nThis is an original production of Ninth Hour. All rights reserved. Re-uploading or redistributing this film, in whole or in part, on any platform is prohibited without written permission.\n\n#Jesus #BibleMovie #JesusMovie",
+      "channelId": "UCDp8mLcgSHuevnVrHTSwE_w",
+      "channelTitle": "Ninth Hour",
+      "thumbnail": "https://i.ytimg.com/vi/0FVBbO5IdDM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:04:57Z",
+      "durationSeconds": 13427,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:30.996Z",
+      "lastSeenAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
       "unavailableAt": null
     }
   ]

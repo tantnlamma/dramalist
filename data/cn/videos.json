@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:34:00.813Z",
+  "generatedAt": "2026-12-13T11:30:50.240Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -377,7 +377,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:06.517Z",
       "lastSeenAt": "2026-10-15T10:29:06.517Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "channelTitle": "劇癮",
       "thumbnail": "https://i.ytimg.com/vi/pg7jMjWkVIM/hqdefault.jpg",
       "publishedAt": "2026-11-05T12:00:29Z",
-      "durationSeconds": 2130,
+      "durationSeconds": 2129,
       "matchedKeywords": [
         "人工智能 电影 完整版"
       ],
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -3168,7 +3168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -3587,7 +3587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4043,7 +4043,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:45.054Z",
       "lastSeenAt": "2026-12-06T05:39:45.054Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4081,7 +4081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4119,7 +4119,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4138,7 +4138,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:45.512Z",
       "lastSeenAt": "2026-12-08T09:41:45.512Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4233,7 +4233,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:16.872Z",
       "lastSeenAt": "2026-12-09T09:27:16.872Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4271,7 +4271,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4291,7 +4291,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4329,7 +4329,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4350,7 +4350,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4370,7 +4370,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4389,7 +4389,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4408,7 +4408,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4427,7 +4427,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     },
     {
@@ -4447,6 +4447,44 @@
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
       "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CVyEWa5T4EI",
+      "url": "https://www.youtube.com/watch?v=CVyEWa5T4EI",
+      "title": "《感染回聲》EP01-14 全集完整版｜地平線升起詭異紫光！末世爬行者開口驚曝：AI根本從未消失｜賽博科幻AI電影",
+      "description": "地平線上升起新的紫色光點，一個末世爬行者孩子突然開口吐露驚天秘密——AI 根本從未消失！43分鐘硬核賽博科幻AI劇集《感染回聲》EP01-14 全集完整版一次看爽！\n阿爾法站帶回來的未知異常徹底改變世界格局，倖存者在暗潮洶湧的賽博廢土中步步追查「感染回聲」背後的終極真相。\n\n📌 影片看點：\n• EP01–14 完整連播（43分27秒），無縫追完賽博龐克末日異變全線謎團\n• 暗黑賽博美學＋硬核 AI 失控世界觀，高能反轉停不下來\n• AI 科幻影視創作，懸疑氛圍與動作場面雙雙封神\n\n🔔 喜歡賽博龐克與硬核科幻 AI 電影嗎？歡迎訂閱「Off Topic 跑題」開啟小鈴鐺，按讚留言聊聊你對結局的解讀！\n\n#感染回聲 #賽博龐克 #AI科幻電影",
+      "channelId": "UCM_ljhsxddWjUsbvKKX7Xpw",
+      "channelTitle": "Off Topic 跑题",
+      "thumbnail": "https://i.ytimg.com/vi/CVyEWa5T4EI/hqdefault.jpg",
+      "publishedAt": "2026-12-13T03:00:03Z",
+      "durationSeconds": 2608,
+      "matchedKeywords": [
+        "AI 科幻电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:50.240Z",
+      "lastSeenAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "w_pU22PAXNs",
+      "url": "https://www.youtube.com/watch?v=w_pU22PAXNs",
+      "title": "Aasmanon Pe Likha | Complete Story | Powerful Wadera & Innocent Girl | Pakistani AI Romantic Drama",
+      "description": "Aasmanon Pe Likha – A heart-touching Pakistani romantic drama about destiny, promises, sacrifice, jealousy and unexpected love. ❤️\n\nAmeer Azlan, a powerful, wealthy and authoritative Wadera, makes a life-changing promise to his dying best friend, Hamza, to protect his younger sister, Gulrukh.\n\nGulrukh, a beautiful, innocent yet strong-willed girl, enters his luxurious haveli, unaware that her arrival will change his life forever.\n\nWhat begins as a responsibility slowly transforms into an extraordinary love story. But family opposition, class differences, jealousy, misunderstandings and an unwanted engagement threaten to separate two hearts destined for each other.\n\nWill Azlan choose his family's expectations over his true love? Will Gulrukh find the happiness she deserves? Or will destiny bring them together against all odds?\n\nWatch the complete story of Aasmanon Pe Likha, an emotional journey filled with romance, heartbreak, family drama, possessiveness, beautiful moments and unconditional love.\n\nThis is a fictional, AI-generated Pakistani romantic drama created for entertainment purposes.\n\nIf you enjoy Pakistani dramas, Urdu romantic stories and emotional love stories, don't forget to LIKE, COMMENT, SHARE and SUBSCRIBE for more original AI dramas.\n\n#AasmanonPeLikha #PakistaniDrama #AIDrama #WaderaLoveStory #RomanticDrama #UrduLoveStory #CompleteStory #PakistaniAIDrama #EmotionalLoveStory #RomanticStory",
+      "channelId": "UCNy-u5ZeXrGfWTHLLFYH40A",
+      "channelTitle": " Dastaan-e-Ishq",
+      "thumbnail": "https://i.ytimg.com/vi/w_pU22PAXNs/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:00:32Z",
+      "durationSeconds": 2090,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-13T11:30:50.240Z",
+      "lastSeenAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
       "unavailableAt": null
     }
   ]
