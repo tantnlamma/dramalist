@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:30:59.244Z",
+  "generatedAt": "2026-12-14T12:17:17.565Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -493,12 +493,13 @@
       "publishedAt": "2026-10-16T22:28:25Z",
       "durationSeconds": 2377,
       "matchedKeywords": [
-        "filme completo inteligência artificial"
+        "filme completo inteligência artificial",
+        "filme de ficção científica IA completo"
       ],
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -518,7 +519,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -652,7 +653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -671,7 +672,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -766,7 +767,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -786,7 +787,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -843,7 +844,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1071,7 +1072,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1147,7 +1148,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1243,7 +1244,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1262,7 +1263,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1281,7 +1282,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1319,7 +1320,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1338,7 +1339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1358,7 +1359,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1453,7 +1454,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1472,7 +1473,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1491,7 +1492,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1529,7 +1530,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1624,7 +1625,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1643,7 +1644,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1700,7 +1701,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:08.606Z",
       "lastSeenAt": "2026-12-12T13:34:08.606Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1719,7 +1720,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:08.606Z",
       "lastSeenAt": "2026-12-12T13:34:08.606Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     },
     {
@@ -1738,7 +1739,26 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:59.244Z",
       "lastSeenAt": "2026-12-13T11:30:59.244Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "beRp1zjpmH0",
+      "url": "https://www.youtube.com/watch?v=beRp1zjpmH0",
+      "title": "Todos riram do DINHEIRO INFINITO dele... até o apocalipse zumbi começar (filme completo)",
+      "description": "Cem alunos caem num jogo mortal. Cada um pega um poder: super força, fogo, controle mental. Para o Davi sobrou o cartão que ninguém quis: dinheiro infinito. Todo mundo riu.\n\nSó que o apocalipse ainda ia demorar um ano para começar. E, durante um ano, dinheiro compra tudo: uma ilha, um exército e até o céu.\n\nJOGADOR NÚMERO 100 é um filme completo, com começo, meio e fim.\n\nQual poder você escolheria? Conta nos comentários.\nInscreva-se no Lendas Até o Fim. Aqui, toda lenda tem final.\n\nCAPÍTULOS\n0:00 Hoje vai ter guerra\n1:10 O navio\n2:06 O purgatório\n3:10 A escolha dos poderes\n5:30 Cada um num canto do mundo\n6:55 Um ano de trabalho\n8:25 A regra é de verdade\n8:51 A ilha\n12:19 Os olhos\n13:30 Os mercenários\n14:08 Cinco portas\n15:50 Meia-noite\n16:10 O metrô\n19:46 A chuva\n21:46 O calor\n24:45 O laboratório\n26:57 O frio\n32:39 As portas\n36:38 Davi na tela\n38:23 A aliança\n41:39 Eles vieram com tudo\n44:46 A porta\n48:19 O fim\n51:19 Os desejos\n52:16 O hospital\n\nHistória original, com imagens, vozes e músicas criadas com inteligência artificial.\n\n#filmecompleto #apocalipsezumbi #historia",
+      "channelId": "UC5Rph6I911U_ghymIQcnDIg",
+      "channelTitle": "Lendas Até o Fim",
+      "thumbnail": "https://i.ytimg.com/vi/beRp1zjpmH0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T15:00:35Z",
+      "durationSeconds": 3294,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:17.565Z",
+      "lastSeenAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
       "unavailableAt": null
     }
   ]

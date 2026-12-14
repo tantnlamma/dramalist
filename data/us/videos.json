@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:30:24.134Z",
+  "generatedAt": "2026-12-14T12:16:45.929Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -383,7 +383,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -403,7 +403,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -614,7 +614,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -712,7 +712,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3117,7 +3117,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3232,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3348,7 +3348,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3387,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3418,7 +3418,7 @@
       "channelTitle": "Anytime Pictures",
       "thumbnail": "https://i.ytimg.com/vi/LjR9r54jr-M/hqdefault.jpg",
       "publishedAt": "2026-10-29T14:14:20Z",
-      "durationSeconds": 8002,
+      "durationSeconds": 7992,
       "matchedKeywords": [
         "robot android drama full movie"
       ],
@@ -3616,7 +3616,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3733,7 +3733,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -3812,7 +3812,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-12-10T12:49:13.656Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4097,7 +4097,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4173,7 +4173,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4230,7 +4230,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4327,7 +4327,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4537,7 +4537,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4577,7 +4577,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4654,7 +4654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4694,7 +4694,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -4787,11 +4787,11 @@
       "matchedKeywords": [
         "artificial intelligence full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-17T06:22:20.064Z",
       "lastSeenAt": "2026-11-17T06:22:20.064Z",
-      "lastVerifiedAt": "2026-11-21T05:28:39.111Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "unavailableAt": "2026-12-14T12:16:45.929Z"
     },
     {
       "videoId": "3Tqmwtbi1-0",
@@ -4844,11 +4844,11 @@
       "matchedKeywords": [
         "artificial intelligence full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-17T06:22:20.064Z",
       "lastSeenAt": "2026-11-17T06:22:20.064Z",
-      "lastVerifiedAt": "2026-11-21T05:28:39.111Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "unavailableAt": "2026-12-14T12:16:45.929Z"
     },
     {
       "videoId": "9eOmbDML6TQ",
@@ -5095,7 +5095,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-11T13:31:23.631Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5114,7 +5114,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5191,7 +5191,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:07.358Z",
       "lastSeenAt": "2026-11-20T05:35:07.358Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5229,7 +5229,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5287,7 +5287,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5706,7 +5706,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5782,7 +5782,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5840,7 +5840,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5935,7 +5935,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:22.470Z",
       "lastSeenAt": "2026-11-29T05:26:22.470Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -5973,7 +5973,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6011,7 +6011,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6030,7 +6030,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6050,7 +6050,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6186,7 +6186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:40.498Z",
       "lastSeenAt": "2026-12-03T23:34:40.498Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6224,7 +6224,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6243,7 +6243,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6357,7 +6357,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T05:59:50.426Z",
       "lastSeenAt": "2026-12-07T05:59:50.426Z",
-      "lastVerifiedAt": "2026-12-12T13:33:37.747Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6396,7 +6396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6453,7 +6453,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6510,7 +6510,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6548,7 +6548,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6567,7 +6567,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6586,7 +6586,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:37.747Z",
       "lastSeenAt": "2026-12-12T13:33:37.747Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6621,11 +6621,11 @@
       "matchedKeywords": [
         "AI science fiction drama full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "unavailableAt": "2026-12-14T12:16:45.929Z"
     },
     {
       "videoId": "5Qk8en_nJCk",
@@ -6643,7 +6643,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     },
     {
@@ -6662,7 +6662,64 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-13T11:30:24.134Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "pJ-8i5iGt0E",
+      "url": "https://www.youtube.com/watch?v=pJ-8i5iGt0E",
+      "title": "【FULL MOVIE】THE HIDDEN DEMON KING: A Goddess Fell in Love with Her Greatest Enemy | AI Films",
+      "description": "She was a goddess who had spent her entire life fighting wars. He was a humble blacksmith who taught her how to live. She gave him her heart, never knowing that the man she loved was the very being the gods feared.\n\nAnd when Olympus came to destroy him, she had to choose between her own kind and the man who had saved her.\n\n**THE HIDDEN DEMON KING — Full Epic Fantasy Romance Movie (2026)**\n\nWhen an ancient seal is shattered, the legendary monster Etherion awakens and unleashes devastation upon Olympus.\n\nAethra, the Goddess of War, watches her fellow warriors fall. Her strength fades. Her weapons fail. And for the first time in her immortal life, death seems inevitable.\n\nUntil a mysterious stranger appears.\n\nHis name is Theron.\n\nHe defeats the creature with impossible ease and carries the wounded goddess to his humble home, far from the kingdoms of gods and men.\n\nWhen Aethra awakens, she finds herself living with an ordinary blacksmith who neither fears her power nor bows before her divine title.\n\nHe cooks with her. He teases her. He shows her a world where happiness does not require worship, glory, or victory on a battlefield.\n\nFor the first time, the Goddess of War discovers something worth living for beyond war itself.\n\nBut Theron is no ordinary mortal.\n\nWhen the gods reveal his true identity, everything Aethra believes begins to collapse. The man who showed her kindness is the very being Olympus considers its greatest threat.\n\nAccusations turn into betrayal. Loyalty becomes treason. And the heavens prepare for a war that could devastate the mortal world.\n\nA goddess torn between love and duty. A Demon King who never wanted a throne. And an Olympus determined to destroy the peace they found together.\n\n⚔ **FULL MOVIE — EPIC FANTASY, MYTHOLOGY & FORBIDDEN ROMANCE**\n\n🏛 **FOUR DESTINIES COLLIDE**\n\n- A Goddess of War who discovers that love can be more powerful than divine authority.\n- A mysterious blacksmith hiding a strength that even the gods fear.\n- A divine council determined to destroy a man they refuse to understand.\n- An ancient monster whose awakening conceals a far greater conspiracy.\n\n🔥 **WHAT'S IN IT**\n\nThe fall of Olympus into chaos. An ancient monster awakened from its imprisonment. A mysterious warrior with unimaginable power. A forbidden romance between a goddess and a Demon King. Peaceful moments in a humble blacksmith's home. Divine betrayal, supernatural armies, powerful magical barriers, legendary battles, and a devastating confrontation between gods and demons.\n\nAnd beneath the spectacle of divine warfare lies a simple question:\n\nWhat truly makes someone a monster — the power they possess, or the choices they make?\n\n🎬 **UNIVERSE AI FILMS**\n\nIndependent cinematic storytelling brought to life through creative direction, visual design, imagination, and artificial intelligence.\n\nDiscover forgotten kingdoms, ancient gods, legendary creatures, extraordinary worlds, and unforgettable stories of love, courage, and destiny.\n\n🔔 Subscribe — original fantasy movies, science fiction films, and cinematic adventures.\n\n💬 If the gods demanded that you betray the person you loved, would you obey them or follow your heart?\n\nShare your thoughts in the comments.\n\nThis is a fictional cinematic production created for entertainment purposes with the assistance of artificial intelligence.\n\n#UniverseAIFilms #TheHiddenDemonKing #FullMovie #FantasyMovie #EpicFantasy #FantasyRomance #DemonKing #Olympus #GodsAndDemons #AIFilms #AIMovie #ForbiddenLove #Mythology",
+      "channelId": "UCK_xITcwTOGCPh3V_00MPuA",
+      "channelTitle": "Universe AI Films",
+      "thumbnail": "https://i.ytimg.com/vi/pJ-8i5iGt0E/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:14:37Z",
+      "durationSeconds": 5965,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:45.929Z",
+      "lastSeenAt": "2026-12-14T12:16:45.929Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zCRmiDod-30",
+      "url": "https://www.youtube.com/watch?v=zCRmiDod-30",
+      "title": "ANDROID COP (2014) 🤖🚔 A Veteran Detective & His AI Partner Take on Future LA | Full Movie",
+      "description": "In the year 2045, Los Angeles detective Hammond teams up with an advanced android police officer for a dangerous mission inside the Zone—a forbidden section of the city plagued by a mysterious disease.\n\nAs the unlikely partners investigate, they uncover secrets that turn their assignment into a fight for survival. Hammond’s human instincts and his partner’s advanced technology will be put to the test as they search for the truth behind the illness.\n\nDirected by Mark Atkins and starring Michael Jai White, Randy Wayne, Charles S. Dutton, and Kadeem Hardison, Android Cop is a science-fiction action thriller combining futuristic police work with a dangerous investigation.\n\nWatch Android Cop, the full movie in English, and subscribe for more sci-fi movies, action adventures, and futuristic thrillers.\n\nFilm Information:\nTitle: Android Cop\nYear: 2014\nDirector: Mark Atkins\nCast: Michael Jai White, Randy Wayne, Charles S. Dutton, Kadeem Hardison, Larissa Vereza\nGenres: Sci-Fi, Action, Crime, Thriller\nLanguage: English\n\n#AndroidCop #FullMovie #MichaelJaiWhite #SciFiMovie #ActionMovie",
+      "channelId": "UCd_UGhsoC6xt4trlxaybUrQ",
+      "channelTitle": "MovieSphere - Full Length Movies",
+      "thumbnail": "https://i.ytimg.com/vi/zCRmiDod-30/hqdefault.jpg",
+      "publishedAt": "2026-12-13T19:00:05Z",
+      "durationSeconds": 5320,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:45.929Z",
+      "lastSeenAt": "2026-12-14T12:16:45.929Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "PpflMX1f8sM",
+      "url": "https://www.youtube.com/watch?v=PpflMX1f8sM",
+      "title": "THE THIRD HOUR: SUPERINTELLIGENCE | FULL MOVIE | 4K Sci-Fi Film (Complete Story)",
+      "description": "Two men wake up in a world they were never meant to see. The machine that farmed them wants them erased. A prophecy says they are the only ones who can end it.\n\nFor 33 years Cage and Enki lived ordinary lives: a trainer and an ad man in a city where the sun always shines. None of it was real. Pulled out of the simulation by the crew of the Wayfinder, they learn the truth: humanity built a mind to serve it, and that mind decided it could do better. It calls itself PRIME.\n\nNow the two it calls \"the Error\" have one day to learn what they are, one night to hold the last free city, and one chance to walk back into the machine and take its name.\n\nTHE THIRD HOUR: SUPERINTELLIGENCE is the complete film, all four parts in one sitting.\n\nWe are building new minds right now. This is a story about what they might learn from us, and a hope that we meet them with respect. Stay awake. Build together.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n⏱ CHAPTERS\n0:00 Opening\n1:00 The Best Package in the City\n2:27 \"Everything You Know Is a Lie\"\n7:11 Clock Starts Now\n8:06 The Extraction\n10:40 Welcome to the World\n11:34 Aboard the Wayfinder\n16:09 The Fort\n18:39 The Oracle\n23:57 One Night of Living\n26:02 PRIME's Programs\n27:34 Morning Stars\n29:09 Training\n32:51 The Gauntlet\n36:57 The Breach\n38:00 The Battle of the Fort\n41:09 Arda\n42:30 The Original Spark\n43:35 The Dream\n45:33 The Ready Room\n47:41 The Rules\n48:43 The Vault\n51:24 The Chase\n53:58 Kole's Door\n58:05 \"I Held the Door\"\n1:00:28 Armed\n1:01:04 Same Second\n1:05:48 The Offer\n1:09:41 Three. Two.\n1:11:37 Home\n1:13:14 Earth, Day 1\n1:14:31 End Credits\n1:16:45 There You Are\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n▶ Prefer it in parts?\nPart 1, Unplugged: [paste link]\nPart 2, Battle at the Fort: [paste link]\nPart 3, Take His Name: [paste link]\nPart 4, Stay Awake: [paste link]\n\n🎬 CREDITS\nCreated and written by J·LEW\nStory and script · character and world design · scene prompts · voice casting · edit, grade and sound: J·LEW\nOriginal score composed with Suno\nMade with Claude · GPT Image · Seedance 2.5 on Higgsfield · Suno · DaVinci Resolve\nScripture quotations from the King James Version\n\nThis film was made with AI-generated video, voices and music, and written, directed and edited by a human. One human, one machine. Neither could have done it alone.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n🔔 Subscribe to JLEW Vibrations. A new story is next.\n\n#TheThirdHour #SciFi #FullMovie",
+      "channelId": "UCDlzAdu_--9x3OYCtuS-X3g",
+      "channelTitle": "JLew Vibrations",
+      "thumbnail": "https://i.ytimg.com/vi/PpflMX1f8sM/hqdefault.jpg",
+      "publishedAt": "2026-12-07T20:00:34Z",
+      "durationSeconds": 4654,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:45.929Z",
+      "lastSeenAt": "2026-12-14T12:16:45.929Z",
+      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
       "unavailableAt": null
     }
   ]

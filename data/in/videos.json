@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:30:30.996Z",
+  "generatedAt": "2026-12-14T12:16:53.503Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -1647,7 +1647,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2746,14 +2746,14 @@
       "channelTitle": "Anytime Pictures",
       "thumbnail": "https://i.ytimg.com/vi/LjR9r54jr-M/hqdefault.jpg",
       "publishedAt": "2026-10-29T14:14:20Z",
-      "durationSeconds": 8002,
+      "durationSeconds": 7992,
       "matchedKeywords": [
         "रोबोट फिल्म पूरी हिंदी"
       ],
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3522,7 +3522,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:02.221Z",
       "lastSeenAt": "2026-11-24T08:13:02.221Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3829,7 +3829,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3945,7 +3945,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -3964,7 +3964,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4002,7 +4002,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4041,7 +4041,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:47.587Z",
       "lastSeenAt": "2026-12-03T23:34:47.587Z",
-      "lastVerifiedAt": "2026-12-06T05:39:29.316Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4212,7 +4212,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4270,7 +4270,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T05:59:56.750Z",
       "lastSeenAt": "2026-12-07T05:59:56.750Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4346,7 +4346,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:32.429Z",
       "lastSeenAt": "2026-12-08T09:41:32.429Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4425,7 +4425,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:20.235Z",
       "lastSeenAt": "2026-12-10T12:49:20.235Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4503,7 +4503,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-12T13:33:45.778Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4542,7 +4542,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4599,7 +4599,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4619,7 +4619,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4657,7 +4657,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4676,7 +4676,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     },
     {
@@ -4714,7 +4714,121 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:30.996Z",
       "lastSeenAt": "2026-12-13T11:30:30.996Z",
-      "lastVerifiedAt": "2026-12-13T11:30:30.996Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "SgEmRUwQnkY",
+      "url": "https://www.youtube.com/watch?v=SgEmRUwQnkY",
+      "title": "Brahm 3 Full Hindi Ai Movie By Sukhdev",
+      "description": "",
+      "channelId": "UCL6ml5l-n8_lGPszkxn8BBg",
+      "channelTitle": "Sukh AI Content",
+      "thumbnail": "https://i.ytimg.com/vi/SgEmRUwQnkY/hqdefault.jpg",
+      "publishedAt": "2026-12-14T11:22:25Z",
+      "durationSeconds": 2297,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:53.503Z",
+      "lastSeenAt": "2026-12-14T12:16:53.503Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "0uEaeuWfFw4",
+      "url": "https://www.youtube.com/watch?v=0uEaeuWfFw4",
+      "title": "Red Alert New Movie 2026 |  Hollywood Movie Release  2026 Hindi Dubbed | Full Movie (4K ) HD",
+      "description": "Hollywood Movie Release  2026 Hindi Dubbed | Full Movie (4K ) HD\n\nNow, for the fist time, the story and its continuation are brought together into one full cinematic movie experience.\n\nnew action movie 2026, new action movies 2026, action movie 2026, action movies 2026, 2026 action movies, new movies 2026, new action movie, full action movie 2026, best action movies 2026, best action movies in 2026, new action movies, new movies 2026 full movie, new movie action, top 10 action movies 2026, action movies 2026 full movie english, movies 2026, action movie 2026 full movie english, action movie, action movies, movie action, movies 2026 full movie, ai movie 2026, 2026 full action, full movie 2026, movies to watch 2026\n\nNew Movie 2026\nDragon New Movie\nNew Action Movie\n#newmovie #hollywoodmovies #newhindimovie2026\n#themothersmonster  #dragonmovie #newmovie2026 #newactionmovies",
+      "channelId": "UCHwqKzotbgsvrzVf0ZBqIiQ",
+      "channelTitle": "AKD MUSIC ",
+      "thumbnail": "https://i.ytimg.com/vi/0uEaeuWfFw4/hqdefault.jpg",
+      "publishedAt": "2026-12-14T07:39:49Z",
+      "durationSeconds": 6185,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:53.503Z",
+      "lastSeenAt": "2026-12-14T12:16:53.503Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "1HCprwv3zQg",
+      "url": "https://www.youtube.com/watch?v=1HCprwv3zQg",
+      "title": "KAHAR | Official Full Hindi Movie | Dark Thriller Mystery | Irfan Cinematic Universe",
+      "description": "KAHAR | Official Full Hindi Movie\n\nBaarish ki ek raat, ek secret diary, aur ek aisa sach jo sabki zindagi badal dega.\n\nIrfan ek aise jaal me phans jata hai jahan har kadam par khatra hai. Khushi ka dard, Zara ki technology, Priti ki investigation aur Sanju ka khatarnak khel — har character ke paas apna raaz hai. Jaise-jaise diary ke panne khulte hain, sach aur bhi gehra hota jata hai.\n\nKya Irfan is kahar se bach payega? Ya sach sabko le doobega?\n\nEk dark cinematic thriller — mystery, investigation, chase, fight, romance, tragedy aur family bond ke saath.\n\nMOVIE DETAILS\nTitle: KAHAR (कहर)\nGenre: Dark Thriller | Mystery | Investigation | Emotional Drama\nFormat: Full Hindi Movie, 16:9\nRuntime: Approximately 88 minutes\nCreated by: Irfan Memon\nUniverse: Irfan Cinematic Universe Rajnandgaon\n\nWATCH, LIKE & SUPPORT\nFilm pasand aaye to LIKE karein, SHARE karein aur SUBSCRIBE karein — Irfan Cinematic Universe ki nayi original kahaniyon ke liye.\n\nComment me batayein: Aapko sabse zyada kis character ne chhua — Irfan, Khushi, Priti ya Sanju?\n\nCREDITS\nCreated by: Irfan Memon\nProduction: Irfan Cinematic Universe Rajnandgaon\nAdditional credits: [Add verified credits here.]\n\nDISCLAIMER\nKAHAR is a fictional story. Its characters, locations and events are fictional. Any resemblance to actual persons or events is coincidental.\n\n#kaharwa  #fullhindisong  #thrillermovie #hindi #bollywood #deathnote #books #horror #suspense #movie #hollywood #ai #higgsfield #seedance #googleflow #google #edit #instagram #facebook #irfan #danish #sanju #rajnandgaon #bhilai #raipur #chhattisgarh #india #cjp #subscribe #follow #like",
+      "channelId": "UCiisIV9f_3vz9Z1sXPBofRw",
+      "channelTitle": "Irfan Memon Ai Video",
+      "thumbnail": "https://i.ytimg.com/vi/1HCprwv3zQg/hqdefault.jpg",
+      "publishedAt": "2026-12-13T04:00:01Z",
+      "durationSeconds": 5290,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:53.503Z",
+      "lastSeenAt": "2026-12-14T12:16:53.503Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "UjJlibLcQ8g",
+      "url": "https://www.youtube.com/watch?v=UjJlibLcQ8g",
+      "title": "(Full Movie) Hazrat Isa (AS) – The Untold Story | Full Cinematic Movie In Hindi/urdu",
+      "description": "(Full Movie) Hazrat Isa (AS) – The Untold Story | Full Cinematic Movie In Hindi/urdu\n\n\nExperience the extraordinary journey of Hazrat Isa Alaihissalam (Jesus Christ) through the Islamic perspective, inspired by the Holy Quran, Hadith and classical Islamic Tafsir.\n\nFrom the miraculous birth of Isa Ibn Maryam (AS) to his remarkable miracles, the story of Hazrat Maryam (AS), the Hawariyyoon, the heavenly feast, his ascension and his promised return before the Day of Judgment — witness an unforgettable cinematic journey of faith, patience, hope and the infinite power of Allah.\n\nThis full-length Islamic cinematic movie also explores the trials of Dajjal, Yajooj and Majooj (Gog and Magog), and the major signs of Qayamah.\n\nPresented in Hindi/Urdu with immersive cinematic visuals, emotional storytelling and dramatic conversations.\n\n**🎬 FILM CREDITS**\n\n• Production: Dastaan Vibes\n• Narration & Voiceover: Jameel Aslam\n• Screenplay & Cinematic Storytelling: Dastaan Vibes\n• Visuals: AI-Assisted Cinematic Reconstruction\n• Background Score & Sound Effects: Epidemic Sound\n\n**📚 QURANIC REFERENCES**\n\n• Surah Aal-e-Imran — 3:35–55\n• Surah Maryam — 19:1–36\n• Surah An-Nisa — 4:157–159\n• Surah Al-Maidah — 5:110–118\n• Surah Al-Kahf — 18:94–99\n• Surah Al-Anbiya — 21:96–97\n• Surah Al-Ikhlas — 112:1–4\n\n**📖 HADITH & TAFSIR REFERENCES**\n\n• Sahih al-Bukhari — 3448, 3449\n• Sahih Muslim — 155, 156, 2897, 2934, 2937a\n• Sunan Abi Dawud — 4324\n• Tafsir Ibn Kathir — Surah Aal-e-Imran, Maryam, An-Nisa and Al-Maidah\n\n**⚠️ DISCLAIMER**\n\nYeh film taleemi aur deeni maloomat ke maqsad se banayi gayi hai. Iski buniyad Quran, Hadith aur classical Tafsir par rakhi gayi hai. Kuch conversations, supporting characters aur cinematic scenes ko kahani samjhane ke liye dramatize kiya gaya hai. Inhein asal Quranic kalam ya mustanad Hadith na samjha jaaye.\n\nAmbiya Alaihimussalam ke ehteram ka khaas khayal rakha gaya hai. Film ka maqsad kisi bhi mazhab ya community ki tauheen karna nahi hai.\n\nAllah knows best.\n\nSubscribe to Dastaan Vibes for more Islamic historical movies, stories of the Prophets and cinematic documentaries.\n\nGet vidIQ to grow your channel faster! 🚀\nhttps://vidiq.com/JameelAslam\n\n#ProphetIsa #HazratIsa #IsaTheMovie #IslamicHistory #Dajjal #Qayamah #YajoojMajooj #DastaanVibes",
+      "channelId": "UCy-9YuOErg8GW1NxyXZGJAg",
+      "channelTitle": "Dastaan Vibes",
+      "thumbnail": "https://i.ytimg.com/vi/UjJlibLcQ8g/hqdefault.jpg",
+      "publishedAt": "2026-12-11T04:30:11Z",
+      "durationSeconds": 3623,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:53.503Z",
+      "lastSeenAt": "2026-12-14T12:16:53.503Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "xpGrAnfge48",
+      "url": "https://www.youtube.com/watch?v=xpGrAnfge48",
+      "title": "Sunya Se Surya - Veer ki Gatha  - Full Drama #aidrama",
+      "description": "A child is born on an eclipse night and the sky turns gold. Nineteen years later, a power greater than the sun lies locked in the iron kadas on his wrists. The world calls him \"zero\". But the sun rises from zero.\n\nAI disclosure: This film was made with the help of AI tools. All characters, places and events are fictional. Any resemblance to real people, places or events is coincidental.\n\nContent note: fictional battle scenes. Suitable for 13+.\n\n#HindiFantasy #AIFilm #HindiAIDrama #aidrama \n\nshort AI drama in Hindi about prince Veer. #microdrama #shortvideo #princess #prince #kingdom #action #aivideo  #aistory #veer\n\n© . All rights reserved.\n\"शून्य से सूर्य / Zero to Sun\", including its story, script, characters, names, dialogue and edit, is an original work of Prashant Janapure, created with the assistance of AI tools. Please do not copy, re-upload or adapt any part of this video, its audio or its images without written permission. Sharing the video link is welcome. Permissions: oojasalda@gmail.com",
+      "channelId": "UCdmsY9cNJIq_Rpm97Xom33A",
+      "channelTitle": "KathaLok",
+      "thumbnail": "https://i.ytimg.com/vi/xpGrAnfge48/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:24:11Z",
+      "durationSeconds": 3901,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:53.503Z",
+      "lastSeenAt": "2026-12-14T12:16:53.503Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "leEx46Qdros",
+      "url": "https://www.youtube.com/watch?v=leEx46Qdros",
+      "title": "BHAKTA Full AI Series | All Episode 1st  | Indian Devotional Super hero Al Movie |",
+      "description": "BHAKTA - FULL AI SERIES / ALL EPISODES\n\nWatch the complete BHAKTA AI Series, a powerful Indian devotional superhero cinematic experience created with Al tools and cinematic VFX.\n\nThis series follows Bhakta, a divine Indian superhero blessed with faith, courage, and devotion. From saving a crashing airplane to rescuing Gau Mata, fighting dark creatures, stopping terrorists, protecting innocent people, and defeating black magic villains, Bhakta stands as a protector of dharma.\n\nThis is a full Al devotional action series made with cinematic visuals, emotional storytelling, powerful background music, and Indian mythological superhero style.\n\nStory Screenplay Dialogues Direction Music Lyrics\n\nSANGAMESH WALE BIDAR\n\nThis video is made using Al filmmaking tools, VFX, sound design, editing, and cinematic storytelling.\n\nSupport our Al cinematic journey. Like, Share, Comment and Subscribe.\n\nHashtags\n\n#bhakta #marvel s #AIShortFilm #AlMovie #IndianSuperhero #DevotionalMovie #LakshvedaVFX #SangameshWale #AksharaFilms #HanumanJi #JaiShreeRam #SanatanDharma #AlCinematicVideo #YouTubeAl #IndianAIMovie",
+      "channelId": "UCo_D_d5b8FGkW-8JlkVzrQg",
+      "channelTitle": "महा सम्राट",
+      "thumbnail": "https://i.ytimg.com/vi/leEx46Qdros/hqdefault.jpg",
+      "publishedAt": "2026-12-07T10:58:13Z",
+      "durationSeconds": 2549,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:16:53.503Z",
+      "lastSeenAt": "2026-12-14T12:16:53.503Z",
+      "lastVerifiedAt": "2026-12-14T12:16:53.503Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:30:54.679Z",
+  "generatedAt": "2026-12-14T12:17:13.048Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -418,7 +418,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -977,7 +977,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1130,7 +1130,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1574,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1593,7 +1593,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1842,7 +1842,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1880,7 +1880,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:39.300Z",
       "lastSeenAt": "2026-11-30T05:58:39.300Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1938,7 +1938,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2091,7 +2091,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2110,7 +2110,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2167,7 +2167,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:19.576Z",
       "lastSeenAt": "2026-12-09T09:27:19.576Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2358,7 +2358,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2434,7 +2434,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2472,7 +2472,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     },
     {
@@ -2491,7 +2491,27 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "MTpai0AhEsc",
+      "url": "https://www.youtube.com/watch?v=MTpai0AhEsc",
+      "title": "El Mecánico: La Huérfana que Reparaba Robots | Película Completa en Español",
+      "description": "La guerra le quitó todo a Kyra. Sola frente al mercado del páramo, acepta la cena de Rain, un mecánico que le ofrece un lugar en su taller. Allí aprende a reparar máquinas y devuelve la vida a un viejo robot retirado. Diez años después, Kyra es mecánica y tiene su propio garaje. Junto a Ultra, su enorme robot, entra en una base abandonada del desierto y encuentra Nexus, un núcleo de IA por el que alguien paga dos millones de créditos. Lo que no sabe es que hay cazadores armados esperándola afuera y que bajo el páramo hay algo mucho más grande.\n\n¿Quién construyó la ciudad que nadie conoce? ¿Y para qué se estaba preparando?\n\n🎬 Película de ciencia ficción completa, doblada al español.\n\n⏱️ Capítulos\n0:00 Avance\n2:50 Una niña sola en el páramo\n4:29 El primer arreglo\n5:45 El amigo biomecánico\n7:51 Un robot retirado\n9:23 Sistema en línea\n13:06 Su primera paga\n17:06 Diez años después\n20:49 El puerto espacial\n23:16 Ultra\n26:34 La base del desierto\n28:49 Dos millones de créditos\n32:06 Nexus\n33:57 La emboscada\n37:35 Un millón de créditos\n46:29 Little\n51:47 Una ciudad bajo tierra\n58:50 El hangar de robots\n1:02:31 Un nuevo hogar\n\nEsta película fue creada con herramientas de inteligencia artificial. Voces en español generadas por IA.\n\n#cienciaficcion #peliculacompleta #robots",
+      "channelId": "UCISpcydjqDJ-wskXJzpLCGw",
+      "channelTitle": "Jahiem Q dakiya",
+      "thumbnail": "https://i.ytimg.com/vi/MTpai0AhEsc/hqdefault.jpg",
+      "publishedAt": "2026-12-13T20:56:47Z",
+      "durationSeconds": 3845,
+      "matchedKeywords": [
+        "película completa inteligencia artificial",
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:13.048Z",
+      "lastSeenAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:30:50.240Z",
+  "generatedAt": "2026-12-14T12:17:10.028Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -2556,11 +2556,11 @@
       "matchedKeywords": [
         "人工智能 剧情电影"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-09T04:29:05.891Z",
       "lastSeenAt": "2026-11-09T04:29:05.891Z",
-      "lastVerifiedAt": "2026-11-11T04:32:40.647Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": "2026-12-14T12:17:10.028Z"
     },
     {
       "videoId": "VVjFVbd9bUY",
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -2883,7 +2883,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:34.943Z",
       "lastSeenAt": "2026-11-16T04:36:34.943Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -3168,7 +3168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-12T13:34:00.813Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -3587,7 +3587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -3603,11 +3603,11 @@
       "matchedKeywords": [
         "人工智能 电影 完整版"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-11-26T06:42:00.485Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": "2026-12-14T12:17:10.028Z"
     },
     {
       "videoId": "CdW0JRaUpgs",
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4081,7 +4081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4119,7 +4119,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:11.532Z",
       "lastSeenAt": "2026-12-07T06:00:11.532Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4233,7 +4233,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:16.872Z",
       "lastSeenAt": "2026-12-09T09:27:16.872Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4271,7 +4271,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4291,7 +4291,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4329,7 +4329,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4350,7 +4350,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4370,7 +4370,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4389,7 +4389,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4408,7 +4408,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4427,7 +4427,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4465,7 +4465,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:50.240Z",
       "lastSeenAt": "2026-12-13T11:30:50.240Z",
-      "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     },
     {
@@ -4485,6 +4485,121 @@
       "discoveredAt": "2026-12-13T11:30:50.240Z",
       "lastSeenAt": "2026-12-13T11:30:50.240Z",
       "lastVerifiedAt": "2026-12-13T11:30:50.240Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Jy730xCMopM",
+      "url": "https://www.youtube.com/watch?v=Jy730xCMopM",
+      "title": "【完整版下集20261213】AI搭駭客 全球最新最危險的武器 #tvbs文茜的財經周報  20261213",
+      "description": "✔訂閱【TVBS戰情室】https://bit.ly/2sDiKcZ\n完整版HD集數快速找➔https://bit.ly/2Etctbf\n【戰情室上線啦】最真實直播點我看➔https://reurl.cc/5OD2YR\n【新聞翟急便】特別企劃➔https://bit.ly/2JiJgoA\n趙少康X陳文茜談國際➔https://reurl.cc/4my5pY\n美國下一步怎麼走?➔https://bit.ly/3qlGCig\n美豬議題➔https://bit.ly/2VqaSdD\n兩岸關係怎麼辦➔https://bit.ly/3qmFmeI\n頻道LIVE直播專區➔https://reurl.cc/5qokMR\n中美台緊張關係➔https://reurl.cc/q8mzZR\nTVBS戰情室每週精彩回顧➔https://bit.ly/2JiKS1C\n\n●鎖定TVBS TV 56台首播 \n●按讚【TVBS戰情室】fb粉絲頁：http://bit.ly/2fMs1us\n●收聽【TVBS戰情室】Apple Podcast：https://podcasts.apple.com/podcast/1740274058\n\n  《TVBS戰情室》YouTube頻道，部分影片因版權限制以致海外地區無法觀看，造成不便敬請見諒。歡迎海外觀眾鎖定網路獨家影片。\n\n #TVBS戰情室 #TVBS #少康戰情室 #趙少康 #少康上線啦 #錢子",
+      "channelId": "UCLZBXiS9ZrIXgKBs_SMfGBQ",
+      "channelTitle": "少康戰情室 TVBS Situation Room",
+      "thumbnail": "https://i.ytimg.com/vi/Jy730xCMopM/hqdefault.jpg",
+      "publishedAt": "2026-12-14T11:00:16Z",
+      "durationSeconds": 2898,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:10.028Z",
+      "lastSeenAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "BhLZz4UNGt4",
+      "url": "https://www.youtube.com/watch?v=BhLZz4UNGt4",
+      "title": "闪婚老公竟是亿万富翁｜国语配音爱情电影完整版",
+      "description": "她以为自己嫁给了一个普通人，却发现丈夫隐瞒着亿万富翁的身份。\n\n年轻设计师林悦拒绝了一场要她交出父亲心血的订婚。雨夜里，她帮助了一个陌生人——陈凯。两人的协议婚姻，从分房而住、简单饭菜和一句“不许说谎”的承诺开始。\n\n可当陈凯的真实身份曝光，爱情遭遇信任危机。设计被盗、工作被诬陷，林悦必须为父亲的作品和自己的尊严争取公正。陈凯能否用行动赢回信任，而不是用金钱替她做决定？\n\n《我嫁的亿万富翁》全12章，一段关于信任、独立与真心的爱情故事。\n\n完整版：59分20秒 • 普通话配音 • 中文字幕\n\n章节\n00:00 拒绝订婚的她\n04:44 一无所有的陌生人\n09:24 嫁给我\n14:21 我的丈夫很普通\n19:35 尊严无价\n24:29 亿万富翁的秘密\n29:31 我嫁的不是你的钱\n34:27 阴谋\n39:17 董事长选择真相\n44:19 被低估的女人\n49:15 重新赢得信任\n54:15 金钱买不到的婚礼\n\n本故事纯属虚构。画面与角色声音由人工智能生成，与真实人物或事件的相似之处均属巧合。\n\n#爱情电影 #完整版 #闪婚 #亿万富翁",
+      "channelId": "UCdqk3cdGhf8uwumxvExom9A",
+      "channelTitle": "Silk & Secrets Drama",
+      "thumbnail": "https://i.ytimg.com/vi/BhLZz4UNGt4/hqdefault.jpg",
+      "publishedAt": "2026-12-14T03:38:44Z",
+      "durationSeconds": 3560,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:10.028Z",
+      "lastSeenAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "KP6L8gmJ57Y",
+      "url": "https://www.youtube.com/watch?v=KP6L8gmJ57Y",
+      "title": "【完整版】AI × Excel 自動化實戰｜桌面版 ChatGPT、規則檔與資料清理 20261212 CH02",
+      "description": "已經會叫 AI 寫公式，卻總是要一直重講需求、檔案越做越亂、改壞原始資料？這堂課從 Excel 的基本功出發，帶你把 ChatGPT 桌面版變成守規矩的工作夥伴：先劃好信任範圍，再用規則檔、檔名與版本控制，讓 AI 每次都照你的方式做事。\n\n課程以玩具公司訂單、供應鏈管理表、客戶資料整理為案例，示範怎麼下指令、怎麼拷問 AI 找出更好的解法、怎麼驗算結果，最後把重複的工作整理成可以自動化的流程。\n\n這支影片手把手帶你掌握：\n1. 儲存格格式、日期計算、快速選取與常用函式\n2. ChatGPT 桌面版的權限設定與專案資料夾\n3. 用規則檔約定存檔位置、檔名與版本控制\n4. 直接改還是寫公式？依用途做選擇\n5. 用 Grill 拷問 AI、樞紐分析表與驗算機制\n6. 資料清理、資料剖析與縣市分區實戰\n\n⏱ 章節\n0:00:00 01｜開場：今天的案例與教材\n0:02:40 02｜數字加「元」與儲存格格式\n0:08:00 03｜日期計算、工作天與快速選取\n0:17:17 04｜常用函式 SUM、AVERAGE、COUNT\n0:22:49 05｜請 AI 寫公式：先說版本再截圖\n0:32:03 06｜安裝 ChatGPT 桌面版與選模型\n0:37:58 07｜桌面版的權限與安全\n0:45:49 08｜設定繁中、存檔與版本規則\n0:49:58 09｜做表前先想目的、輸入、輸出\n0:54:53 10｜檔名規則：對話名稱＋日期＋版本\n0:57:48 11｜CSV 與 XLSX 的差別\n1:03:33 12｜標準資料表：A1 開始、新欄位放最右\n1:09:21 13｜用規則檔約束 AI\n1:16:30 14｜收集工作表讓 AI 梳理流程\n1:23:54 15｜請 AI 整理專案資料夾\n1:27:06 16｜用欄位代號修改訂單編號\n1:31:36 17｜直接改 vs 寫公式\n1:48:12 18｜拷問 AI：改用樞紐分析表\n1:57:38 19｜驗算機制與給 AI 參考位置\n2:06:04 20｜選擇性貼上公式\n2:13:29 21｜客戶資料清理：空格與重複\n2:17:49 22｜指令分次送、先測一個欄位\n2:29:54 23｜Computer Use 與自動化工作流\n2:36:25 24｜給 AI 線索與大量修改前備份\n2:45:19 25｜資料剖析拆地址與縣市分區\n\n#Excel #AI #ChatGPT #資料分析 #資料清理 #樞紐分析表 #辦公室自動化 #工作流程",
+      "channelId": "UCwWYg3Vaom1x7ZTyj0S20bA",
+      "channelTitle": "幸福學堂545",
+      "thumbnail": "https://i.ytimg.com/vi/KP6L8gmJ57Y/hqdefault.jpg",
+      "publishedAt": "2026-12-14T02:00:07Z",
+      "durationSeconds": 10588,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:10.028Z",
+      "lastSeenAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DaA8m91PNJo",
+      "url": "https://www.youtube.com/watch?v=DaA8m91PNJo",
+      "title": "《暗影歸來》完整版｜近兩小時暗黑科幻動作 AI 電影大劇",
+      "description": "暗黑科幻動作 AI 電影《暗影歸來》（THE SHADOW RETURNS）1小時51分鐘完整版重磅上線。\n當深藏黑幕的基因與記憶陰謀全面引爆，孤身潛行的復仇者重返風暴中心，展開跨越暗夜都市的極限生死博弈。\n\n📌 影片亮點：\n• 111 分鐘電影級暗黑科幻美學、冷峻運鏡與緊湊動作節奏\n• 完整連貫劇情一口氣看完，無需等待分段追更\n• 附原版英文字幕軌道支援（CC）\n\nℹ️ 創作聲明：本片為生成式 AI 影視創作（Altered / Synthetic Content），僅供科幻影視娛樂欣賞。\n\n🔔 訂閱「硅谷砸壇」開啟小鈴鐺，按讚留言告訴我們你最震撼的橋段！\n\n#暗影歸來 #AI科幻電影 #暗黑動作",
+      "channelId": "UC5hn9MdX3AWOzOqOFi7pcow",
+      "channelTitle": "硅谷砸坛",
+      "thumbnail": "https://i.ytimg.com/vi/DaA8m91PNJo/hqdefault.jpg",
+      "publishedAt": "2026-12-13T07:37:29Z",
+      "durationSeconds": 6703,
+      "matchedKeywords": [
+        "AI 科幻电影 完整版",
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:10.028Z",
+      "lastSeenAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "jPuYJ9MCvs8",
+      "url": "https://www.youtube.com/watch?v=jPuYJ9MCvs8",
+      "title": "台灣製作Ai大劇😁廖添丁😃他的故事從這裡開始#戲劇分享 #影片分享#電影#熱門#2026#民間故事#短片#短劇#熱門#台灣",
+      "description": "台灣最傳奇的義賊😁廖添丁😃他的故事從這裡開始#戲劇分享 #影片分享#電影#熱門#2026#民間故事#短片#短劇#熱門#台灣\n\n穿越時空，見證傳奇。\n本頻道利用 AI 影像技術，重現台灣歷史上熱血、神祕且動人的英雄史詩。從「義俠」的出生，再到他的傳奇的一生，我們將塵封在文獻與口耳傳說中的面孔，化為震撼視覺的電影感影集。",
+      "channelId": "UCvW2l2IKkvx7ED54KM4aBuw",
+      "channelTitle": "台灣傳奇英雄_Hero",
+      "thumbnail": "https://i.ytimg.com/vi/jPuYJ9MCvs8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T01:00:30Z",
+      "durationSeconds": 7331,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:10.028Z",
+      "lastSeenAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "xMhcBafZp_8",
+      "url": "https://www.youtube.com/watch?v=xMhcBafZp_8",
+      "title": "Always You - Ai drama",
+      "description": "Hey friends, this film holds a place in my heart. As someone who has been in a relationship that was emotionally abusive. \nAbuse isn’t always physical!! \n\nI want to to say, leaving doesn’t mean you’ve failed. It means you are strong. \n\nYOU ARE NOT ALONE. \n\nHelp is available.\n\nNational Domestic Violence Hotline (U.S.)\n\nCall: 1-800-799-SAFE (7233)\n\nText: START to 88788\n\nVisit: www.thehotline.org\n\nFree, confidential support is available 24/7.\n\nIf you are in immediate danger, call 911.\n\n*disclaimer: this film is Ai generated. These are not real people. There may be some inconsistencies in the film due to the generation.",
+      "channelId": "UCUa3e-cLfC7OsRI-3Q0DDHw",
+      "channelTitle": "Caitlin",
+      "thumbnail": "https://i.ytimg.com/vi/xMhcBafZp_8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T15:58:25Z",
+      "durationSeconds": 3296,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-14T12:17:10.028Z",
+      "lastSeenAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
       "unavailableAt": null
     }
   ]
