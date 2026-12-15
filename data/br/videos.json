@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:17:17.565Z",
+  "generatedAt": "2026-12-15T18:09:29.334Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -422,7 +422,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -499,7 +499,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -519,7 +519,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -653,7 +653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -672,7 +672,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -767,7 +767,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -787,7 +787,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -844,7 +844,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1072,7 +1072,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1110,7 +1110,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:06.794Z",
       "lastSeenAt": "2026-11-21T05:29:06.794Z",
-      "lastVerifiedAt": "2026-12-13T11:30:59.244Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1148,7 +1148,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1244,7 +1244,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1263,7 +1263,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1282,7 +1282,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1339,7 +1339,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1359,7 +1359,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1473,7 +1473,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1530,7 +1530,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1549,7 +1549,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:52.446Z",
       "lastSeenAt": "2026-12-08T09:41:52.446Z",
-      "lastVerifiedAt": "2026-12-10T12:49:42.584Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1625,7 +1625,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:42.584Z",
       "lastSeenAt": "2026-12-10T12:49:42.584Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1720,7 +1720,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:08.606Z",
       "lastSeenAt": "2026-12-12T13:34:08.606Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:59.244Z",
       "lastSeenAt": "2026-12-13T11:30:59.244Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     },
     {
@@ -1758,7 +1758,45 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:17.565Z",
       "lastSeenAt": "2026-12-14T12:17:17.565Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "9aBAV9cpfTc",
+      "url": "https://www.youtube.com/watch?v=9aBAV9cpfTc",
+      "title": "O Filho Milionário Voltou Disfarçado De Entregador… E Viu O Que A Esposa Fazia Com A Mãe Dele",
+      "description": "O Filho Milionário Voltou Disfarçado De Entregador… E Viu O Que A Esposa Fazia Com A Mãe Dele | Filme Completo\n\nNa mansão de Heitor, a piscina brilha e a festa de aniversário da esposa já está sendo preparada. Enquanto Talita toma sol com a amiga, dona Benedita, a mãe dele, está de joelhos esfregando o chão de pedra. Quando a velha xícara do casamento dela vira cinzeiro, Talita joga a cinza no piso molhado e manda: \"Agora limpa. Com a mão.\"\n\nAo telefone com o marido, Talita é só doçura. Ela não sabe que o entregador de boné vermelho parado no portão, com a caixa de compras nas mãos, é o próprio Heitor.\n\nDisfarçado, ele vê tudo: a mãe dormindo no quartinho dos fundos, comendo marmita de pé, vestida de empregada para servir na festa. E vê também os papéis que o cunhado traz numa pasta.\n\nO ENTREGADOR DA MANSÃO é um drama original sobre um filho que voltou para casa pela porta dos fundos — e sobre a tarde em que uma xícara de cinquenta anos caiu na piscina, na frente de todos os convidados.\n\n🎬 PERSONAGENS\nHeitor — o filho, disfarçado de entregador\nBenedita — a mãe\nTalita — a esposa\nWellington — o irmão da Talita\nJanaína — a amiga da Talita\nMarlene — a governanta\nTiago — o entregador de verdade\n\n📌 CAPÍTULOS\n0:00 A Xícara De Cinquenta Anos\n3:36 O Entregador No Portão\n11:11 Na Van\n14:50 O Quartinho Dos Fundos\n27:04 A Marmita\n31:55 A Pasta De Papéis\n40:49 A Queda No Quintal\n45:20 Três Meses Antes\n50:06 O Vestido Da Festa\n58:16 Sábado\n1:07:28 A Xícara Na Piscina\n1:10:06 Os Papéis Molhados\n1:18:24 O Retrato Da Quitanda\n1:24:55 Meses Depois\n\nEste é um filme de ficção feito com inteligência artificial. Personagens e acontecimentos são inventados.\n\n#filmecompleto #drama #novela",
+      "channelId": "UCRQv9gae0nR-XU2AdsuVLGQ",
+      "channelTitle": "Enredo Brasil",
+      "thumbnail": "https://i.ytimg.com/vi/9aBAV9cpfTc/hqdefault.jpg",
+      "publishedAt": "2026-12-13T21:16:58Z",
+      "durationSeconds": 5190,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-15T18:09:29.334Z",
+      "lastSeenAt": "2026-12-15T18:09:29.334Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "n8s4d_pVyhE",
+      "url": "https://www.youtube.com/watch?v=n8s4d_pVyhE",
+      "title": "MEGA — A Última Esperança da Humanidade | Filme de Ficção Científica IA (Parte 1)",
+      "description": "MEGA — A Última Esperança da Humanidade | Filme Completo de Ficção Científica feito com IA (Parte 1)\n\nUma menina de 8 anos descobre que tem poderes. A mãe dela não é da Terra. O pai dela vai destruir o planeta em 9 anos.\n\nA Mega é a última esperança da humanidade.\n\nNesta primeira parte, a Mega descobre os poderes na escola, os pais contam a verdade sobre a Flya, eles fogem da Terra na nave, viajam meses no espaço, veem a Terra sendo destruída, pousam em Elyndra, conhecem o Zarek, o Zumi e a Lumiar, e chegam na aldeia com a casa nova.\n\nMas no final, a pedrinha da Mega brilha e uma luz cruza o céu. O que foi isso?\n\nAssista até o final e se inscreva no canal para não perder a Parte 2: O Coração de Elyndra.\n\nFilme feito com inteligência artificial, com atores reais, em português brasileiro.\n\nAutora: Luanna Dawin\nCanal: Era Isso Uma Vez Reels — Um minuto. Uma história. Mil emoções.\n\n#Mega #AUltimaEsperancaDaHumanidade #FilmeIA #FiccaoCientifica #NovelaIA #FilmeCompleto #EraIssoUmaVezReels #InteligenciaArtificial #Elyndra #Zumi",
+      "channelId": "UC7tGSYvKzjDZ-jeNnyDoz3g",
+      "channelTitle": "Era Uma Vez Reels",
+      "thumbnail": "https://i.ytimg.com/vi/n8s4d_pVyhE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T17:00:08Z",
+      "durationSeconds": 2295,
+      "matchedKeywords": [
+        "filme de ficção científica IA completo"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-15T18:09:29.334Z",
+      "lastSeenAt": "2026-12-15T18:09:29.334Z",
+      "lastVerifiedAt": "2026-12-15T18:09:29.334Z",
       "unavailableAt": null
     }
   ]

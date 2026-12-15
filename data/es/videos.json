@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:17:13.048Z",
+  "generatedAt": "2026-12-15T18:09:24.254Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -418,7 +418,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -703,11 +703,11 @@
       "matchedKeywords": [
         "película robot completa en español"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
-      "lastSeenAt": "2026-10-25T03:02:52.185Z",
-      "lastVerifiedAt": "2026-12-11T13:31:50.638Z",
-      "unavailableAt": "2026-12-11T13:31:50.638Z"
+      "lastSeenAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "unavailableAt": null
     },
     {
       "videoId": "jlKkh0jOEvg",
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -977,7 +977,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1130,7 +1130,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1574,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1593,7 +1593,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1842,7 +1842,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1938,7 +1938,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2091,7 +2091,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2167,7 +2167,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:19.576Z",
       "lastSeenAt": "2026-12-09T09:27:19.576Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2269,7 +2269,7 @@
       "videoId": "6KCad1YSTSA",
       "url": "https://www.youtube.com/watch?v=6KCad1YSTSA",
       "title": "CLAUSURA | Película completa · Drama de época en un convento · Hecha con IA",
-      "description": "Una novicia entra en un convento de carmelitas diciendo que la obliga su familia. En realidad busca a su hermana desaparecida. Y quien sabe la verdad es la monja encargada de vigilarla.\n\nCLAUSURA, película completa (30 min). Un drama de época en la Cuenca del siglo XVII sobre el deseo, los secretos y lo que nunca salía en los informes de un convento.\n\nPelícula hecha íntegramente con inteligencia artificial: dirigida, generada y montada por Sandra Botella Ortiz. Malasandra Visuals. Imágenes y voces generadas con IA.\n\nContiene escenas de violencia y encierro.\n\n🇬🇧 CLAUSURA · Full film. A novice enters a convent to find her missing sister. A period drama made entirely with AI. Spanish audio.\n\n#CineConIA #PeliculaIA #CineLGTBI",
+      "description": "🎬 Clausura: una película de 30 minutos hecha íntegramente con IA por Malasandra Visual.\n🔔 Suscríbete para no perderte la próxima película: youtube.com/@Malasandra_visual?sub_confirmation=1\n\nUna novicia entra en un convento de carmelitas diciendo que la obliga su familia. En realidad busca a su hermana desaparecida. Y quien sabe la verdad es la monja encargada de vigilarla.\n\nCLAUSURA, película completa (30 min). Un drama de época en la Cuenca del siglo XVII sobre el deseo, los secretos y lo que nunca salía en los informes de un convento.\n\nPelícula hecha íntegramente con inteligencia artificial: dirigida, generada y montada por Sandra Botella Ortiz. Malasandra Visuals. Imágenes y voces generadas con IA.\n\nContiene escenas de violencia y encierro.\n\n🇬🇧 CLAUSURA · Full film. A novice enters a convent to find her missing sister. A period drama made entirely with AI. Spanish audio.\n\n#CineConIA #PeliculaIA #CineLGTBI",
       "channelId": "UCmdpkyNXwse9gnklSRixa0Q",
       "channelTitle": "MALASANDRA VISUAL",
       "thumbnail": "https://i.ytimg.com/vi/6KCad1YSTSA/hqdefault.jpg",
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2358,7 +2358,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2429,12 +2429,13 @@
       "publishedAt": "2026-12-12T19:06:43Z",
       "durationSeconds": 3670,
       "matchedKeywords": [
-        "drama IA película completa"
+        "drama IA película completa",
+        "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2467,12 +2468,13 @@
       "publishedAt": "2026-12-11T19:13:18Z",
       "durationSeconds": 5392,
       "matchedKeywords": [
-        "drama IA película completa"
+        "drama IA película completa",
+        "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2491,7 +2493,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     },
     {
@@ -2508,10 +2510,29 @@
         "película completa inteligencia artificial",
         "película robot completa en español"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-14T12:17:13.048Z",
       "lastSeenAt": "2026-12-14T12:17:13.048Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "unavailableAt": "2026-12-15T18:09:24.254Z"
+    },
+    {
+      "videoId": "sJwQ-BMS7fQ",
+      "url": "https://www.youtube.com/watch?v=sJwQ-BMS7fQ",
+      "title": "Obligada a casarse con un DUQUE moribundo en Navidad… al amanecer dejó muda a toda la mansión",
+      "description": "Obligada a casarse con un DUQUE moribundo en Navidad… al amanecer dejó muda a toda la mansión. Película completa en español de drama de época y romance histórico con duques, intrigas y justicia poética.\n\nNochebuena de 1885, Palacio de Valdelobos, en las tierras nevadas de Soria. Abril, hija de una herbolaria de pueblo, es vendida por su padre endeudado y casada a medianoche con Santiago, el joven duque de Valdelobos, que agoniza desde hace tres meses. Firma el contrato junto al lecho mientras su tía Severina, su primo y heredero Arsenio y el médico de la casa, el doctor Abundio, esperan para repartirse la herencia. La cláusula es cruel: si el duque muere antes del Día de Reyes, la boda no vale, la novia va al convento y todo pasa a Arsenio.\nEsa misma noche Abril reconoce en el tónico verde del doctor el olor de una raíz venenosa que su madre le enseñó a temer. En lugar de dárselo al duque, vierte la cucharada en una maceta de rosas de Navidad, que amanece marchita. Al alba, mientras los parientes embalan la plata y cuelgan el crespón negro, el duque «moribundo» baja la escalera de mármol por su propio pie y toda la mansión se queda muda. Pero Arsenio compró a la novia para culparla del crimen, y cuando la acusa de envenenadora, Abril y Santiago tendrán que probar la verdad ante toda la casa: la botella verde, las dos macetas de rosas, el bolso negro del doctor, el bolso de terciopelo con un zorro de oro que encaja con el anillo de Arsenio, y dos testigos vivos, el capellán y el propio padre de Abril.\nUna película completa de drama de época, romance navideño y justicia en español. Suscríbete y cuéntanos en los comentarios desde dónde nos ves.\n\n🎬 CAPÍTULOS:\n00:00 — Nochebuena: la Boda de Medianoche Junto al Lecho\n04:48 — La Noche del Tónico y las Rosas de Navidad\n11:01 — Navidad: el Moribundo Baja la Escalera\n16:00 — La Sospecha, el Bolso del Zorro y la Prueba de la Rosa\n20:56 — El Polvo Blanco y la Novia Encerrada\n25:55 — La Víspera de Reyes\n30:53 — Día de Reyes: las Pruebas ante Toda la Casa\n35:52 — El Contrato al Fuego y el Sí a la Luz\n\n✨ Suscríbete a La Carta del Duque (@LaCartaDelDuque) y activa la campanita 🔔: una nueva película completa de romance de época cada semana.\n\nHistoria de ficción. Producción realizada con ayuda de inteligencia artificial.\n\n#DramaDeÉpoca #RomanceNavideño #PelículaCompletaEnEspañol #NoviaPorContrato #ElDuqueMoribundo #Navidad1885 #RomanceHistórico #DíaDeReyes #HistoriasDeDuques #DramaHistórico",
+      "channelId": "UClhtrv-DmKnhjRHUTYUkZBA",
+      "channelTitle": "La Carta del Duque",
+      "thumbnail": "https://i.ytimg.com/vi/sJwQ-BMS7fQ/hqdefault.jpg",
+      "publishedAt": "2026-12-12T01:17:54Z",
+      "durationSeconds": 2534,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-15T18:09:24.254Z",
+      "lastSeenAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
       "unavailableAt": null
     }
   ]
