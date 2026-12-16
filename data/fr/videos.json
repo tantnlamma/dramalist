@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:09:34.346Z",
+  "generatedAt": "2026-12-16T10:56:11.102Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:53:03.073Z",
       "lastSeenAt": "2026-10-18T02:53:03.073Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -762,7 +762,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:58.897Z",
       "lastSeenAt": "2026-10-20T03:14:58.897Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:10.144Z",
       "lastSeenAt": "2026-10-24T03:08:10.144Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1420,7 +1420,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1479,7 +1479,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:34:06.549Z",
       "lastSeenAt": "2026-10-27T03:34:06.549Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1521,7 +1521,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1540,7 +1540,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1579,7 +1579,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -1733,7 +1733,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:57.448Z",
       "lastSeenAt": "2026-10-31T03:54:57.448Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2079,7 +2079,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:17.655Z",
       "lastSeenAt": "2026-11-07T04:29:17.655Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2464,7 +2464,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:54.890Z",
       "lastSeenAt": "2026-11-11T04:32:54.890Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2503,7 +2503,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:05.235Z",
       "lastSeenAt": "2026-11-12T05:38:05.235Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2541,7 +2541,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:05.235Z",
       "lastSeenAt": "2026-11-12T05:38:05.235Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2580,7 +2580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2599,7 +2599,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2676,7 +2676,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:00.709Z",
       "lastSeenAt": "2026-11-15T04:40:00.709Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2830,7 +2830,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:53.622Z",
       "lastSeenAt": "2026-11-17T06:22:53.622Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -2946,7 +2946,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:45.362Z",
       "lastSeenAt": "2026-11-19T05:46:45.362Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3062,7 +3062,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:11.521Z",
       "lastSeenAt": "2026-11-21T05:29:11.521Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:46.198Z",
       "lastSeenAt": "2026-11-22T04:54:46.198Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3330,7 +3330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3424,11 +3424,11 @@
         "film complet intelligence artificielle",
         "film science fiction IA complet"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-26T06:42:12.435Z",
       "lastSeenAt": "2026-11-26T06:42:12.435Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "unavailableAt": "2026-12-16T10:56:11.102Z"
     },
     {
       "videoId": "Ll_GN2nX8ic",
@@ -3466,7 +3466,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:12.435Z",
       "lastSeenAt": "2026-11-26T06:42:12.435Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3524,7 +3524,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3544,7 +3544,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -3584,7 +3584,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4079,7 +4079,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:16.949Z",
       "lastSeenAt": "2026-12-03T23:35:16.949Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4273,7 +4273,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4311,7 +4311,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4349,7 +4349,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4426,7 +4426,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:56.828Z",
       "lastSeenAt": "2026-12-08T09:41:56.828Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4466,7 +4466,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:27.735Z",
       "lastSeenAt": "2026-12-09T09:27:27.735Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4504,7 +4504,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4524,7 +4524,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4543,7 +4543,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4562,7 +4562,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:59.785Z",
       "lastSeenAt": "2026-12-11T13:31:59.785Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4601,7 +4601,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:59.785Z",
       "lastSeenAt": "2026-12-11T13:31:59.785Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4639,7 +4639,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:13.950Z",
       "lastSeenAt": "2026-12-12T13:34:13.950Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4658,7 +4658,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:13.950Z",
       "lastSeenAt": "2026-12-12T13:34:13.950Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4677,7 +4677,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4698,7 +4698,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4717,7 +4717,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4736,7 +4736,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4750,12 +4750,13 @@
       "publishedAt": "2026-12-10T17:00:11Z",
       "durationSeconds": 6330,
       "matchedKeywords": [
+        "drame IA film complet",
         "film complet intelligence artificielle"
       ],
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4774,7 +4775,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4812,7 +4813,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4831,7 +4832,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4850,7 +4851,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4869,7 +4870,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4888,7 +4889,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4907,7 +4908,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4923,11 +4924,11 @@
       "matchedKeywords": [
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "unavailableAt": "2026-12-16T10:56:11.102Z"
     },
     {
       "videoId": "LB85erGTi8U",
@@ -4946,7 +4947,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4965,7 +4966,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     },
     {
@@ -4985,6 +4986,25 @@
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
       "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "nl_dSNNwTSs",
+      "url": "https://www.youtube.com/watch?v=nl_dSNNwTSs",
+      "title": "Le Dernier Serment — Film complet | Thriller corse",
+      "description": "Bastia. Une nuit sur le port, un coup de feu, et deux amis d'enfance que tout va séparer : Antoine Rocca et Matteo Venturi.\n25 ans plus tard, Antoine est devenu informateur pour les Américains à Miami. Quand le nom de Matteo apparaît sur une liste de cibles, il se fait renvoyer en Corse… officiellement pour le trahir.\nMais Antoine n'a jamais oublié le serment qu'ils se sont fait.\n\nUn thriller entre Miami, la Corse, Marseille et Paris : mafia, services secrets, trahisons et loyauté.\n\n🎬 Écrit et réalisé par Lisandru\n🤖 Film entièrement créé avec l'intelligence artificielle\n\nChapitres\n\n00:00 Prologue — La nuit du port\n02:00 Miami — L'informateur\n04:30 La poursuite\n05:15 Retour en Corse\n06:45 Les retrouvailles\n08:00 Sur la route de nuit\n09:15 Le vieux du bar\n10:15 Le contrôle\n11:30 La cabine du port\n12:15 La filature\n13:30 Le café du port\n15:00 La bergerie\n15:30 Miami — Deux ans plus tôt\n16:30 L'embuscade\n17:30 La vétérinaire\n19:00 Marseille et Gênes\n21:45 Paris\n22:45 L'escalier\n23:30 La même nuit\n24:15 La confession\n26:00 L'aube\n27:15 Le règlement de comptes\n28:15 Le dernier serment\n29:45 Épilogue",
+      "channelId": "UCOzMPvtnUU8d2QdmOcXgk1w",
+      "channelTitle": "lisandru white",
+      "thumbnail": "https://i.ytimg.com/vi/nl_dSNNwTSs/hqdefault.jpg",
+      "publishedAt": "2026-12-16T08:54:47Z",
+      "durationSeconds": 1811,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:11.102Z",
+      "lastSeenAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
       "unavailableAt": null
     }
   ]

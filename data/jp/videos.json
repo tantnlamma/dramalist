@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:09:15.663Z",
+  "generatedAt": "2026-12-16T10:55:53.436Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -527,7 +527,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -546,7 +546,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -914,7 +914,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:45.742Z",
       "lastSeenAt": "2026-10-26T03:01:45.742Z",
-      "lastVerifiedAt": "2026-12-14T12:17:04.715Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -933,7 +933,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:01:45.742Z",
       "lastSeenAt": "2026-10-26T03:01:45.742Z",
-      "lastVerifiedAt": "2026-12-14T12:17:04.715Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1365,7 +1365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1461,11 +1461,11 @@
         "AI 映画 フル",
         "人工知能 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-09T04:29:00.830Z",
-      "lastSeenAt": "2026-11-09T04:29:00.830Z",
-      "lastVerifiedAt": "2026-12-14T12:17:04.715Z",
-      "unavailableAt": "2026-12-14T12:17:04.715Z"
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
     },
     {
       "videoId": "TEC14Ze1xZ0",
@@ -1581,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1640,7 +1640,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1896,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -1994,7 +1994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2149,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2187,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2630,7 +2630,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2649,7 +2649,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2668,7 +2668,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2687,7 +2687,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2725,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2783,7 +2783,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:31.764Z",
       "lastSeenAt": "2026-11-30T05:58:31.764Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2859,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-14T12:17:04.715Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -2935,7 +2935,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:21.378Z",
       "lastSeenAt": "2026-12-04T12:49:21.378Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3014,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3052,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3071,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3111,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3165,11 +3165,11 @@
       "matchedKeywords": [
         "AI 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-12-08T09:41:40.875Z",
-      "lastSeenAt": "2026-12-08T09:41:40.875Z",
-      "lastVerifiedAt": "2026-12-14T12:17:04.715Z",
-      "unavailableAt": "2026-12-14T12:17:04.715Z"
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
     },
     {
       "videoId": "dbblfeT8jxs",
@@ -3383,7 +3383,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3403,7 +3403,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3423,7 +3423,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3461,7 +3461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3537,7 +3537,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3575,7 +3575,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:56.248Z",
       "lastSeenAt": "2026-12-12T13:33:56.248Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3632,7 +3632,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3651,7 +3651,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3671,7 +3671,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:04.715Z",
       "lastSeenAt": "2026-12-14T12:17:04.715Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3690,7 +3690,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:04.715Z",
       "lastSeenAt": "2026-12-14T12:17:04.715Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     },
     {
@@ -3805,6 +3805,101 @@
       "discoveredAt": "2026-12-15T18:09:15.663Z",
       "lastSeenAt": "2026-12-15T18:09:15.663Z",
       "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "pwrEJL23fbw",
+      "url": "https://www.youtube.com/watch?v=pwrEJL23fbw",
+      "title": "BARIKA (Full Zimbabwean Ai Movie)",
+      "description": "BARIKA (Full Zimbabwean Ai Movie)",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/pwrEJL23fbw/hqdefault.jpg",
+      "publishedAt": "2026-12-09T06:27:03Z",
+      "durationSeconds": 5260,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:53.436Z",
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "UdGZ_ANbIy4",
+      "url": "https://www.youtube.com/watch?v=UdGZ_ANbIy4",
+      "title": "TARIRO (Full Zimbabwean Ai Movie)",
+      "description": "TARIRO (Full Zimbabwean Ai Movie)",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/UdGZ_ANbIy4/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:25:07Z",
+      "durationSeconds": 5569,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:53.436Z",
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "S41_NcwHWPA",
+      "url": "https://www.youtube.com/watch?v=S41_NcwHWPA",
+      "title": "MAMUSHA (Full Zimbabwean Ai Movie)",
+      "description": "Mamusha Full Ai Zimbabwean Movie",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/S41_NcwHWPA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:46:08Z",
+      "durationSeconds": 2468,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:53.436Z",
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "U_SoH8lp-PM",
+      "url": "https://www.youtube.com/watch?v=U_SoH8lp-PM",
+      "title": "I’M 22, SO WHAT? | Full Romantic Drama Movie",
+      "description": "I’M 22, SO WHAT? — Full AI Feature Film (1 Hour 8 Minutes) | Romance & Psychological Drama\nHe’s too young to know better. She’s old enough to know she shouldn’t.\nSet in the glamorous underworld of London, I’m 22, So What? follows Victoria (35)—a fiercely independent, newly divorced woman who wants nothing to do with immature men—and Alexander (22), an outrageously wealthy, shamelessly cocky party boy who refuses to take \"no\" for an answer. What starts as a reckless nightclub dare quickly spirals into an intense, intoxicating pursuit. But behind Alexander’s effortless charm lies a dark secret involving his late sister—and a past that Victoria’s ex-husband, Richard, knows all too well.\nExperience a full-length, 68-minute romantic drama brought to life through generative AI, original sound design, and human creative direction. Grab a drink, turn up the volume, and immerse yourself in I’m 22, So What?\n🎭 CAST OF CHARACTERS\n• Alexander (22): Charming, wealthy, reckless—and hiding a devastating tragedy.\n• Victoria (35): Sophisticated, successful, divorced, and fiercely guarded.\n• Chloe (23): Alexander’s lifelong best friend with benefits who secretly loves him.\n• Richard (42): Victoria’s powerful ex-husband who holds the key to Alexander's family secret.\n🎬 SCENES & CHAPTERS\n00:00 — Opening\n• The Unexpected Encounter\n• The Kiss\n• Alexander's Pursuit\n• The First Date\n• Chloe's Warning\n• Richard's Discovery\n• The Confrontation\n• The Disappearance\n• The Girl in the Photograph\n• The Dream\n• A New Morning\n• Three Months Later\n🛠️ CREDITS & AI WORKFLOW\n• Story, Songs & Screenplay: Ella\n• Creative Assistance: ChatGPT\n• Visuals & Video Generation: Grok, OpenArt AI & Kling\n• Voice Acting & Dialogue: ElevenLabs\n• Music Production & Sound Design: Suno\n• Editing & Colour Grading: CapCut\n🔔 SUPPORT THE CHANNEL\nDid you expect that ending? LIKE the video, COMMENT your favourite scene below, and SUBSCRIBE for more full-length AI cinema!\n⚠️ CONTENT & AI DISCLOSURE\nViewer Discretion Advised: This film touches on mature themes including grief, psychological trauma, and self-harm.\nThis movie features an original story, songs, and screenplay written by Ella, brought to life using generative artificial intelligence tools for visuals and audio, combined with human editing and creative direction.\n#AIMovie #FullMovie #DarkRomance #AgeGapRomance #RomanticDrama #London #AIFilmmaking #IndieFilm #PsychologicalDrama #GenerativeAI",
+      "channelId": "UCNfUtBkYmdV6kC5_WutKK4Q",
+      "channelTitle": "Ella",
+      "thumbnail": "https://i.ytimg.com/vi/U_SoH8lp-PM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T15:55:45Z",
+      "durationSeconds": 4114,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:53.436Z",
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "FL_hiIeh9vU",
+      "url": "https://www.youtube.com/watch?v=FL_hiIeh9vU",
+      "title": "《네가 깨어날 때까지》 EP.6 Janus  | Until You Wake | AI BL Drama",
+      "description": "🎬 **《네가 깨어날 때까지 | Until You Wake》**\n\n🌙 **CLIFF에서 시청하기 | Watch on CLIFF**\nhttps://watchcliff.com/go/6wa2m50j\n\n❤️ **HALFLIGHT STUDIO 후원 | Support HALFLIGHT STUDIO**\n\n🇰🇷 여러분의 따뜻한 응원은 다음 이야기를 만들어가는 데 큰 힘이 됩니다.\n\n🇺🇸 Your support helps bring more stories to life.\n\n🇯🇵 皆さんの温かい応援が、次の物語を生み出す大きな力になります。\n\n🇨🇳 大家的温暖支持，是我们继续创作更多故事的重要动力。\n\nhttps://toon.at/donate/halflightstudio\n\n---\n\n**[AI 창작물 안내 | AI-Generated Content Notice]**\n\n🇰🇷 본 영상은 AI 기술을 활용해 제작된 오리지널 창작물입니다.\n영상 속 인물, 지명, 단체, 사건, 설정은 모두 허구이며 실제와 관련이 없습니다.\n실존 인물, 단체, 지역, 사건을 묘사하거나 주장하려는 의도는 없습니다.\n\n🇺🇸 This video is an original creative work produced using AI technology.\nAll characters, locations, organizations, events, and settings are fictional. Any resemblance to real people, organizations, places, or events is unintentional.\n\n🇯🇵 本動画はAI技術を活用して制作されたオリジナル作品です。\n登場する人物、地名、団体、事件、設定はすべてフィクションであり、実在する人物・団体・場所・事件とは関係ありません。\n\n🇨🇳 本视频是使用AI技术制作的原创作品。\n视频中的人物、地名、组织、事件及设定均属虚构，与现实中的人物、组织、地点或事件无关。\n\n---\n\n**[저작권 안내 | Copyright Notice]**\n\n🇰🇷 공식 영상은 HALFLIGHT STUDIO 채널(@halflight.studio.k)에서만 업로드됩니다. 무단 복제, 재업로드 및 재배포를 금지합니다.\n\n🇺🇸 Official uploads only on @halflight.studio.k. Unauthorized copying, re-uploading, or redistribution is prohibited.\n\n🇯🇵 公式動画は @halflight.studio.k でのみ公開しています。無断複製、再アップロード、再配布を禁止します。\n\n🇨🇳 官方视频仅发布于 @halflight.studio.k。禁止未经授权的复制、重新上传或传播。\n\n#BL #KoreanBL #AIBL #BLdrama #MysteryRomance #BLseries #HALFLIGHT",
+      "channelId": "UCEei_iFlHOLdKA2_afRBT_w",
+      "channelTitle": "HALFLIGHT STUDIO",
+      "thumbnail": "https://i.ytimg.com/vi/FL_hiIeh9vU/hqdefault.jpg",
+      "publishedAt": "2026-12-16T10:00:31Z",
+      "durationSeconds": 2066,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:53.436Z",
+      "lastSeenAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
       "unavailableAt": null
     }
   ]

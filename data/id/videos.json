@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:09:46.140Z",
+  "generatedAt": "2026-12-16T10:56:22.254Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -282,7 +282,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:21.548Z",
       "lastSeenAt": "2026-10-15T10:29:21.548Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -1425,7 +1425,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -1634,7 +1634,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -1653,7 +1653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -1729,7 +1729,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:51.367Z",
       "lastSeenAt": "2026-11-10T05:50:51.367Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -2452,7 +2452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -2642,7 +2642,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -2737,7 +2737,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:54.343Z",
       "lastSeenAt": "2026-11-19T05:46:54.343Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -2757,7 +2757,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:50.673Z",
       "lastSeenAt": "2026-11-20T05:35:50.673Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -2967,7 +2967,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:56.138Z",
       "lastSeenAt": "2026-11-22T04:54:56.138Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3024,7 +3024,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3154,11 +3154,11 @@
       "matchedKeywords": [
         "film fiksi ilmiah AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": "2026-12-16T10:56:22.254Z"
     },
     {
       "videoId": "9eOmbDML6TQ",
@@ -3271,7 +3271,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:21.580Z",
       "lastSeenAt": "2026-11-26T06:42:21.580Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3290,7 +3290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3404,7 +3404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3496,11 +3496,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
-      "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-14T12:17:32.483Z",
-      "unavailableAt": "2026-12-14T12:17:32.483Z"
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
     },
     {
       "videoId": "p8y88Esouzc",
@@ -3613,7 +3613,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3686,11 +3686,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
-      "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-14T12:17:32.483Z",
-      "unavailableAt": "2026-12-14T12:17:32.483Z"
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
     },
     {
       "videoId": "p6SoUsMPPDs",
@@ -3708,7 +3708,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3860,7 +3860,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:52.598Z",
       "lastSeenAt": "2026-12-04T12:49:52.598Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3917,7 +3917,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:06.870Z",
       "lastSeenAt": "2026-12-06T05:40:06.870Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3955,7 +3955,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -3990,11 +3990,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
-      "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-14T12:17:32.483Z",
-      "unavailableAt": "2026-12-14T12:17:32.483Z"
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
     },
     {
       "videoId": "0aCJkGFbggc",
@@ -4032,7 +4032,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4051,7 +4051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4108,7 +4108,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4162,11 +4162,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
-      "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-14T12:17:32.483Z",
-      "unavailableAt": "2026-12-14T12:17:32.483Z"
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
     },
     {
       "videoId": "JmpLsPP5GL4",
@@ -4203,7 +4203,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4241,7 +4241,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:32:09.799Z",
       "lastSeenAt": "2026-12-11T13:32:09.799Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4260,7 +4260,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:32:09.799Z",
       "lastSeenAt": "2026-12-11T13:32:09.799Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4317,7 +4317,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:23.709Z",
       "lastSeenAt": "2026-12-12T13:34:23.709Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4336,7 +4336,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:23.709Z",
       "lastSeenAt": "2026-12-12T13:34:23.709Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4374,7 +4374,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:23.709Z",
       "lastSeenAt": "2026-12-12T13:34:23.709Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4412,7 +4412,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:15.096Z",
       "lastSeenAt": "2026-12-13T11:31:15.096Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4450,7 +4450,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4469,7 +4469,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4488,7 +4488,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4507,7 +4507,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4526,7 +4526,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4545,7 +4545,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4564,7 +4564,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     },
     {
@@ -4584,6 +4584,82 @@
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
       "lastVerifiedAt": "2026-12-15T18:09:46.140Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ilAYS5HMj0Y",
+      "url": "https://www.youtube.com/watch?v=ilAYS5HMj0Y",
+      "title": "Kasambahay Lihim Na Dumalo Sa Party, Nainlove Sakanya Ang BIlyunaryo?! | Ai Movie | Ai Movie Tagalog",
+      "description": "AI DRAMA | AI TAGALOG MOVIE #tagalogstories #tagalogstories #aidrama",
+      "channelId": "UC3dLT_Ai6h-lifYnVXPCkSw",
+      "channelTitle": "Miss Sunset",
+      "thumbnail": "https://i.ytimg.com/vi/ilAYS5HMj0Y/hqdefault.jpg",
+      "publishedAt": "2026-12-13T06:00:34Z",
+      "durationSeconds": 3716,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:22.254Z",
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "mAhYOe2sklY",
+      "url": "https://www.youtube.com/watch?v=mAhYOe2sklY",
+      "title": "Zakhm-e-Wafa Ep 1 | Pakistani AI Drama | Forced Marriage",
+      "description": "Zakhm-e-Wafa Ep 1 | Ruthless Don Ki Majboori Ya Junoon?\n\nBackup Title A:\nZakhm-e-Wafa Ep 1 | Zakhmi Ajnabi Se Zabardasti Nikah!\n\nBackup Title B:\nZakhm-e-Wafa Ep 1 | Pakistani AI Drama | Forced Marriage\n\nThumbnail Urdu Logo & Text Lock:\nCalligraphic Gold-and-White Urdu Nastaliq Title: \"زخمِ وفا\" + Dark Crimson-and-Gold Badge: \"Episode 01\" (Lower-left locked across all episodes; bottom-right completely clear).\n\nDescription:\nPakistani AI Drama \"Zakhm-e-Wafa\" (زخمِ وفا) Episode 1 brings an intense forced-marriage, protective hero, and slow-burn Urdu romantic story set in Karachi.\n\nEk toofani raat mein hospital se wapas aate hue Mahnoor anjaane mein Karachi ke sabse ruthless aur khaufnak heir Shahzaib Sikandar ki jaan bacha leti hai. Jab Shahzaib ka dushman Dilawar Khan Mahnoor aur uski bimar maa ko nishana banata hai, toh Shahzaib unki hifazat ke liye Mahnoor ko apni haveli la kar zabardasti nikah kar leta hai. Magar kya yeh sirf hifazat ka sauda hai, ya us patthar-dil insan ke andar koi anjana junoon jaag utha hai — aur aakhir haveli ke bahar aane wali woh larki kaun hai?\n\n📌 Chapters:\n00:00 Freeze-Point Hook: Haveli Mein Qaid Aur Surkh Chooriyan\n00:30 Toofani Raat Mein Zakhmi Ajnabi Ki Jaan Bachana\n03:20 Safed Dupatte Ki Patti Aur Shahzaib Ka Qarz\n05:20 Dilawar Khan Ka Hamla Aur Shahzaib Ki Ruthless Entry\n09:10 Sikandar Haveli Mein Zabardasti Nikah Ka Faisla\n11:10 Haveli Ki Raat, Garm Shawl Aur Episode 2 Cliffhanger\n\n🔔 Subscribe for Episode 2 of Zakhm-e-Wafa and hit the bell icon so you never miss the next twist!\n\nDisclaimer: This video is a fictional, cinematic AI-generated Urdu drama created purely for entertainment purposes. All characters, names, and events are imaginary.\n\n#PakistaniAIDrama #ZakhmEWafa #UrduRomanticDrama #ForcedMarriageDrama #NewPakistaniDrama2026\n\nTags:\nPakistani AI Drama, Zakhm e Wafa Episode 1, Urdu Romantic Drama, Forced Marriage to True Love, Ruthless Hero Pakistani Drama, Mafia Don Romance Urdu, New Pakistani Drama 2026, Emotional Pakistani Story, AI Drama 4K, Pakistani Serial AI, Contract Marriage Drama Urdu, Shahzaib and Mahnoor, Urdu Love Story Drama, Best AI Drama Channel\n\nKVS Target Keywords:\n1. pakistani ai drama forced marriage episode 1\n2. ruthless hero protective romance urdu drama\n3. new pakistani ai drama 2026 full episode\n4. zakhm e wafa urdu drama episode 1\n5. emotional pakistani haveli nikah ai drama",
+      "channelId": "UC_5VwbvPTeRNm5vG0WlVJnw",
+      "channelTitle": "Sher Drama Hub",
+      "thumbnail": "https://i.ytimg.com/vi/mAhYOe2sklY/hqdefault.jpg",
+      "publishedAt": "2026-12-12T07:52:33Z",
+      "durationSeconds": 2711,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:22.254Z",
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "_SSXtYKMyTQ",
+      "url": "https://www.youtube.com/watch?v=_SSXtYKMyTQ",
+      "title": "Unkillable Handsome Boy | Dark Romance AI Drama",
+      "description": "Hi! Welcome to my brand-new AI movie channel~\nこんにちは！新AI映画チャンネルへようこそ～\n안녕하세요! 새 AI 영화 채널에 오신 걸 환영해요~\nAI电影新频道，大家抓紧关注我！",
+      "channelId": "UCSd_f7Cqth5YF6t25TXwDFQ",
+      "channelTitle": "Adventure AI Short Drama",
+      "thumbnail": "https://i.ytimg.com/vi/_SSXtYKMyTQ/hqdefault.jpg",
+      "publishedAt": "2026-12-10T16:53:29Z",
+      "durationSeconds": 8415,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:22.254Z",
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "IDwDgqd94S4",
+      "url": "https://www.youtube.com/watch?v=IDwDgqd94S4",
+      "title": "Ishq-e-Sarkash | Complete Love Story ❤️‍🩹 | Forced Marriage to True Love | AI Drama|Arzoo stories ",
+      "description": "❤️ Ishq-e-Sarkash | Complete AI Love Story | Full Drama\n\nKya nafrat se shuru hone wala rishta mohabbat mein badal sakta hai? 💔\n\nIshq-e-Sarkash ki complete story mein dekhiye Arbaaz aur Kashaf ki emotional journey — ek zabardasti ki shaadi, Kiran ki wajah se paida hone wali nafrat, Kashaf ke aansu, Arbaaz ka pachtawa aur phir mohabbat ka ek naya ehsaas.\n\nArbaaz apne guzre hue kal ko bhula nahi pata aur Kashaf ko uski behen ke kiye ki saza deta hai. Lekin jab use Kashaf ki masoomiyat aur apne dil ke badalte ehsaas ka pata chalta hai, to woh apni ghalti sudharne ki koshish karta hai. Kya dono apne rishte ko ek naya mauqa de paate hain? ❤️\n\nWatch the complete Ishq-e-Sarkash AI drama to experience the full journey from forced marriage and heartbreak to forgiveness and romance.\n\nAgar aapko emotional love stories, forced marriage dramas, enemies-to-lovers romance aur AI-generated Urdu/Hindi dramas pasand hain, to video ko LIKE karein, apni opinion COMMENT karein aur channel ko SUBSCRIBE karna na bhoolein.\nIshq e Sarkash complete story, Ishq-e-Sarkash full drama, Ishq e Sarkash all episodes, Arbaaz and Kashaf love story, Arbaaz Kashaf complete love story, Ishq e Sarkash ending, forced marriage love story, forced marriage to true love, hate to love story, emotional romantic drama, Urdu AI drama, Hindi AI drama, AI generated love story, complete romantic story, husband wife love story, emotional Urdu story, romantic AI series, Ishq e Sarkash full episode\n🎬 Drama: Ishq-e-Sarkash\n❤️ Main Characters: Arbaaz & Kashaf\n💔 Genre: Romantic, Emotional, Forced Marriage, AI Drama\n✨ Story: Complete Love Story\n\n#IshqESarkash #AIDrama #CompleteLoveStory #ForcedMarriage #RomanticDrama",
+      "channelId": "UCnRAONngBo7fvnIM_yC2pIw",
+      "channelTitle": "Arzoo Stories",
+      "thumbnail": "https://i.ytimg.com/vi/IDwDgqd94S4/hqdefault.jpg",
+      "publishedAt": "2026-12-09T17:00:50Z",
+      "durationSeconds": 2056,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:22.254Z",
+      "lastSeenAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
       "unavailableAt": null
     }
   ]

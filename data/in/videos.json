@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:09:03.996Z",
+  "generatedAt": "2026-12-16T10:55:42.680Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -919,7 +919,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:32.912Z",
       "lastSeenAt": "2026-10-19T03:05:32.912Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -1780,7 +1780,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:38.026Z",
       "lastSeenAt": "2026-11-01T04:08:38.026Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -1971,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:48.480Z",
       "lastSeenAt": "2026-11-04T04:41:48.480Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3522,7 +3522,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:02.221Z",
       "lastSeenAt": "2026-11-24T08:13:02.221Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3561,7 +3561,7 @@
       "status": "available",
       "discoveredAt": "2026-11-25T06:50:35.961Z",
       "lastSeenAt": "2026-11-25T06:50:35.961Z",
-      "lastVerifiedAt": "2026-12-11T13:31:30.719Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3829,7 +3829,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -3964,7 +3964,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4002,7 +4002,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4212,7 +4212,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4270,7 +4270,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T05:59:56.750Z",
       "lastSeenAt": "2026-12-07T05:59:56.750Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4308,7 +4308,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:32.429Z",
       "lastSeenAt": "2026-12-08T09:41:32.429Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4425,7 +4425,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:20.235Z",
       "lastSeenAt": "2026-12-10T12:49:20.235Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4542,7 +4542,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4657,7 +4657,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4715,7 +4715,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:30.996Z",
       "lastSeenAt": "2026-12-13T11:30:30.996Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4734,7 +4734,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:53.503Z",
       "lastSeenAt": "2026-12-14T12:16:53.503Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4778,7 +4778,7 @@
     {
       "videoId": "UjJlibLcQ8g",
       "url": "https://www.youtube.com/watch?v=UjJlibLcQ8g",
-      "title": "(Full Movie) Hazrat Isa (AS) – The Untold Story | Full Cinematic Movie In Hindi/urdu",
+      "title": "(Full Movie) Hazrat Isa (AS) Dajjal And Yajooj Majooj | Full Cinematic Movie In Hindi/urdu",
       "description": "(Full Movie) Hazrat Isa (AS) – The Untold Story | Full Cinematic Movie In Hindi/urdu\n\n\nExperience the extraordinary journey of Hazrat Isa Alaihissalam (Jesus Christ) through the Islamic perspective, inspired by the Holy Quran, Hadith and classical Islamic Tafsir.\n\nFrom the miraculous birth of Isa Ibn Maryam (AS) to his remarkable miracles, the story of Hazrat Maryam (AS), the Hawariyyoon, the heavenly feast, his ascension and his promised return before the Day of Judgment — witness an unforgettable cinematic journey of faith, patience, hope and the infinite power of Allah.\n\nThis full-length Islamic cinematic movie also explores the trials of Dajjal, Yajooj and Majooj (Gog and Magog), and the major signs of Qayamah.\n\nPresented in Hindi/Urdu with immersive cinematic visuals, emotional storytelling and dramatic conversations.\n\n**🎬 FILM CREDITS**\n\n• Production: Dastaan Vibes\n• Narration & Voiceover: Jameel Aslam\n• Screenplay & Cinematic Storytelling: Dastaan Vibes\n• Visuals: AI-Assisted Cinematic Reconstruction\n• Background Score & Sound Effects: Epidemic Sound\n\n**📚 QURANIC REFERENCES**\n\n• Surah Aal-e-Imran — 3:35–55\n• Surah Maryam — 19:1–36\n• Surah An-Nisa — 4:157–159\n• Surah Al-Maidah — 5:110–118\n• Surah Al-Kahf — 18:94–99\n• Surah Al-Anbiya — 21:96–97\n• Surah Al-Ikhlas — 112:1–4\n\n**📖 HADITH & TAFSIR REFERENCES**\n\n• Sahih al-Bukhari — 3448, 3449\n• Sahih Muslim — 155, 156, 2897, 2934, 2937a\n• Sunan Abi Dawud — 4324\n• Tafsir Ibn Kathir — Surah Aal-e-Imran, Maryam, An-Nisa and Al-Maidah\n\n**⚠️ DISCLAIMER**\n\nYeh film taleemi aur deeni maloomat ke maqsad se banayi gayi hai. Iski buniyad Quran, Hadith aur classical Tafsir par rakhi gayi hai. Kuch conversations, supporting characters aur cinematic scenes ko kahani samjhane ke liye dramatize kiya gaya hai. Inhein asal Quranic kalam ya mustanad Hadith na samjha jaaye.\n\nAmbiya Alaihimussalam ke ehteram ka khaas khayal rakha gaya hai. Film ka maqsad kisi bhi mazhab ya community ki tauheen karna nahi hai.\n\nAllah knows best.\n\nSubscribe to Dastaan Vibes for more Islamic historical movies, stories of the Prophets and cinematic documentaries.\n\nGet vidIQ to grow your channel faster! 🚀\nhttps://vidiq.com/JameelAslam\n\n#ProphetIsa #HazratIsa #IsaTheMovie #IslamicHistory #Dajjal #Qayamah #YajoojMajooj #DastaanVibes",
       "channelId": "UCy-9YuOErg8GW1NxyXZGJAg",
       "channelTitle": "Dastaan Vibes",
@@ -4792,7 +4792,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:53.503Z",
       "lastSeenAt": "2026-12-14T12:16:53.503Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4806,12 +4806,13 @@
       "publishedAt": "2026-12-11T12:24:11Z",
       "durationSeconds": 3901,
       "matchedKeywords": [
-        "AI drama movie hindi full"
+        "AI drama movie hindi full",
+        "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:53.503Z",
       "lastSeenAt": "2026-12-14T12:16:53.503Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4849,7 +4850,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:03.996Z",
       "lastSeenAt": "2026-12-15T18:09:03.996Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4869,7 +4870,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:03.996Z",
       "lastSeenAt": "2026-12-15T18:09:03.996Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4889,7 +4890,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:03.996Z",
       "lastSeenAt": "2026-12-15T18:09:03.996Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     },
     {
@@ -4908,7 +4909,64 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:03.996Z",
       "lastSeenAt": "2026-12-15T18:09:03.996Z",
-      "lastVerifiedAt": "2026-12-15T18:09:03.996Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ay7rOlz47EM",
+      "url": "https://www.youtube.com/watch?v=ay7rOlz47EM",
+      "title": "Tariq Bin Ziyad Full Movie In Hindi | Fatah e Andalus | Part 2",
+      "description": "# Tariq Bin Ziyad Full Movie In Hindi | Fatah e Andalus | Part 2\n\nTariq Bin Ziyad ki azeem tareekhi dastan ka faisla-kun marhala! Dekhiye Fatah e Andalus Part 2, ek zabardast Islamic Historical Movie in Hindi/Urdu, jismein mashhoor Muslim commander Tariq Bin Ziyad ki bahaduri, leadership, qurbani aur Spain (Al-Andalus) ki tareekhi fatah ki azeem kahani dikhayi gayi hai.\n\nYe kahani sirf ek jung nahi, balki imaan, himmat, mohabbat, siyasat, sazish, wafadari, qurbani aur be-misaal bahaduri ki ek powerful historical drama movie hai.\n\nJab Tariq Bin Ziyad apne bahadur Muslim lashkar ke saath King Roderic ki taqatwar saltanat ka muqabla karne ke liye maidan-e-jung mein utarte hain, to Andalus ki sarzameen ek azeem tareekhi muqablay ka markaz ban jati hai.\n\nKing Roderic ki taqatwar fauj, Muslim lashkar ki be-misaal himmat, jang ki zabardast strategy, dushmanon ki sazishain aur Tariq Bin Ziyad ki leadership is historical movie ko action, suspense aur emotional moments se bhar deti hai.\n\nBattle of Guadalete ki azeem jung, Tariq Bin Ziyad aur King Roderic ke darmiyan faisla-kun muqabla, Muslim lashkar ki bahaduri aur Spain (Al-Andalus) ki tareekhi fatah is movie ke sab se aham aur dilchasp marahil hain.\n\nKya Tariq Bin Ziyad King Roderic ki taqatwar fauj ko shikast de payenge? Kya Muslim lashkar apne dushmanon ke khilaf azeem kamyabi hasil karega? Aur kya Spain ki sarzameen par Al-Andalus ki nayi tareekh likhi jayegi?\n\nIn tamam sawalon ke jawab aur Tariq Bin Ziyad ki azeem tareekhi fatah dekhiye FATAH E ANDALUS PART 2 mein!\n\n--------------------------------------------------\n\n⏱️ Video Chapters / Timestamps:\n\n00:00 Introduction | Tariq Bin Ziyad Full Movie\n05:00 Tariq Bin Ziyad Aur Faisla-Kun Muqabla\n11:00 King Roderic Ki Taqatwar Fauj\n17:00 Muslim Lashkar Ki Jang Ki Tayyari\n24:00 Tariq Bin Ziyad Ki Be-Misaal Leadership\n31:00 Battle of Guadalete | Azeem Jung Ka Aaghaz\n38:00 Tariq Bin Ziyad vs King Roderic\n45:00 Maidan-e-Jung Mein Faisla-Kun Muqabla\n52:00 Muslim Lashkar Ki Bahaduri Aur Kamyabi\n58:00 Fatah e Andalus | Spain Ki Tareekhi Fatah\n1:01:00 End of Part 2\n\n--------------------------------------------------\n\n✨ Is Full Movie Mein Aap Dekhenge:\n\n- Tariq Bin Ziyad ki bahaduri aur inspiring leadership\n- King Roderic aur Tariq Bin Ziyad ka azeem muqabla\n- Battle of Guadalete ki tareekhi jung\n- Muslim lashkar ki strategy aur be-misaal bahaduri\n- Spain / Al-Andalus ki tareekhi fatah\n- King Roderic ki saltanat aur Muslim lashkar ka muqabla\n- Action, suspense, emotional aur dramatic moments\n- Islamic history ki ek powerful Hindi/Urdu historical movie\n- Tariq Bin Ziyad ki azeem fatah aur Al-Andalus ki tareekh\n\n--------------------------------------------------\n\n🔥 THE HISTORIC CONCLUSION | FATAH E ANDALUS PART 2\n\nTariq Bin Ziyad vs King Roderic!\n\nAndalus ki sarzameen par woh azeem jung jiska intezar tha! Battle of Guadalete mein Tariq Bin Ziyad aur King Roderic ke lashkaron ka faisla-kun muqabla, Muslim sipahiyon ki bahaduri aur Spain ki tareekh ka ek azeem mor.\n\nKya Tariq Bin Ziyad apne bahadur lashkar ke saath King Roderic ko shikast de kar Al-Andalus ki fatah ka raasta hamwar kar payenge?\n\nIs azeem Islamic historical dastan ka doosra aur faisla-kun hissa miss mat kijiye!\n\n--------------------------------------------------\n\n❤️ Agar aapko Islamic History, Historical Movies in Hindi, Tariq Bin Ziyad, Muslim History, Fatah e Andalus, Battle of Guadalete aur Urdu/Hindi Historical Dramas pasand hain, to is movie ko LIKE karein, COMMENT mein apni rai dein aur DAASTAN TV ko SUBSCRIBE zaroor karein.\n\nComments mein zaroor batayein:\n\nAapke khayal mein Tariq Bin Ziyad ki sab se bari khoobi kya thi: unki bahaduri, leadership ya jang ki strategy?\n\nBell Icon dabana mat bhooliye taake DAASTAN TV ki mazeed historical movies aur Islamic historical dramas ki notifications aapko sab se pehle mil sakein!\n\n--------------------------------------------------\n\n🔍 Related Searches & Keywords:\n\nTariq Bin Ziyad Full Movie In Hindi\nTariq Bin Ziyad Full Movie Part 2\nTariq Bin Ziyad Hindi Movie\nTariq Bin Ziyad Urdu Full Movie \nMusa Bin Nusair Tariq Bin Ziyad\nMuslim Conquest of Spain\nConquest of Al Andalus\nHistorical War Movie in Hindi\nIslamic War Movie Hindi Urdu\nHistorical Drama Hindi Urdu\nIslamic Drama Series Hindi\nDaastan TV Historical Movies\n\n--------------------------------------------------\n\n⚠️ DISCLAIMER:\n\nThis AI-generated historical drama is created for educational and entertainment purposes. The story is inspired by historical accounts of Tariq Bin Ziyad and the Muslim conquest of Spain (Al-Andalus). Certain dialogues, characters, events, and dramatic scenes may be fictionalized for cinematic storytelling. Some historical details remain debated among historians.\n\n--------------------------------------------------\n\n#tariqbinziyad  #fullmovie  #hindifullmovie  #historicalmovie  #DaastanTV #film",
+      "channelId": "UCN5ccwASzvKRpPLcDzl9Bgw",
+      "channelTitle": "Daastan TV",
+      "thumbnail": "https://i.ytimg.com/vi/ay7rOlz47EM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T15:44:18Z",
+      "durationSeconds": 3663,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:42.680Z",
+      "lastSeenAt": "2026-12-16T10:55:42.680Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "aGdWxe1xN5U",
+      "url": "https://www.youtube.com/watch?v=aGdWxe1xN5U",
+      "title": "पेड़ से निकली खूबसूरत राजकुमारी, देखते ही उस पर मोहित हुआ राजकुमार 😍👑 Hindi Kahani",
+      "description": "Aditional Title :- पेड़ से निकली हसीन राजकुमारी को देखते ही प्यार कर बैठा राजकुमार 😍👑 | Hindi Kahani\n\nSummury:- एक रहस्यमयी  जंगल में रहने वाली बेहद खूबसूरत राजकुमारी की अद्भुत कहानी, जिसे देखकर एक राजकुमार अपना दिल हार बैठता है। ❤️\n\nजब राजकुमार जंगल में उस सुंदर राजकुमारी को देखता है, तो उसकी खूबसूरती में खो जाता है। आखिर कौन थी यह रहस्यमयी राजकुमारी? क्या राजकुमार का प्यार उसे मिल पाएगा? जानिए इस अनोखी, रोमांचक और दिलचस्प प्रेम कहानी में।\n\nइस कहानी में आपको मिलेगा शाही प्रेम, रहस्य, रोमांच और मनोरंजन से भरपूर एक शानदार अनुभव। 👑🌳\n\nवीडियो को अंत तक जरूर देखें और अगर कहानी पसंद आए तो Like 👍, Share ❤️ और Channel को Subscribe 🔔 करना न भूलें।\n\njungle ki rajkumari ki kahani\nrajkumar rajkumari ki prem kahani\nped se nikli rajkumari\nsundar rajkumari ki kahani\nraja rani ki hindi kahani\nhindi fairy tale story\nmagical princess love story\njungle princess hindi story\nrajkumar ko hua rajkumari se pyar\nhindi kahaniya\nromantic hindi kahani\nai generated hindi story\nrahasyamayi rajkumari ki kahani\nhindi story new\nhindi kahani cartoon\nroyal love story hindi\npari aur rajkumar ki kahani\nhindi fantasy story\n\n#HindiKahani #RajkumarRajkumari #JungleKiRajkumari #HindiStories #RajaRaniKiKahani #LoveStory #HindiFairyTale #RomanticKahani #PrincessStory #FantasyStory #AIStory #HindiKahaniya #NewHindiKahani #ViralStory #YouTubeStories\n\nHindi Kahani, Raja Rani Ki Kahani, Rajkumar Rajkumari Ki Kahani, Jungle Ki Rajkumari, Hindi Fairy Tale, Hindi Moral Story, Romantic Hindi Kahani, Pariyon Ki Kahani, Hindi Stories, AI Hindi Story\n\n\n\n#HindiKahani #RajkumarRajkumari #JungleKiRajkumari #HindiStories #RajaRaniKiKahani #FairyTale #AIStory #RomanticKahani #HindiKahaniya\n\nDisclaimer:-\n\nयह वीडियो मनोरंजन के उद्देश्य से बनाया गया है। इसमें दिखाए गए सभी पात्र, घटनाएँ और स्थान काल्पनिक हैं। किसी भी वास्तविक व्यक्ति या घटना से समानता मात्र संयोग है। वीडियो में AI-generated visuals का उपयोग किया गया है।",
+      "channelId": "UCWevKuy4UDnLc-i_qKODKNg",
+      "channelTitle": "The villan history ",
+      "thumbnail": "https://i.ytimg.com/vi/aGdWxe1xN5U/hqdefault.jpg",
+      "publishedAt": "2026-12-09T13:30:03Z",
+      "durationSeconds": 2574,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:42.680Z",
+      "lastSeenAt": "2026-12-16T10:55:42.680Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zbWUxM68bz0",
+      "url": "https://www.youtube.com/watch?v=zbWUxM68bz0",
+      "title": "Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa | 16 Saal Baad Urr Gaye Hosh",
+      "description": "Masoom Yateem Bachon Ko Amir Aashiq Ki Khatir Chor Gayi Maa | 16 Saal Baad Urr Gaye Hosh\n\nEk maa daulat aur aish-o-aram ki khatir apne masoom yateem bachon ko be-sahara chor kar ek ameer aadmi ke saath chali gayi. Maa ki mohabbat aur baap ke saaye se mehroom bachon ne bhook, ghurbat aur zindagi ki sakht mushkilaat ka samna kiya. Magar unhon ne himmat nahi haari aur ek doosre ka sahara ban kar apni zindagi badalne ka faisla kiya.\n\n16 saal baad jab maa ka samna apne hi bachon se hua, to unhein jis haal mein dekha, uske hosh urr gaye. Aakhir in masoom bachon ke saath kya hua? Aur maa ko apne faisle ki kya keemat chukani pari?\n\nYeh dil ko choo lene wali emotional family story mohabbat, qurbani, sabr, maa ki mamta, rishton ki ahmiyat aur insaniyat ka ek gehra sabaq deti hai. Kahani ka anjaam na sirf aapki aankhon mein aansu le aayega, balki aapko zindagi ki ek aham haqeeqat par sochne par bhi majboor karega.\n\nIf you enjoy Pakistani drama-style storytelling, emotional family stories, heart-touching Urdu and Hindi stories, and meaningful moral lessons, watch this story until the end.\n\nAgar kahani aapke dil ko choo jaye to video ko Like aur Share karein, Channel ko Subscribe karein aur Comment mein zaroor batayein ke aapne is kahani se kya seekha.\n\nDISCLAIMER:\n\nThis video is a fictional, dramatized story created for entertainment, moral education, and positive social awareness. All characters, names, dialogues, locations, and events are fictional. Any resemblance to actual persons, living or deceased, or real-life events is purely coincidental.\n\nThis video uses AI-generated visuals and dramatized scenes to present a fictional narrative. No real children or individuals are depicted as experiencing the events shown in this story.\n\nThe purpose of this content is not to promote cruelty, discrimination, neglect, violence, or harmful behavior. It aims to encourage compassion, family values, kindness, empathy, and respect for humanity.\n\nViewer discretion is advised due to emotional and sensitive family themes.\n\n#PakistaniDrama #UrduStorytelling #HeartTouchingStory #EmotionalStory #MoralStory #FamilyDrama #UrduKahani #HindiKahani #SadStory #EmotionalDrama #LifeLessons #AIStorytelling",
+      "channelId": "UCnVabaQfD8Ga-yccloz67eQ",
+      "channelTitle": "Story Life",
+      "thumbnail": "https://i.ytimg.com/vi/zbWUxM68bz0/hqdefault.jpg",
+      "publishedAt": "2026-11-30T13:00:31Z",
+      "durationSeconds": 2423,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:55:42.680Z",
+      "lastSeenAt": "2026-12-16T10:55:42.680Z",
+      "lastVerifiedAt": "2026-12-16T10:55:42.680Z",
       "unavailableAt": null
     }
   ]

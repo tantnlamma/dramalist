@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:09:24.254Z",
+  "generatedAt": "2026-12-16T10:56:01.608Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -418,7 +418,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:53.659Z",
       "lastSeenAt": "2026-10-18T02:52:53.659Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -706,7 +706,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -977,7 +977,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:49.133Z",
       "lastSeenAt": "2026-10-31T03:54:49.133Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1130,7 +1130,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1574,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1593,7 +1593,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1938,7 +1938,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:08.001Z",
       "lastSeenAt": "2026-12-02T19:57:08.001Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2091,7 +2091,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2167,7 +2167,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:19.576Z",
       "lastSeenAt": "2026-12-09T09:27:19.576Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2327,7 +2327,7 @@
       "videoId": "r7VxDux39mY",
       "url": "https://www.youtube.com/watch?v=r7VxDux39mY",
       "title": "La Corona de los Reinos | Película Completa 4K | Película de Fantasía Épica",
-      "description": "LaCoronaDeLosReinos #PeliculasCompletas #películasdefantasía \nLa Corona de los Reinos | Película Completa 4K | Película de Fantasía Épica\n\nUna antigua corona. Dos destinos unidos. Una guerra que amenaza con cambiar el futuro de todos los reinos.\n\nCuando la poderosa hechicera Morgana desata una guerra contra los hombres y los elfos, una antigua reliquia se convierte en la última esperanza de un mundo amenazado por la oscuridad.\n\nKael, un valiente guerrero, y Serenya, una princesa élfica guardiana de un extraordinario secreto, deberán unir sus fuerzas para enfrentarse a un enemigo cuyo verdadero objetivo va mucho más allá de la conquista.\n\nEjércitos de orcos, criaturas legendarias y poderes ancestrales convergen en una aventura donde la valentía, la lealtad y el sacrificio marcarán el destino de los protagonistas.\n\nPero la corona que podría salvar los reinos también podría convertirse en su mayor amenaza.\n\n👑 Una reliquia ancestral que esconde un poder extraordinario.\n⚔️ Una alianza entre hombres y elfos.\n🏰 Reinos legendarios amenazados por la oscuridad.\n🐉 Dragones y criaturas de un mundo fantástico.\n🛡️ Grandes batallas por el futuro de una civilización.\n✨ Magia, secretos y decisiones que cambiarán el destino de los protagonistas.\n\nEl verdadero poder no reside en poseer la corona, sino en decidir qué hacer con ella.\n\n🎬 Disfruta de LA CORONA DE LOS REINOS, una aventura cinematográfica de fantasía épica que reúne las dos partes de la historia en una única película completa.\n\nUna historia de fantasía creada desde la imaginación.\n\nEsta película contiene imágenes generadas por inteligencia artificial y voces sintéticas.\n\n💬 ¿Qué harías si tuvieras en tus manos el poder de decidir el destino de todos los reinos?\n\nCuéntamelo en los comentarios 👇\n\n🎬 UN ORIGINAL DE REINO DE LEYENDAS STUDIOS\nDonde cada historia se convierte en leyenda.\n\nSuscríbete para descubrir nuevas películas completas de fantasía, ciencia ficción, aventuras y mundos extraordinarios.\n\n🔔 Activa las notificaciones para no perderte nuestros próximos estrenos.\n\n#LaCoronaDeLosReinos #ReinoDeLeyendas #PeliculasCompletas #FantasiaEpica #PeliculasDeFantasia #CineFantastico #Dragones #Orcos #Elfos #Magia #Aventura #CineEnEspañol #Peliculas4K",
+      "description": "#LaCoronaDeLosReinos #PeliculasCompletas #películasdefantasía \nLa Corona de los Reinos | Película Completa 4K | Película de Fantasía Épica\n\nUna antigua corona. Dos destinos unidos. Una guerra que amenaza con cambiar el futuro de todos los reinos.\n\nCuando la poderosa hechicera Morgana desata una guerra contra los hombres y los elfos, una antigua reliquia se convierte en la última esperanza de un mundo amenazado por la oscuridad.\n\nKael, un valiente guerrero, y Serenya, una princesa élfica guardiana de un extraordinario secreto, deberán unir sus fuerzas para enfrentarse a un enemigo cuyo verdadero objetivo va mucho más allá de la conquista.\n\nEjércitos de orcos, criaturas legendarias y poderes ancestrales convergen en una aventura donde la valentía, la lealtad y el sacrificio marcarán el destino de los protagonistas.\n\nPero la corona que podría salvar los reinos también podría convertirse en su mayor amenaza.\n\n👑 Una reliquia ancestral que esconde un poder extraordinario.\n⚔️ Una alianza entre hombres y elfos.\n🏰 Reinos legendarios amenazados por la oscuridad.\n🐉 Dragones y criaturas de un mundo fantástico.\n🛡️ Grandes batallas por el futuro de una civilización.\n✨ Magia, secretos y decisiones que cambiarán el destino de los protagonistas.\n\nEl verdadero poder no reside en poseer la corona, sino en decidir qué hacer con ella.\n\n🎬 Disfruta de LA CORONA DE LOS REINOS, una aventura cinematográfica de fantasía épica que reúne las dos partes de la historia en una única película completa.\n\nUna historia de fantasía creada desde la imaginación.\n\nEsta película contiene imágenes generadas por inteligencia artificial y voces sintéticas.\n\n💬 ¿Qué harías si tuvieras en tus manos el poder de decidir el destino de todos los reinos?\n\nCuéntamelo en los comentarios 👇\n\n🎬 UN ORIGINAL DE REINO DE LEYENDAS STUDIOS\nDonde cada historia se convierte en leyenda.\n\nSuscríbete para descubrir nuevas películas completas de fantasía, ciencia ficción, aventuras y mundos extraordinarios.\n\n🔔 Activa las notificaciones para no perderte nuestros próximos estrenos.\n\n#LaCoronaDeLosReinos #ReinoDeLeyendas #PeliculasCompletas #FantasiaEpica #PeliculasDeFantasia #CineFantastico #Dragones #Orcos #Elfos #Magia #Aventura #CineEnEspañol #Peliculas4K",
       "channelId": "UCBkQam0nOiMEhSjXRIG7vog",
       "channelTitle": "Palomitas Studios",
       "thumbnail": "https://i.ytimg.com/vi/r7VxDux39mY/hqdefault.jpg",
@@ -2339,7 +2339,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2355,11 +2355,11 @@
       "matchedKeywords": [
         "película robot completa en español"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
+      "unavailableAt": "2026-12-16T10:56:01.608Z"
     },
     {
       "videoId": "ceWVITy6zL4",
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2435,7 +2435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     },
     {
@@ -2532,7 +2532,45 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:24.254Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-15T18:09:24.254Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ZBRUYK_QVN4",
+      "url": "https://www.youtube.com/watch?v=ZBRUYK_QVN4",
+      "title": "El Poder de la Gracia para Transformar una Vida Película Cristiana Completa",
+      "description": "✝️ EL PODER DE LA GRACIA PARA TRANSFORMAR UNA VIDA | PELÍCULA CRISTIANA COMPLETA EN ESPAÑOL\n\nUna historia que muestra cómo la gracia de Dios puede restaurar un corazón roto, perdonar el pasado y darle un nuevo comienzo a quien cree que ya no tiene esperanza.\n\nSi hoy sientes que cometiste demasiados errores, que estás cansado de luchar solo o que necesitas una segunda oportunidad, esta película es para ti. Dios no ha terminado contigo. 🙏\n\n📖 \"Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios.\" — Efesios 2:8\n\n⏱️ CAPÍTULOS\n00:00 Inicio\n(Agrega aquí los minutos de las escenas principales)\n\n🎬 FICHA DE LA PELÍCULA\nTítulo: El Poder de la Gracia para Transformar una Vida\nGénero: Drama cristiano\nIdioma: Español\nDirección / Producción: [completar]\nReparto: [completar]\nAño: [completar]\n\n🙌 SI ESTA PELÍCULA BENDIJO TU VIDA:\n👍 Dale \"Me gusta\"\n💬 Cuéntame en los comentarios qué escena te tocó el corazón\n🔔 Suscríbete y activa la campanita para más contenido cristiano\n↪️ Compártela con alguien que necesite esta esperanza\n\n📲 SÍGUEME:\n▶️ Canal Richard Canal de Bendición: https://youtube.com/@richardcanaldebendicion?si=FR68Zg0StZJuVMqb\n💬 Únete a mi grupo de WhatsApp: [pega aquí tu enlace]\n\n🙏 ¿Necesitas oración? Escribe tu petición en los comentarios y oraremos por ti.\n\n#peliculacristiana #metamorfosis #graciadedios #pepsi",
+      "channelId": "UCZh8NGKWeHzZADMiYOJsj6w",
+      "channelTitle": "Richard | Inteligencia Artificial Aplicada",
+      "thumbnail": "https://i.ytimg.com/vi/ZBRUYK_QVN4/hqdefault.jpg",
+      "publishedAt": "2026-12-14T20:49:31Z",
+      "durationSeconds": 6228,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:01.608Z",
+      "lastSeenAt": "2026-12-16T10:56:01.608Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "rC8y4-ymglY",
+      "url": "https://www.youtube.com/watch?v=rC8y4-ymglY",
+      "title": "Alien AI Awakens in His Dead Wife | Sci-Fi Cyborg War | Full Movie (AI Film 4K)",
+      "description": "🎬 PELÍCULA COMPLETA de ciencia ficción hecha con IA: un científico despierta a su amada del coma… y algo ancestral despierta con ella. Guerra de cyborgs, mechas gigantes y una alianza imposible entre humanos y alienígenas. ¡Dale al play!\n\n🌌 ¿Y si la persona que amas volviera de la muerte… pero ya no fuera del todo humana?\n\nEn la ciudad torre de Neo-Veridia, el científico Kaelen desafía un protocolo neuronal prohibido para despertar a Lyra, en coma desde hace años. Pero algo responde desde la fosa más profunda del océano: una nave alienígena milenaria que despierta dentro de ella como Sovereign, una presencia capaz de apagar una ciudad entera con un solo gesto.\n\nCon el ejército pisándoles los talones, una princesa alienígena en busca de refugio y un enemigo que construye un ejército de cyborgs bajo el mar, Kaelen deberá elegir entre el mundo y la mujer que se niega a perder.\n\n⚔️ Temas: amor, sacrificio, IA rebelde, armaduras mecánicas gigantes y una guerra entre dos mundos.\n\n👇 TU OPINIÓN: ¿Tú habrías pulsado ENTER? Cuéntanos en los comentarios.\n\n🔔 Suscríbete y activa la campanita: nueva película completa hecha con IA cada semana.\n\n⚠️ Aviso: producción experimental creada con herramientas de IA (Google Veo 3.1 y Nano Banana Pro) junto con dirección de historia, edición y diseño de sonido humanos. Todos los personajes y eventos son ficticios.\n\n#PelículaCompleta #CienciaFicción #PelículaHechaConIA #Cyberpunk #SciFiMovie #AIFilm",
+      "channelId": "UCGAJINPjzgu-IjRYjOS-uoQ",
+      "channelTitle": "Cine Cósmico",
+      "thumbnail": "https://i.ytimg.com/vi/rC8y4-ymglY/hqdefault.jpg",
+      "publishedAt": "2026-12-14T11:30:12Z",
+      "durationSeconds": 3205,
+      "matchedKeywords": [
+        "película de ciencia ficción IA completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-16T10:56:01.608Z",
+      "lastSeenAt": "2026-12-16T10:56:01.608Z",
+      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
       "unavailableAt": null
     }
   ]
