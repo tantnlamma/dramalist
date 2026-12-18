@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:56:06.098Z",
+  "generatedAt": "2026-12-18T03:50:16.804Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -127,12 +127,13 @@
       "publishedAt": "2026-09-28T14:00:01Z",
       "durationSeconds": 5619,
       "matchedKeywords": [
-        "filme completo inteligência artificial"
+        "filme completo inteligência artificial",
+        "filme de ficção científica IA completo"
       ],
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -152,7 +153,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -419,11 +420,11 @@
         "filme completo inteligência artificial",
         "filme de ficção científica IA completo"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-22T03:08:19.313Z",
       "lastSeenAt": "2026-10-22T03:08:19.313Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": "2026-12-18T03:50:16.804Z"
     },
     {
       "videoId": "i2cdf3hl4OA",
@@ -499,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -519,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -653,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -672,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -691,7 +692,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:56.871Z",
       "lastSeenAt": "2026-11-02T04:12:56.871Z",
-      "lastVerifiedAt": "2026-12-08T09:41:52.446Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -767,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -787,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -844,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1015,7 +1016,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:55.610Z",
       "lastSeenAt": "2026-11-15T04:39:55.610Z",
-      "lastVerifiedAt": "2026-11-23T05:35:32.596Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1069,11 +1070,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-19T05:46:40.479Z",
       "lastSeenAt": "2026-11-19T05:46:40.479Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": "2026-12-18T03:50:16.804Z"
     },
     {
       "videoId": "RsuYbsgVrQI",
@@ -1107,11 +1108,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-21T05:29:06.794Z",
       "lastSeenAt": "2026-11-21T05:29:06.794Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": "2026-12-18T03:50:16.804Z"
     },
     {
       "videoId": "F9BtHhAwrmg",
@@ -1148,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1221,11 +1222,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-06T05:39:52.346Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": "2026-12-18T03:50:16.804Z"
     },
     {
       "videoId": "k0GxSc2E0tQ",
@@ -1239,12 +1240,13 @@
       "durationSeconds": 5358,
       "matchedKeywords": [
         "filme completo inteligência artificial",
+        "filme de ficção científica IA completo",
         "filme de robô completo português"
       ],
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1263,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1282,7 +1284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1339,7 +1341,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1359,7 +1361,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1530,7 +1532,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1720,7 +1722,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:08.606Z",
       "lastSeenAt": "2026-12-12T13:34:08.606Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1741,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:59.244Z",
       "lastSeenAt": "2026-12-13T11:30:59.244Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1786,7 @@
       "videoId": "n8s4d_pVyhE",
       "url": "https://www.youtube.com/watch?v=n8s4d_pVyhE",
       "title": "MEGA — A Última Esperança da Humanidade | Filme de Ficção Científica IA (Parte 1)",
-      "description": "MEGA — A Última Esperança da Humanidade | Filme Completo de Ficção Científica feito com IA (Parte 1)\n\nUma menina de 8 anos descobre que tem poderes. A mãe dela não é da Terra. O pai dela vai destruir o planeta em 9 anos.\n\nA Mega é a última esperança da humanidade.\n\nNesta primeira parte, a Mega descobre os poderes na escola, os pais contam a verdade sobre a Flya, eles fogem da Terra na nave, viajam meses no espaço, veem a Terra sendo destruída, pousam em Elyndra, conhecem o Zarek, o Zumi e a Lumiar, e chegam na aldeia com a casa nova.\n\nMas no final, a pedrinha da Mega brilha e uma luz cruza o céu. O que foi isso?\n\nAssista até o final e se inscreva no canal para não perder a Parte 2: O Coração de Elyndra.\n\nFilme feito com inteligência artificial, com atores reais, em português brasileiro.\n\nAutora: Luanna Dawin\nCanal: Era Isso Uma Vez Reels — Um minuto. Uma história. Mil emoções.\n\n#Mega #AUltimaEsperancaDaHumanidade #FilmeIA #FiccaoCientifica #NovelaIA #FilmeCompleto #EraIssoUmaVezReels #InteligenciaArtificial #Elyndra #Zumi",
+      "description": "MEGA — A Última Esperança da Humanidade | Filme Completo de Ficção Científica feito com IA (Parte 1)\n\nUma menina de 8 anos descobre que tem poderes. A mãe dela não é da Terra. O pai dela vai destruir o planeta em 9 anos.\n\nA Mega é a última esperança da humanidade.\n\nNesta primeira parte, a Mega descobre os poderes na escola, os pais contam a verdade sobre a Flya, eles fogem da Terra na nave, viajam meses no espaço, veem a Terra sendo destruída, pousam em Elyndra, conhecem o Zarek, o Zumi e a Lumiar, e chegam na aldeia com a casa nova.\n\nMas no final, a pedrinha da Mega brilha e uma luz cruza o céu. O que foi isso?\n\nAssista até o final e se inscreva no canal para não perder a Parte 2: O Coração de Elyndra.\n\nFilme feito com inteligência artificial, com atores reais, em português brasileiro.\n\nAutora: Luanna Dawin\nCanal: Era Isso Uma Vez Reels — Um minuto. Uma história. Mil emoções.\n\n#Mega #AUltimaEsperancaDaHumanidade #FilmeIA #FiccaoCientifica #NovelaIA #FilmeCompleto #EraIssoUmaVezReels #InteligenciaArtificial #Elyndra #Zumi\n\nCreated with Grok (xAI). AI-generated video.",
       "channelId": "UC7tGSYvKzjDZ-jeNnyDoz3g",
       "channelTitle": "Era Uma Vez Reels",
       "thumbnail": "https://i.ytimg.com/vi/n8s4d_pVyhE/hqdefault.jpg",
@@ -1796,7 +1798,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     },
     {
@@ -1810,12 +1812,127 @@
       "publishedAt": "2026-12-13T19:54:57Z",
       "durationSeconds": 1974,
       "matchedKeywords": [
+        "drama IA filme completo",
         "filme completo inteligência artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:06.098Z",
       "lastSeenAt": "2026-12-16T10:56:06.098Z",
-      "lastVerifiedAt": "2026-12-16T10:56:06.098Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "XqzjGyl91-w",
+      "url": "https://www.youtube.com/watch?v=XqzjGyl91-w",
+      "title": "Macaco vs. Máquina | Anna Telfer | Cine Telão | Filme Completo",
+      "description": "Acompanhe o Cine Telão e reserve um momento para o cinema.\n👉 https://www.youtube.com/channel/UCMf5DZNj3pgoxesqZLSvrUg?sub_confirmation=1\n\n━━━━━━━━━━━━━━━━━━\n🎬 Sinopse: Diante do poder destrutivo de um macaco gigante mantido sob custódia, os militares desenvolvem o Macaco Mecha, uma máquina de combate controlada por inteligência artificial. Porém, o primeiro teste do robô sai de forma desastrosa, e a criação se torna uma ameaça colossal. Sem alternativas, os responsáveis libertam o próprio macaco que pretendiam conter. Agora, ele precisa enfrentar a máquina antes que ela destrua o centro de Chicago.\n\n🎬 Nome do filme: Macaco vs. Máquina\n🎞 Título original: Ape vs. Mecha Ape\n🎭 Gênero: Ação | Aventura | Terror\n🌎 País: Estados Unidos\n📅 Ano de lançamento: 2023\n⏱ Duração: 1:23\n🔞 Classificação indicativa: 10\n🎬 Direção: Marc Gottlieb\n⭐ Elenco: Anna Telfer | Corbin Timbrook | Iris Svis | Jack Pearson | Lindsey Marie Wilson | Lisa Lee | Tom Arnold | Xander Bailey\n\nIMDb: 🌟 5.4\n🔗 https://www.imdb.com/title/tt26785742/\n🏆 Prêmios e reconhecimentos:\nN/A\n\n━━━━━━━━━━━━━━━━━━\n\nNo Cine Telão, cada filme abre espaço para conhecer outras histórias e pontos de vista.\n\nCompartilhe nos comentários a sua leitura desta história.\n\n#filmegratis #filmecompleto #filmeonline #cinema\n\nScripted content\n\nID: 390846",
+      "channelId": "UCMf5DZNj3pgoxesqZLSvrUg",
+      "channelTitle": "Cine Telão",
+      "thumbnail": "https://i.ytimg.com/vi/XqzjGyl91-w/hqdefault.jpg",
+      "publishedAt": "2026-12-17T20:45:34Z",
+      "durationSeconds": 5030,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:16.804Z",
+      "lastSeenAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CnzhBeKw-QE",
+      "url": "https://www.youtube.com/watch?v=CnzhBeKw-QE",
+      "title": "CRIARAM UMA MÁQUINA DE GUERRA E PERDERAM O CONTROLE | Filme Completo e Dublado",
+      "description": "🎬 Título: Macaco vs. Máquina\n\nSinopse: Reconhecendo o poder destrutivo de seu macaco gigante, os militares criam sua própria Inteligência Artificial pronta para a batalha, o Macaco Mecha, mas seu primeiro teste prático dá terrivelmente errado, não deixando aos militares outra escolha a não ser libertar o macaco gigante preso para deter o robô colossal.\n\n📅 Ano de lançamento: 2023\n⭐ Elenco: Anna Telfer | Corbin Timbrook | Iris Svis | Jack Pearson | Lindsey Marie Wilson | Lisa Lee | Tom Arnold | Xander Bailey\nDireção: Marc Gottlieb\n\n\n🎥 Inscreva-se no Pinguim Cine e aproveite nossos filmes completos e dublados\n\nID: 390846",
+      "channelId": "UCrw0OouSqxX98mAw8Iql-qg",
+      "channelTitle": "Pinguim Cine",
+      "thumbnail": "https://i.ytimg.com/vi/CnzhBeKw-QE/hqdefault.jpg",
+      "publishedAt": "2026-12-16T22:00:07Z",
+      "durationSeconds": 5030,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:16.804Z",
+      "lastSeenAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "HYB3wjzqCtA",
+      "url": "https://www.youtube.com/watch?v=HYB3wjzqCtA",
+      "title": "Ele Levou A Amante No Jantar De 10 Anos… Sem Saber Que O Restaurante Era Da Esposa",
+      "description": "Ele Levou A Amante No Jantar De 10 Anos… Sem Saber Que O Restaurante Era Da Esposa | Filme Completo\n\nEra o jantar dos dez anos de casamento. Adriana fez o bolo com as próprias mãos e o colocou no centro da mesa da janela. Fernando chegou atrasado… e de braço dado com Michele, que ele apresentou como \"sócia\". Na frente do investidor, da mãe e das mesas vizinhas, ele mandou a esposa servir a mesa: \"Garçom aqui é caro.\"\n\nEla serviu. Calada. Enquanto Michele filmava, a sogra debochava da \"menina da marmita\" e o bolo dela ia parar no chão.\n\nFernando tinha um plano: comprar aquele restaurante com o dinheiro do investidor, colocar a amante de gerente e anunciar a separação na hora do brinde.\n\nSó que o gerente quase a chamou de \"dona\". A cozinha inteira sabia. E ninguém naquela mesa fazia ideia de quem era o Jacarandá.\n\nO RESTAURANTE DA ESPOSA é um drama original sobre uma mulher que começou vendendo marmita na rua — e sobre a noite em que o marido descobriu, na frente de todo mundo, de quem era o lugar onde ele tentou humilhá-la.\n\n🎬 PERSONAGENS\nAdriana — a esposa\nFernando — o marido\nMichele — a \"sócia\"\nCeleste — a sogra\nGilberto — o investidor\nSônia — a esposa do investidor\nAurélio — o gerente\nNair — a chef\nEdson — o garçom novato\nRenata — a advogada e amiga\n\n📌 CAPÍTULOS\n0:00 O Jantar Dos Dez Anos\n4:13 A Cozinha Sabe\n14:25 O Escritório Dos Fundos\n21:42 A Sócia\n35:02 O Garçom Novato\n40:00 A Varanda\n45:52 A Foto No Corredor\n49:58 A Barraca De Marmita\n59:20 A Escritura\n1:08:59 O Brinde\n1:20:14 O Jacarandá Não Está À Venda\n1:24:40 A Conta É Da Casa\n1:31:22 Três Meses Depois\n\nEste é um filme de ficção feito com inteligência artificial. Personagens e acontecimentos são inventados.\n\n#filmecompleto #drama #novela",
+      "channelId": "UCRu6tO1UZwP1MHgp_6Liicg",
+      "channelTitle": "Filmes da Virada",
+      "thumbnail": "https://i.ytimg.com/vi/HYB3wjzqCtA/hqdefault.jpg",
+      "publishedAt": "2026-12-13T19:43:37Z",
+      "durationSeconds": 5695,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:16.804Z",
+      "lastSeenAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "OAe8mxcpbzU",
+      "url": "https://www.youtube.com/watch?v=OAe8mxcpbzU",
+      "title": "Jacob (2026) El Hombre que Luchó con un Ángel | Película Bíblica Completa 4K",
+      "description": "Jacob le roba a su hermano la bendición de su padre ciego, y Esaú jura matarlo. Esa misma noche, solo en un campo de piedras, el fugitivo ve el cielo abierto: una escalera apoyada en la tierra que toca el cielo, y ángeles de Dios que suben y bajan por ella. Veinte años después, en el vado de Jaboc, un varón sale del río para luchar con él hasta el amanecer — y al otro lado lo esperan Esaú y cuatrocientos hombres.\n\n🙏 Génesis 27 – 33 · Oseas 12:3-4 \"Y soñó, y he aquí una escala que estaba apoyada en tierra, y su cabeza tocaba en el cielo: y he aquí ángeles de Dios que subían y descendían por ella. — Génesis 28:12\"\n\nEsta película bíblica completa cuenta la vida de Jacob, el hijo de Isaac, en veinte años que van de una bendición robada a un abrazo en el camino. En la tienda de un padre ciego, Jacob se cubre los brazos con pieles de cabrito y se hace pasar por su hermano; Isaac duda —«la voz es la voz de Jacob, mas las manos, las manos de Esaú»— y lo bendice. Cuando el cazador vuelve del campo, el grito de Esaú se oye en todo el campamento de Beerseba, y Rebeca manda a su hijo lejos, a Harán, antes de que su hermano lo mate. En el camino, con una piedra por cabecera, Jacob sueña con una escalera que llega hasta el cielo, con los ángeles de Dios que suben y bajan por ella, y oye la promesa: «yo soy contigo, y te guardaré por donde quiera que fueres». Al amanecer levanta la piedra como señal y llama a aquel lugar Betel, casa de Dios. En el pozo de Harán rueda solo la gran piedra delante de Raquel, sirve siete años por ella a su tío Labán, y en la mañana de la boda el velo levantado es el de Lea: el engañador engañado en la oscuridad, como él engañó a su padre. Siete años más por Raquel, los hijos de Lea, el llanto de Raquel hasta el nacimiento de José, el salario cambiado diez veces y las ovejas listadas y manchadas que se multiplican; la huida con los rebaños, los ídolos de Labán escondidos bajo la albarda del camello y la persecución hasta los montes de Galaad, donde suegro y yerno levantan un majano de piedras como testigo. Y de vuelta a su tierra, la noticia de los cuatrocientos hombres de Esaú: los ángeles de Dios le salen al encuentro en Mahanaim, y en el vado de Jaboc, de noche, un varón lucha con él hasta rayar el alba, le toca el muslo y le cambia el nombre — ya no Jacob, sino Israel. Una épica bíblica de Génesis 27 a 33 sobre Jacob y Esaú, la escalera de Jacob, Raquel y Lea, Labán y la lucha de Jacob con el ángel en Peniel, dramatizada escena por escena y fiel a la Biblia — no la historia del hombre que ganó una bendición, sino la del que tuvo que aprender a devolverla.\n\n🔔 Suscríbete — una nueva épica bíblica cada semana.\n\n🤖 Hecha con animación asistida por IA, escrita y dirigida a mano, fiel al texto bíblico.\n\n\n\n\n#Jacob #PelículaBíblica #Génesis #HistoriasDeLaBiblia",
+      "channelId": "UCSdazpRY2o9Y8hLfI99RCPA",
+      "channelTitle": "Historias de la biblia",
+      "thumbnail": "https://i.ytimg.com/vi/OAe8mxcpbzU/hqdefault.jpg",
+      "publishedAt": "2026-11-21T11:00:36Z",
+      "durationSeconds": 3642,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:16.804Z",
+      "lastSeenAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tgvCBah89h8",
+      "url": "https://www.youtube.com/watch?v=tgvCBah89h8",
+      "title": "Astro Boy | Filme Completo com Freddie Highmore | Film Kingdom",
+      "description": "Sua próxima sessão começa no Film Kingdom. Inscreva-se.\n👉 https://www.youtube.com/channel/UC20D__o02hUZ9YyTZYuJtYA?sub_confirmation=1\n\n━━━━━━━━━━━━━━━━━━\n🎬 Sinopse: Em uma cidade futurista, um jovem robô descobre que nasceu com poderes extraordinários e um destino grandioso. Criado pelo brilhante cientista Tenma, Astro Boy possui superforça, visão de raio X, velocidade impressionante e a capacidade de voar. Em busca de aceitação, ele embarca em uma jornada repleta de aventuras e aprende o verdadeiro significado de ser humano. Quando seus amigos e sua família ficam em perigo, Astro Boy precisa retornar a Metro City para se tornar o herói que sempre esteve destinado a ser.\n\n🎬 Nome do filme: Astro Boy\n🎞 Título original: Astro Boy\n🎭 Gênero: Ficção Científica | Família | Animação\n🌎 País: Estados Unidos\n📅 Ano de lançamento: 2009\n⏱ Duração: 1:33\n🔞 Classificação indicativa: L\n🎬 Direção: David Bowers\n⭐ Elenco: Freddie Highmore | Kristen Bell | Ryan Stiles | Donald Sutherland | David Alan Grier | Newell Alexander | Dee Bradley Baker | Sterling Beaumon | Matt Lucas | Charlize Theron | Eugene Levy | Bill Nighy | Nathan Lane\n\n━━━━━━━━━━━━━━━━━━\n\nO Film Kingdom convida você para uma sessão de cinema com histórias que prendem a atenção.\n\nQual foi o momento mais marcante do filme? Conte nos comentários.\n\n#filmegratis #filmecompleto #filmeonline #cinema\n\nScripted content\n\nID: 423685",
+      "channelId": "UC20D__o02hUZ9YyTZYuJtYA",
+      "channelTitle": "Film Kingdom",
+      "thumbnail": "https://i.ytimg.com/vi/tgvCBah89h8/hqdefault.jpg",
+      "publishedAt": "2026-10-27T20:45:15Z",
+      "durationSeconds": 5630,
+      "matchedKeywords": [
+        "filme de robô completo português"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:16.804Z",
+      "lastSeenAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "dItKnp3nrRo",
+      "url": "https://www.youtube.com/watch?v=dItKnp3nrRo",
+      "title": "Astro Boy | Filme de Animação | A Nota Filmes",
+      "description": "🎬 Assista a Astro Boy (2009), filme completo de animação que combina ficção científica, aventura e emoção em uma jornada sobre amizade, coragem e aceitação. \n\nAssista gratuitamente no A Nota Filmes.\n\nCriado para substituir um filho perdido, um jovem robô embarca em uma aventura que o fará descobrir o verdadeiro significado de ser um herói.\n\n━━━━━━━━━━━━━━━━━━━━\n\n📖 SINOPSE\n\nNa futurista Metro City, um brilhante cientista cria um garoto robô equipado com habilidades extraordinárias. Rejeitado por quem o trouxe à vida, Astro Boy parte em busca de seu lugar no mundo e encontra novos amigos, desafios e importantes lições sobre empatia, coragem e identidade. Quando uma grande ameaça coloca todos em perigo, ele precisará usar seus incríveis poderes para proteger aqueles que ama e descobrir o verdadeiro valor de um herói.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎬 INFORMAÇÕES DO FILME\n\nTítulo: Astro Boy\n\nTítulo Original: Astro Boy\n\nAno: 2009\n\nGênero: Animação\n\nDireção: David Bowers\n\nElenco: Freddie Highmore • Kristen Bell • Charlize Theron • Nicolas Cage • Donald Sutherland\n\nClassificação Indicativa: Livre\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎬 SOBRE O A NOTA FILMES\n\nO A Nota Filmes reúne uma seleção de filmes completos e licenciados, organizados por gênero, atores e coleções especiais para ajudar você a descobrir grandes histórias e encontrar filmes que realmente valem o seu tempo.\n\nInscreva-se no canal e acompanhe novos filmes completos toda semana.\n\n━━━━━━━━━━━━━━━━━━━━\n\n#FilmeCompleto #Animação #ANotaFilmes\n\nID: LIO.423685",
+      "channelId": "UCWnnWz7pxl0b1Z_-QSNxF0Q",
+      "channelTitle": "A Nota",
+      "thumbnail": "https://i.ytimg.com/vi/dItKnp3nrRo/hqdefault.jpg",
+      "publishedAt": "2026-10-15T14:00:25Z",
+      "durationSeconds": 5630,
+      "matchedKeywords": [
+        "filme de robô completo português"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:16.804Z",
+      "lastSeenAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
       "unavailableAt": null
     }
   ]

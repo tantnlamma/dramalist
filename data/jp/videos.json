@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:55:53.436Z",
+  "generatedAt": "2026-12-18T03:50:02.695Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1365,7 +1365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1581,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1640,7 +1640,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:42.379Z",
       "lastSeenAt": "2026-11-15T04:39:42.379Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1679,7 +1679,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:29.896Z",
       "lastSeenAt": "2026-11-16T04:36:29.896Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1896,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -1994,7 +1994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2149,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2187,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2630,7 +2630,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2649,7 +2649,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2668,7 +2668,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2687,7 +2687,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2725,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2783,7 +2783,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:31.764Z",
       "lastSeenAt": "2026-11-30T05:58:31.764Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2828,7 +2828,7 @@
       "videoId": "qy5tOvDtL7k",
       "url": "https://www.youtube.com/watch?v=qy5tOvDtL7k",
       "title": "BACK TO US  -  AI MOVIE New NOLLYWOOD ROMANCE DRAMA FULL MOVIE",
-      "description": "Sometimes, the longest journey is finding your way back.\n\nBACK TO US — An emotional Nollywood romance drama brought to life through AI filmmaking.\n\nFor Femi and Amanda, it was love at first sight, then came the first fight as their worlds collide in a story of love, sacrifice, and second chances.\n\n✍️ Written and directed by: Sam\n📷 Video rendered in google flow\n🎵 Music: Flow Music, Suno\n\n\n(00:00) - Introduction & Flashback\n(02:30) - Mother’s Advice & Childhood Promise\n(05:15) - A Busy Morning at Prestige Towers\n(07:15) - Unexpected Reunion by the Elevator\n(10:15) - Memories & Trying to Recall the Past\n(16:15) - NYSC Camp: How They First Met\n(20:25) - Sneaking Out for Chocolate Pudding\n(23:30) - Caught by Night Patrol\n(28:10) - Hard Choices\n(32:05) - The Proposal & A Desperate Decision\n(34:30) - Emergency at the Clinic\n(37:05) - Heartbroken Confrontation\n(42:25) - The Corporate Contract Rivalry\n(50:30) - Dinner Catch-Up & The Fiancé Revelation\n(56:40) - The Truth About the Accident & Memory Loss\n(01:02:25) - Caught Red-Handed\n(01:11:25) - A Special Dinner Reservation\n(01:15:30) - The Missing Ring\n(01:20:30) - The Truth Revealed at the Hospital\n(01:22:05) - A Second Chance: Will You Marry Me?\n\nyt:force=view_Bracket{max}\n\n\n#Nollywood #NollywoodRomance #AIFilmmaking #EmotionalDrama #AfricanCinema #Africanaimovies African ai movies\n@Google  #viral latest ai movies #latestaimovies \n#FullMovie #RomanticDrama #LoveTriangle #BlackLove #CheatingDrama #DramaMovie #thefilmvillage\n\nLatest Nigerian Movies on YouTube\nNollywood movies\nAi storytelling#Goingbacktomyex #BlackRomance #RomanticDrama #FullMovie • #AINollywood\n• #NollywoodAI\n• #AINollywoodMovies\n• #NollywoodAIMovies\n• #AfricanAIStories\n• #AfricanAIMovies\n• #NigerianAIMovies\n• #NaijaAI\n• #NaijaAIMovies\n• #AfroAI\n• #AfricanMovies\n• #AfricanStorytelling\n• #NigerianStories\n• #NollywoodStories\n• #AfricanDrama\n• #LatestNollywoodMovies\n• #AIStorytelling\n• #AIShortFilm\n• #GenerativeAI\n• #AIGenerated\n• #AIVideoCreator",
+      "description": "Sometimes, the longest journey is finding your way back.\n\nBACK TO US — An emotional Nollywood romance drama brought to life through AI filmmaking.\n\nFor Femi and Amanda, it was love at first sight, then came the first fight as their worlds collide in a story of love, sacrifice, and second chances.\n\n✍️ Written and directed by: Sam\n📷 Video rendered in google flow\n🎵 Music: Flow Music, Suno\n\n\n(00:00) - Introduction & Flashback\n(02:30) - Mother’s Advice & Childhood Promise\n(05:15) - A Busy Morning at Prestige Towers\n(07:15) - Unexpected Reunion by the Elevator\n(10:15) - Memories & Trying to Recall the Past\n(16:15) - NYSC Camp: How They First Met\n(20:25) - Sneaking Out for Chocolate Pudding\n(23:30) - Caught by Night Patrol\n(28:10) - Hard Choices\n(32:05) - The Proposal & A Desperate Decision\n(34:30) - Emergency at the Clinic\n(37:05) - Heartbroken Confrontation\n(42:25) - The Corporate Contract Rivalry\n(50:30) - Dinner Catch-Up & The Fiancé Revelation\n(56:40) - The Truth About the Accident & Memory Loss\n(01:02:25) - Caught Red-Handed\n(01:11:25) - A Special Dinner Reservation\n(01:15:30) - The Missing Ring\n(01:20:30) - The Truth Revealed at the Hospital\n(01:22:05) - A Second Chance: Will You Marry Me?\n\n\n@MylasMovies-l3n   #viral latest ai movies #latestaimovies \n#FullMovie #RomanticDrama #LoveTriangle #BlackLove The Film Village #CheatingDrama #DramaMovie #thefilmvillage @aimovies ai movies\n#Nollywood #NollywoodRomance #AIFilmmaking #EmotionalDrama #AfricanCinema #Africanaimovies African ai movies\n@Google  #viral latest ai movies #latestaimovies \n#FullMovie #RomanticDrama #LoveTriangle #BlackLove #CheatingDrama #DramaMovie #thefilmvillage\n @Enedramaseries    @DoveCineStudios    @RoyalTaleMovies   @SilentTearsCinem    @Bingearenanimations   @breezetales-p9z    @Weddingtalestv   @aimovies-films    @StoryHavenBangla    @STORYHAVENFILMS    @Heartbeats-o4b    @Google   @abiodunodu @ComfortAbiodun @TheSilentVerdict68 @AFRICADRAMA-o7f @Africadramatube1 @AfricaDramaVerse @Dramatalesroom @SecretFate-v4t @styloween @Alayotech @Favouravenue \nLatest Nigerian Movies on YouTube\nNollywood movies\nAi storytelling#Goingbacktomyex #BlackRomance #RomanticDrama #FullMovie • #AINollywood\n• #NollywoodAI\n• #AINollywoodMovies\n• #NollywoodAIMovies\n• #AfricanAIStories\n• #AfricanAIMovies\n• #NigerianAIMovies\n• #NaijaAI\n• #NaijaAIMovies\n• #AfroAI\n• #AfricanMovies\n• #AfricanStorytelling\n• #NigerianStories\n• #NollywoodStories\n• #AfricanDrama\n• #LatestNollywoodMovies\n• #AIStorytelling\n• #AIShortFilm\n• #GenerativeAI\n• #AIGenerated\n• #AIVideoCreator",
       "channelId": "UCnj5bVaMi5eXUlvPnf0r40A",
       "channelTitle": "The Film Village",
       "thumbnail": "https://i.ytimg.com/vi/qy5tOvDtL7k/hqdefault.jpg",
@@ -2837,11 +2837,11 @@
       "matchedKeywords": [
         "AI 映画 フル"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
-      "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-06T05:39:39.195Z",
-      "unavailableAt": "2026-12-06T05:39:39.195Z"
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
     },
     {
       "videoId": "N0_U0EeVSts",
@@ -2859,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2897,7 +2897,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:01.140Z",
       "lastSeenAt": "2026-12-02T19:57:01.140Z",
-      "lastVerifiedAt": "2026-12-15T18:09:15.663Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2935,7 +2935,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:21.378Z",
       "lastSeenAt": "2026-12-04T12:49:21.378Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -2962,7 +2962,7 @@
       "videoId": "VmzMQlTHVdU",
       "url": "https://www.youtube.com/watch?v=VmzMQlTHVdU",
       "title": "BEFORE MY BLOODLINE | Dark Fantasy AI Full Movie | Original Story - SUB",
-      "description": "💳 Support my work on Ziina: https://pay.ziina.com/bluulore/m_O0fv9y9\n💬 Join the Bluu Lore Discord: https://discord.gg/wnSSmGQjwU\n\nA war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
+      "description": "💳 Support my work on Ziina: https://pay.ziina.com/bluulore/m_O0fv9y9\n\nA war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French, Romanian, Hindi, German, Indonesian, Portuguese, Bengali, Italian, Turkish, Serbian. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
       "channelId": "UCuFFpGOYksdpiTpTwygrFLQ",
       "channelTitle": "Bluu Lore",
       "thumbnail": "https://i.ytimg.com/vi/VmzMQlTHVdU/hqdefault.jpg",
@@ -3014,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3052,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3071,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3111,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3423,7 +3423,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3461,7 +3461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3537,7 +3537,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3575,7 +3575,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:56.248Z",
       "lastSeenAt": "2026-12-12T13:33:56.248Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3632,7 +3632,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3651,7 +3651,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3880,7 +3880,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     },
     {
@@ -3900,6 +3900,239 @@
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
       "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "QLueDv3Ix_E",
+      "url": "https://www.youtube.com/watch?v=QLueDv3Ix_E",
+      "title": "LAYERS OF THE STORM | Full Movie (4K) | AI Crime Thriller (2026)",
+      "description": "**LAYERS OF THE STORM – FULL MOVIE (2026)**\n\nHow well do you really know the people closest to you?\n\nWhen a devastating tragedy turns Jamie O’Neal’s world upside down, her search for answers uncovers a dangerous web of secrets, betrayal, deception and murder. As the truth begins to surface, she discovers that loyalty may be nothing more than an illusion.\n\nAn original crime thriller that will keep you questioning everything until the very end.\n\nWritten, Directed and Produced by Delinda Kay.\n\nA Delinda Kay Productions Film.\n\nGenre: Crime | Psychological Thriller | Mystery | Suspense\n\nThis motion picture is an original work of fiction produced using artificial intelligence technology and human creative direction.\n\nAll characters, dialogue and events are fictional.\n\nSubscribe to Delinda Kay Productions for more original cinematic films.\n\nLike, comment and share this movie with someone who loves a good thriller.\n\n#LayersOfTheStorm #AIMovie #FullMovie #CrimeThriller #PsychologicalThriller",
+      "channelId": "UCv0MXpqNzFr1pSz9esf2L4A",
+      "channelTitle": "Delinda Kay Productions",
+      "thumbnail": "https://i.ytimg.com/vi/QLueDv3Ix_E/hqdefault.jpg",
+      "publishedAt": "2026-12-18T00:00:19Z",
+      "durationSeconds": 5455,
+      "matchedKeywords": [
+        "AI ドラマ 映画",
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "kaT4Gn_IHjg",
+      "url": "https://www.youtube.com/watch?v=kaT4Gn_IHjg",
+      "title": "[Full BL] I Accidentally Sent My Confession to My Best Friend’s Brother | Full BL Movie",
+      "description": "Eight years of loving his best friend’s brother. One voice note Ji-an never meant to send.\n\nSomewhere over Seoul, the plane jolts. Ji-an’s thumb slips.\nBy the time he lands, Seo-won is waiting with a bag of his favorite rice balls and a question about the message.\n\n“Don’t listen to it.”\n\nSeo-won promises he won’t. Now Ji-an has until tomorrow’s train back to Busan to find the courage to say it to his face.\n\nThe Last Unread Voice Message | A complete BL romance in English\n\nIf you were Ji-an, would you delete the message or ask him to listen with you?\n\n00:00 The voice note\n00:52 Waiting at Gimpo\n02:08 A bag of rice balls\n03:52 Back at the photo studio\n06:14 At the edge of the photograph\n09:10 Four years ago\n11:36 The stair that creaks\n13:34 A room with morning light\n16:24 Three brothers, one picture\n19:37 What I meant to ask\n21:44 The play button\n24:03 This time, leave the lights on\n25:10 Next Sunday\n27:21 The wedding morning\n28:56 Seoul Station\n\nThis is a fictional film. The characters, voices and scenes were created with AI. The instrumental score was made with Suno.\n\n#BLMovie #KoreanBL #BoysLove #SlowBurnRomance #SecondChanceRomance",
+      "channelId": "UCyvqCCwClSo2R4tQScn-5Uw",
+      "channelTitle": "Love, Softly ⭐",
+      "thumbnail": "https://i.ytimg.com/vi/kaT4Gn_IHjg/hqdefault.jpg",
+      "publishedAt": "2026-12-14T11:25:18Z",
+      "durationSeconds": 1850,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Kg85SdZCZM0",
+      "url": "https://www.youtube.com/watch?v=Kg85SdZCZM0",
+      "title": "Eetha Full Movie 2026 | ShraddhaXKapoor | Randeep Hooda | NanaPatekar Superhit Ai Story ",
+      "description": "",
+      "channelId": "UCwuxHVqdQVP2XmrjVNxA9zg",
+      "channelTitle": "Manjeet Mehra Writer",
+      "thumbnail": "https://i.ytimg.com/vi/Kg85SdZCZM0/hqdefault.jpg",
+      "publishedAt": "2026-12-14T01:32:34Z",
+      "durationSeconds": 7723,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "iTj_mdTxNvg",
+      "url": "https://www.youtube.com/watch?v=iTj_mdTxNvg",
+      "title": "Full Remastered Fantasy Film | C.O.A.S. - New Horizons",
+      "description": "A new chapter begins beyond the familiar mountains. ❤️🏔️\n\nYou can also explore the world of Chronicles of Ashes and Stone on YouArt Originals:\nhttps://youart.ai/originals/chronicles-of-ashes-and-stone-2-season\n\n\nThe complete second season of Chronicles of Ashes and Stone is now available as one remastered, full-length cinematic fantasy film.\n\nThis time, our journey takes us beyond the familiar borders of the dwarven kingdom and into the new horizons of a vast and mysterious fantasy world. Uncharted lands, ancient kingdoms, unfamiliar cultures, forgotten legends, and unexpected encounters await our heroes.\n\nAs the dwarves venture farther from home, they discover that the world is far greater and more complicated than they ever imagined. New alliances, dangerous intrigues, ancient mysteries, and hidden powers begin to shape their destiny. And not every discovery brings the answers they were hoping for.\n\nFrom majestic mountain landscapes and monumental dwarven fortresses to distant desert kingdoms and mysterious civilizations, Season 2 expands the world of Chronicles of Ashes and Stone, opening the door to entirely new adventures.\n\nThis remastered edition brings the entire second season together into one immersive cinematic experience, allowing you to follow the story from beginning to end.\n\nYou can also explore the world of Chronicles of Ashes and Stone on YouArt Originals:\nhttps://youart.ai/originals/chronicles-of-ashes-and-stone-2-season\n\nTo everyone who has been following this story, sharing theories, and discovering this world alongside me — thank you for being part of this journey.\n\nGet comfortable, enjoy the adventure, and welcome to New Horizons. ❤️🏔️\n\nChronicles of Ashes and Stone is an original cinematic dark fantasy saga by Fading Realities, combining epic fantasy adventure, dwarven mythology, medieval fantasy, ancient civilizations, mythical creatures, mysterious kingdoms, political intrigue, immersive worldbuilding, emotional storytelling, and breathtaking cinematic landscapes.\n\nCreated for fans of high fantasy, dark fantasy, dwarven legends, medieval fantasy worlds, epic adventures, and immersive fantasy movies.\n\n❤️WATCH THE CHRONICLES🏔️\n\n⚔️ Full 1 Season:\n\nhttps://www.youtube.com/watch?v=UYLwAqNN-wM\n\nCreated with the support of Dreamina AI.\n @Dreaminaofficial\n\n#DreaminaCPP \n#dreaminaai   #dreamina #dreaminacreators \n\n#ChroniclesOfAshesAndStone #FadingRealities #DarkFantasy #EpicFantasy #FantasyFilm #FantasyMovie #HighFantasy #Dwarves #MedievalFantasy #CinematicFantasy #FantasyAdventure #FantasyWorld #Worldbuilding #FantasyStorytelling #NewHorizons",
+      "channelId": "UCjY8MW1qZVtvKjrmuX-Buow",
+      "channelTitle": "Fading Realities",
+      "thumbnail": "https://i.ytimg.com/vi/iTj_mdTxNvg/hqdefault.jpg",
+      "publishedAt": "2026-12-12T18:00:02Z",
+      "durationSeconds": 12601,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tK-EUPtt7lM",
+      "url": "https://www.youtube.com/watch?v=tK-EUPtt7lM",
+      "title": "STARBORN — The Fugitive from the Stars | Sci-Fi Film (4K)",
+      "description": "An alien girl escapes the people who have been hurting her. One quiet farm boy hears her call for help — and turns back.\n\nSTARBORN is an original sci-fi action film and the first chapter of a larger saga.\n\nHeld in a secret facility where her power to heal was used as an excuse to hurt her, the girl the agency calls \"Seven\" breaks free and runs into the night. In the forest at the edge of a small farm town, Ethan — a boy who has learned to keep his head down — hears two words: \"Help me.\" He is afraid of her. He turns back anyway.\n\nWithin a day, the agency that held her is hunting them both. With soldiers closing in and the only way to reach her home hidden in the snow of the far north, two people from two different worlds must decide what they owe each other — and what they are willing to pay.\n\n▶ Watch the full film above.\n👍 If it moved you, like and subscribe for the next chapter.\n\nThis film was made with the help of AI tools. All characters, organizations and events are fictional.\n \n#AIMovie #SciFiMovie #AlienMovie #AIFilm #FullMovie #SciFiFullMovie #FullMovie2026 #SciFiAction #AdventureMovie #EnglishFullMovie #4KMovie #CinematicAI #Starborn",
+      "channelId": "UCTmNedKNPb9LtVqAjH-D4Uw",
+      "channelTitle": "Aurelume Films",
+      "thumbnail": "https://i.ytimg.com/vi/tK-EUPtt7lM/hqdefault.jpg",
+      "publishedAt": "2026-12-11T16:46:03Z",
+      "durationSeconds": 6179,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "16MH2MKIOEQ",
+      "url": "https://www.youtube.com/watch?v=16MH2MKIOEQ",
+      "title": "Ai Oba Thaniwela ( ඇයි ඔබ තනිවෙලා ) || Sinhala Full Movie",
+      "description": "රෝහිත කාත් කවුරුවත් නැති පවුලක පුද්ගලයකු වන අතර ජයන්ත යනු ඔහුගේ හොඳ මිතුරෙකු වේ ..ජයන්තට නැගණියන් දෙදෙනෙකු සිටින අතර ඔවුන් දෙදෙනාම රෝහිතට ආදරය කරයි .. එහෙත් නැගණියන් දෙදෙනා එකිනෙකා මේ පිළිබඳව නොදනී .. එක්වරම මේ නැගණියන් දෙදෙනා ගැබ් ගනී .. මෙයට වගකිවයුත්තේ කවුරුන්දැයි සොයා බලන ජයන්තත් ඉතා හොඳ මිතුකුව සිටි රෝහිතත් වටා කතාව දිග හැරේ  ...\n.\n.\n🎬 Directed by – Ranjith Jayasinghe\n🎬Produced by - Jayantha Wijegunawrdhana / Mallika Wijegunawardhana\n🎭 Cast – Veena Jayakodi / Cleatus Mendis / Sanoja Bibile / Shashi Wijendra / Vijaya Nandasiri / Bandu Samarasinghe / Tennyson Cooray\n🎵 Music – Premasiri Khemadasa\n🎥 Editor – Denzil Jayaweera\n.\n.\n© PROPERTY OF PURPLE TELEDRAMA TV.\n\nUNAUTHORIZED COPYING, REPRODUCTION, REPUBLISHING, UPLOADING, DOWNLOADING, TRANSMITTING OR DUPLICATING ANY OF THE CONTENT IN THIS CHANNEL  IS STRICTLY PROHIBITED.\n\n#AiObaThaniwela #sinhalafilm #PurpleTeledramaTV",
+      "channelId": "UCUnPyz9Zu480oqfO9n_RDiA",
+      "channelTitle": "Purple Teledrama TV",
+      "thumbnail": "https://i.ytimg.com/vi/16MH2MKIOEQ/hqdefault.jpg",
+      "publishedAt": "2026-12-10T10:30:12Z",
+      "durationSeconds": 6594,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "C5l3xIJ92rU",
+      "url": "https://www.youtube.com/watch?v=C5l3xIJ92rU",
+      "title": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie).",
+      "description": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie)",
+      "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
+      "channelTitle": "NEW TRENDING UPDATES",
+      "thumbnail": "https://i.ytimg.com/vi/C5l3xIJ92rU/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:34:09Z",
+      "durationSeconds": 3539,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "avOtbvwGDJ0",
+      "url": "https://www.youtube.com/watch?v=avOtbvwGDJ0",
+      "title": "💵吹き替え💵 マネー・ショート 華麗なる大逆転 | The Big Short (実話, リーマンショック, 金融危機, 洋画, 無料フル)",
+      "description": "✨  映画で毎日にトキメキを。今すぐチャンネル登録して、毎週チェック！\nhttps://bit.ly/TokimekiSUB\n🌼 世界中が好景気に浮かれる中、わずかな投資家たちだけが金融崩壊を予測していた――リーマン・ショックの裏側で巨額の利益を狙った男たちの実話！\n\nマネー・ショート 華麗なる大逆転 (2015)\n原題: The Big Short\n出演: Christian Bale（クリスチャン・ベール）Steve Carell（スティーヴ・カレル）Ryan Gosling（ライアン・ゴズリング）\n監督: Adam McKay（アダム・マッケイ）\n年齢制限: G\n\n概要: 2005年、アメリカの住宅市場が好景気に沸く中、風変わりな投資家マイケル・バーリは、住宅ローン市場に重大な欠陥があることを見抜く。誰もが不動産価格の上昇を信じる中、彼は市場の崩壊に賭ける大胆な投資を開始。同じ頃、ウォール街の銀行員や投資家たちも、金融システムに潜む危険な仕組みに気づき始める。銀行の強欲、格付け機関の問題、複雑な金融商品。巨大な利益を追い求める金融業界の裏側で、世界経済を揺るがす危機が静かに迫っていた。果たして彼らの予測は的中するのか。リーマン・ショックの真相に迫る実話ベースの金融ドラマ。\n\n#フルムービー #トキメキフィルム #映画フル\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UC2h-o-QMib_ecaMWeuFWD5w",
+      "channelTitle": "Tokimeki Cinema | トキメキ・シネマ",
+      "thumbnail": "https://i.ytimg.com/vi/avOtbvwGDJ0/hqdefault.jpg",
+      "publishedAt": "2026-11-23T02:00:32Z",
+      "durationSeconds": 7825,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "JY2Bi4Iasts",
+      "url": "https://www.youtube.com/watch?v=JY2Bi4Iasts",
+      "title": "He Built an AI to Make Millions... But It Destroyed Him | Full Sci-Fi Thriller Movie",
+      "description": "Jack Folly (Nick Salazar) is an unemployed programmer who believes his latest creation could change his life forever. Using an artificial intelligence system called Babylon, he takes a huge gamble on the stock market, hoping to make millions. But when his plan goes disastrously wrong, Jack loses his money, his relationship and his grip on reality.\n\nWaking up in a psychiatric hospital, Jack faces the difficult task of rebuilding his life. But as he begins connecting with those around him, a mysterious discovery raises questions about his invention and everything he thought he knew. Has Jack stumbled upon something extraordinary, or can he no longer trust his own mind?\n\nWritten and directed by Nick Salazar, THE GAME OF LIFE (2026) is a sci-fi psychological thriller starring Nick Salazar, Brittany Shonka, Alexa Potts, Art Razo and Natalie Beck Locketz. Exploring artificial intelligence, ambition and the blurred line between reality and imagination, the film asks what happens when the pursuit of success spirals out of control.\n\nMovie: THE GAME OF LIFE (2026)\nDirected by: Nick Salazar\nStarring: Nick Salazar, Brittany Shonka, Alexa Potts, Art Razo, Natalie Beck Locketz\n© Published under license.\n\n#TheGameOfLife #ArtificialIntelligence #SciFiThriller #PsychologicalThriller #FullMovie\n····················································································\nSUPPORT US!\n ✅ SUBSCRIBE to the channel: https://tinyurl.com/SUB-FINMovies\n\nWATCH MORE MOVIES! \n► Trending Now: https://tinyurl.com/TrendingMovies-FINMovies\n► Documentaries: https://tinyurl.com/TrendingDocs-FINMovies\n\nSocial Media\nFacebook: https://www.facebook.com/filmisnowmovies/\nInstagram: https://www.instagram.com/filmisnow_movies\nX: https://twitter.com/filmisnow\n····················································································\n** All of the content on this channel is under legal license from various copyright holders and distributors. We ask you to please contact us if you believe there are any copyright issues via copyrightfilmisnow@gmail.com\n\n**Contact us for any partnership inquiries, content submissions or other requests at filmisnowpromo@gmail.com",
+      "channelId": "UCOP-gP2WgKUKfFBMnkR3iaA",
+      "channelTitle": "FilmIsNow Movies",
+      "thumbnail": "https://i.ytimg.com/vi/JY2Bi4Iasts/hqdefault.jpg",
+      "publishedAt": "2026-11-20T12:59:37Z",
+      "durationSeconds": 5651,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "LcIbpHPAC0k",
+      "url": "https://www.youtube.com/watch?v=LcIbpHPAC0k",
+      "title": "비싼 AI 없이 극사실적인 숏드라마 만드는 법 8가지｜해외 영상 21개 분석하고 직접 검증했습니다.",
+      "description": "🎬 Topview T1 모델 써보기 (Topview AI)\nhttps://www.topview.ai/?via=designingi\n\n비싼 Seedance 2.5 같은 모델 없이, 저렴한 영상 모델만으로 극사실적인 숏드라마를 만들 수 있을까요? 이번에는 해외 영상 21개를 뜯어보고 직접 만들어 보면서 효과 있었던 팁 8개를 추렸는데요. 비싼 모델 없이도 진짜처럼 보이게 만든 비결, 하나씩 같이 확인해 보시죠.\n\n⏱ 타임라인\n00:00 숏드라마 · 중고 타임머신\n01:42 인트로\n02:24 가장 처음 만든 영상\n03:21 팁 1 · 모델 고르기\n04:25 같은 돈으로 몇 번 뽑을 수 있을까?\n05:02 추천 조합 · 메인 T1, 서브 Magi-2\n07:14 Topview MCP 연결하기\n07:57 팁 2 · 스토리는 AI로 넓히고 사람이 고르기\n10:28 팁 3 · 첫 장면은 진짜 사진에서 가져오기\n13:54 팁 4 · 장소 일관성 · 카메라가 볼 방향 미리 만들기\n16:21 팁 5 · 캐릭터 시트는 얼굴 한 번만\n17:39 시계·소품 위치는 매번 프롬프트에\n18:41 360도 영상 레퍼런스 · 소품 시트\n19:54 팁 6 · 재질감은 따로 레퍼런스로\n21:51 고칠수록 뭉개지는 열화 현상\n22:09 팁 7 · 연기 · 몸짓 묘사\n26:15 대사 · 고치기 전과 후\n28:01 장면에 따라 모델 나누기\n28:50 팁 8 · 카메라 · 촬영자 적기\n30:38 카메라 반응과 사람다운 실수\n31:37 샷 크기와 앵글\n33:04 마무리\n\nMusic: Bensound.com/royalty-free-music\nLicense code: 3AG9O7LANC2AFDKR\nArtist: Benjamin Tissot\n\n#TopviewAI #TopviewT1 #AIVideo #AIFilmmaking #AIContentCreation #aidesign #aishortfilm #seedance #aishorts",
+      "channelId": "UCk_xkR8ORNwtMkaffvYArGA",
+      "channelTitle": "디자인하는AI",
+      "thumbnail": "https://i.ytimg.com/vi/LcIbpHPAC0k/hqdefault.jpg",
+      "publishedAt": "2026-12-16T12:11:00Z",
+      "durationSeconds": 2018,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "-8xR6S1hriE",
+      "url": "https://www.youtube.com/watch?v=-8xR6S1hriE",
+      "title": "親友に一目惚れした彼が、今度は私にお見合いを申し込んだ！社長の特別助手との同居生活、優しさに触れるたび心が揺れ、恋に臆病な私も彼の一途な愛を受け入れていく日々！#同居恋愛 #溺愛ロマンス #恋愛ドラマ",
+      "description": "🌸 夢幻シアターへようこそ 🌸\n\nAIが紡ぐ、心ときめく恋愛ドラマ。\n\n運命の出会い、秘密の恋、切ない愛、奇跡の瞬間――\nここでしか見られない美しい恋物語をお届けします。\n\n胸キュンする瞬間、涙する物語、忘れられない恋。\nあなたの心に残るドラマを、毎日お届けします。\n\n💕 恋愛ドラマ\n✨ 感動ストーリー\n🌙 運命の恋\n🎬 AIショートドラマ\n\nチャンネル登録して、次の夢のような恋物語へ。\n\n#夢幻シアター #AI恋愛ドラマ #恋愛ドラマ\n夢幻シアター, AI恋愛ドラマ, 恋愛ドラマ, ラブストーリー, 胸キュン, 運命の恋, 感動ドラマ, AIショートドラマ, ショートドラマ夢幻シアター, AI恋愛ドラマ, AIドラマ, AI映像作品, AIストーリー, 恋愛ドラマ, ラブストーリー, 胸キュン, 恋する物語, 運命の恋, 感動ドラマ, 泣ける話, 切ない恋, 純愛ストーリー, 大人の恋愛, 社長との恋, 御曹司との恋, 契約結婚, 秘密の恋, 運命の出会い, AIショートドラマ, AI短編ドラマ, AI動画, ショートドラマ, ドラマチャンネル, 日本恋愛ドラマ, 恋愛物語, 感動ストーリー, ロマンチックドラマ, 癒しの物語, 恋愛映画, 恋愛小説, ドキドキ恋愛, 彼氏彼女, 最高の恋, 涙の恋, 心温まる物語, 女性向けドラマ, 女子向けドラマ, 大人女子恋愛, 韓ドラ風, 日劇風, 現代恋愛, 逆転人生, 復讐ドラマ, ファンタジー恋愛, 異世界恋愛, 運命のラブストーリー",
+      "channelId": "UCZ2LPmIxnyMMD8zf7-2x__w",
+      "channelTitle": "夢幻シアター",
+      "thumbnail": "https://i.ytimg.com/vi/-8xR6S1hriE/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:00:14Z",
+      "durationSeconds": 11007,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "aI6D27H_upc",
+      "url": "https://www.youtube.com/watch?v=aI6D27H_upc",
+      "title": "लंका दहन की अद्भुत कथा || HANUMAN Ji Lanka Dahan Full movie || Lanka Dahan Ai Movie ",
+      "description": "लंका दहन || लंका दहन की अद्भुत कथा || HANUMAN Ji Lanka Dahan Full Story || (PART 01) Ramayan Story ||\n\n\n🔗गणेशा वध Full Ai Story : https://youtu.be/m55XOXtscXU?si=ZSVdM4Fr01Y0sNlA\n\n🔗 बाल हनुमान Full Ai Story : https://youtu.be/dBL43AYful8?si=AWWsv5oBp4KY1D84\n\n🔗 कालिया मर्दन Full Ai Story : \nhttps://youtu.be/7igC2RDmMK8?si=AQvowu1WR38dEmbU\n\n\n🙏 Jai Shri Ram | Jai Hanuman 🚩\n\nHanuman Ji Lanka Dahan — जानिए रामायण की सबसे प्रसिद्ध और रोमांचक घटनाओं में से एक Lanka Dahan की पूरी कथा।\n\nIn this video, Experience the legendary story of Hanuman Ji and Lanka Dahan, brought to life through cinematic AI-generated visuals and immersive Mythological Storytelling.\n\n✅In this Episode :\n\n• Hanuman Ji Lanka Dahan\n• हनुमान जी का लंका पहुँचना\n• Hanuman Ji Meets Mata Sita\n• Ashok Vatika Story\n• Hanuman Ji in Lanka\n• Ravan and Hanuman Story\n• Lanka Dahan की पूरी कथा\n• Ramayan की प्रसिद्ध कथा\n• Hanuman Ji का अद्भुत पराक्रम\n\n⚠️ Disclaimer 1 — AI Generated Devotional Video\n\nThis is an AI-generated devotional and mythological video created for devotional, educational and storytelling purposes. The characters, visuals, environments, animations and scenes are digitally created using AI and are artistic representations inspired by traditional Hindu mythology, Ramayan and Hindu Dharma Katha.\n\nThe visuals are not actual historical footage and should not be considered a literal visual representation of religious scriptures.\n\n⚠️ Disclaimer 2 — Community Guidelines & Child Safety\n\nAll content and scenes in this video have been created and presented while keeping YouTube Community Guidelines, child safety and viewer safety in mind. Scenes involving fire, conflict or destruction are presented as part of the traditional mythological narrative and are not intended to promote, glorify or encourage violence or dangerous activities.\n\nThis video is created with respect for Lord Hanuman, Lord Shri Ram, Mata Sita, Ramayan and Hindu religious beliefs and traditions. The purpose of this video is devotional and mythological storytelling and not to hurt or disrespect the religious sentiments of any individual, community or faith.\n\n🙏 If you enjoy Hanuman Stories, Ramayan Katha, Lanka Dahan, Hindu Mythology, and cinematic devotional AI content, make sure to Like the video and Subscribe to Katha Sagar for more inspiring mythological stories and divine journeys.\n\nFor brand collaborations & sponsorships, contact\n\n📩 Kathasagarofficialz@gmail.com\n\n💬 Comment Below : Jai Shri Ram 🚩 | Jai Hanuman 🙏\n\n#kathasagar #LankaDahan #HanumanJi #Hanuman #LankaDahanStory #HanumanStory #Ramayan #Ramayana #HanumanKatha #HinduMythology #Ravan #SitaMata #JaiHanuman #JaiShriRam #AIStory #DevotionalVideo",
+      "channelId": "UCSxXYLLEvH9CXSCi5iBd1kg",
+      "channelTitle": "KATHA SAGAR",
+      "thumbnail": "https://i.ytimg.com/vi/aI6D27H_upc/hqdefault.jpg",
+      "publishedAt": "2026-09-23T04:24:05Z",
+      "durationSeconds": 1972,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:02.695Z",
+      "lastSeenAt": "2026-12-18T03:50:02.695Z",
+      "lastVerifiedAt": "2026-12-18T03:50:02.695Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:56:19.754Z",
+  "generatedAt": "2026-12-18T03:50:31.127Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -35,7 +35,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:19.741Z",
       "lastSeenAt": "2026-10-15T10:29:19.741Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -55,7 +55,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:19.741Z",
       "lastSeenAt": "2026-10-15T10:29:19.741Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -133,7 +133,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:40.363Z",
       "lastSeenAt": "2026-10-28T03:50:40.363Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -172,7 +172,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:15:06.679Z",
       "lastSeenAt": "2026-11-08T04:15:06.679Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -268,7 +268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:29.772Z",
       "lastSeenAt": "2026-11-27T06:33:29.772Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -287,7 +287,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:05.023Z",
       "lastSeenAt": "2026-11-29T05:27:05.023Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -325,7 +325,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:24.575Z",
       "lastSeenAt": "2026-12-02T19:57:24.575Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -344,7 +344,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:25.634Z",
       "lastSeenAt": "2026-12-03T23:35:25.634Z",
-      "lastVerifiedAt": "2026-12-16T10:56:19.754Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     },
     {
@@ -364,6 +364,25 @@
       "discoveredAt": "2026-12-07T06:00:31.433Z",
       "lastSeenAt": "2026-12-07T06:00:31.433Z",
       "lastVerifiedAt": "2026-12-08T09:42:04.519Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "NSwcDFFTmaU",
+      "url": "https://www.youtube.com/watch?v=NSwcDFFTmaU",
+      "title": "🎬 1 SAATLİK YAPAY ZEKÂ FİLMİ! #YapayZekaFilmi #AIFilm #Filmİzle",
+      "description": "🎬 ATMACA STUDIO SUNAR!\n\nYapay zekânın gücüyle hazırlanan 1 saatlik özel film gösterimize hoş geldiniz!\n\nHayal gücünün sınırlarını zorlayan sahneler, etkileyici görseller ve sinema atmosferiyle hazırladığımız bu özel yapımı keyifle izlemenizi dileriz.\n\n🚀 Yapay zekâ ile yeni dünyalar keşfediyoruz!\n🎥 Yeni filmler ve özel yapımlar için kanalımıza abone olmayı unutmayın.\n\n👍 Beğenmeyi\n💬 Yorum yapmayı\n🔔 Bildirimleri açmayı unutmayın!\n\nATMACA STUDIO – Hayal et, üret, keşfet!\n\nİYİ SEYİRLER! 🍿\n\n#AtmacaStudio #YapayZekaFilmi #AIFilm #Filmİzle #Sinema #YapayZeka #AIMovie #FilmGösterimi",
+      "channelId": "UCX2zMxs1pAw2Qwa5_ilG14g",
+      "channelTitle": "Atmaca Studio",
+      "thumbnail": "https://i.ytimg.com/vi/NSwcDFFTmaU/hqdefault.jpg",
+      "publishedAt": "2026-12-12T18:14:56Z",
+      "durationSeconds": 3637,
+      "matchedKeywords": [
+        "yapay zeka filmi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:31.127Z",
+      "lastSeenAt": "2026-12-18T03:50:31.127Z",
+      "lastVerifiedAt": "2026-12-18T03:50:31.127Z",
       "unavailableAt": null
     }
   ]

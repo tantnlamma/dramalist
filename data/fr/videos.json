@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:56:11.102Z",
+  "generatedAt": "2026-12-18T03:50:22.749Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:53:03.073Z",
       "lastSeenAt": "2026-10-18T02:53:03.073Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -762,7 +762,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:58.897Z",
       "lastSeenAt": "2026-10-20T03:14:58.897Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:10.144Z",
       "lastSeenAt": "2026-10-24T03:08:10.144Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1321,11 +1321,11 @@
         "drame IA film complet",
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-11-14T04:48:32.804Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": "2026-12-18T03:50:22.749Z"
     },
     {
       "videoId": "2bEZTILEgvo",
@@ -1420,7 +1420,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1479,7 +1479,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:34:06.549Z",
       "lastSeenAt": "2026-10-27T03:34:06.549Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1521,7 +1521,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1540,7 +1540,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1579,7 +1579,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -1733,7 +1733,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:57.448Z",
       "lastSeenAt": "2026-10-31T03:54:57.448Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -2152,11 +2152,11 @@
       "matchedKeywords": [
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-08T04:14:59.000Z",
       "lastSeenAt": "2026-11-08T04:14:59.000Z",
-      "lastVerifiedAt": "2026-12-13T11:31:04.617Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": "2026-12-18T03:50:22.749Z"
     },
     {
       "videoId": "XXhsPf05dGY",
@@ -2248,11 +2248,11 @@
       "matchedKeywords": [
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-09T04:29:19.324Z",
       "lastSeenAt": "2026-11-09T04:29:19.324Z",
-      "lastVerifiedAt": "2026-11-18T05:47:47.135Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": "2026-12-18T03:50:22.749Z"
     },
     {
       "videoId": "MUsq_gLXcHA",
@@ -2464,7 +2464,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:54.890Z",
       "lastSeenAt": "2026-11-11T04:32:54.890Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -2503,7 +2503,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:05.235Z",
       "lastSeenAt": "2026-11-12T05:38:05.235Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -2580,7 +2580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -2599,7 +2599,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -2676,7 +2676,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:00.709Z",
       "lastSeenAt": "2026-11-15T04:40:00.709Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -2884,11 +2884,11 @@
       "matchedKeywords": [
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-18T05:47:47.135Z",
       "lastSeenAt": "2026-11-18T05:47:47.135Z",
-      "lastVerifiedAt": "2026-11-20T05:35:40.980Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": "2026-12-18T03:50:22.749Z"
     },
     {
       "videoId": "uJ6RB1Q6ViY",
@@ -2946,7 +2946,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:45.362Z",
       "lastSeenAt": "2026-11-19T05:46:45.362Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3062,7 +3062,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:11.521Z",
       "lastSeenAt": "2026-11-21T05:29:11.521Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:46.198Z",
       "lastSeenAt": "2026-11-22T04:54:46.198Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3330,7 +3330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3524,7 +3524,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3544,7 +3544,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -3584,7 +3584,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4076,11 +4076,11 @@
       "matchedKeywords": [
         "film science fiction IA complet"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-03T23:35:16.949Z",
       "lastSeenAt": "2026-12-03T23:35:16.949Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": "2026-12-18T03:50:22.749Z"
     },
     {
       "videoId": "Ns19VJcpJD4",
@@ -4273,7 +4273,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4349,7 +4349,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4426,7 +4426,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:56.828Z",
       "lastSeenAt": "2026-12-08T09:41:56.828Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4466,7 +4466,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:27.735Z",
       "lastSeenAt": "2026-12-09T09:27:27.735Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4504,7 +4504,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4524,7 +4524,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4543,7 +4543,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4562,7 +4562,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:59.785Z",
       "lastSeenAt": "2026-12-11T13:31:59.785Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4581,7 +4581,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:59.785Z",
       "lastSeenAt": "2026-12-11T13:31:59.785Z",
-      "lastVerifiedAt": "2026-12-14T12:17:22.558Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4601,7 +4601,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:59.785Z",
       "lastSeenAt": "2026-12-11T13:31:59.785Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4639,7 +4639,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:13.950Z",
       "lastSeenAt": "2026-12-12T13:34:13.950Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4677,7 +4677,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4698,7 +4698,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4712,12 +4712,13 @@
       "publishedAt": "2026-12-12T17:00:33Z",
       "durationSeconds": 6051,
       "matchedKeywords": [
-        "film complet intelligence artificielle"
+        "film complet intelligence artificielle",
+        "film science fiction IA complet"
       ],
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4736,7 +4737,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4756,7 +4757,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4775,7 +4776,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4813,7 +4814,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4832,7 +4833,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4851,7 +4852,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4870,7 +4871,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4889,7 +4890,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4908,7 +4909,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4947,7 +4948,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4966,7 +4967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -4985,7 +4986,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-15T18:09:34.346Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     },
     {
@@ -5004,7 +5005,140 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:11.102Z",
       "lastSeenAt": "2026-12-16T10:56:11.102Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Gl_6WPps1EM",
+      "url": "https://www.youtube.com/watch?v=Gl_6WPps1EM",
+      "title": "The Black Demon | Ils affrontent le monstre des profondeurs | Film Complet | Horreur | OF",
+      "description": "Les vacances de Paul Sturges et de sa famille tournent au cauchemar lorsqu’ils se retrouvent bloqués sur une plateforme pétrolière au large du Mexique. Un gigantesque mégalodon rôde dans les eaux et défend férocement son territoire. Pour regagner la terre ferme, ils vont devoir survivre à ses attaques.\n\n👉 Les films complet ? Ils sont ICI 👉 https://shorturl.at/QEZxz 👈 Abonnez vous 🙏\n\nUn film de Adrian Grünberg\nAvec Josh Lucas, Fernanda Urrejola, Julio Cesar Cedillo\n© Originals Factory - Tous droits réservés\n\n#TheBlackDemon #filmcomplet #filmrequin #megalodon #survie #thriller #filmaction\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCSBhm8415diORi1meGxF_Qw",
+      "channelTitle": "CINE PULSE",
+      "thumbnail": "https://i.ytimg.com/vi/Gl_6WPps1EM/hqdefault.jpg",
+      "publishedAt": "2026-12-17T17:00:38Z",
+      "durationSeconds": 6041,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "N1DR3JLMPNA",
+      "url": "https://www.youtube.com/watch?v=N1DR3JLMPNA",
+      "title": "Mon cœur gourmand | Film Complet | Romance | Erica Deutschman, Andrew Bushell | M6+ Films & Séries",
+      "description": "Kacey, une blogueuse culinaire à succès, se voit proposer de publier son propre livre de cuisine. Mais la maison d’édition lui demande de réaliser des plats aussi bons que beaux et la contraint à travailler avec Gavin, un chef cuisinier en mal de créativité…\n\n✋ Les meilleurs téléfilms et séries TV, c’est sur M6+ Films & Séries - Abonnez-vous! 👉 https://www.youtube.com/channel/UCKJeH6nKtpmu-zHxbjacvHg/?sub_confirmation=1\n\nRetrouvez l'ensemble de nos programmes sur M6+ : https://www.m6.fr/\n\nMON CŒUR GOURMAND (KISS THE COOK)\nRéalisation : Michele Ouellet\nDistribution : Erica Deutschman, Andrew Bushell, Ben Sanders, Katy Breier, Rothaford Gray et Massey Ahmar Thomas\n© CME SPRING PRODUCTIONS INC. - 2021 - Tous droits réservés\n\n#Films #Séries #M6+ #Romance #Replay\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCKJeH6nKtpmu-zHxbjacvHg",
+      "channelTitle": "M6+ Films & Séries",
+      "thumbnail": "https://i.ytimg.com/vi/N1DR3JLMPNA/hqdefault.jpg",
+      "publishedAt": "2026-12-16T18:00:03Z",
+      "durationSeconds": 5163,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "S-W-Y32bnKg",
+      "url": "https://www.youtube.com/watch?v=S-W-Y32bnKg",
+      "title": "Death Valley | Un road trip au cœur de l’enfer | Film Complet | Thriller & Survie | ACE",
+      "description": "Lorsque Jae, 24 ans est libérée de prison après le meurtre de sa mère elle retourne à Ridgecrest, sa ville natale. A son retour son frère lui propose un road trip dans la Death Valley, un des endroits les plus majestueux mais également les plus impitoyables de la planète.\n\n👉 Les films complet ? Ils sont ICI 👉 https://shorturl.at/QEZxz 👈 Abonnez vous 🙏\n\nUn film d’Ashley Avis\nAvec Mischa Barton, Jackson Davis, Winter Ave Zoli et Trent Ford\n© ACE - Tous droits réservés\n\n#filmcomplet #anythingforjackson #filmhorreur #surnaturel #possession #suspense #cinema\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCSBhm8415diORi1meGxF_Qw",
+      "channelTitle": "CINE PULSE",
+      "thumbnail": "https://i.ytimg.com/vi/S-W-Y32bnKg/hqdefault.jpg",
+      "publishedAt": "2026-12-16T17:00:34Z",
+      "durationSeconds": 5754,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "pAFHQ2gAIII",
+      "url": "https://www.youtube.com/watch?v=pAFHQ2gAIII",
+      "title": "L’obsédé | Film Complet | Terence Stamp | Samantha Eggar | Thriller & Crime | SPF",
+      "description": "Freddie Clegg, employé solitaire et collectionneur de papillons, nourrit une fascination pour Miranda, une étudiante en art. Après avoir acquis une maison isolée, il l’enlève et la retient prisonnière dans sa cave, persuadé qu’il pourra gagner son affection. Miranda cherche alors un moyen de retrouver sa liberté.\n\n👉 Abonnez-vous à Ciné Gold pour découvrir les grands classiques du cinéma 🎬 https://shorturl.at/fJ3Q3\n\nUn film de William Wyler\nAvec Terence Stamp, Samantha Eggar, Mona Washbourne\n© Sony Pictures France - Tous droits réservés\n\n#LObsede #TheCollector #TerenceStamp #SamanthaEggar #thrillerclassique\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UClLH-7AYjEV89YIdwUlhE-g",
+      "channelTitle": "CINE GOLD",
+      "thumbnail": "https://i.ytimg.com/vi/pAFHQ2gAIII/hqdefault.jpg",
+      "publishedAt": "2026-12-16T17:00:01Z",
+      "durationSeconds": 6847,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ByVatd6UFzM",
+      "url": "https://www.youtube.com/watch?v=ByVatd6UFzM",
+      "title": "La PDG humilie une femme de ménage… sans savoir qu’elle est sa sœur jumelle ! | Film complet",
+      "description": "💔 Elle l’humiliait à cause de sa pauvreté, sans imaginer qu’elles partageaient le même sang…\nAmélie, une femme de ménage courageuse et humble, travaille dans un hôtel de luxe dirigé par Victoria, une riche femme d’affaires. Une rencontre bouleversante va faire resurgir un secret enfoui depuis trente ans.\nEntre injustices, mensonges, accusations et révélations inattendues, leurs deux destins vont basculer. Mais lorsque la vérité éclatera, sera-t-il encore possible de réparer les blessures du passé ?\n🎬 LES JUMELLES DU DESTIN — Film complet en français.\nUne histoire bouleversante qui nous rappelle que la richesse ne définit jamais la valeur d’une personne.\n💬 À la place d’Amélie, auriez-vous pardonné à Victoria ? Dites-nous ce que vous avez aimé ou moins aimé dans ce film.\n👍 Aimez la vidéo si cette histoire vous a touché.\n📲 Partagez-la avec vos proches.\n🔔 Abonnez-vous et activez la cloche pour ne manquer aucun de nos prochains films.\nChaque jour, une nouvelle histoire, une nouvelle leçon de vie avec UTS DRAME.\nCe film est une œuvre de fiction originale réalisée à l’aide de l’intelligence artificielle.\n© 2026 UTS DRAME — Tous droits réservés.\n#FilmComplet #FilmFrancais #UTSDRAME #LesJumellesDuDestin #DrameFamilial #HistoireTouchante #SecretDeFamille #LeconDeVie #FilmEmouvant #CinemaFrancophone",
+      "channelId": "UCaXT4GLK0ZbcveZpocMup9A",
+      "channelTitle": "UTS DRAME",
+      "thumbnail": "https://i.ytimg.com/vi/ByVatd6UFzM/hqdefault.jpg",
+      "publishedAt": "2026-12-16T15:00:13Z",
+      "durationSeconds": 2386,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ttr9tH3SCF4",
+      "url": "https://www.youtube.com/watch?v=ttr9tH3SCF4",
+      "title": "Il a trahi sa femme pour épouser sa meilleure amie… Mais elle revient ! | Film complet",
+      "description": "💔 Une trahison impardonnable. Un amour brisé. Un retour inattendu.\n\nAlors qu’Éléna pensait avoir trouvé le véritable amour, son mari Gabriel la trahit pour épouser sa meilleure amie. Aveuglé par l’ambition et la cupidité, il croit pouvoir effacer son passé et commencer une nouvelle vie.\n\nMais le destin en décide autrement. Le retour inattendu d’Éléna bouleverse toutes les certitudes et révèle des secrets que certains auraient préféré garder enfouis.\n\nEntre amour, trahison, mensonges, courage et justice, découvrez une histoire bouleversante qui nous rappelle que la vérité finit toujours par triompher.\n\n🎬 Genre : Drame, romance et suspense\n🎥 Production : UTS DRAME\n🌍 Langue : Français\n\nCe film est une œuvre de fiction originale. Le scénario, les personnages et les dialogues ont été développés pour cette production avec l’assistance d’outils d’intelligence artificielle.\n\n❤️ Regardez le film jusqu’à la fin pour découvrir sa véritable leçon de vie.\n\n🔔 Abonnez-vous à UTS DRAME, activez les notifications et partagez ce film avec vos proches.\n\n💬 Et vous, pourriez-vous pardonner une telle trahison ?\n\n© UTS DRAME — Tous droits réservés.\n\n#UTSDRAME #FilmComplet #FilmFrancais #Drame #Trahison #HistoireDamour #LeconDeVie #FilmDeFiction #Suspense #CinemaFrancophone",
+      "channelId": "UCaXT4GLK0ZbcveZpocMup9A",
+      "channelTitle": "UTS DRAME",
+      "thumbnail": "https://i.ytimg.com/vi/ttr9tH3SCF4/hqdefault.jpg",
+      "publishedAt": "2026-12-11T14:09:02Z",
+      "durationSeconds": 3617,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YV-AEj4TilQ",
+      "url": "https://www.youtube.com/watch?v=YV-AEj4TilQ",
+      "title": "Surveillance - Téléfilm Français Complet - Thomas JOUANNET, François BERLEAND, Francis PERRIN - FP",
+      "description": "Chargé par une société de surveillance d’assurer la sécurité d’un hypermarché, Pierre Solvy ne tarde pas à découvrir que l’on attend de lui autre chose que les traditionnelles interpellations de suspects. \n\n✋ les meilleurs téléfilms et séries TV, c’est ici 👉 https://bit.ly/2Uh5Hgq 👈 Abonnez vous ! 🙏\n\nLes caméras mises à sa disposition ne servent pas seulement à observer les clients mais également les salariés de l’entreprise systématiquement filmés, épiés dans leurs moindres mouvements. Au fil de ses missions, Pierre Solvy gagne la confiance de sa hiérarchie; jusqu’au jour où il découvre un trafic et devient une menace pour le système qu’il a contribué à mettre en place. Le piège se referme sur lui.\n\nAvec :\nThomas JOUANNET\nFrançois BERLEAND\nLéonie SIMAGA\nFrancis PERRIN\nJean-Luc PORRAZ\n\nRéalisateur : Sébastien GRALL\nAuteurs : Olivier POUPONNEAU, Sébastien GRALL\nProduction : CINÉTÉVÉ\n©  CINÉTÉVÉ - 2013\nFILM AND PICTURE\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCKqmnQFF2PgokPDdX-L2fwQ",
+      "channelTitle": "Stream TV ",
+      "thumbnail": "https://i.ytimg.com/vi/YV-AEj4TilQ/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:00:06Z",
+      "durationSeconds": 5150,
+      "matchedKeywords": [
+        "drame IA film complet"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-18T03:50:22.749Z",
+      "lastSeenAt": "2026-12-18T03:50:22.749Z",
+      "lastVerifiedAt": "2026-12-18T03:50:22.749Z",
       "unavailableAt": null
     }
   ]
