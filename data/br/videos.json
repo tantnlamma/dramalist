@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:50:16.804Z",
+  "generatedAt": "2026-12-19T03:45:18.838Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -133,7 +133,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -153,7 +153,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -500,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -654,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -673,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -692,7 +692,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:56.871Z",
       "lastSeenAt": "2026-11-02T04:12:56.871Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -768,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -788,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -845,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1016,7 +1016,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:55.610Z",
       "lastSeenAt": "2026-11-15T04:39:55.610Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1246,7 +1246,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1265,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1284,7 +1284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1341,7 +1341,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1361,7 +1361,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1532,7 +1532,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1722,7 +1722,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:08.606Z",
       "lastSeenAt": "2026-12-12T13:34:08.606Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1741,7 +1741,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:59.244Z",
       "lastSeenAt": "2026-12-13T11:30:59.244Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1798,7 +1798,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1818,7 +1818,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:06.098Z",
       "lastSeenAt": "2026-12-16T10:56:06.098Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1837,7 +1837,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1856,7 +1856,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1875,7 +1875,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1894,7 +1894,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1913,7 +1913,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     },
     {
@@ -1932,7 +1932,26 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-18T03:50:16.804Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "M4osR6b2F64",
+      "url": "https://www.youtube.com/watch?v=M4osR6b2F64",
+      "title": "ELIAS – FILME COMPLETO | A História do Profeta de Fogo | Filme Bíblico",
+      "description": "ELIAS – FILME COMPLETO | A História do Profeta de Fogo | Filme Bíblico\n\n🔥 Um homem de fé. Uma geração marcada pela idolatria. Um profeta levantado por Deus para confrontar reis, anunciar a verdade e testemunhar milagres extraordinários.\n\nEmbarque em uma jornada cinematográfica pela história de Elias, um dos maiores profetas do Antigo Testamento, cuja coragem, obediência e intimidade com Deus marcaram para sempre a história de Israel.\n\nEm uma época de profunda decadência espiritual, durante o reinado de Acabe e Jezabel, Elias foi chamado para anunciar a palavra do Senhor e conduzir o povo de volta ao verdadeiro Deus.\n\nNeste filme bíblico completo, você acompanhará os acontecimentos mais marcantes de sua trajetória:\n\n📖 O surgimento de Elias, o profeta de Tisbe.\n📖 A profecia que anunciou uma grande seca sobre Israel.\n📖 O sustento milagroso pelos corvos junto ao ribeiro de Querite.\n📖 O milagre da farinha e do azeite da viúva de Sarepta.\n📖 A ressurreição do filho da viúva.\n📖 O extraordinário confronto com os 450 profetas de Baal no Monte Carmelo.\n📖 O fogo de Deus que desceu do céu.\n📖 O retorno da chuva sobre Israel.\n📖 A perseguição de Jezabel.\n📖 O encontro com Deus no monte Horebe.\n📖 O chamado de Eliseu.\n📖 A história da vinha de Nabote.\n📖 As profecias contra a casa de Acabe.\n📖 A extraordinária ascensão de Elias aos céus em um redemoinho, após a aparição dos carros e cavalos de fogo.\n\nMuito mais do que uma história de milagres, a trajetória de Elias revela que até os grandes homens de Deus enfrentam momentos de medo, solidão, cansaço e dificuldades. Entretanto, a fidelidade do Senhor permanece inabalável.\n\nEste filme apresenta uma recriação cinematográfica dos acontecimentos registrados nas Escrituras Sagradas, com riqueza visual, ambientação histórica, narrativa envolvente e profundidade espiritual.\n\nUma história sobre fé, coragem, obediência, perseverança e o poder sobrenatural de Deus.\n\nO mesmo Deus que sustentou Elias no deserto, respondeu com fogo no Monte Carmelo e renovou suas forças nos momentos de fraqueza continua sendo poderoso e fiel.\n\n📖 BASE BÍBLICA\n\nProdução inspirada nos acontecimentos registrados em 1 Reis, capítulos 17 a 21, e 2 Reis, capítulos 1 e 2.\n\n🎬 SOBRE A PRODUÇÃO\n\nFilme bíblico desenvolvido com recursos de inteligência artificial, recriação histórica, imagens cinematográficas realistas e narrativa em português brasileiro, buscando preservar a essência e a mensagem das Escrituras Sagradas.\n\nAlguns elementos visuais e narrativos foram adaptados artisticamente para proporcionar uma experiência cinematográfica.\n\n🙏 AJUDE-NOS A ESPALHAR A PALAVRA DE DEUS\n\n👍 Deixe seu like.\n🔔 Inscreva-se no canal e ative as notificações.\n💬 Deixe nos comentários o que mais marcou você na história de Elias.\n📲 Compartilhe este filme com seus amigos, familiares e irmãos em Cristo.\n\n🎥 Assista também ao filme completo de Eliseu, o profeta da porção dobrada, e conheça a continuidade desse extraordinário ministério profético.\n\nQue esta produção fortaleça sua fé, renove sua esperança e desperte em seu coração o desejo de conhecer ainda mais a Palavra de Deus.\n\nQuando tudo parecia impossível, Deus revelou o Seu poder. Quando uma nação se afastou da verdade, Deus levantou um profeta. Seu nome era Elias.\n\nToda honra e toda glória sejam dadas ao Senhor!\n\n#Elias #ProfetaElias #FilmeBiblico #FilmeCompleto #HistoriaDeElias #FilmesBiblicos #Biblia #AntigoTestamento #MonteCarmelo #Eliseu #PalavraDeDeus #FilmeCristao #Fe #Deus #HistoriasBiblicas #CinemaBiblico #MilagresDeDeus #Evangelho",
+      "channelId": "UCeFUl_V8RF_9UzzlHgKEHbw",
+      "channelTitle": "Henrique Rivero",
+      "thumbnail": "https://i.ytimg.com/vi/M4osR6b2F64/hqdefault.jpg",
+      "publishedAt": "2026-12-18T23:23:18Z",
+      "durationSeconds": 2724,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:18.838Z",
+      "lastSeenAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
       "unavailableAt": null
     }
   ]

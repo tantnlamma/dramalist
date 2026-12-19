@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:50:11.972Z",
+  "generatedAt": "2026-12-19T03:45:14.034Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -706,7 +706,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1130,7 +1130,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1574,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1593,7 +1593,7 @@
       "status": "available",
       "discoveredAt": "2026-11-26T06:42:03.558Z",
       "lastSeenAt": "2026-11-26T06:42:03.558Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1689,7 +1689,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:06.169Z",
       "lastSeenAt": "2026-11-28T06:08:06.169Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1880,7 +1880,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:39.300Z",
       "lastSeenAt": "2026-11-30T05:58:39.300Z",
-      "lastVerifiedAt": "2026-12-14T12:17:13.048Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2088,11 +2088,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "unavailableAt": "2026-12-19T03:45:14.034Z"
     },
     {
       "videoId": "EF4jqyrBR4s",
@@ -2167,7 +2167,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2320,7 +2320,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2435,7 +2435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2454,7 +2454,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2532,7 +2532,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:24.254Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2589,7 +2589,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2608,7 +2608,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2627,7 +2627,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2646,7 +2646,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2666,7 +2666,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2704,7 +2704,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2723,7 +2723,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     },
     {
@@ -2743,6 +2743,120 @@
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
       "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vUVusDi3Dh0",
+      "url": "https://www.youtube.com/watch?v=vUVusDi3Dh0",
+      "title": "El pretendiente de la señorita Rosewhite - Película completa en español ",
+      "description": "🚨 Aviso de producción y derechos: \n\nEl video y el audio han sido generados con inteligencia artificial (IA). El guion, la historia, los personajes y los diálogos son 100 % originales y propiedad intelectual de AnanovelasTV. Queda prohibida su copia, reproducción o distribución no autorizada.\n\n¡Comenta, comparte, suscribete y da Like!",
+      "channelId": "UCanpwG77NrPgVjFKHxErPvQ",
+      "channelTitle": "AnanovelasTV",
+      "thumbnail": "https://i.ytimg.com/vi/vUVusDi3Dh0/hqdefault.jpg",
+      "publishedAt": "2026-12-18T16:02:27Z",
+      "durationSeconds": 1818,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:14.034Z",
+      "lastSeenAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vjMoeqP7qp8",
+      "url": "https://www.youtube.com/watch?v=vjMoeqP7qp8",
+      "title": "PAPASITO: La maldición de Amanda | Película completa de terror 🇩🇴 2026",
+      "description": "El terror, el misterio y la comedia dominicana se unen en una historia donde lo sobrenatural puede convertirse en tu peor pesadilla.\n\n¿Qué misterio esconde Amanda y qué tendrá que ver Papasito con su maldición? Descúbrelo en esta película llena de suspenso, acontecimientos inexplicables y giros inesperados.\n\n🍿 Prepara tus palomitas y disfruta de 1 hora y 15 minutos de entretenimiento.\n\n🔔 Suscríbete, comparte y déjanos tu opinión en los comentarios.\n\n⚠️ Aviso: Esta película es una parodia ficticia realizada con inteligencia artificial, exclusivamente con fines humorísticos, artísticos y de entretenimiento. #Papasito #LaMaldicionDeAmanda #Amanda #PeliculaCompleta #TerrorDominicano #ComediaDominicana #RepublicaDominicana #PeliculasDeTerror #InteligenciaArtificial #Parodia #CineDominicano",
+      "channelId": "UCqxugdVI_bSmIKkV1lb1AUw",
+      "channelTitle": "TATZ FILMS",
+      "thumbnail": "https://i.ytimg.com/vi/vjMoeqP7qp8/hqdefault.jpg",
+      "publishedAt": "2026-12-18T14:48:57Z",
+      "durationSeconds": 4659,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:14.034Z",
+      "lastSeenAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "0KwlU9ZWl4w",
+      "url": "https://www.youtube.com/watch?v=0KwlU9ZWl4w",
+      "title": "¡EL ESCUADRÓN DE CULTIVADORES MÁS LOCO DEL MULTIVERSO! | PELÍCULA COMPLETA",
+      "description": "🔥 ¡EL ESCUADRÓN DE CULTIVADORES MÁS LOCO DEL MULTIVERSO!\n\n🎬 ¡Bienvenidos a Dinastía de Cultivo!\nDisfruta de las mejores historias de animación 3D con IA, llenas de aventuras épicas, cultivo, fantasía, poderes sobrenaturales y emocionantes batallas.\n\nSumérgete en un mundo extraordinario donde los cultivadores buscan alcanzar la cima del poder, superar sus límites y convertirse en seres invencibles.\n\n✨ En nuestro canal encontrarás:\n✅ Animación 3D generada con inteligencia artificial.\n✅ Historias de cultivo, fantasía y Xianxia.\n✅ Aventuras épicas y batallas espectaculares.\n✅ Mundos misteriosos y poderes extraordinarios.\n✅ Películas completas de animación.\n\n❤️ ¡APÓYANOS!\n👍 Dale LIKE si disfrutas de nuestro contenido.\n🔔 SUSCRÍBETE y activa la campanita para no perderte ningún estreno.\n💬 Déjanos tu opinión en los comentarios. ¡Nos encanta leerte!\n\n¡Gracias por formar parte de nuestra comunidad!\n\n#PeliculaCompleta #DinastiaDeCultivo #Cultivo #Xianxia #Donghua #Manhwa #Animacion3D #InteligenciaArtificial #Anime3D #Fantasia\n\n© Dinastía de Cultivo | Animación 3D con IA",
+      "channelId": "UCYXHEfwCXNKtHf6jSp32LIQ",
+      "channelTitle": "Dinastía de Cultivo",
+      "thumbnail": "https://i.ytimg.com/vi/0KwlU9ZWl4w/hqdefault.jpg",
+      "publishedAt": "2026-12-18T14:00:39Z",
+      "durationSeconds": 12151,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:14.034Z",
+      "lastSeenAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Z09N5ki49FE",
+      "url": "https://www.youtube.com/watch?v=Z09N5ki49FE",
+      "title": "🎬 METAL SLUG 3 LIVE ACTION AI – PELÍCULA COMPLETA 🔥",
+      "description": "¡El clásico arcade cobra vida como nunca antes!\n\nDisfruta de METAL SLUG 3 LIVE ACTION AI, una recreación cinematográfica inspirada en el legendario videojuego de SNK, llevada a un estilo de acción real mediante inteligencia artificial.\n\nAcompaña a Marco, Tarma, Eri y Fio en una aventura llena de combates, explosiones, enemigos y momentos épicos.\n\n🚀 Una aventura que rinde homenaje a uno de los grandes clásicos de los videojuegos.\n\n🎮 Sobre este proyecto\n\nEsta es una creación de fans hecha con inteligencia artificial (AI Fan Made). Un proyecto experimental y creativo realizado por admiradores de Metal Slug 3.\n\n❤️ Gracias a todos los que han seguido este proyecto desde las primeras pruebas hasta su versión final.\n\nCréditos:\n\n- Dirección y producción: A Shi / Mo Xue\n- Guion y creación de prompts: Mike Akuseru Bojovnik\n- Herramientas: FlovaAI y HappyWan\n\n⚠️ AVISO: Proyecto no oficial, creado por fans con fines creativos y de entretenimiento. No está afiliado, patrocinado ni respaldado por SNK. Los personajes y elementos originales pertenecen a sus respectivos propietarios.\n\nSi disfrutaste esta aventura, deja tu LIKE, comenta y SUSCRÍBETE para apoyar este proyecto. ❤️\n\n#MetalSlug3 #MetalSlugLiveAction #AIFanMade #AIvideo #SNK #PelículaCompleta #Gaming",
+      "channelId": "UCzo2_Ad2z9NPaKbXuKaw9Xw",
+      "channelTitle": "Mike Akuseru Bojovnik ",
+      "thumbnail": "https://i.ytimg.com/vi/Z09N5ki49FE/hqdefault.jpg",
+      "publishedAt": "2026-12-18T06:53:48Z",
+      "durationSeconds": 5869,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:14.034Z",
+      "lastSeenAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "GXYjqzex3A8",
+      "url": "https://www.youtube.com/watch?v=GXYjqzex3A8",
+      "title": "Astro Boy | Full Movie",
+      "description": "🎬 Astro Boy\n\nSet in the futuristic Metro City, *Astro Boy* follows a young robot with incredible powers, created by a brilliant scientist named Tenma. Powered by positive \"blue\" energy, Astro Boy is gifted with super strength, X-ray vision, incredible speed, and the ability to fly. Embarking on a journey in search of acceptance, he encounters a wide array of unique characters along the way. Through his adventures, he learns the joys and emotions of being human and gains the strength to embrace his destiny. Ultimately, realizing that his friends and family are in danger, Astro Boy summons his extraordinary superpowers and returns to Metro City in a valiant effort to save everything that matters—discovering what it truly takes to be a hero.\n\n🎭 Cast: Freddie Highmore | Kristen Bell | Ryan Stiles | Donald Sutherland | David Alan Grier | Newell Alexander | Dee Bradley Baker | Sterling Beaumon | Matt Lucas | Charlize Theron | Eugene Levy | Bill Nighy | Nathan Lane\n🎬 Director: David Bowers\n🎞 Genre: Science Fiction\n📅 Year: 2009\n🌎 Country: United States\n🔞 Rating: G (General Audiences)\n\nWatch the full film and let us know what you think in the comments. How would you rate this movie?\n\nscripted content\n\nID: 423685",
+      "channelId": "UCAvlqyxl0V_rdMAoY4HIGiQ",
+      "channelTitle": "Gustavo Mendes Filmes",
+      "thumbnail": "https://i.ytimg.com/vi/GXYjqzex3A8/hqdefault.jpg",
+      "publishedAt": "2026-11-05T03:00:38Z",
+      "durationSeconds": 5630,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:14.034Z",
+      "lastSeenAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Tjn3L6pf0kE",
+      "url": "https://www.youtube.com/watch?v=Tjn3L6pf0kE",
+      "title": "Living with a Robot: Life Like | Full Movie in English 4K",
+      "description": "🌍 MULTIPLE SUBTITLES AVAILABLE! Click the \"CC\" (Closed Captions) button and the Settings gear icon (⚙️) at the bottom right of the video player to choose your preferred language.\n\n🎬 How far can the line between human and machine be blurred? 🤖✨ Watch \"Life Like\", a gripping and provocative sci-fi thriller. If you love mind-bending stories about Artificial Intelligence and human desires, drop a LIKE, SUBSCRIBE to the channel, and hit the bell icon (🔔) so you never miss our new free full HD movies!\n\nA young, idealistic, and attractive couple relocates to the suburbs and decides to purchase a stunningly life-like android to help them around their new home. At first, the robot seems like the perfect servant, effortlessly managing their daily tasks. However, as the three of them spend more time together, boundaries begin to blur. The couple's deepest desires and hidden insecurities are brought to the surface, leading to a complex web of attraction, jealousy, and manipulation. Their perception of humanity—and of each other—will be altered forever.\n\n🍿 Grab your popcorn and enjoy the movie!\n\nDirector: Josh Janowicz\nWriter: Josh Janowicz\nMain Cast: Drew Van Acker, Addison Timlin, Justine J. Hall\nGenre: Sci-Fi / Psychological Thriller / Drama\n\nTimestamps\n00:00 - Introduction: The perfect young couple\n12:30 - The purchase: Meeting the life-like android\n28:15 - A new dynamic: The robot in the house\n45:40 - Blurring boundaries: Desires and dangerous attractions\n01:05:10 - Jealousy, tension, and the loss of control\n01:22:30 - The shocking truth: The psychological climax\n01:34:15 - A changed reality and End Credits\n\n#LifeLike #FullMovie #SciFi #ArtificialIntelligence #SciFiThriller #FreeMovies #AITheriller mb",
+      "channelId": "UC14_k_P_QZB3YQVlzITeaTg",
+      "channelTitle": "Film&Clips 4K",
+      "thumbnail": "https://i.ytimg.com/vi/Tjn3L6pf0kE/hqdefault.jpg",
+      "publishedAt": "2026-09-26T23:00:12Z",
+      "durationSeconds": 5081,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-19T03:45:14.034Z",
+      "lastSeenAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
       "unavailableAt": null
     }
   ]
