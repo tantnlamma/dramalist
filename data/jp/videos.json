@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:45:05.624Z",
+  "generatedAt": "2026-12-20T03:31:04.150Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -488,7 +488,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:15.685Z",
       "lastSeenAt": "2026-10-17T02:51:15.685Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1365,7 +1365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1581,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1896,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -1994,7 +1994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2149,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2187,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2630,7 +2630,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2649,7 +2649,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2668,7 +2668,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2687,7 +2687,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2725,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2783,7 +2783,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:31.764Z",
       "lastSeenAt": "2026-11-30T05:58:31.764Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -2859,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3014,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3052,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3071,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3111,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3155,7 +3155,7 @@
     {
       "videoId": "D4vyND2054M",
       "url": "https://www.youtube.com/watch?v=D4vyND2054M",
-      "title": "KUVIMBIKA (Full Zimbabwean Ai Movie).",
+      "title": "KUVIMBIKA (Full Zimbabwean Ai Movie)",
       "description": "ZVINOITA KUSAVIMBIKA (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -3461,7 +3461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3537,7 +3537,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3576,7 +3576,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:56.248Z",
       "lastSeenAt": "2026-12-12T13:33:56.248Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3633,7 +3633,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3652,7 +3652,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3811,7 +3811,7 @@
     {
       "videoId": "pwrEJL23fbw",
       "url": "https://www.youtube.com/watch?v=pwrEJL23fbw",
-      "title": "BARIKA (Full Zimbabwean Ai Movie)",
+      "title": "BARIKA (Full Zimbabwean Ai Movie).",
       "description": "BARIKA (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -3824,13 +3824,13 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
-      "lastVerifiedAt": "2026-12-16T10:55:53.436Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
       "videoId": "UdGZ_ANbIy4",
       "url": "https://www.youtube.com/watch?v=UdGZ_ANbIy4",
-      "title": "TARIRO (Full Zimbabwean Ai Movie)",
+      "title": "TARIRO (Full Zimbabwean Ai Movie).",
       "description": "TARIRO (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -3881,7 +3881,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3900,7 +3900,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3921,7 +3921,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3940,7 +3940,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3960,7 +3960,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -3980,7 +3980,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4000,7 +4000,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4025,7 +4025,7 @@
     {
       "videoId": "C5l3xIJ92rU",
       "url": "https://www.youtube.com/watch?v=C5l3xIJ92rU",
-      "title": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie).",
+      "title": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie)",
       "description": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -4076,7 +4076,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4133,7 +4133,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4168,12 +4168,13 @@
       "durationSeconds": 3511,
       "matchedKeywords": [
         "AI ドラマ 映画",
-        "AI 映画 フル"
+        "AI 映画 フル",
+        "人工知能 映画 フル"
       ],
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4192,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4211,14 +4212,14 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
       "videoId": "C76fiv63XS4",
       "url": "https://www.youtube.com/watch?v=C76fiv63XS4",
       "title": "Dil Ki Zidd ❤️ |AI Complete Romantic Novel Drama Film Love Story| Urdu AI Drama Movie | SID AI WORLD",
-      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
+      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nImportant Note👇🏻\n\nPresenting the complete movie edition of our original Pakistani AI drama series, Dil Ki Zidd.\n\nThis feature-length edition brings all 15 episodes together in one continuous cinematic experience, with additional narration, a specially designed introduction, transitions and ending.\n\nStory, characters, dialogues and creative direction are original productions of SID AI WORLD.\n\nThank you for supporting our original AI drama productions. ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
       "channelId": "UCmWyqtXRYhHYwMmK0MI1dxg",
       "channelTitle": "Sid AI World",
       "thumbnail": "https://i.ytimg.com/vi/C76fiv63XS4/hqdefault.jpg",
@@ -4230,7 +4231,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4249,7 +4250,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     },
     {
@@ -4268,7 +4269,83 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "su3FuOBqsTQ",
+      "url": "https://www.youtube.com/watch?v=su3FuOBqsTQ",
+      "title": "ABRAHAM – The Movie (2026) | The Father of Faith | Full Biblical Movie in 4K",
+      "description": "On a mountain in the land of Moriah, an old man raises a knife over his only son.\n\nMany years earlier, a man named Abram hears a voice no one else hears: \"Go from your country and your father's house, to the land that I will show you.\" He is seventy-five years old. His wife Sarai has no child. He goes.\n\nABRAHAM follows the whole road: the long way from Ur to Haran and into Canaan, the famine and Pharaoh's court in Egypt, the parting from Lot, the war of the kings, the bread and wine of Melchizedek, and the night God led him outside and told him to count the stars.\n\nIt is the story of a promise that took a lifetime: Hagar and Ishmael, a new name, three strangers at the door of the tent, the fire over Sodom, the laughter of Sarah, and the birth of Isaac. And then the hardest road of all, three days to the mountain.\n\n\"Look toward heaven, and number the stars, if you are able to number them. So shall your offspring be.\"\n\nThis feature-length film is based on the book of Genesis, chapters 11 to 25. Some scenes and dialogue are dramatized for the screen.\n\nIf this film moved you, leave a Like, share it with someone you love, and subscribe to Ninth Hour. It helps us make the next film.\n\nMay God bless you and your family.\n\n**VIEWER DISCRETION**\nThis film contains scenes of battle, the destruction of Sodom and the binding of Isaac, which some viewers may find distressing. Parental guidance is advised for younger viewers.\n\nHOW THIS FILM WAS MADE\nThe images and voices in this film are AI-generated. Every scene was planned, directed and edited with great care and many hours of work. We say this openly because you deserve to know how it was made.\n\nCOPYRIGHT\nThis is an original production of Ninth Hour. All rights reserved. Re-uploading or redistributing this film, in whole or in part, on any platform is prohibited without written permission.\n\n#Abraham #BibleMovie #AbrahamMovie",
+      "channelId": "UCDp8mLcgSHuevnVrHTSwE_w",
+      "channelTitle": "Ninth Hour",
+      "thumbnail": "https://i.ytimg.com/vi/su3FuOBqsTQ/hqdefault.jpg",
+      "publishedAt": "2026-12-15T23:01:58Z",
+      "durationSeconds": 10298,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:04.150Z",
+      "lastSeenAt": "2026-12-20T03:31:04.150Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "h_jDQusncZk",
+      "url": "https://www.youtube.com/watch?v=h_jDQusncZk",
+      "title": "Love That Destroyed Her| Pashto Ai Drama |Pashto Drama| Azeem Story Telling ",
+      "description": "Disclaimer:\n\n This video is a fictional story created by a real human with a real human moral voice. All characters and events are fictional. The purpose of this video is only to entertain, teach positive lessons, and share meaningful messages with viewers. No real person or event is intended to be represented\n\n\n\n\n\n\n❤️ Love, Family & The Power of Patience | A Beautiful Emotional Story\n\nBila's journey teaches us that life is full of challenges, but courage, patience, hard work, and faith can help us overcome every difficulty. This emotional family drama highlights the importance of a mother's sacrifice, true love, respect, and never giving up on your dreams.\n\n✨ Every difficult day brings a new hope.\n❤️ Respect your parents and value their sacrifices.\n🌸 Stay strong, keep believing, and never lose hope.\n\nWatch till the end and share your thoughts in the comments!\n\n👍 Like | 💬 Comment | 🔔 Subscribe for more beautiful emotional stories.\n\n#Pashtoaidrama\n#PashtoQesi\n#Pashtokahani\n#AIdrama\n#Pashtokahani\n#AzeemStoryTelling\n#Viralpashtovedio\n#Aiviralvedio",
+      "channelId": "UCe7rX0wx_FaKNR8o-Adh5MA",
+      "channelTitle": "Azeem story telling ",
+      "thumbnail": "https://i.ytimg.com/vi/h_jDQusncZk/hqdefault.jpg",
+      "publishedAt": "2026-12-19T14:06:35Z",
+      "durationSeconds": 1881,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:04.150Z",
+      "lastSeenAt": "2026-12-20T03:31:04.150Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "-u6Z2TpdLRI",
+      "url": "https://www.youtube.com/watch?v=-u6Z2TpdLRI",
+      "title": "✨日本映画フル✨ダウンタウン・ユートピア | Downtown Utopia (人間ドラマ, 吉本実憂, 人生, 感動, 無料)",
+      "description": "🌸 ちょっとしたスキマ時間に、感動やキュンをプラスしよう！https://bit.ly/TokimekiSUB\n🌼 生きづらさを抱えた一人の女性が、個性豊かな人々との出会いを通して、本当の自由と自分らしい幸せを見つけていく人間ドラマ。\n\nダウンタウン・ユートピア (2023)\n原題: Downtown Utopia\n出演: 吉本実憂（Miyu Yoshimoto）\n監督: 大塚祐吉（Yukichi Otsuka）\n年齢制限: 0\n\n概要: 生きづらさを抱え、社会の中で自分の居場所を見失っていた一人の女性。息苦しい日常から離れた彼女は、下町で個性豊かな人々と出会う。世間の常識や価値観に縛られることなく、それぞれの人生を歩む人々との交流を通して、彼女の心には少しずつ変化が生まれていく。他人が決めた幸せではなく、自分自身が望む生き方とは何なのか。社会の常識から外れた人々の人間模様を通して、自由、孤独、人とのつながり、そして人生の新たな可能性を描くヒューマンドラマ。\n\n#フルムービー #トキメキフィルム #映画フル\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UC2h-o-QMib_ecaMWeuFWD5w",
+      "channelTitle": "Tokimeki Cinema | トキメキ・シネマ",
+      "thumbnail": "https://i.ytimg.com/vi/-u6Z2TpdLRI/hqdefault.jpg",
+      "publishedAt": "2026-12-19T02:00:12Z",
+      "durationSeconds": 4730,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:04.150Z",
+      "lastSeenAt": "2026-12-20T03:31:04.150Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "XM1IWnd4_-8",
+      "url": "https://www.youtube.com/watch?v=XM1IWnd4_-8",
+      "title": "AI영화 | 구렁덩덩 신선비 | 허물을 태우면 그는 돌아오지 못한다 [판타지 로맨스]",
+      "description": "\"구렁덩덩 신선비네요.\"\n\n가난한 할멈이 옹기 독 안에서 스무 해를 키운 구렁이 아들.\n마을 사람 모두가 피해 가던 그 뱀에게, 장자집 셋째 딸 보름만이 시집을 갑니다.\n첫날밤 허물을 벗자, 그는 눈부신 선비였습니다.\n\"이걸 태우면 나는 돌아오지 못하오.\"\n그러나 시샘하던 언니들이 허물을 불에 던지고, 선비는 세상에서 사라집니다.\n보름은 남장을 하고 네 계절의 길을 떠납니다.\n우물 속 물 밑 나라에 닿았을 때, 선비는 다른 여인과의 혼례를 앞두고 있었습니다.\n\n한국 전래동화 「구렁덩덩 신선비」를 87분 실사 판타지 로맨스 장편으로 새로 만들었습니다.\n겉껍데기가 아니라 속을 본 사람만이 끝까지 사랑을 지킨다는 이야기입니다.\n\n━━━━━━━━━━━━━━━\n\n0:00 프롤로그\n3:56 제1막 청혼\n17:41 제2막 허물\n31:35 제3막 불\n43:53 제4막 네 계절의 길\n1:03:17 제5막 수월국\n1:17:20 제6막 호랑이 눈썹\n1:25:35 엔딩 크레딧\n\n━━━━━━━━━━━━━━━\n\n등장인물\n· 보름 | 장자집 셋째 딸. 말수는 적지만 한번 정하면 꺾이지 않는다\n· 신선비 | 할멈의 구렁이 아들. 허물을 벗으면 흰 도포의 선비\n· 할멈 | 독 안의 아들을 지극히 아끼는 가난한 어머니\n· 금순·은순 | 보름의 두 언니\n· 연화 | 물 밑 나라 수월국 대감의 딸, 선비의 새 혼처\n· 빨래 할멈 | 겨울 개울에서 길을 알려 주는 산신\n\n원작: 한국 전래동화 「구렁덩덩 신선비」(인물 이름·수월국·겨루기 세부·결말은 창작)\n본 영상은 AI 기술로 제작한 창작 판타지 영화입니다. 등장인물과 사건은 모두 허구입니다.\n화면에 한국어와 영어 자막이 함께 표시됩니다. 자막(CC) 메뉴에서 16개 트랙 중 하나를 선택할 수 있습니다.\n\n#구렁덩덩신선비 #AI영화 #한국전래동화 #판타지로맨스 #AI단편극장 #설화시네마\n\n🎬 Made with Dreamina AI | Video model: Seedance 2.5\nDreamina AI is the official creative platform for Seedance, unlocking the full potential of Seedance 2.5 while bringing together the world's leading AI models, including HappyWan, GPT Image 2.6, Nano Banana 3, Grok, Gemini Omni and more, in one all-in-one creative platform.\nTry Dreamina AI: https://dreamina.capcut.com/ai-tool/home?team_type=2&utm_campaign=7567462406172181521&utm_content=22608445446660&utm_medium=social&utm_source=youtube\n@dreamina_ai @Dreaminaofficial #TopModelsOneDreamina #DreaminaAI #DreaminaSeedance #dreamina #dreaminacreators",
+      "channelId": "UCXF8-h55_5y1IX0qfepvlYw",
+      "channelTitle": "AI단편극장",
+      "thumbnail": "https://i.ytimg.com/vi/XM1IWnd4_-8/hqdefault.jpg",
+      "publishedAt": "2026-12-15T03:32:24Z",
+      "durationSeconds": 5163,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:04.150Z",
+      "lastSeenAt": "2026-12-20T03:31:04.150Z",
+      "lastVerifiedAt": "2026-12-20T03:31:04.150Z",
       "unavailableAt": null
     }
   ]

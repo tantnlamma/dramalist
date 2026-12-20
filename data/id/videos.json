@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:45:35.479Z",
+  "generatedAt": "2026-12-20T03:31:34.628Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -1425,7 +1425,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -1653,7 +1653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -1729,7 +1729,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -2053,7 +2053,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:29:30.054Z",
       "lastSeenAt": "2026-11-09T04:29:30.054Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:51.367Z",
       "lastSeenAt": "2026-11-10T05:50:51.367Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -2452,7 +2452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -2642,7 +2642,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3024,7 +3024,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3290,7 +3290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3404,7 +3404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3534,11 +3534,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-30T05:58:56.640Z",
       "lastSeenAt": "2026-11-30T05:58:56.640Z",
-      "lastVerifiedAt": "2026-12-02T19:57:26.643Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": "2026-12-20T03:31:34.628Z"
     },
     {
       "videoId": "iU6R1nS944Y",
@@ -3613,7 +3613,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:27.097Z",
       "lastSeenAt": "2026-12-01T14:05:27.097Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3670,7 +3670,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3708,7 +3708,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3860,7 +3860,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:52.598Z",
       "lastSeenAt": "2026-12-04T12:49:52.598Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3917,7 +3917,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:06.870Z",
       "lastSeenAt": "2026-12-06T05:40:06.870Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3955,7 +3955,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:33.745Z",
       "lastSeenAt": "2026-12-07T06:00:33.745Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -3980,7 +3980,7 @@
     {
       "videoId": "LfqdWQ6cN0w",
       "url": "https://www.youtube.com/watch?v=LfqdWQ6cN0w",
-      "title": "RUDO RWECHOKWADI (Full Zimbabwean Ai Movie).",
+      "title": "RUDO RWECHOKWADI (Full Zimbabwean Ai Movie)",
       "description": "RUDO RWECHOKWADI (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -4032,7 +4032,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4051,7 +4051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4108,7 +4108,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4152,7 +4152,7 @@
     {
       "videoId": "pwrEJL23fbw",
       "url": "https://www.youtube.com/watch?v=pwrEJL23fbw",
-      "title": "BARIKA (Full Zimbabwean Ai Movie)",
+      "title": "BARIKA (Full Zimbabwean Ai Movie).",
       "description": "BARIKA (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -4203,7 +4203,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4374,7 +4374,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:23.709Z",
       "lastSeenAt": "2026-12-12T13:34:23.709Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4412,7 +4412,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:15.096Z",
       "lastSeenAt": "2026-12-13T11:31:15.096Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4450,7 +4450,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4469,7 +4469,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4488,7 +4488,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4507,7 +4507,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4545,7 +4545,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-16T10:56:22.254Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4678,7 +4678,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4697,7 +4697,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4716,7 +4716,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4742,7 +4742,7 @@
       "videoId": "C76fiv63XS4",
       "url": "https://www.youtube.com/watch?v=C76fiv63XS4",
       "title": "Dil Ki Zidd ❤️ |AI Complete Romantic Novel Drama Film Love Story| Urdu AI Drama Movie | SID AI WORLD",
-      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
+      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nImportant Note👇🏻\n\nPresenting the complete movie edition of our original Pakistani AI drama series, Dil Ki Zidd.\n\nThis feature-length edition brings all 15 episodes together in one continuous cinematic experience, with additional narration, a specially designed introduction, transitions and ending.\n\nStory, characters, dialogues and creative direction are original productions of SID AI WORLD.\n\nThank you for supporting our original AI drama productions. ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
       "channelId": "UCmWyqtXRYhHYwMmK0MI1dxg",
       "channelTitle": "Sid AI World",
       "thumbnail": "https://i.ytimg.com/vi/C76fiv63XS4/hqdefault.jpg",
@@ -4754,7 +4754,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4773,7 +4773,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-18T03:50:33.639Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4792,7 +4792,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4811,7 +4811,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4830,7 +4830,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4868,7 +4868,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-18T03:50:33.639Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4887,7 +4887,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4925,7 +4925,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4944,7 +4944,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4963,7 +4963,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     },
     {
@@ -4982,7 +4982,121 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "h_jDQusncZk",
+      "url": "https://www.youtube.com/watch?v=h_jDQusncZk",
+      "title": "Love That Destroyed Her| Pashto Ai Drama |Pashto Drama| Azeem Story Telling ",
+      "description": "Disclaimer:\n\n This video is a fictional story created by a real human with a real human moral voice. All characters and events are fictional. The purpose of this video is only to entertain, teach positive lessons, and share meaningful messages with viewers. No real person or event is intended to be represented\n\n\n\n\n\n\n❤️ Love, Family & The Power of Patience | A Beautiful Emotional Story\n\nBila's journey teaches us that life is full of challenges, but courage, patience, hard work, and faith can help us overcome every difficulty. This emotional family drama highlights the importance of a mother's sacrifice, true love, respect, and never giving up on your dreams.\n\n✨ Every difficult day brings a new hope.\n❤️ Respect your parents and value their sacrifices.\n🌸 Stay strong, keep believing, and never lose hope.\n\nWatch till the end and share your thoughts in the comments!\n\n👍 Like | 💬 Comment | 🔔 Subscribe for more beautiful emotional stories.\n\n#Pashtoaidrama\n#PashtoQesi\n#Pashtokahani\n#AIdrama\n#Pashtokahani\n#AzeemStoryTelling\n#Viralpashtovedio\n#Aiviralvedio",
+      "channelId": "UCe7rX0wx_FaKNR8o-Adh5MA",
+      "channelTitle": "Azeem story telling ",
+      "thumbnail": "https://i.ytimg.com/vi/h_jDQusncZk/hqdefault.jpg",
+      "publishedAt": "2026-12-19T14:06:35Z",
+      "durationSeconds": 1881,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:34.628Z",
+      "lastSeenAt": "2026-12-20T03:31:34.628Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "HbFhaS6ISco",
+      "url": "https://www.youtube.com/watch?v=HbFhaS6ISco",
+      "title": "The Unexpected Guest Who Destroyed Our Family | AI Drama Movie | Full Movie English",
+      "description": "",
+      "channelId": "UCRoqIbQDNXR8RfRT7o-cY1Q",
+      "channelTitle": "Silas Ai Movies",
+      "thumbnail": "https://i.ytimg.com/vi/HbFhaS6ISco/hqdefault.jpg",
+      "publishedAt": "2026-12-17T03:32:01Z",
+      "durationSeconds": 4922,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:34.628Z",
+      "lastSeenAt": "2026-12-20T03:31:34.628Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "eC7H8Z8Sckk",
+      "url": "https://www.youtube.com/watch?v=eC7H8Z8Sckk",
+      "title": "Full Pakistani Drama | تقدیر کا کھیل | Ai Stories | Pakistani Serial | AI Drama |",
+      "description": "Mulazma Bni Crorepati Ki Bv | Full Pakistani Drama | تقدیر کا کھیل | Ai Stories | Pakistani Serial | AI Drama |\nTaqdeer Ka Khel — Mulazma Bani Crorepati Ki Biwi ❤️💔\n\nArmaghan Khan ek ameer aur ba-waqar crorepati businessman hai, jiski biwi Tania sirf daulat, ghamand aur parties ki duniya mein khoyi rehti hai. Dusri taraf Gul hai — ek saada, wafadar aur khamosh larki, jise ghar mein sab sirf ek mulazma samajhte hain.\n\nLekin jab Tania ka dhoka aur asal chehra samne aata hai, toh taqdeer aisa khel khelti hai jo sab ki zindagi badal deta hai. Jis Gul ko hamesha nazarandaz kiya gaya, wahi Armaghan ke ghar aur dil ki asal malkan ban jati hai.\n\nKya Armaghan ko waqt par sachai ka ehsaas ho payega? Kya Tania ko apne kiye ki saza (Makafat-e-Amal) milegi? Aur kya Gul ko woh izzat aur mohabbat milegi jiski woh haqdar hai?\n\nJaanne ke liye dekhiye yeh mukammal jazbati Pakistani AI Drama \"Taqdeer Ka Khel\" aakhir tak!\n\nAI Drama par hum aapke liye laate hain dil ko choo lene wali Pakistani romantic, family, aur emotional kahaniyan. Mazeed mukammal dramas dekhne ke liye channel ko Subscribe zaroor karein!\n\nDisclaimer: Yeh kahani aur iske tamam kirdar khayali (fictional) hain, jinhein sirf entertainment ke maqsad se AI ki madad se banaya gaya hai.\n\n#AIDrama #PakistaniDrama #PakistaniSerial #AIStories #PakistaniNatak #UrduDrama #AILoveStory #CompleteAiDrama #Full Pakistani Drama #ai",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/eC7H8Z8Sckk/hqdefault.jpg",
+      "publishedAt": "2026-12-16T13:31:08Z",
+      "durationSeconds": 1957,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:34.628Z",
+      "lastSeenAt": "2026-12-20T03:31:34.628Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "4-S2G4rtRYU",
+      "url": "https://www.youtube.com/watch?v=4-S2G4rtRYU",
+      "title": "BL Drama🌈My Curly Cupid丨EP.07丨AI BL Drama",
+      "description": "BL Drama🌈My Curly Cupid丨EP.07丨AI BL Drama\nBuy me a Coffee: https://ko-fi.com/bldrama\n#bl #bl 드라마 #ai bl drama #ai bl #bl드라마 #bl drama #ai bl드라마 #bl ai #ai bl drama 완결 #bl키스 #ai 드라마 bl #bl ai series #bl ai drama #비엘드라마 #bl series ##bl드라마 #ai bl 드라마 #비엘 #taiwan bl series #bl gay drama #bl fmv #pregnant bl series #bl film #korean bl ai #korean bl series #bl series ai #bl 드라마 ai #bl si #bl summertime #bl kiss #korean ai bl series #bl 2026 #bl stories #빛이머문자리 #bl series hot #bl ai 드라마",
+      "channelId": "UCdRhJTyanUFiqRkfQdLNsKA",
+      "channelTitle": "BL Drama🌈",
+      "thumbnail": "https://i.ytimg.com/vi/4-S2G4rtRYU/hqdefault.jpg",
+      "publishedAt": "2026-12-16T11:45:18Z",
+      "durationSeconds": 1979,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:34.628Z",
+      "lastSeenAt": "2026-12-20T03:31:34.628Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "bfDqdOu1xgY",
+      "url": "https://www.youtube.com/watch?v=bfDqdOu1xgY",
+      "title": "Probinsyanang Aplikante Napaamo Ang Malditong CEO Ng Kumpanya!?! | Ai Movie | Ai Movie Tagalog",
+      "description": "AI DRAMA | AI TAGALOG MOVIE #tagalogstories #tagalogstories #aidrama",
+      "channelId": "UC3dLT_Ai6h-lifYnVXPCkSw",
+      "channelTitle": "Miss Sunset",
+      "thumbnail": "https://i.ytimg.com/vi/bfDqdOu1xgY/hqdefault.jpg",
+      "publishedAt": "2026-12-16T06:00:13Z",
+      "durationSeconds": 3716,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:34.628Z",
+      "lastSeenAt": "2026-12-20T03:31:34.628Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DSdLWCuu-gg",
+      "url": "https://www.youtube.com/watch?v=DSdLWCuu-gg",
+      "title": "The Same Man – Drama Ai Movie ",
+      "description": "Since her husband died, Yvonne Brooks has poured her heart into her little flower shop in Charlotte. Then a charming man walks in, and before long he is down on one knee among her roses. Four hours away in Atlanta, her daughter Nia is in love too, and engaged to the perfect man. When Nia comes home for her mother's engagement party, she finally meets her mother's new fiancé... and he is the same man who put a ring on her finger. Same ring. Same words. Now a mother and daughter must decide who to believe, and the wedding is only weeks away. Will Yvonne choose her new love over her own child, or will the truth come out before she walks down the aisle?",
+      "channelId": "UCeZ9gI-ERJz_R8nlQOi-0Cw",
+      "channelTitle": "MoreFree Movies",
+      "thumbnail": "https://i.ytimg.com/vi/DSdLWCuu-gg/hqdefault.jpg",
+      "publishedAt": "2026-12-05T19:00:19Z",
+      "durationSeconds": 3790,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:34.628Z",
+      "lastSeenAt": "2026-12-20T03:31:34.628Z",
+      "lastVerifiedAt": "2026-12-20T03:31:34.628Z",
       "unavailableAt": null
     }
   ]

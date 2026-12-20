@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:45:18.838Z",
+  "generatedAt": "2026-12-20T03:31:18.415Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -500,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -577,7 +577,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:51.651Z",
       "lastSeenAt": "2026-10-30T04:12:51.651Z",
-      "lastVerifiedAt": "2026-11-07T04:29:13.077Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -654,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -673,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -768,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -788,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -845,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1246,7 +1246,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1265,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1284,7 +1284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1341,7 +1341,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1361,7 +1361,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1444,7 +1444,7 @@
       "videoId": "d0cjBOAs8bM",
       "url": "https://www.youtube.com/watch?v=d0cjBOAs8bM",
       "title": "Meu Melhor Amigo Me Vendeu Para a Bruxa | FILME COMPLETO",
-      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\n🐺 NOVO FILME JÁ DISPONÍVEL: O FILHO QUE ENTERRARAM, terror de lobisomem → https://youtu.be/NyIo4P74xzI\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
+      "description": "Ele caçou o bandido mais procurado do deserto... e acordou preso no trem da bruxa.\n\n🎬 NOVA SAGA DO IGOR: OS CINCO REINOS, Ep. 1 → https://youtu.be/9RRH_SRzQig\n\nO CAÇADOR DA COROA: A BRUXA DA MINA é o filme completo da trilogia. Igor, um caçador de recompensas que nunca tira o chapéu, é dopado num saloon, vendido pelo melhor amigo e levado num trem até a Mina do Fundo, onde Morgana, a Bruxa da Mina, transforma prisioneiros em criaturas de cinza. Para salvar a Nina, filha do seu velho amigo Zeke, ele vai enfrentar robôs, um gigante de brasa, um alienígena com sede de vingança e a própria bruxa... e descobrir o segredo do chapéu que carrega há anos.\n\nTrem, mina, dragão, arqueira viking, moto a jato e um último tiro. A história inteira, do começo ao fim, num filme só.\n\nParte I · O Último Trem\nParte II · A Mina do Fundo\nParte III · A Noiva de Brasa\n\nIgor Piacini Tv · Um ator, vários mundos.\nFilme em live action criado com inteligência artificial, cena por cena.\n\nFaz parte do Bando: se inscreva e ative o sininho para o próximo mundo.\n\nQual personagem você quer ver de novo num próximo filme? Conta aqui nos comentários 👇\n\n#OCaçadorDaCoroa #FilmeCompleto #FilmeComIA",
       "channelId": "UCnwf8TU3iH3k73TZ2ftdQRw",
       "channelTitle": "Igor Piacini Tv",
       "thumbnail": "https://i.ytimg.com/vi/d0cjBOAs8bM/hqdefault.jpg",
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1532,7 +1532,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:19.116Z",
       "lastSeenAt": "2026-12-07T06:00:19.116Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1586,11 +1586,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-09T09:27:23.360Z",
       "lastSeenAt": "2026-12-09T09:27:23.360Z",
-      "lastVerifiedAt": "2026-12-11T13:31:55.129Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
+      "unavailableAt": "2026-12-20T03:31:18.415Z"
     },
     {
       "videoId": "Dzn6Y5EtVE8",
@@ -1681,11 +1681,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-11T13:31:55.129Z",
       "lastSeenAt": "2026-12-11T13:31:55.129Z",
-      "lastVerifiedAt": "2026-12-12T13:34:08.606Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
+      "unavailableAt": "2026-12-20T03:31:18.415Z"
     },
     {
       "videoId": "zuf1byo79jg",
@@ -1722,7 +1722,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:08.606Z",
       "lastSeenAt": "2026-12-12T13:34:08.606Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1741,7 +1741,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:59.244Z",
       "lastSeenAt": "2026-12-13T11:30:59.244Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1798,7 +1798,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1818,7 +1818,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:06.098Z",
       "lastSeenAt": "2026-12-16T10:56:06.098Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1837,7 +1837,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1856,7 +1856,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1875,7 +1875,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1894,7 +1894,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     },
     {
@@ -1951,7 +1951,64 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:18.838Z",
       "lastSeenAt": "2026-12-19T03:45:18.838Z",
-      "lastVerifiedAt": "2026-12-19T03:45:18.838Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "TYD2bbprXLY",
+      "url": "https://www.youtube.com/watch?v=TYD2bbprXLY",
+      "title": "7 Enfermeiras Desistiram Do Milionário Cego. Ela Ficou... | FILME COMPLETO",
+      "description": "Sete enfermeiras passaram por aquela mansão em Petrópolis. Nenhuma aguentou dois meses.\n\nHenrique Vasconcelos perdeu a visão num acidente e se trancou no escuro, com raiva de tudo e de todos. Clara, uma enfermeira do interior que precisa pagar a cirurgia do coração da mãe, aceita o emprego que ninguém quis. Ela não tem medo dos gritos dele. Mas começa a desconfiar do colírio que o médico manda pingar todo dia.\n\nUm piano coberto de poeira, um frasco sem rótulo, uma noiva que conta os dias até a assinatura. E uma enfermeira que foi expulsa na chuva, mas não desistiu dele.\n\n⏱️ Capítulos:\n00:00 Sete enfermeiras em dois meses\n01:14 A oitava enfermeira\n05:12 As regras da mansão\n08:58 O primeiro sorriso no escuro\n13:22 O frasco trocado\n17:39 A armadilha na chuva\n22:07 O que ela fez antes de partir\n26:57 O dia da assinatura\n31:02 Quando ele voltou a enxergar\n\n🎬 Filme completo dublado em português. História de ficção, com personagens e cenas criados com inteligência artificial.\n\nSe essa história tocou seu coração, deixe seu like, se inscreva no canal e conte nos comentários: você teria ficado no lugar da Clara?\n\n#filmecompleto #historiasemocionantes #milionário #enfermeira #filmedublado #elaficou",
+      "channelId": "UCueZxxljIzbU2yBDusJJpJw",
+      "channelTitle": "Ela Ficou - Filmes",
+      "thumbnail": "https://i.ytimg.com/vi/TYD2bbprXLY/hqdefault.jpg",
+      "publishedAt": "2026-12-19T16:58:58Z",
+      "durationSeconds": 2107,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:18.415Z",
+      "lastSeenAt": "2026-12-20T03:31:18.415Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "XmTkzvEd3hA",
+      "url": "https://www.youtube.com/watch?v=XmTkzvEd3hA",
+      "title": "Super Tornado Bravo | Desastre Filme Completo Dublado",
+      "description": "🎬 **FILME DE DESASTRE E AÇÃO COMPLETO E DUBLADO!**\n\nNo coração do Reino Unido, um perigoso experimento sai totalmente do controle! Marcus Boyd consegue liberar terríveis tornados gerados por inteligência artificial, espalhando caos e destruição por toda parte! Desesperados para deter a catástrofe, os caçadores de tornados Brendan e sua esposa Maria embarcam em uma perigosa missão, levando junto o irmão relutante, Cody! Ao mesmo tempo, mercenários que foram contratados para roubar a tecnologia enfrentam um pesadelo muito maior do que imaginavam! 🌪️\n\nMuita adrenalina, destruição e tensão do começo ao fim! 😎",
+      "channelId": "UCN7YBH05u6BGMLvL-UXs62A",
+      "channelTitle": "Danzera Filmes",
+      "thumbnail": "https://i.ytimg.com/vi/XmTkzvEd3hA/hqdefault.jpg",
+      "publishedAt": "2026-12-19T12:10:05Z",
+      "durationSeconds": 4543,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:18.415Z",
+      "lastSeenAt": "2026-12-20T03:31:18.415Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "eUz_AVsv3zU",
+      "url": "https://www.youtube.com/watch?v=eUz_AVsv3zU",
+      "title": "Transmutators: a última batalha da humanidade | Filme de Ação Completo Dublado | Ficção científica",
+      "description": "Filipinas, um mundo arrasado por uma invasão alienígena. Os Locus dominaram o planeta, esgotaram os recursos e espalham mutantes que caçam humanos sem piedade. Isolada, a pequena comunidade de Paraíso resiste graças a Cristos, seu comandante militar, que perdeu a esposa e a filha na guerra. Ao resgatar Bianca e sua irmãzinha de uma patrulha mutante, ele desperta a fúria do líder inimigo. Traído por alguém de dentro da comunidade, Cristos é capturado e recebe uma injeção de sangue alienígena, uma sentença de agonia lenta. Mas o veneno que deveria destruí-lo pode se tornar sua maior força. Enquanto isso, Ângelo e seus amigos escondem um trunfo construído com sucata: um exército de robôs de combate. Quando Cristos descobre o verdadeiro motivo da invasão, ele decide levar a guerra até o coração da colmeia inimiga, onde ninguém tem garantia de voltar.\n\n► Atores\nRamon 'Bong' Revilla Jr., Dingdong Dantes, Jennylyn Mercado, Michelle Madrigal, Paolo Contis, Benjie Paras, Roi Vinzon, Bobby Andrews, Mylene Dizon, Adrian Alandy\n\n► Direção\nMark A. Reyes\n\n⚠️ Inscreva-se no nosso canal !\n\nQuer ver mais filmes de outros gêneros?\n@CineFilmescompletosemportugues\n\n#filmecompleto #filmedublado #filmedeação \n\nCOPYRIGHT / IMPORTANTE: Todos os direitos reservados! Todos os filmes publicados nesta rede estão sob licença legal de diversos detentores de direitos autorais e distribuidores. Se você tiver alguma dúvida, envie um e-mail para legal@zylo.net.",
+      "channelId": "UCso5ie1c26qmiDozypGLv8A",
+      "channelTitle": "Ação Máxima - Filmes Completos Dublados",
+      "thumbnail": "https://i.ytimg.com/vi/eUz_AVsv3zU/hqdefault.jpg",
+      "publishedAt": "2026-12-15T22:00:23Z",
+      "durationSeconds": 5134,
+      "matchedKeywords": [
+        "filme de robô completo português"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:18.415Z",
+      "lastSeenAt": "2026-12-20T03:31:18.415Z",
+      "lastVerifiedAt": "2026-12-20T03:31:18.415Z",
       "unavailableAt": null
     }
   ]

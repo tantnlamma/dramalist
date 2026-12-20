@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:45:14.034Z",
+  "generatedAt": "2026-12-20T03:31:13.517Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -706,7 +706,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1092,7 +1092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-12T13:34:03.980Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2320,7 +2320,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2435,7 +2435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2532,7 +2532,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:24.254Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2589,7 +2589,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2646,7 +2646,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2742,7 +2742,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-18T03:50:11.972Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2761,7 +2761,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2780,7 +2780,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2799,7 +2799,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2818,7 +2818,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     },
     {
@@ -2856,7 +2856,64 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "MZuPcpARxWg",
+      "url": "https://www.youtube.com/watch?v=MZuPcpARxWg",
+      "title": "HISTORIA DE PUERTO RICO 🇵🇷 Película Completa Parte 1 | Versión Mejorada",
+      "description": "🇵🇷 La historia de Puerto Rico como nunca la habías visto: desde los primeros habitantes de la isla hasta los ataques que pusieron a prueba a San Juan. Película completa, Parte 1, en una nueva versión mejorada.\n\n¿Conoces realmente la historia de Puerto Rico? En esta película recorremos los acontecimientos, personajes y momentos que marcaron el destino del pueblo puertorriqueño. Empezamos con los primeros pobladores de Borikén y la llegada de los españoles, vemos nacer la ciudad de San Juan y llegamos hasta las grandes batallas que se libraron frente a sus murallas. Esta nueva versión trae una edición renovada para disfrutar y aprender mejor nuestra historia.\n\n📜 En esta película verás:\n- Los primeros habitantes de Puerto Rico.\n- La llegada de los españoles.\n- El nacimiento de San Juan en 1521.\n- El ataque de Francis Drake a San Juan en 1595.\n- El ataque de Abercromby en 1797.\n- Otros acontecimientos políticos e históricos de Puerto Rico.\n\nUna producción para aprender, recordar y valorar nuestras raíces, nuestra cultura y nuestra identidad puertorriqueña.\n\n❤️ Si amas a Puerto Rico, comparte esta película con tu familia y amigos.\n👍 Dale ME GUSTA.\n🔔 SUSCRÍBETE al canal para no perderte la Parte 2.\n💬 COMENTA qué parte de la historia de Puerto Rico te gustaría conocer más.\n\n🎨 Algunas imágenes y escenas de esta película se crearon con inteligencia artificial para recrear e ilustrar los hechos históricos.\n\n🇵🇷 ¡Que nunca olvidemos de dónde venimos!\n\n#HistoriaDePuertoRico #PuertoRico #Boricua",
+      "channelId": "UCgcXhqbYZ1zVC8hRX88AAkQ",
+      "channelTitle": "Historia de Puerto Rico",
+      "thumbnail": "https://i.ytimg.com/vi/MZuPcpARxWg/hqdefault.jpg",
+      "publishedAt": "2026-12-19T23:48:24Z",
+      "durationSeconds": 1858,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:13.517Z",
+      "lastSeenAt": "2026-12-20T03:31:13.517Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "PJKstvSE7RI",
+      "url": "https://www.youtube.com/watch?v=PJKstvSE7RI",
+      "title": "Sin Pituto · Película 1: El precio de un sueño | Película Completa (Chile)",
+      "description": "Matías tiene 20 años, vive en Rahue Alto (Osorno) y estudia mecánica en el Instituto Técnico Austral (ITA) mientras trabaja de noche en la bodega de SurCarga. Quiere sacar adelante a su madre Rosa y ganarse un futuro en el norte, sin contactos ni pituto, solo a punta de esfuerzo.\n\n🎬 Primera entrega de la trilogía cinematográfica «Sin Pituto», producida para Bitácora de Faena.\n📺 Lista de reproducción: Sin Pituto\n\nCAPÍTULOS\n00:00 Introducción\n00:04 Acto I — Rahue Alto y el sueño de salir adelante\n11:18 Acto II — La bodega de noche y el taller de día\n25:37 Acto III — El examen final y la titulación\n37:15 Cierre y créditos\n\n⚠️ Aviso de transparencia: Contenido generado con inteligencia artificial (imágenes, voces y música incidental creadas con herramientas de IA).\n\n#SinPituto #BitácoraDeFaena #CineChileno #PelículaCompleta #PelículaIA #Osorno #Faena",
+      "channelId": "UC0LD3hsKUDqRSkfDBPkJqmA",
+      "channelTitle": "Bitácora de Faena",
+      "thumbnail": "https://i.ytimg.com/vi/PJKstvSE7RI/hqdefault.jpg",
+      "publishedAt": "2026-12-19T21:00:36Z",
+      "durationSeconds": 2243,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:13.517Z",
+      "lastSeenAt": "2026-12-20T03:31:13.517Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "re2VBIleRWc",
+      "url": "https://www.youtube.com/watch?v=re2VBIleRWc",
+      "title": "Elías (2026) El Profeta del Fuego | Película Bíblica Completa 4K",
+      "description": "En plena fiesta de Baal, en Samaria, un hombre con un manto de pelo camina contra la multitud y se planta delante del rey Acab: «Desde hoy el cielo se cierra. No caerá una gota sobre Israel hasta que yo lo diga». La reina Jezabel ordena atraparlo. Tres años después, la tierra está rajada, los caballos del rey se mueren de hambre… y Elías vuelve, solo, a desafiar a cuatrocientos cincuenta profetas en el monte Carmelo.\n\n🙏 1 Reyes 16 – 22 · 2 Reyes 1 – 2 \"Entonces cayó fuego de Jehová, el cual consumió el holocausto, y la leña, y las piedras, y el polvo, y aun lamió las aguas que estaban en la reguera. — 1 Reyes 18:38\"\n\nEsta película bíblica completa cuenta la vida del profeta Elías, desde el día en que anuncia la sequía hasta el carro de fuego. Lo vemos escondido junto al arroyo de Querit, donde los cuervos le llevan pan y carne; en Sarepta, en la casa de una viuda a la que solo le queda un puñado de harina, y junto al hijo de ella, que vuelve a respirar. Mientras Jezabel persigue a los profetas, Abdías, el mayordomo del rey, esconde a cien en dos cuevas. En el Carmelo, los profetas de Baal gritan hasta el mediodía y nadie responde; Elías levanta el altar con doce piedras, lo empapa tres veces y ora, y el fuego baja del cielo. Después llegan la nubecita sobre el mar, la lluvia y la carrera delante del carro de Acab. Pero Jezabel jura matarlo, y el mismo hombre que vio caer el fuego huye al desierto y pide morir debajo de un arbusto. Un ángel lo alimenta, camina hasta el monte Horeb y allí, después del viento, del terremoto y del fuego, escucha un susurro. Siguen el llamado de Eliseo, las guerras contra Ben-adad de Siria, la viña de Nabot y las cartas de Jezabel, el profeta Micaías frente a cuatrocientos que dicen que sí, la última batalla de Acab en Ramot, el rey Ocozías y los capitanes que suben a buscar a Elías. Y al final, el Jordán que se abre, el carro y los caballos de fuego, el torbellino y un manto que cae del cielo. Una épica bíblica sobre la fe, el miedo y el Dios que todavía responde, dramatizada escena por escena a partir de los libros de los Reyes.\n\n🔔 Suscríbete — una nueva épica bíblica cada semana.\n\n🤖 Hecha con animación asistida por IA, escrita y dirigida a mano, fiel al texto bíblico.\n\n#Elías #PelículaBíblica #HistoriasDeLaBiblia",
+      "channelId": "UCSdazpRY2o9Y8hLfI99RCPA",
+      "channelTitle": "Historias de la biblia",
+      "thumbnail": "https://i.ytimg.com/vi/re2VBIleRWc/hqdefault.jpg",
+      "publishedAt": "2026-12-19T11:00:39Z",
+      "durationSeconds": 5970,
+      "matchedKeywords": [
+        "drama IA película completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:13.517Z",
+      "lastSeenAt": "2026-12-20T03:31:13.517Z",
+      "lastVerifiedAt": "2026-12-20T03:31:13.517Z",
       "unavailableAt": null
     }
   ]

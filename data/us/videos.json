@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:44:47.779Z",
+  "generatedAt": "2026-12-20T03:30:43.670Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -168,7 +168,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -362,7 +362,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -383,7 +383,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-14T12:16:45.929Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -403,7 +403,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-18T03:49:43.911Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -1200,7 +1200,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -1912,7 +1912,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -2198,7 +2198,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -2792,7 +2792,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:36.755Z",
       "lastSeenAt": "2026-10-27T03:33:36.755Z",
-      "lastVerifiedAt": "2026-12-18T03:49:43.911Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3117,7 +3117,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3156,7 +3156,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3232,7 +3232,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3348,7 +3348,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3387,7 +3387,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3407,7 +3407,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3677,7 +3677,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-18T03:49:43.911Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3734,7 +3734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -3813,7 +3813,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-12-18T03:49:43.911Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4098,7 +4098,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-18T03:49:43.911Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4231,7 +4231,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4328,7 +4328,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4404,7 +4404,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-12-18T03:49:43.911Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4442,7 +4442,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:31.325Z",
       "lastSeenAt": "2026-11-12T05:37:31.325Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4538,7 +4538,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4578,7 +4578,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4655,7 +4655,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4695,7 +4695,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -4753,7 +4753,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5057,7 +5057,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5115,7 +5115,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5192,7 +5192,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:07.358Z",
       "lastSeenAt": "2026-11-20T05:35:07.358Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5230,7 +5230,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5289,7 +5289,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5329,7 +5329,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:09.624Z",
       "lastSeenAt": "2026-11-22T04:54:09.624Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5411,8 +5411,8 @@
     {
       "videoId": "QuPkngYy-pU",
       "url": "https://www.youtube.com/watch?v=QuPkngYy-pU",
-      "title": "जन्म से समाधि तक, गोगाजी महाराज के जीवन का वो रहस्य -Full Story | Jaharveer Goga Ji History in Hindi",
-      "description": "जन्म से समाधि तक, गोगाजी महाराज के जीवन का वो रहस्य - Full Story | Jaharveer Goga Ji History in Hindi\n\nजय गोगाजी महाराज! 🙏\nआप सभी भक्तों की भारी मांग पर 'StoryPawan X' लेकर आया है जाहरवीर गोगाजी महाराज की जन्म से लेकर समाधि तक की संपूर्ण अमर गाथा (Full Movie)।\nइस 3 घंटे के महा-एपिसोड में देखिए गोगाजी का असली इतिहास, उनका विवाह, महमूद गजनवी के साथ ऐतिहासिक युद्ध और धरती में समाने का पूरा रहस्य।\nअगर आपको यह कथा पसंद आए, तो वीडियो को लाइक करें और अपने परिवार के साथ शेयर ज़रूर करें। चैनल को सब्सक्राइब करना न भूलें!\n\n\n#Gogaji #JaharveerGogaji #GogajiKatha #StoryPawanX #FullMovie\n\n\n⚠️ **Disclaimer (अस्वीकरण):**\nयह वीडियो केवल धार्मिक, सांस्कृतिक और शैक्षिक (भक्ति एवं लोककथा) उद्देश्य से बनाया गया है। इसमें प्रस्तुत की गई कथा लोक मान्यताओं और पारंपरिक गाथाओं पर आधारित है। इस वीडियो के दृश्य (Visuals) और एनिमेशन आधुनिक AI (Artificial Intelligence) तकनीक की सहायता से केवल कल्पनात्मक रूप में तैयार किए गए हैं, जिनका उद्देश्य किसी भी व्यक्ति, समुदाय या धार्मिक भावनाओं को ठेस पहुँचाना नहीं है।",
+      "title": "गोगाजी महाराज का अनसुना रहस्य | जन्म से समाधि तक संपूर्ण कथा | Jaharveer Goga Ji",
+      "description": "गोगाजी महाराज का अनसुना रहस्य | जन्म से समाधि तक संपूर्ण कथा | Jaharveer Goga Ji\n\n​जय जाहरवीर गोगाजी महाराज! 🙏\nstorypawan x पर आपका स्वागत है।\n​इस संपूर्ण कथा (Full Story) में जानिए लोकदेवता श्री जाहरवीर गोगाजी महाराज के दिव्य जीवन, चमत्कारों और वीरता की पूरी कहानी—उनके जन्म से लेकर जीवित समाधि लेने तक का हर अनसुना रहस्य।\n​इस वीडियो में आप देखेंगे:\n• गुरु गोरखनाथ जी के आशीर्वाद से गोगाजी महाराज का दिव्य जन्म\n• सर्पों के देवता और 'जाहरवीर' कहलाने के पीछे की अद्भुत कथा\n• माता केलमदे के साथ उनका विवाह और जीवन के प्रमुख प्रसंग\n• महमूद गजनवी के साथ हुआ ऐतिहासिक और भीषण युद्ध\n• गोगामेड़ी में गोगाजी महाराज की जीवित समाधि का रहस्य\n​अगर आपको यह भक्ति और इतिहास से जुड़ी संपूर्ण कथा पसंद आई हो, तो वीडियो को Like करें, अपने परिवार और दोस्तों के साथ Share करें और कमेंट में \"जय गोगाजी महाराज\" ज़रूर लिखें। ऐसे ही और पौराणिक व ऐतिहासिक कथाओं के लिए storypawan x को Subscribe ज़रूर करें।\n​Disclaimer:\nयह वीडियो लोक मान्यताओं, पारंपरिक कथाओं और ऐतिहासिक जनश्रुतियों पर आधारित है। इसमें दिखाए गए दृश्य (Visuals) कहानी को बेहतर ढंग से प्रस्तुत करने के लिए AI की मदद से बनाए गए हैं। हमारा उद्देश्य किसी की धार्मिक भावनाओं को ठेस पहुँचाना नहीं, बल्कि भारतीय लोक संस्कृति और महापुरुषों की गाथा को सभी तक पहुँचाना है।\n​#GogaJiMaharaj #JaharveerGogaJi #GogaJiKiKatha #GogaMedi #HindiKatha #FullStory #BhaktiStory #LokDevta #storypawanx",
       "channelId": "UCI_whUcCUf-AYVZzX2kgfJg",
       "channelTitle": "StoryPawan X",
       "thumbnail": "https://i.ytimg.com/vi/QuPkngYy-pU/hqdefault.jpg",
@@ -5709,7 +5709,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5785,7 +5785,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5804,7 +5804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-06T05:39:22.497Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -5976,7 +5976,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6033,7 +6033,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6053,7 +6053,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6189,7 +6189,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:40.498Z",
       "lastSeenAt": "2026-12-03T23:34:40.498Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6228,7 +6228,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6247,7 +6247,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6361,7 +6361,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T05:59:50.426Z",
       "lastSeenAt": "2026-12-07T05:59:50.426Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6400,7 +6400,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6457,7 +6457,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6514,7 +6514,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6571,7 +6571,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6647,7 +6647,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6666,7 +6666,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6718,12 +6718,13 @@
       "publishedAt": "2026-12-07T20:00:34Z",
       "durationSeconds": 4654,
       "matchedKeywords": [
-        "AI science fiction drama full movie"
+        "AI science fiction drama full movie",
+        "artificial intelligence full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:45.929Z",
       "lastSeenAt": "2026-12-14T12:16:45.929Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6742,7 +6743,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:08:55.863Z",
       "lastSeenAt": "2026-12-15T18:08:55.863Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6780,7 +6781,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:08:55.863Z",
       "lastSeenAt": "2026-12-15T18:08:55.863Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6818,7 +6819,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:35.192Z",
       "lastSeenAt": "2026-12-16T10:55:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6837,7 +6838,7 @@
       "status": "available",
       "discoveredAt": "2026-12-17T04:32:33.665Z",
       "lastSeenAt": "2026-12-17T04:32:33.665Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6875,7 +6876,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:43.911Z",
       "lastSeenAt": "2026-12-18T03:49:43.911Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     },
     {
@@ -6913,7 +6914,45 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:44:47.779Z",
       "lastSeenAt": "2026-12-19T03:44:47.779Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "yscKLrSfigE",
+      "url": "https://www.youtube.com/watch?v=yscKLrSfigE",
+      "title": "ഗൂഗിളിൽ ഇല്ലാത്ത ഒരിടം | Malayalam Full Movie | A Place Not on Google | AI Film",
+      "description": "**ഗൂഗിളിൽ ഇല്ലാത്ത ഒരിടം | A Place Not on Google**\n\n**ഭൂപടത്തിൽ ഇല്ല മനസ്സിൽ ഉണ്ട്.**\n\nതിയേറ്ററുകളിൽ അപ്രഖ്യാപിത വിലക്ക് നേരിട്ട സിനിമ ഇതാ നിങ്ങളുടെ മുമ്പിൽ.\n\nആറുമാസത്തെ നിരന്തരമായ പരിശ്രമത്തിനൊടുവിൽ കൃത്രിമബുദ്ധിയുടെ അനന്തസാധ്യതകൾ പ്രയോജനപ്പെടുത്തി ഒരുക്കിയ മലയാള ചലച്ചിത്രം.\n\nസിനിമ കാണാനുള്ള അവസരം ഇനി നേരിട്ട് പ്രേക്ഷകരിലേക്ക് എത്തിക്കുകയാണ്. ഈ സിനിമയുടെ വിജയപരാജയങ്ങൾ തീരുമാനിക്കേണ്ടത് നിങ്ങളാണ്.\n\n**സിനിമ സൗജന്യമായി കാണാം. പ്രതിഫലം നിങ്ങൾക്ക് തീരുമാനിക്കാം.**\n\nസിനിമ കണ്ടതിനുശേഷം ഒന്നുമുതൽ അഞ്ചുവരെ മാർക്ക് നൽകുക. നിങ്ങൾ നൽകിയ മാർക്കിന് തുല്യമായ തുക, താൽപര്യമുണ്ടെങ്കിൽ, താഴെ കാണുന്ന നമ്പറിലേക്ക് അയയ്ക്കാം.\n\n⭐ 1 മാർക്ക് — ₹1\n⭐⭐ 2 മാർക്ക് — ₹2\n⭐⭐⭐ 3 മാർക്ക് — ₹3\n⭐⭐⭐⭐ 4 മാർക്ക് — ₹4\n⭐⭐⭐⭐⭐ 5 മാർക്ക് — ₹5\n\n**Google Pay / PhonePe / Paytm / BHIM**\n**94477 79799**\n\nപണം നൽകുന്നത് പൂർണമായും നിങ്ങളുടെ ഇഷ്ടമാണ്.\n\nസിനിമ ഇഷ്ടപ്പെട്ടാൽ മറ്റുള്ളവരിലേക്ക് എത്തിക്കുക. നിങ്ങളുടെ അഭിപ്രായങ്ങൾ കമന്റായി രേഖപ്പെടുത്തുക. ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യുക.\n\n**A PLACE NOT ON GOOGLE**\n\nNot in Map, But in Mind.\n\nAn ambitious Malayalam AI-generated feature film exploring the creative possibilities of artificial intelligence in cinema.\n\nWatch the entire movie for free, rate it from 1 to 5, and voluntarily contribute an equivalent amount in rupees if you wish.\n\n**Written & Directed by:** Shane Sadanand\n**Editor:** Siju Gopinath\n**Production:** Maverick AI Studios\n**Language:** Malayalam\n**CBFC Certification:** UA 13+\n\nCreated using artificial intelligence tools, including Google Gemini, Google Flow and ChatGPT.\n\n© 2026 Maverick AI Studios. All rights reserved. Unauthorized copying, re-uploading and distribution are prohibited.\n\n#ഗൂഗിളിൽഇല്ലാത്തഒരിടം #MalayalamFullMovie #AIFilm #MalayalamCinema #APlaceNotOnGoogle #MaverickAIStudios #ShaneSadanand #AICinema #MalayalamMovie #GoogleGemini #ChatGPT",
+      "channelId": "UCSduuxGUz6Kz4JtW1Pk8Hsw",
+      "channelTitle": "Maverick AI Studios",
+      "thumbnail": "https://i.ytimg.com/vi/yscKLrSfigE/hqdefault.jpg",
+      "publishedAt": "2026-12-20T00:27:17Z",
+      "durationSeconds": 7068,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:43.670Z",
+      "lastSeenAt": "2026-12-20T03:30:43.670Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zzXapcicqcA",
+      "url": "https://www.youtube.com/watch?v=zzXapcicqcA",
+      "title": "They Reached a New Earth. They Awakened a Civilization of Machines | NEW EDEN | Full Sci-Fi Movie",
+      "description": "An alien civilization wants her alive. The truth about her could change humanity’s future.\n\nForty thousand colonists cross the stars searching for a new Earth. They reach Vael—a breathtaking alien planet of turquoise oceans, floating mountains and towering waterfalls. But this paradise is already home to living machines and the remains of an ancient civilization.\n\nFor Saino, the expedition becomes something far more personal. Hunted by mechanical warriors, she discovers a connection to the planet’s technology that she cannot explain. Why do its enemies need her alive? And what did humanity’s missing first expedition uncover thirty years ago?\n\nAs Commander Devran and his crew struggle to survive, an android’s loyalty, a mysterious guardian and a betrayal from within threaten to change everything they believe about humanity.\n\nNEW EDEN is a complete, hour-long science-fiction movie in English—an original space adventure about first contact, alien civilizations, artificial intelligence and the search for a new home.\n\nExplore a world of ancient alien technology, living spacecraft and hidden secrets in a cinematic sci-fi story about survival, identity and the family we choose.\n\n🎬 The complete story in one film.\n🌌 Genre: Science Fiction · Space Adventure · Mystery · Survival\n🔊 Language: English\n🎥 Presented by: The Erebus Protocol\n\nWould you trust the machines - or the humans who sent you there? Share your thoughts in the comments.\n\nSubscribe to The Erebus Protocol for more original sci-fi films and alien-world adventures.\n\nCreated using AI-generated visuals and synthetic voices. All characters and events are fictional.\n\n#NewEden #SciFiMovie #FullMovie #ScienceFiction #AIFilm",
+      "channelId": "UCEND2g1HiEF7VfVUe_GI_vA",
+      "channelTitle": "The Erebus Protocol",
+      "thumbnail": "https://i.ytimg.com/vi/zzXapcicqcA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:15:07Z",
+      "durationSeconds": 4001,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:43.670Z",
+      "lastSeenAt": "2026-12-20T03:30:43.670Z",
+      "lastVerifiedAt": "2026-12-20T03:30:43.670Z",
       "unavailableAt": null
     }
   ]

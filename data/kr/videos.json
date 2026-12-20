@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:45:01.328Z",
+  "generatedAt": "2026-12-20T03:30:59.607Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -35,7 +35,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -75,7 +75,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -174,7 +174,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -215,7 +215,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -726,7 +726,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -747,7 +747,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -925,7 +925,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1004,7 +1004,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:42.142Z",
       "lastSeenAt": "2026-10-18T02:52:42.142Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1025,7 +1025,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:38.001Z",
       "lastSeenAt": "2026-10-19T03:05:38.001Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1084,7 +1084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:38.965Z",
       "lastSeenAt": "2026-10-20T03:14:38.965Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1105,7 +1105,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1241,7 +1241,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1280,7 +1280,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1358,7 +1358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1379,7 +1379,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -1941,7 +1941,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2248,7 +2248,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:41.401Z",
       "lastSeenAt": "2026-11-02T04:12:41.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2344,7 +2344,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:32.997Z",
       "lastSeenAt": "2026-11-03T05:11:32.997Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2518,7 +2518,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:37.936Z",
       "lastSeenAt": "2026-11-06T04:56:37.936Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2558,7 +2558,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:58.544Z",
       "lastSeenAt": "2026-11-07T04:28:58.544Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2579,7 +2579,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:35.612Z",
       "lastSeenAt": "2026-11-08T04:14:35.612Z",
-      "lastVerifiedAt": "2026-12-18T03:49:58.404Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2671,19 +2671,20 @@
       "publishedAt": "2026-11-07T09:00:21Z",
       "durationSeconds": 2763,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:57.045Z",
       "lastSeenAt": "2026-11-09T04:28:57.045Z",
-      "lastVerifiedAt": "2026-12-12T13:33:52.404Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
       "videoId": "qfExDdMumy4",
       "url": "https://www.youtube.com/watch?v=qfExDdMumy4",
       "title": "전직 조폭 미용실 역대급 손님들과 참교육 몰아보기 [가위의 신]1~4화",
-      "description": "전직 조폭 원장님의 대환장 시장 미용실 생존기 ✂️ 칼 대신 가위를 잡은 냉혈한 전직 조폭, 알고 보니 속은 누구보다 따뜻하다?! 예측불가 병맛 웃음부터 가슴 찡한 감동까지, [가위의 신] 전편 몰아보기로 한 번에 즐겨보세요!\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n📌 [에피소드 타임라인]\n00:01 [하이라이트]\n\n00:40 [1화] 개업 떡 돌리다 욕먹은 사연 👉 1화 다시보기: https://youtu.be/By89XPRPvlA?si=ozIOI0CJV4omaEYl\n\n06:43 [2화] 떡집 할매 20대 회춘 컷 대작전 👉 2화 다시보기: https://youtu.be/3cnx_ODBvEE?si=_CZ9QE1vxnGj4vcp\n\n15:29 [3화] 일진 참교육과 조폭들의 칼군무 재롱잔치 👉 3화 다시보기: https://youtu.be/v5aK74nyN6Q?si=_y3TEHeODyDmKk48\n\n27:43 [4화] 할로윈 살인마 오해 소동 👉 4화 다시보기: https://youtu.be/lDu_GXPv6wI?si=-7F04q6Sx86xPv2d\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n채널의 든든한 동반자가 되어주세요! 구독 🚀과 좋아요로 힘을 보태주세요 🔥\n\n#ai #ai드라마 #몰아보기 #가위의신 #병맛 #감동 #사이다 #참교육",
+      "description": "전직 조폭 원장님의 대환장 시장 미용실 생존기 ✂️ 칼 대신 가위를 잡은 냉혈한 전직 조폭, 알고 보니 속은 누구보다 따뜻하다?! 예측불가 병맛 웃음부터 가슴 찡한 감동까지, [가위의 신] 전편 몰아보기로 한 번에 즐겨보세요!\n\n💡[5화] 전직 조폭도 경악한 동네 철물점 할배의 정체는? 👉5화 보러가기 : https://youtu.be/Fii7IwqZdOk\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n📌 [에피소드 타임라인]\n00:01 [하이라이트]\n\n00:40 [1화] 개업 떡 돌리다 욕먹은 사연 👉 1화 다시보기: https://youtu.be/By89XPRPvlA?si=ozIOI0CJV4omaEYl\n\n06:43 [2화] 떡집 할매 20대 회춘 컷 대작전 👉 2화 다시보기: https://youtu.be/3cnx_ODBvEE?si=_CZ9QE1vxnGj4vcp\n\n15:29 [3화] 일진 참교육과 조폭들의 칼군무 재롱잔치 👉 3화 다시보기: https://youtu.be/v5aK74nyN6Q?si=_y3TEHeODyDmKk48\n\n27:43 [4화] 할로윈 살인마 오해 소동 👉 4화 다시보기: https://youtu.be/lDu_GXPv6wI?si=-7F04q6Sx86xPv2d\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n채널의 든든한 동반자가 되어주세요! 구독 🚀과 좋아요로 힘을 보태주세요 🔥\n\n#ai #ai드라마 #몰아보기 #가위의신 #병맛 #감동 #사이다 #참교육",
       "channelId": "UCB-P4lqLfS8lGh9MR8Yrz2Q",
       "channelTitle": "AI 쏘스",
       "thumbnail": "https://i.ytimg.com/vi/qfExDdMumy4/hqdefault.jpg",
@@ -2869,7 +2870,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:31.096Z",
       "lastSeenAt": "2026-11-11T04:32:31.096Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -2987,7 +2988,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:43.565Z",
       "lastSeenAt": "2026-11-12T05:37:43.565Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -3256,7 +3257,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:25.965Z",
       "lastSeenAt": "2026-11-16T04:36:25.965Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -3528,7 +3529,7 @@
     {
       "videoId": "NOauu2Wi_lo",
       "url": "https://www.youtube.com/watch?v=NOauu2Wi_lo",
-      "title": "[몰아보기] 조선제일검 1-3화 | 떡집 건드린 놈들 참교육 | AI드라마",
+      "title": "[조선제일검 1-3화 몰아보기] | 떡집 건드린 놈들 참교육 3 연타 | AI드라마",
       "description": "달빛 아래 조선제일검 ― 「조선제일검, 떡집에 떨어지다」 1~3화 몰아보기\n\n사백 년 전 한양, 달빛 아래 조선제일검이라 불린 여검객 류설(월하검).\n스승의 배신으로 시간의 문을 넘어 눈을 떠 보니, 현대 서울 옥분 할머니의 떡집이었습니다.\n칼은 뽑지 않겠다고 약속한 그녀가 할머니와 시장을 지키는 법은… 빗자루, 떡메, 그리고 우산.\n\nEp01 빗자루 아씨 ― 할머니 떡집에 자릿세를 뜯으러 온 두팔 패거리\nEp02 떡메 아씨 ― 준호를 납치한 폭주족 열다섯\nEp03 우산 아씨 ― 반찬가게를 건드린 격투기 챔피언 출신 조폭 철곰\n\n▶ 4화 「신분증 없는 여자」는 11월 20일(금) 공개됩니다. 구독과 알림 설정을 해 두시면 가장 먼저 볼 수 있습니다.\n\n0:00 Ep01 빗자루 아씨 · 오늘의 홈런\n0:13 사백 년 전, 한양의 월하검\n1:08 사부의 배신, 그리고 시간의 문\n2:53 그리고 3년 후, 자릿세 받으러 온 두팔\n5:41 빗자루 아씨의 응징\n8:26 보복 예고, 그리고 붉은 끈\n9:05 Ep02 떡메 아씨 · 오늘의 홈런\n11:38 폭주족 열다섯, 떡집에 오다\n14:09 준호가 사라졌다\n16:10 떡메 아씨의 응징\n18:55 보복 예고, 그리고 사백 년 전의 기록\n19:21 Ep03 우산 아씨 · 오늘의 홈런\n21:02 격투기 챔피언 출신, 철곰\n22:07 첫 대결\n27:08 격투기를 배우다\n28:07 비 오는 밤의 재대결\n30:05 \"봤수다. 다 봤어.\"\n31:00 보복 예고\n31:17 4화 예고\n\n화별로 보기\n1화 ▶ https://youtu.be/vI2LT29cuFo\n2화 ▶ https://youtu.be/G7KoJqrkKKg\n3화 ▶ https://youtu.be/fh2UwKdFI38\n4화 ▶ https://youtu.be/VFZzDiR0Ixc\n\n※ 이 영상은 AI로 만든 창작 드라마입니다. 등장인물, 단체, 사건은 모두 허구이며 실제와 관련이 없습니다.\n※ This video is an AI-generated fictional drama.\n\n#조선제일검 #몰아보기 #AI드라마 #정주행 #참교육 #사이다 #달조검 #홈런드라마 #숏드라마 #드라마추천",
       "channelId": "UC2O5-fsLEzISsIkCu-C05Vw",
       "channelTitle": "홈런드라마",
@@ -3618,7 +3619,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-16T10:55:49.312Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -3696,7 +3697,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -3830,7 +3831,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:50.197Z",
       "lastSeenAt": "2026-11-21T05:28:50.197Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -4227,12 +4228,13 @@
       "publishedAt": "2026-11-19T10:00:35Z",
       "durationSeconds": 2588,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-11-25T06:50:40.743Z",
       "lastSeenAt": "2026-11-25T06:50:40.743Z",
-      "lastVerifiedAt": "2026-12-12T13:33:52.404Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -4386,7 +4388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:52.693Z",
       "lastSeenAt": "2026-11-28T06:07:52.693Z",
-      "lastVerifiedAt": "2026-12-18T03:49:58.404Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -4940,7 +4942,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -4961,7 +4963,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -4982,7 +4984,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5002,7 +5004,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5041,7 +5043,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5060,7 +5062,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5100,7 +5102,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5233,7 +5235,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:02.394Z",
       "lastSeenAt": "2026-12-07T06:00:02.394Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5254,7 +5256,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:02.394Z",
       "lastSeenAt": "2026-12-07T06:00:02.394Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5311,7 +5313,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:37.903Z",
       "lastSeenAt": "2026-12-08T09:41:37.903Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5387,7 +5389,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:09.553Z",
       "lastSeenAt": "2026-12-09T09:27:09.553Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5463,7 +5465,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:25.964Z",
       "lastSeenAt": "2026-12-10T12:49:25.964Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5482,7 +5484,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:25.964Z",
       "lastSeenAt": "2026-12-10T12:49:25.964Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5520,7 +5522,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:25.964Z",
       "lastSeenAt": "2026-12-10T12:49:25.964Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5539,7 +5541,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:25.964Z",
       "lastSeenAt": "2026-12-10T12:49:25.964Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5616,7 +5618,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:38.422Z",
       "lastSeenAt": "2026-12-11T13:31:38.422Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5673,7 +5675,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:38.422Z",
       "lastSeenAt": "2026-12-11T13:31:38.422Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5692,7 +5694,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:38.422Z",
       "lastSeenAt": "2026-12-11T13:31:38.422Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5711,7 +5713,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:38.422Z",
       "lastSeenAt": "2026-12-11T13:31:38.422Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5749,7 +5751,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:38.422Z",
       "lastSeenAt": "2026-12-11T13:31:38.422Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5807,7 +5809,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:52.404Z",
       "lastSeenAt": "2026-12-12T13:33:52.404Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5826,7 +5828,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:52.404Z",
       "lastSeenAt": "2026-12-12T13:33:52.404Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5845,7 +5847,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:52.404Z",
       "lastSeenAt": "2026-12-12T13:33:52.404Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5921,7 +5923,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:52.404Z",
       "lastSeenAt": "2026-12-12T13:33:52.404Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5978,7 +5980,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:37.401Z",
       "lastSeenAt": "2026-12-13T11:30:37.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -5997,7 +5999,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:37.401Z",
       "lastSeenAt": "2026-12-13T11:30:37.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6035,7 +6037,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:37.401Z",
       "lastSeenAt": "2026-12-13T11:30:37.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6054,7 +6056,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:37.401Z",
       "lastSeenAt": "2026-12-13T11:30:37.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6073,7 +6075,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:37.401Z",
       "lastSeenAt": "2026-12-13T11:30:37.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6130,7 +6132,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:59.929Z",
       "lastSeenAt": "2026-12-14T12:16:59.929Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6168,7 +6170,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:59.929Z",
       "lastSeenAt": "2026-12-14T12:16:59.929Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6245,7 +6247,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:11.335Z",
       "lastSeenAt": "2026-12-15T18:09:11.335Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6266,7 +6268,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:11.335Z",
       "lastSeenAt": "2026-12-15T18:09:11.335Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6304,7 +6306,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:11.335Z",
       "lastSeenAt": "2026-12-15T18:09:11.335Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6342,7 +6344,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:49.312Z",
       "lastSeenAt": "2026-12-16T10:55:49.312Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6361,7 +6363,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:49.312Z",
       "lastSeenAt": "2026-12-16T10:55:49.312Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6380,7 +6382,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:49.312Z",
       "lastSeenAt": "2026-12-16T10:55:49.312Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6399,13 +6401,13 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:49.312Z",
       "lastSeenAt": "2026-12-16T10:55:49.312Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
       "videoId": "pwrEJL23fbw",
       "url": "https://www.youtube.com/watch?v=pwrEJL23fbw",
-      "title": "BARIKA (Full Zimbabwean Ai Movie)",
+      "title": "BARIKA (Full Zimbabwean Ai Movie).",
       "description": "BARIKA (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -6424,7 +6426,7 @@
     {
       "videoId": "C5l3xIJ92rU",
       "url": "https://www.youtube.com/watch?v=C5l3xIJ92rU",
-      "title": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie).",
+      "title": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie)",
       "description": "MWANASIKANA WANGU (Full Zimbabwean Ai Movie)",
       "channelId": "UCFHYZWYdqB4dsuoBZfIYhNg",
       "channelTitle": "NEW TRENDING UPDATES",
@@ -6443,7 +6445,7 @@
     {
       "videoId": "fWSTMHfbfOQ",
       "url": "https://www.youtube.com/watch?v=fWSTMHfbfOQ",
-      "title": "《키스한 사이》모음집 | BL 드라마 | AI BDrama|",
+      "title": "《키스한 사이》1-27모음집 | BL 드라마 | AI BDrama|",
       "description": "#BL #AIBL #BLDrama #AIBLDrama #KoreanBL #BoysLove #BLSeries #AIDrama #BL드라마 #비엘 #비엘드라마 #한국BL #AI드라마 #웹드라마 #숏드라마 #KDrama #dreamina #dreaminapioneer #드리미나 #드리미나선구자 #dreaminacanvas Dreamina Seedance 2.6 is coming soon. 드리미나 Seedance 2.6, 곧 출시됩니다.",
       "channelId": "UCtVfCbr6g7p8dpqFjc_z18A",
       "channelTitle": "Dreamina-zifan",
@@ -6456,7 +6458,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:58.404Z",
       "lastSeenAt": "2026-12-18T03:49:58.404Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6494,7 +6496,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:58.404Z",
       "lastSeenAt": "2026-12-18T03:49:58.404Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6532,14 +6534,14 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
       "videoId": "C76fiv63XS4",
       "url": "https://www.youtube.com/watch?v=C76fiv63XS4",
       "title": "Dil Ki Zidd ❤️ |AI Complete Romantic Novel Drama Film Love Story| Urdu AI Drama Movie | SID AI WORLD",
-      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
+      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nImportant Note👇🏻\n\nPresenting the complete movie edition of our original Pakistani AI drama series, Dil Ki Zidd.\n\nThis feature-length edition brings all 15 episodes together in one continuous cinematic experience, with additional narration, a specially designed introduction, transitions and ending.\n\nStory, characters, dialogues and creative direction are original productions of SID AI WORLD.\n\nThank you for supporting our original AI drama productions. ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
       "channelId": "UCmWyqtXRYhHYwMmK0MI1dxg",
       "channelTitle": "Sid AI World",
       "thumbnail": "https://i.ytimg.com/vi/C76fiv63XS4/hqdefault.jpg",
@@ -6551,7 +6553,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6570,7 +6572,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6589,7 +6591,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6608,7 +6610,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6646,7 +6648,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6665,7 +6667,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6684,7 +6686,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6741,7 +6743,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6760,7 +6762,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6779,7 +6781,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6798,7 +6800,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6817,7 +6819,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     },
     {
@@ -6836,7 +6838,198 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-19T03:45:01.328Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "VnMwKYzpXF4",
+      "url": "https://www.youtube.com/watch?v=VnMwKYzpXF4",
+      "title": "별주부전 | AI 송스루 뮤지컬 애니메이션 풀버전 (44분) | BYEOLJUBUJEON (ENG SUB)",
+      "description": "한국 고전소설 「별주부전」을 재해석한 송스루 뮤지컬 애니메이션입니다.\n\n총 10곡의 뮤지컬 넘버로 이야기를 풀어내는 44분 28초의 작품입니다.\n\n🎵 뮤지컬 넘버 및 챕터 | Musical Numbers & Chapters\n\n00:00 오프닝 | Opening\n\n00:26 No.1 바다라, 바다라 태평성대\nBadara, Badara, Peaceful Reign\n\n04:10 막간극 1-2 | Interlude 1-2\n\n05:50 No.2 깊어지는 바다\nThe Deepening Sea\n\n10:22 막간극 2-3 | Interlude 2-3\n\n11:35 No.3 누가 갈 것인가\nWho Will Go?\n\n14:40 막간극 3-4 | Interlude 3-4\n\n15:35 No.4 물결 너머\nBeyond the Waves\n\n19:15 막간극 4-5 | Interlude 4-5\n\n19:48 No.5 이건 무엇인가\nWhat Is This?\n\n23:17 막간극 5-6 | Interlude 5-6\n\n23:52 No.6 반짝이는 길, 가라앉는 마음\nA Shimmering Path, A Sinking Heart\n\n26:23 막간극 6-7 | Interlude 6-7\n\n27:05 No.7 별주부가 해냈다\nByeoljubu Has Succeeded\n\n29:53 막간극 7-8 | Interlude 7-8\n\n30:04 No.8 한판의 사기극\nA Grand Deception\n\n33:16 막간극 8-9 | Interlude 8-9\n\n33:26 No.9 어리석은 자라야\nFoolish Turtle\n\n36:35 막간극 9-10 | Interlude 9-10\n\n36:48 No.10 바다, 다시는 가지 않으리\nThe Sea, Never Again\n\n40:55 스태프롤 & 후일담 | End Credits & Epilogue\n\n41:50 진엔딩 | True Ending\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎬 작품 정보\n\n작품명 | 별주부전\n형식 | 송스루 뮤지컬 애니메이션\n상영시간 | 44분 28초\n제작연도 | 2026년\n한국어 대사 및 노래 / 영어 자막\n\n🎬 제작\n\n기획 · 각색 · 각본 · 작사 · 연출 · 편집\n박혜림 (반달곰작가)\n\nAI 일러스트 | ChatGPT\n음악 프롬프트 | Gemini\n음악 생성 | Suno\n영상 효과 및 편집 | CapCut\n\n━━━━━━━━━━━━━━━━━━━━\n\nBYEOLJUBUJEON (별주부전)\nAI Sung-Through Musical Animation | 2026 | 44:28\n\nBased on the Korean classical tale Byeoljubujeon, this animated musical tells its story through ten musical numbers.\n\nCreated by Park Hye-rim\nStory · Screenplay · Lyrics · Direction · Editing\n\nAI Illustration | ChatGPT\nMusic Prompts | Gemini\nMusic | Suno\nVisual Effects & Editing | CapCut\n\nKorean Dialogue & Songs / English Subtitles\n\n━━━━━━━━━━━━━━━━━━━━\n\n#별주부전 #뮤지컬 #송스루뮤지컬 #AI애니메이션 #AI영화 #한국고전 #고전문학 #반달곰작업실 #AIMusical #AIAnimation #KoreanFolktale #Suno",
+      "channelId": "UCwvGDFqkNdqGwWIE4_M2-Fg",
+      "channelTitle": "반달곰 작업실",
+      "thumbnail": "https://i.ytimg.com/vi/VnMwKYzpXF4/hqdefault.jpg",
+      "publishedAt": "2026-12-19T23:11:56Z",
+      "durationSeconds": 2668,
+      "matchedKeywords": [
+        "AI 영화 풀버전",
+        "인공지능 영화 풀버전"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3mL2SEOJdOQ",
+      "url": "https://www.youtube.com/watch?v=3mL2SEOJdOQ",
+      "title": "AI영화 | 연이와 버들잎도령 | 삼 년째 겨울, 그가 사는 곳만 봄이었다 [판타지 로맨스 4K]",
+      "description": "“버들도령, 버들도령. 연이 왔소. 문 열어 주오.”\n\n삼 년째 봄이 오지 않는 버들골.\n섣달 눈밭으로 상추를 뜯으러 나선 연이는 꾀꼬리 울음소리를 따라갑니다.\n천년 버드나무 뿌리 아래, 돌문 하나를 열었더니 그 안은 봄이었습니다.\n\n“사흘이나 걸렸소.”\n“이틀이에요.”\n“기다린 쪽은 사흘이오.”\n\n연이가 올 때마다 웃을 일을 하나씩 만들어 주던 버들도령.\n어느 날, 문 여는 말을 엿들은 계모가 연이의 목소리를 흉내 냅니다.\n그날 골짜기는 불길에 휩싸이고, 도령의 숨이 멎습니다.\n\n입춘까지 보름.\n도령의 숨을 돌려줄 꽃 한 송이를 찾아 연이는 얼어붙은 강을 건너 동쪽 끝 바람섬으로 향합니다.\n\n━━━━━━━━━━━━━━━\n\n00:00 프롤로그 삼 년째 겨울\n02:15 제1막 한겨울 상추\n15:44 제2막 숨은 봄\n29:59 제3막 불\n42:14 제4막 동쪽으로\n54:44 제5막 바람섬\n1:05:58 제6막 입춘 전야\n1:15:13 제7막 무지개\n1:20:28 쿠키 영상 한여름의 동장군\n\n━━━━━━━━━━━━━━━\n\n등장인물\n· 연이 | 아침마다 개울의 얼음을 깨며 버드나무에 말을 거는 버들골 처녀\n· 버들도령 | 한겨울에 사흘간 봄을 데려온 벌로 골짜기에 갇힌 봄바람 신선\n· 금이 | 불길을 빠져나와 연이의 길잡이가 된 노란 꾀꼬리\n· 강씨 | 남편을 눈밭에서 잃은 뒤, 돌문 안에 봄이 숨어 있었음을 알게 된 연이의 계모\n· 복실 | 연이가 떠난 뒤 잠든 도령 곁을 지키는 의붓언니\n· 동장군 | 얼어붙은 고개에서 연이의 앞을 가로막는 겨울의 장수\n· 영등할미 | 동쪽 끝 바람섬에서 숨살이꽃을 돌보는 버들도령의 스승\n\n《연이와 버들잎도령》 BEODEUL · THE SPRING BENEATH THE SNOW\n81분 장편 영화 | 한국어 | 4K\n\n한국 전래동화 「연이와 버들잎 도령」을 바탕으로 AI 기술을 활용해 만든 판타지 로맨스 영화입니다.\n삼 년의 겨울과 버들도령의 사연, 동장군과 바람섬으로 이어지는 여정은 영화에 맞게 새로 지었습니다.\n화면에 한국어와 영어 자막이 함께 표시됩니다. 자막(CC) 메뉴에서 16개 트랙 중 하나를 선택할 수 있습니다.\n\n#연이와버들잎도령 #AI영화 #한국전래동화 #판타지로맨스 #AI단편극장 #BEODEUL",
+      "channelId": "UCXF8-h55_5y1IX0qfepvlYw",
+      "channelTitle": "AI단편극장",
+      "thumbnail": "https://i.ytimg.com/vi/3mL2SEOJdOQ/hqdefault.jpg",
+      "publishedAt": "2026-12-19T22:00:36Z",
+      "durationSeconds": 4859,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ZaRI8MZpyIY",
+      "url": "https://www.youtube.com/watch?v=ZaRI8MZpyIY",
+      "title": "오수의 개 | 주인을 구한 충견 이야기 (4K AI 장편영화)",
+      "description": "술에 취해 길가에서 잠든 주인에게 들불이 다가옵니다. 주인이 깨어나지 않자, 흰 개 바우는 냇물에 몸을 적셔 주인 둘레의 풀을 적시기 시작합니다.\n\n《오수의 개》는 전북 임실에 전해 내려오는 ‘오수의 의견(義犬)’ 설화를 바탕으로 만든 AI 장편영화입니다. 아버지가 남긴 흰 개 바우와 고향으로 돌아온 개인이 함께 보낸 한 해를 그렸습니다.\n\n한국어·영어 자막 | 4K | 1시간 28분 53초\n갓까치 × AI단편극장 × 설화시네마\n\n챕터\n00:00 오프닝\n03:45 저잣거리 추격, 짚신을 문 흰 개\n13:20 아버지의 집으로\n36:15 장마, 물살 속의 구조\n55:25 아버지의 서찰\n1:16:05 정월대보름, 귀갓길의 들불\n1:25:00 개 나무, 오수(獒樹)\n\nBased on a Korean folktale from Imsil, The Dog of Osu follows a loyal dog that refuses to leave its owner behind as a fire draws near. Korean and English subtitles are included.\n\n#오수의개 #한국설화 #AI영화",
+      "channelId": "UCPeEB71ZP0uVxubw6J2rfPA",
+      "channelTitle": "갓까치 Gat Kkachi",
+      "thumbnail": "https://i.ytimg.com/vi/ZaRI8MZpyIY/hqdefault.jpg",
+      "publishedAt": "2026-12-19T09:53:15Z",
+      "durationSeconds": 5333,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "b7WOEsmxVH0",
+      "url": "https://www.youtube.com/watch?v=b7WOEsmxVH0",
+      "title": "장군님 출근하십니다 16화 | 최후의 결전 (하)",
+      "description": "마침내 흉나라의 마지막 정예병까지 출격하고, 현무성은 함락 직전의 위기에 놓인다.\n\n성벽 위에서는 처절한 사투가 벌어지고, 도윤과 흉나라 장수의 치열한 일기토는 마침내 결판을 향해 치닫는다.\n\n그 순간, 강무진이 준비해 온 비밀 작전이 시작된다.\n\n“쏴라!!!”\n\n하늘을 가르는 불화살과 함께 순식간에 불바다로 변하는 전장.\n\n듣도 보도 못한 전술 앞에 흉나라 대군은 속수무책으로 무너지고, 승리를 확신했던 야율현은 충격에 빠진다.\n\n수만 대군을 상대로 펼쳐지는 강무진의 기상천외한 반격!\n\n과연 현무성의 운명은 어떻게 될 것인가?\n\n#장군님출근하십니다  #현무성 #AI드라마 #AI영화 #사극 #퓨전사극 #판타지사극 #타임슬립 #전쟁영화 #웹드라마 #전쟁액션\nAI로 제작한 판타지 드라마 채널, 씬나루입니다.\n\n현대와 과거, 현실과 판타지를 넘나드는 다양한 이야기를 영화처럼 선보입니다.\n\n구독과 좋아요는 다음 이야기를 만드는 데 큰 힘이 됩니다.\n\n※ 본 영상은 AI 기술을 활용하여 제작한 창작물입니다.\n※ 등장인물, 지명 및 사건은 모두 허구입니다.",
+      "channelId": "UC6UNd8oSXecuHtq2lBaFibQ",
+      "channelTitle": "씬나루 AI Studio",
+      "thumbnail": "https://i.ytimg.com/vi/b7WOEsmxVH0/hqdefault.jpg",
+      "publishedAt": "2026-12-19T08:14:21Z",
+      "durationSeconds": 1804,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Ys6hQW5Km_k",
+      "url": "https://www.youtube.com/watch?v=Ys6hQW5Km_k",
+      "title": "관계자 외 출입금지 | 시즌1 몰아보기 | AI BL 드라마",
+      "description": "서유현과 이현오, 단 한 번의 밤 이후 달라진 두 사람.\n《관계자 외 출입금지》 시즌 1 전편을 한 번에 몰아보세요.\n\n00:00 1화. 평범했던 하루\n10:03 2화. 실수\n19:05 3화. 없던 일\n27:32 4화. 제자리\n34:18 5화. 착각\n40:12 6화(최종화). 관계자 외 출입금지\n49:09 시즌 2 예고\n\n시즌 2는 2027년 1월 8일 (금) 공개됩니다.\n\n\non,결 스튜디오\n#관계자외출입금지 #BL드라마 #AI드라마 #BL #bldrama #aibl #온결스튜디오 #몰아보기",
+      "channelId": "UCIO4mMv5TeigWMr96XFCY5Q",
+      "channelTitle": "온결 스튜디오",
+      "thumbnail": "https://i.ytimg.com/vi/Ys6hQW5Km_k/hqdefault.jpg",
+      "publishedAt": "2026-12-19T05:19:43Z",
+      "durationSeconds": 3017,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "cK2t1sJfhMw",
+      "url": "https://www.youtube.com/watch?v=cK2t1sJfhMw",
+      "title": "[와우동 반응😂] 금태양은 휴식한다 반응모음 ③ - AI드라마",
+      "description": "AI입니다. 즐거운 설거지 되시길.\n나머지 와우동 분들은 이전 반응 영상이나, 아예 못 찾았습니다..\n\n와우동 반응 모음 TIMELINE\n0:00 - 18:41 문모모 님 반응 https://www.youtube.com/@momo_vlyz\n18:42 - 38:46 야구자 님 반응 https://www.sooplive.com/station/yaguja00\n38:47 - 57:30 진호 님 반응 https://www.youtube.com/@JinHoYT\n57:31 - 1:17:36 최또 님 반응 https://www.youtube.com/@CHOI_AGAIN\n\n왁타버스:\nhttps://www.youtube.com/c/welshcorgimessi/videos\n우왁굳의 게임방송:\nhttps://www.youtube.com/user/woowakgood",
+      "channelId": "UCIMgVrpjHZZHU-3gmzDLYFQ",
+      "channelTitle": "아랑개비",
+      "thumbnail": "https://i.ytimg.com/vi/cK2t1sJfhMw/hqdefault.jpg",
+      "publishedAt": "2026-12-19T03:39:14Z",
+      "durationSeconds": 4657,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "x41Op6smYOM",
+      "url": "https://www.youtube.com/watch?v=x41Op6smYOM",
+      "title": "[AI 웹드라마 몰아보기] 처가에서 하인 취급받던 데릴사위, 아내는 후배와 모텔로 | 데릴사위의 덫 1~2화 | 사이다 참교육",
+      "description": "[AI 웹드라마 몰아보기] 처가에서 하인 취급받던 데릴사위, 그런데 아내는 후배와 모텔로 들어갑니다.\n무시당하던 데릴사위의 반격을 그린 사이다 복수 웹드라마 〈데릴사위의 덫〉 1화 「처가살이」와 2화 「불륜」을 한 번에 이어 봅니다.\n\n\"자네가 이 집에서 사위 노릇을 한 번이라도 한 적이 있었나.\"\n\n아버지 가게에 걸린 삼억 빚 때문에 회사를 접고 처가에 들어간 데릴사위 강도윤.\n삼 년째 새벽마다 아침상을 차리지만 처가 식구들은 그를 일하는 사람 부르듯 부릅니다.\n아내 서연은 회사 후배 현우를 집에 들이고, 현우는 도윤의 방까지 차지합니다.\n거실에서도 쫓겨나 지하 창고로 내려간 도윤 앞에서, 장모는 현우를 \"우리 큰사위\"라고 부릅니다.\n결혼기념일 아침, 아내는 부산 출장이라며 현우와 떠나지만 차는 강릉으로 가고 있습니다.\n며칠 뒤 모텔 앞, 전화를 받은 아내는 말합니다. \"어디긴, 집이지.\"\n그럼 저 여자는 누구일까요?\n\n▶ 등장인물\n강도윤 : 청운로지스 회장의 데릴사위, 삼 년째 처가살이 중\n한서연 : 도윤의 아내, 청운로지스 상무\n차현우 : 서연의 회사 후배, 처가에 들어와 산다\n한태석 : 장인, 청운로지스 회장\n윤미경 : 장모\n한서진 : 처제\n오민혁 : 청운로지스 팀장, 급할 때마다 도윤을 찾는다\n\n00:00 [1화 처가살이] 칠순 잔치의 밤\n00:44 처가살이 삼 년\n03:04 오만 원짜리 용돈\n04:25 장인의 서재\n05:29 지하 창고\n05:50 아버지의 전화\n06:57 삼 년 전, 옥상\n08:28 무너지는 회사\n11:11 경매에 넘어간 가게\n13:24 삼억짜리 각서\n16:13 결혼 첫해\n17:20 아내의 후배\n19:15 현우의 첫 방문\n23:00 택시 안의 통화\n23:24 집에 들어온 현우\n25:47 버튼\n26:20 [2화 불륜] 베개 밑의 반지\n27:12 지하 창고로\n28:23 우리 큰사위\n29:41 서재의 금고\n30:23 결혼기념일 아침\n31:18 부산 출장\n31:46 멈춰 선 트럭들\n32:00 강릉으로 가는 차\n33:21 강릉의 밤\n34:07 부산에서 사 온 빵\n35:53 모텔 앞\n\n▶ 1화만 보기: https://youtu.be/rx3k9j3N4pE\n▶ 2화만 보기: https://youtu.be/_1WvQlPRxwo\n▶ 3화에서 계속됩니다.\n\n💬 모자 쓴 그 여자, 누구일까요? 여러분의 생각을 댓글로 남겨 주세요.\n🔔 구독과 알림 설정으로 다음 이야기도 함께해 주세요.\n\n※ 이 영상은 AI 기술을 활용해 제작한 창작 드라마입니다. 등장인물과 사건은 모두 허구이며 실제 인물·단체와 관련이 없습니다.\n\n#웹드라마 #몰아보기 #AI웹드라마 #데릴사위의덫 #사이다드라마 #AI드라마 #참교육 #불륜 #데릴사위 #복수극 #막장드라마 #시니어드라마",
+      "channelId": "UCzawIcyTnjz6Kc68YMWB-bg",
+      "channelTitle": "TBJ스튜디오",
+      "thumbnail": "https://i.ytimg.com/vi/x41Op6smYOM/hqdefault.jpg",
+      "publishedAt": "2026-12-18T05:38:32Z",
+      "durationSeconds": 2217,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "m0ydE4-lfxA",
+      "url": "https://www.youtube.com/watch?v=m0ydE4-lfxA",
+      "title": "청계천 건달 전부, 여자 형님 1명이 쓸어버렸다 | 형님 장미 🌹 미공개 영상 포함 75분 #1988 #레트로 #1976",
+      "description": "🌏 Subtitles: English · 简体中文 · 繁體中文 · 日本語\nTiếng Việt · ภาษาไทย · Português (BR)\n⚙️ 설정 → 자막 / Settings → Subtitles\n\n1976년 통영, 스무 살 해녀 장미.\n1989년 청계천, 시장을 지키는 여자 형님이 되다.\n\n▶ 이번 완전판에만 있는 영상\n· 미공개 0화 「1976 통영」\n진주 형사의 통쾌한 범인 검거 장면 포함 \n\n0:00 0화 (미공개) 1976 통영, 스무 살 해녀\n7:00 1화 여가 서울이가 – 형님 탄생\n13:30 2화 가짜 사모님\n24:55 3화 골목 건달 떼와 독침\n32:35 4화 동대문에서 온 손님 – 은하수\n41:25 5화 송년 노래자랑과 무쇠\n50:50 6화 국기강하식\n57:55 7화 큰형님 상경, 엄마가 왔다\n1:05:55 8화 최종 결투 (시즌2 최종화)\n\n\n#형님장미 #몰아보기 #완전판 #원펀치 #사이다 #참교육 #청계천 #AI드라마 #K드라마넷 #1976 #1988 #1989",
+      "channelId": "UCqdNkUSUqdhft4QkwXiqPvQ",
+      "channelTitle": "K드라마넷",
+      "thumbnail": "https://i.ytimg.com/vi/m0ydE4-lfxA/hqdefault.jpg",
+      "publishedAt": "2026-12-16T23:00:31Z",
+      "durationSeconds": 4518,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "1pnjhtY8Bgo",
+      "url": "https://www.youtube.com/watch?v=1pnjhtY8Bgo",
+      "title": "동네누나 시즌2 전편 몰아보기 | 복수의 끝 (1부 완결)",
+      "description": "모든 것을 잃은 여자, 강미진.\n끝나지 않은 복수를 위해 다시 싸움에 나선다.\n\n그리고 그녀의 곁에는 새로운 전우, 백해진이 있다.\n\n두 사람의 거침없는 액션과 마침내 밝혀지는 사건의 진실.\n길고도 치열했던 복수의 여정이 그 끝을 향해 달려간다.\n\n동네누나 시즌2 총집편.\n강미진의 첫 번째 이야기가 마침내 완결됩니다.\n\n강미진의 첫 번째 복수극은 막을 내리지만,\n그녀의 이야기는 계속됩니다.\n\n#동네누나 #총집편 #몰아보기 #액션영화 #AI영화 #AI드라마",
+      "channelId": "UCmYBug9DRlf0kSvcMMDj1xA",
+      "channelTitle": "에이아재",
+      "thumbnail": "https://i.ytimg.com/vi/1pnjhtY8Bgo/hqdefault.jpg",
+      "publishedAt": "2026-12-16T12:09:19Z",
+      "durationSeconds": 2537,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "-fQ4KR5eTOE",
+      "url": "https://www.youtube.com/watch?v=-fQ4KR5eTOE",
+      "title": "Kya Shanaya Apne Hi Shohar Ke Pinjray Se Azaad Ho Payegi? 💔 | Pinjara Full Movie.",
+      "description": "🔒💔 PINJARA — JAB MOHABBAT HI QAID BAN JAYE!\n\nKya jis insaan ko hum apni zindagi samajhte hain, wohi hamari azaadi cheen sakta hai? 💔\n\n🔒 PINJARA ek emotional aur heart-touching Pakistani family drama hai, jahan Shanaya Mirza ki zindagi ek aise mor par aa jati hai jahan mohabbat, bharosa aur shaadi sab kuch ek dardnaak imtihaan ban jata hai.\n\nShanaya ki shaadi Buland Sheikh se hoti hai, lekin Buland ki zidd, gussa, shak aur ghalat fehmiyan uski zindagi ko ek sunehri pinjray mein badal deti hain.\n\nJis ghar ko Shanaya apna ghar samajh kar aati hai, wahi ghar uske liye qaid ban jata hai. Jhoote ilzaam, sazishon, na-insafi aur takleef ke darmiyan Shanaya apni pehchaan aur khuddaari bachane ki koshish karti hai.\n\nLekin ek waqt aata hai jab Shanaya faisla karti hai ke woh apni izzat aur azaadi ke liye khud khari hogi.\n\n💔 Kya Buland ki zidd Shanaya ki zindagi barbaad kar degi?\n\n🥺 Kya Buland ko apni ghalti ka ehsaas tab hoga jab Shanaya uski zindagi se hamesha ke liye door chali jayegi?\n\n🔒 Kya Shanaya sunehri pinjray se nikal kar apni zindagi dobara shuru kar payegi?\n\n❤️ Kya sachchi mohabbat ka matlab kisi ko paana hai ya uski azaadi aur izzat ka ehtram karna?\n\nDekhiye PINJARA, ek aisi kahani jo mohabbat, dhokay, ghalat fehmiyon, qaid, qurbani, khuddaari aur azaadi ke jazbaat ko saamne lati hai.\n\n✨ Watch the complete movie to discover Shanaya's journey from a golden cage to freedom!\n\n💗 SUPPORT MY WORK\n\nAgar aapko PINJARA pasand aaye, to video ko LIKE karein, apna favourite scene COMMENT mein zaroor batayein aur channel ko SUBSCRIBE karna na bhoolein.\n\nAapka har Like, Comment aur Subscribe meri original stories, creative writing, hard editing work aur AI filmmaking ke safar mein bohot ahmiyat rakhta hai. Aapki support mujhe mazeed cinematic stories banane ka hausla deti hai. ❤️\n\n DISCLAIMER:\n\nPINJARA is an original fictional story created and written by me. All characters, names, locations and events are fictional and created for entertainment purposes. This video was produced with the assistance of AI tools, while the creative direction, scene planning, editing and overall production involved my own creative effort and hard work.\n\nNo real person or event is intended to be portrayed. Any resemblance to actual persons or events is purely coincidental.\n\n#Pinjara #PinjaraFullMovie #PakistaniDrama #UrduDrama  #AIDrama #EmotionalDrama  #FamilyDrama #aivideo #fullmovie #aistory #ToxicRelationship #SelfRespect #WomenEmpowerment #hindistories  #HeartTouchingStory #PakistaniStory",
+      "channelId": "UCo2vCPBih_PmZtvFojy17kw",
+      "channelTitle": "FaeloriaTales",
+      "thumbnail": "https://i.ytimg.com/vi/-fQ4KR5eTOE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T13:40:11Z",
+      "durationSeconds": 2456,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:30:59.607Z",
+      "lastSeenAt": "2026-12-20T03:30:59.607Z",
+      "lastVerifiedAt": "2026-12-20T03:30:59.607Z",
       "unavailableAt": null
     }
   ]

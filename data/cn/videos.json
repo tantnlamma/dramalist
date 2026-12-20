@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:45:10.756Z",
+  "generatedAt": "2026-12-20T03:31:09.920Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-11-26T06:42:00.485Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:20.401Z",
       "lastSeenAt": "2026-10-17T02:51:20.401Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1221,7 +1221,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-10-18T02:52:50.171Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1316,7 +1316,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:50.171Z",
       "lastSeenAt": "2026-11-10T05:50:28.160Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:46.510Z",
       "lastSeenAt": "2026-10-19T03:05:46.510Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1528,7 +1528,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:11.222Z",
       "lastSeenAt": "2026-10-22T03:08:11.222Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "available",
       "discoveredAt": "2026-10-25T03:02:48.432Z",
       "lastSeenAt": "2026-10-25T03:02:48.432Z",
-      "lastVerifiedAt": "2026-12-14T12:17:10.028Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1739,7 +1739,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:20.938Z",
       "lastSeenAt": "2026-11-03T05:11:42.638Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "available",
       "discoveredAt": "2026-10-30T04:12:44.605Z",
       "lastSeenAt": "2026-10-30T04:12:44.605Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -2388,7 +2388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:46.402Z",
       "lastSeenAt": "2026-11-06T04:56:46.402Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -2711,7 +2711,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:24.224Z",
       "lastSeenAt": "2026-11-13T04:54:24.224Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:47.715Z",
       "lastSeenAt": "2026-11-15T04:39:47.715Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -3168,7 +3168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:33.230Z",
       "lastSeenAt": "2026-11-19T05:46:33.230Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:58.859Z",
       "lastSeenAt": "2026-11-21T05:28:58.859Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -3587,7 +3587,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:16.516Z",
       "lastSeenAt": "2026-11-24T08:13:16.516Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -3777,7 +3777,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:11.774Z",
       "lastSeenAt": "2026-11-27T06:33:11.774Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -3872,7 +3872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:44.598Z",
       "lastSeenAt": "2026-11-29T05:26:44.598Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:03.666Z",
       "lastSeenAt": "2026-12-03T23:35:03.666Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4233,7 +4233,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:16.872Z",
       "lastSeenAt": "2026-12-09T09:27:16.872Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4271,7 +4271,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4291,7 +4291,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:47.716Z",
       "lastSeenAt": "2026-12-11T13:31:47.716Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4350,7 +4350,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4370,7 +4370,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:00.813Z",
       "lastSeenAt": "2026-12-12T13:34:00.813Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4465,7 +4465,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:50.240Z",
       "lastSeenAt": "2026-12-13T11:30:50.240Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4509,8 +4509,8 @@
     {
       "videoId": "BhLZz4UNGt4",
       "url": "https://www.youtube.com/watch?v=BhLZz4UNGt4",
-      "title": "闪婚老公竟是亿万富翁｜国语配音爱情电影完整版",
-      "description": "她以为自己嫁给了一个普通人，却发现丈夫隐瞒着亿万富翁的身份。\n\n年轻设计师林悦拒绝了一场要她交出父亲心血的订婚。雨夜里，她帮助了一个陌生人——陈凯。两人的协议婚姻，从分房而住、简单饭菜和一句“不许说谎”的承诺开始。\n\n可当陈凯的真实身份曝光，爱情遭遇信任危机。设计被盗、工作被诬陷，林悦必须为父亲的作品和自己的尊严争取公正。陈凯能否用行动赢回信任，而不是用金钱替她做决定？\n\n《我嫁的亿万富翁》全12章，一段关于信任、独立与真心的爱情故事。\n\n完整版：59分20秒 • 普通话配音 • 中文字幕\n\n章节\n00:00 拒绝订婚的她\n04:44 一无所有的陌生人\n09:24 嫁给我\n14:21 我的丈夫很普通\n19:35 尊严无价\n24:29 亿万富翁的秘密\n29:31 我嫁的不是你的钱\n34:27 阴谋\n39:17 董事长选择真相\n44:19 被低估的女人\n49:15 重新赢得信任\n54:15 金钱买不到的婚礼\n\n本故事纯属虚构。画面与角色声音由人工智能生成，与真实人物或事件的相似之处均属巧合。\n\n#爱情电影 #完整版 #闪婚 #亿万富翁",
+      "title": "被诬陷设计抄袭，她孤立无援时，那个“穷丈夫”亮出了底牌！",
+      "description": "她以为自己嫁给了一个普通人，却发现丈夫隐瞒着亿万富翁的身份。\n\n年轻设计师林悦拒绝了一场要她交出父亲心血的订婚。雨夜里，她帮助了一个陌生人——陈凯。两人的协议婚姻，从分房而住、简单饭菜和一句“不许说谎”的承诺开始。\n\n可当陈凯的真实身份曝光，爱情遭遇信任危机。设计被盗、工作被诬陷，林悦必须为父亲的作品和自己的尊严争取公正。陈凯能否用行动赢回信任，而不是用金钱替她做决定？\n\n《我嫁的亿万富翁》全12章，一段关于信任、独立与真心的爱情故事。\n\n完整版：59分20秒 • 普通话配音 • 中文字幕\n\n章节\n00:00 拒绝订婚的她\n04:44 一无所有的陌生人\n09:24 嫁给我\n14:21 我的丈夫很普通\n19:35 尊严无价\n24:29 亿万富翁的秘密\n29:31 我嫁的不是你的钱\n34:27 阴谋\n39:17 董事长选择真相\n44:19 被低估的女人\n49:15 重新赢得信任\n54:15 金钱买不到的婚礼\n\n本故事纯属虚构。画面与角色声音由人工智能生成，与真实人物或事件的相似之处均属巧合。\n\n#爱情电影 #完整版 #闪婚 #亿万富翁\n\n当平凡的林悦在一次冲动下选择闪婚，她以为自己嫁给了一个普通人，从此过上平淡而安稳的生活。然而，随着生活中的种种巧合与危机接踵而至，她才惊觉那个默默守候在身边的丈夫陈凯，竟然隐瞒了其亿万富翁的真实身份。\n\n这部充满戏剧张力的爱情电影完整版，为您呈现了一段扣人心弦的先婚后爱故事。从最初的协议婚姻到朝夕相处中萌生的真挚情感，两人在财富与地位的差距前，不得不面对信任与背叛的终极考验。当丈夫的显赫背景彻底曝光，这段原本建立在平凡基础上的婚姻，又该何去何从？\n\n通过这部精心制作的国语配音作品，我们将带您走进这段充满反转的豪门爱情。究竟亿万富翁隐藏身份背后的初衷是什么？林悦能否接受这个突如其来的真相？在这场关于爱与抉择的博弈中，每一个细节都触动人心。快来观看这部引人入胜的AI爱情故事，一同揭开这场豪门婚姻背后的秘密与温情。",
       "channelId": "UCdqk3cdGhf8uwumxvExom9A",
       "channelTitle": "Silk & Secrets Drama",
       "thumbnail": "https://i.ytimg.com/vi/BhLZz4UNGt4/hqdefault.jpg",
@@ -4561,7 +4561,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:10.028Z",
       "lastSeenAt": "2026-12-14T12:17:10.028Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4675,7 +4675,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:58.315Z",
       "lastSeenAt": "2026-12-16T10:55:58.315Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4694,7 +4694,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:08.642Z",
       "lastSeenAt": "2026-12-18T03:50:08.642Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4713,7 +4713,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:08.642Z",
       "lastSeenAt": "2026-12-18T03:50:08.642Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4732,7 +4732,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:08.642Z",
       "lastSeenAt": "2026-12-18T03:50:08.642Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4770,14 +4770,14 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
       "videoId": "C76fiv63XS4",
       "url": "https://www.youtube.com/watch?v=C76fiv63XS4",
       "title": "Dil Ki Zidd ❤️ |AI Complete Romantic Novel Drama Film Love Story| Urdu AI Drama Movie | SID AI WORLD",
-      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
+      "description": "Subscribe To My Channel For More Interesting Videos.\n\n❤️ DIL KI ZIDD – A Heart Touching Romantic Drama Movie ❤️\n\nImportant Note👇🏻\n\nPresenting the complete movie edition of our original Pakistani AI drama series, Dil Ki Zidd.\n\nThis feature-length edition brings all 15 episodes together in one continuous cinematic experience, with additional narration, a specially designed introduction, transitions and ending.\n\nStory, characters, dialogues and creative direction are original productions of SID AI WORLD.\n\nThank you for supporting our original AI drama productions. ❤️\n\nKuch mohabbatein sirf dil mein nahi basti, balkay insaan ki poori zindagi badal deti hain. Kuch rishte halaat ke mohtaaj hote hain, aur kuch mohabbatein har mushkil ke bawajood apni manzil dhoond hi leti hain.\n\nDil Ki Zidd ek khoobsurat, emotional aur suspense-filled Urdu romantic drama hai, jahan mohabbat, zid, bharosa, dhoka aur jazbaat ki ek dilchasp kahani dekhne ko milegi.\n\nArmaan aur Mehar ki zindagi mein aane wale utaar chadhaav, unke dil ke jazbaat aur mushkil faislay is kahani ko ek yaadgaar safar banate hain.\n\nKya sachchi mohabbat har mushkil ko hara sakti hai?\nKya dil ki zidd insaan ko uski manzil tak pohncha sakti hai?\nYa phir kuch kahaniyan adhoori reh jaati hain?\n\nDekhiye Dil Ki Zidd aur janiye mohabbat ki is dilchasp kahani ka anjaam.\n\n✨ VIDEO HIGHLIGHTS\n❤️ Romantic Love Story\n💔 Emotional Drama\n🥀 Heart Touching Moments\n🎬 Cinematic Storytelling\n🌨️ Beautiful Scenic Locations\n🔥 Love, Suspense & Family Drama\n\n📌 ABOUT SID AI WORLD\n\nWelcome to SID AI WORLD!\n\nYahan aapko AI-generated Urdu dramas, romantic love stories, emotional stories, suspense, thriller aur cinematic movie-style videos dekhne ko milengi.\n\nHamari koshish hai ke aapko har video mein ek nayi kahani, naye jazbaat aur entertainment ka ek khoobsurat experience mile.\n\n❤️ Agar aapko Dil Ki Zidd pasand aaye to:\n\n👍 Video ko LIKE karein.\n💬 Comments mein apni raaye zaroor dein.\n🔔 SID AI WORLD ko SUBSCRIBE karein.\n📲 Bell icon press karein taake koi nayi story miss na ho.\n\nThank you for watching! ❤️\n\nDisclaimer: This is a fictional, AI-generated entertainment production. Characters, events and situations are created for storytelling purposes.\n\n© SID AI WORLD. All rights reserved. Please do not re-upload or reproduce this content without permission.\n\n#DilKiZidd #SIDAIWORLD #UrduDrama #AIDrama #UrduMovie #RomanticDrama #LoveStory #PakistaniDrama #UrduLoveStory #AIStory #EmotionalStory #RomanticLoveStory #CinematicDrama #HeartTouchingStory #DramaMovie",
       "channelId": "UCmWyqtXRYhHYwMmK0MI1dxg",
       "channelTitle": "Sid AI World",
       "thumbnail": "https://i.ytimg.com/vi/C76fiv63XS4/hqdefault.jpg",
@@ -4789,7 +4789,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4808,7 +4808,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4846,7 +4846,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4865,7 +4865,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4884,7 +4884,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4903,7 +4903,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4922,7 +4922,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     },
     {
@@ -4941,7 +4941,64 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:10.756Z",
       "lastSeenAt": "2026-12-19T03:45:10.756Z",
-      "lastVerifiedAt": "2026-12-19T03:45:10.756Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "piYXBCC8vvg",
+      "url": "https://www.youtube.com/watch?v=piYXBCC8vvg",
+      "title": "魔兽ai大电影国语配音完整版  阿尔萨斯&冰封王座 4K",
+      "description": "🔥 艾泽拉斯又有大新闻啦！《魔兽世界：无限》全新团本、职业改动、隐藏副本、刷金攻略统统安排！⚔️\n🌊 海盗湾巨型城邦究竟藏着什么秘密？暴雪未来还有哪些大动作？带你探索新地图、解锁隐藏宠物，研究职业BD，轻松刷金暴富！💰 从阿尔萨斯的传奇剧情到全新版本爆料，精彩不断，惊喜不断！\n🚀 关注频道，一起征战艾泽拉斯，下一位传奇英雄就是你！\n#魔兽世界 #魔兽无限 #暴雪游戏 #魔兽攻略 #艾泽拉斯",
+      "channelId": "UCtFiEhGQHtlM2SoOSNKgHFw",
+      "channelTitle": "我有四十个硬币",
+      "thumbnail": "https://i.ytimg.com/vi/piYXBCC8vvg/hqdefault.jpg",
+      "publishedAt": "2026-12-19T12:00:02Z",
+      "durationSeconds": 2346,
+      "matchedKeywords": [
+        "人工智能 电影 完整版"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:09.920Z",
+      "lastSeenAt": "2026-12-20T03:31:09.920Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "h_jDQusncZk",
+      "url": "https://www.youtube.com/watch?v=h_jDQusncZk",
+      "title": "Love That Destroyed Her| Pashto Ai Drama |Pashto Drama| Azeem Story Telling ",
+      "description": "Disclaimer:\n\n This video is a fictional story created by a real human with a real human moral voice. All characters and events are fictional. The purpose of this video is only to entertain, teach positive lessons, and share meaningful messages with viewers. No real person or event is intended to be represented\n\n\n\n\n\n\n❤️ Love, Family & The Power of Patience | A Beautiful Emotional Story\n\nBila's journey teaches us that life is full of challenges, but courage, patience, hard work, and faith can help us overcome every difficulty. This emotional family drama highlights the importance of a mother's sacrifice, true love, respect, and never giving up on your dreams.\n\n✨ Every difficult day brings a new hope.\n❤️ Respect your parents and value their sacrifices.\n🌸 Stay strong, keep believing, and never lose hope.\n\nWatch till the end and share your thoughts in the comments!\n\n👍 Like | 💬 Comment | 🔔 Subscribe for more beautiful emotional stories.\n\n#Pashtoaidrama\n#PashtoQesi\n#Pashtokahani\n#AIdrama\n#Pashtokahani\n#AzeemStoryTelling\n#Viralpashtovedio\n#Aiviralvedio",
+      "channelId": "UCe7rX0wx_FaKNR8o-Adh5MA",
+      "channelTitle": "Azeem story telling ",
+      "thumbnail": "https://i.ytimg.com/vi/h_jDQusncZk/hqdefault.jpg",
+      "publishedAt": "2026-12-19T14:06:35Z",
+      "durationSeconds": 1881,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:09.920Z",
+      "lastSeenAt": "2026-12-20T03:31:09.920Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Z5w-e_87qdc",
+      "url": "https://www.youtube.com/watch?v=Z5w-e_87qdc",
+      "title": "Binatang Basurero Nilooban ANg Mansyon Ng Bilyonarya Pero Lola Niya .. l AI Movie l AI Movie Tagalog",
+      "description": "",
+      "channelId": "UCAkaoKe7f6qMtzlpKQq85kA",
+      "channelTitle": "Moon Dragon",
+      "thumbnail": "https://i.ytimg.com/vi/Z5w-e_87qdc/hqdefault.jpg",
+      "publishedAt": "2026-12-16T10:48:59Z",
+      "durationSeconds": 3641,
+      "matchedKeywords": [
+        "人工智能 剧情电影"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-20T03:31:09.920Z",
+      "lastSeenAt": "2026-12-20T03:31:09.920Z",
+      "lastVerifiedAt": "2026-12-20T03:31:09.920Z",
       "unavailableAt": null
     }
   ]
