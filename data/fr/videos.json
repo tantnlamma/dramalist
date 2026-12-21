@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:31:23.806Z",
+  "generatedAt": "2026-12-21T03:51:02.377Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -358,7 +358,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:15.145Z",
       "lastSeenAt": "2026-10-15T10:29:15.145Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:53:03.073Z",
       "lastSeenAt": "2026-10-18T02:53:03.073Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -762,7 +762,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:58.897Z",
       "lastSeenAt": "2026-10-20T03:14:58.897Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:10.144Z",
       "lastSeenAt": "2026-10-24T03:08:10.144Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1420,7 +1420,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1479,7 +1479,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:34:06.549Z",
       "lastSeenAt": "2026-10-27T03:34:06.549Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1521,7 +1521,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1540,7 +1540,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1579,7 +1579,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -1733,7 +1733,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:57.448Z",
       "lastSeenAt": "2026-10-31T03:54:57.448Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -2464,7 +2464,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:54.890Z",
       "lastSeenAt": "2026-11-11T04:32:54.890Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -2503,7 +2503,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:05.235Z",
       "lastSeenAt": "2026-11-12T05:38:05.235Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -2580,7 +2580,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -2599,7 +2599,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -2676,7 +2676,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:00.709Z",
       "lastSeenAt": "2026-11-15T04:40:00.709Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -2946,7 +2946,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:45.362Z",
       "lastSeenAt": "2026-11-19T05:46:45.362Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -3062,7 +3062,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:11.521Z",
       "lastSeenAt": "2026-11-21T05:29:11.521Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:46.198Z",
       "lastSeenAt": "2026-11-22T04:54:46.198Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -3196,7 +3196,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:37.742Z",
       "lastSeenAt": "2026-11-23T05:35:37.742Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -3330,7 +3330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -3584,7 +3584,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4252,7 +4252,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-13T11:31:04.617Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4273,7 +4273,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4349,7 +4349,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4426,7 +4426,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:56.828Z",
       "lastSeenAt": "2026-12-08T09:41:56.828Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4466,7 +4466,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:27.735Z",
       "lastSeenAt": "2026-12-09T09:27:27.735Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4524,7 +4524,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4543,7 +4543,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4639,7 +4639,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:13.950Z",
       "lastSeenAt": "2026-12-12T13:34:13.950Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4698,7 +4698,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4718,7 +4718,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4757,7 +4757,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4814,7 +4814,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4852,7 +4852,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4890,7 +4890,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4909,7 +4909,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4948,7 +4948,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -4967,7 +4967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5024,7 +5024,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5043,7 +5043,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5062,7 +5062,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5081,7 +5081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5100,7 +5100,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5157,7 +5157,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5176,7 +5176,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5195,7 +5195,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5214,7 +5214,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5233,7 +5233,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5271,7 +5271,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5290,7 +5290,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5304,12 +5304,13 @@
       "publishedAt": "2026-12-19T16:15:16Z",
       "durationSeconds": 3478,
       "matchedKeywords": [
+        "drame IA film complet",
         "film complet intelligence artificielle"
       ],
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5328,7 +5329,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     },
     {
@@ -5347,7 +5348,84 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-20T03:31:23.806Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "j0Fy-6W1gh4",
+      "url": "https://www.youtube.com/watch?v=j0Fy-6W1gh4",
+      "title": "Nos plus belles années | Film Complet | Barbra Streisand | Robert Redford | Romance & Drame | SPF",
+      "description": "À l’université, Katie, militante passionnée, rencontre Hubbell, un jeune homme aussi séduisant qu’insouciant. Malgré leurs convictions opposées, ils tombent amoureux et tentent de construire leur vie ensemble, tandis que les bouleversements politiques et leurs différences mettent leur couple à l’épreuve.\n\n👉 Abonnez-vous à Ciné Gold pour découvrir les grands classiques du cinéma 🎬 https://shorturl.at/fJ3Q3\n\nUn film de Sydney Pollack\nAvec Barbra Streisand, Robert Redford, Bradford Dillman\n© Sony Pictures France - Tous droits réservés\n\n#NosPlusBellesAnnees #TheWayWeWere #BarbraStreisand #RobertRedford #cinemaclassique\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UClLH-7AYjEV89YIdwUlhE-g",
+      "channelTitle": "CINE GOLD",
+      "thumbnail": "https://i.ytimg.com/vi/j0Fy-6W1gh4/hqdefault.jpg",
+      "publishedAt": "2026-12-20T17:01:01Z",
+      "durationSeconds": 6722,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-21T03:51:02.377Z",
+      "lastSeenAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tbai4sPToTg",
+      "url": "https://www.youtube.com/watch?v=tbai4sPToTg",
+      "title": "Speed Demon | Film Complet | William H. Macy | Katie Cassidy | Horreur | PS",
+      "description": "Dans un train à grande vitesse, une religieuse ayant perdu la foi doit réaliser son premier exorcisme sur un passager possédé déterminé à faire dérailler le train devenu incontrôlable.\n\n👉 Les films complet ? Ils sont ICI 👉 https://shorturl.at/QEZxz 👈 Abonnez vous 🙏\n\nUn film de Jon Keeyes\nAvec Katie Cassidy, William H. Macy, John Patrick Jordan\n© Program Store - Tous droits réservés\n\n#filmcomplet #speeddemon #filmhorreur #surnaturel #possession #suspense #cinema\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCSBhm8415diORi1meGxF_Qw",
+      "channelTitle": "CINE PULSE",
+      "thumbnail": "https://i.ytimg.com/vi/tbai4sPToTg/hqdefault.jpg",
+      "publishedAt": "2026-12-20T17:00:07Z",
+      "durationSeconds": 5774,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-21T03:51:02.377Z",
+      "lastSeenAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Vbmpjnj_wW0",
+      "url": "https://www.youtube.com/watch?v=Vbmpjnj_wW0",
+      "title": "VENDUE PAR MA MERE | Une histoire térible |  FILM COMPLET EN FRANCAIS | Drame familial",
+      "description": "🎬 VENDUE PAR MA MÈRE — FILM COMPLET\nUne production originale de WIBELIEVE | Film complet | Drame familial intense en français\n\nUNE CRÉATION ORIGINALE\n\nVENDUE PAR MA MÈRE est une œuvre de fiction développée pour WIBELIEVE. L’histoire, les personnages, les dialogues, la mise en scène et le montage ont été conçus pour raconter ce qui arrive quand une mère décide que l’avenir de sa fille a un prix, et qu’elle a déjà trouvé l’acheteur.\n\nLes personnages et les événements du film sont fictifs. L’histoire se déroule dans les beaux quartiers résidentiels de Yaoundé, au Cameroun, entre une villa qui ne tient plus qu’aux apparences, une résidence de milliardaire et un hôpital où tout peut basculer.\n\nTRANSPARENCE SUR LA PRODUCTION\n\nCette production utilise des outils numériques et des technologies d’intelligence artificielle pour créer ou assister certains éléments audiovisuels, notamment des images et des séquences photoréalistes. WIBELIEVE supervise la conception de l’histoire, la direction artistique, le choix des dialogues, la continuité des personnages, l’assemblage des scènes et le montage final.\n\nLes scènes et les personnages à l’écran appartiennent à l’univers fictif du film. Les images ont été créées pour illustrer les situations imaginées dans le scénario.\n\nSYNOPSIS\n\nLe jour de son mariage, Maeva Essomba pleure dans sa robe blanche et or. Devant le miroir, elle supplie sa mère de dire enfin la vérité : « Dis que tu m’as vendue. » Grace ne baisse pas les yeux.\n\nQuarante jours plus tôt, tout semblait encore possible. Maeva, 26 ans, dessine des robes dans son petit atelier et aime Franck Atangana, un jeune médecin sans fortune mais d’une droiture rare. Sa mère, Grace, règne sur une grande villa de Bastos, ses foulards de soie et ses dîners élégants. Personne ne sait que les huissiers frappent déjà à la porte.\n\nUn soir, Grace reçoit à sa table Augustin Mvondo, 74 ans, l’un des hommes les plus riches du pays. Il ne vient pas acheter la maison. Il vient demander la main de Maeva. Et Grace a déjà accepté la dot. Elle l’a même déjà dépensée.\n\nCommence alors une guerre sans merci entre une mère et sa fille. Menaces, chantage, faux malaises, lettres truquées, argent qui circule en secret : Grace est prête à tout pour sauver son rang, même à détruire l’homme que Maeva aime. Et dans l’ombre du vieux milliardaire, son fils Roland observe chaque mouvement avec un intérêt qui n’a rien d’innocent.\n\nPourquoi un homme aussi puissant veut-il épouser une jeune femme qui le rejette ? Qu’est-il arrivé à ses précédentes épouses ? Et jusqu’où une mère peut-elle aller avant qu’il ne soit trop tard ?\n\nAU CŒUR DU FILM\n\nL’argent, l’orgueil, la trahison et l’amour véritable traversent ce drame. À travers Grace, le film explore ce qu’une mère est capable de sacrifier pour ne pas tomber, et ce qu’elle prend pour de l’amour. À travers Maeva, il raconte le courage de dire non, même à sa propre famille. Et derrière chaque sourire de façade, une question demeure : qui, dans cette histoire, est vraiment à vendre ?\n\nPRODUCTION ET DROITS\n\nVENDUE PAR MA MÈRE est une production originale de WIBELIEVE. Les éventuels éléments tiers restent la propriété de leurs ayants droit. Pour toute demande de diffusion, de republication ou de réutilisation, contactez WIBELIEVE.\n\nSOUTENEZ WIBELIEVE\n\nÀ la place de Maeva, auriez-vous pardonné à votre mère ?\n\nDites-le-nous en commentaire. Si l’histoire de Maeva vous a touché, aimez la vidéo, partagez-la et abonnez-vous à WIBELIEVE pour ne manquer aucun nouveau film. Merci de regarder et de soutenir WIBELIEVE.\n\n#VendueParMaMere #WIBELIEVE #FilmComplet #WIBELIEVEOriginale #ProductionWIBELIEVE #FilmOriginal #FilmEnFrancais #FilmFrancophone #FilmAfricain #FilmCamerounais #CinemaCamerounais #CinemaAfricain #CinemaFrancophone #Nollywood #NollywoodEnFrancais #FilmNigerianEnFrancais #FilmIvoirien #Cameroun #Yaounde #Bastos #DrameFamilial #DrameAfricain #FilmDrame #FilmDramatique #MereEtFille #MereToxique #MariageForce #MariageArrange #Dot #Heritage #Milliardaire #Trahison #Vengeance #Suspense #HistoireDAmour #AmourVeritable #Famille #Secret #Argent #Mariage #FilmAfricainComplet #NouveauFilm2026 #FilmDuJour",
+      "channelId": "UCmLOxsCeWIoS6AAWcJ_WRCw",
+      "channelTitle": "WiBelieve",
+      "thumbnail": "https://i.ytimg.com/vi/Vbmpjnj_wW0/hqdefault.jpg",
+      "publishedAt": "2026-12-20T12:47:46Z",
+      "durationSeconds": 3603,
+      "matchedKeywords": [
+        "drame IA film complet",
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-21T03:51:02.377Z",
+      "lastSeenAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "1VEF7pucf9c",
+      "url": "https://www.youtube.com/watch?v=1VEF7pucf9c",
+      "title": "THE TWISTERS | Film complet en Français HD | ACTION CATASTROPHE",
+      "description": "\"THE TWISTERS\" / Des dizaines de tornades mortelles apparaissent soudainement dans le Midwest américain. Elles se rapprochent rapidement et commencent à ravager plusieurs villes. Les tornades finissent par fusionner pour former une gigantesque méga-tornade.\nCette tempête monstrueuse menace de tout détruire sur des centaines de kilomètres.\nFace au danger, des survivants tentent de trouver un refuge pour échapper au chaos.\nLes autorités cherchent désespérément un moyen de ralentir ou de détourner la catastrophe. Mais la puissance de la méga-tornade ne cesse d’augmenter et rend toute fuite presque impossible. Une course contre la montre commence alors pour survivre à cette tempête dévastatrice.\n\n00:00 Générique et alerte d'une tornade imminente à Topeka\n04:45 La tornade frappe la ville et première prédiction de l'IA Tina\n06:10 Le bilan de la catastrophe et le plan du docteur Evans\n09:20 James pris dans une tornade éclair sur la route\n11:20 Retrouvailles tendues entre James et sa sœur Erica\n17:15 Une tornade F3 s'abat sur la ferme\n22:10 L'idée d'utiliser des satellites à micro-ondes pour détruire les tornades\n26:45 James raconte le drame qui a coûté la vie à leur équipe\n32:00 Mise à jour et réparation du capteur sous la tempête\n37:05 Course-poursuite contre une tornade et refuge dans un parking\n43:45 Fabrication d'un explosif à l'engrais pour se libérer\n51:25 L'escadron militaire tente d'ensemencer les nuages\n53:05 Le dernier capteur est détruit : bricolage d'une station de fortune\n59:10 Une tornade s'abat sur le parc d'attractions\n01:02:15 Fusion des quatre tornades F5 et tir des satellites\n01:04:45 L'échec du tir crée un mur apocalypse de 40 tornades F5\n01:09:20 Direction la bobine Tesla géante de l'université du Kansas\n01:12:00 Le plan de la dernière chance avec le camion-citerne\n01:15:30 L'assaut final contre la tornade principale et dénouement\n\n#film #action #hd\n\nRéalisé par Michael SU\nDate de sortie : 2024\n\n100% CINEMA, c’est la nouvelle destination pour du cinéma divertissant, accessible partout, tout le temps, gratuitement et sans limite.\nBlockbusters d’action et d’aventures, thrillers, comédies, drames, nanars en tout genre et grands moments de cinéma : on vous propose des nouveautés chaque semaine sur 100% CINEMA. L’occasion de rêver, frissonner, aimer, pleurer, rire, fantasmer... \nDécouvrez ou redécouvrez des films palpitants et des extraits cultes !",
+      "channelId": "UC5SJXTm7TFrU0-kUUrln89g",
+      "channelTitle": "100% CINEMA - Films Complets en Français",
+      "thumbnail": "https://i.ytimg.com/vi/1VEF7pucf9c/hqdefault.jpg",
+      "publishedAt": "2026-12-10T16:00:25Z",
+      "durationSeconds": 4985,
+      "matchedKeywords": [
+        "film robot complet français"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-21T03:51:02.377Z",
+      "lastSeenAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
       "unavailableAt": null
     }
   ]
