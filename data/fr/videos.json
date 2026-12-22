@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:51:02.377Z",
+  "generatedAt": "2026-12-22T05:25:48.910Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -628,7 +628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:53:03.073Z",
       "lastSeenAt": "2026-10-18T02:53:03.073Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -762,7 +762,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:58.897Z",
       "lastSeenAt": "2026-10-20T03:14:58.897Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:10.144Z",
       "lastSeenAt": "2026-10-24T03:08:10.144Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1363,7 +1363,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-13T11:31:04.617Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1420,7 +1420,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:04.450Z",
       "lastSeenAt": "2026-10-26T03:02:04.450Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1479,7 +1479,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:34:06.549Z",
       "lastSeenAt": "2026-10-27T03:34:06.549Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1521,7 +1521,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1579,7 +1579,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:33.137Z",
       "lastSeenAt": "2026-10-28T03:50:33.137Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1711,11 +1711,11 @@
         "film complet intelligence artificielle",
         "film science fiction IA complet"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-30T04:12:56.515Z",
       "lastSeenAt": "2026-10-30T04:12:56.515Z",
-      "lastVerifiedAt": "2026-11-17T06:22:53.622Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": "2026-12-22T05:25:48.910Z"
     },
     {
       "videoId": "p2pqwD_NLQ8",
@@ -1733,7 +1733,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:57.448Z",
       "lastSeenAt": "2026-10-31T03:54:57.448Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -1884,11 +1884,11 @@
       "matchedKeywords": [
         "film complet intelligence artificielle"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-02T04:13:01.721Z",
       "lastSeenAt": "2026-11-02T04:13:01.721Z",
-      "lastVerifiedAt": "2026-11-17T06:22:53.622Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": "2026-12-22T05:25:48.910Z"
     },
     {
       "videoId": "n6L-nKJMlWk",
@@ -2079,7 +2079,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:17.655Z",
       "lastSeenAt": "2026-11-07T04:29:17.655Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2464,7 +2464,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:54.890Z",
       "lastSeenAt": "2026-11-11T04:32:54.890Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2503,7 +2503,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:38:05.235Z",
       "lastSeenAt": "2026-11-12T05:38:05.235Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2577,11 +2577,11 @@
         "film complet intelligence artificielle",
         "film science fiction IA complet"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": "2026-12-22T05:25:48.910Z"
     },
     {
       "videoId": "Mpne9AJvuRk",
@@ -2599,7 +2599,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:37.453Z",
       "lastSeenAt": "2026-11-13T04:54:37.453Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2676,7 +2676,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:00.709Z",
       "lastSeenAt": "2026-11-15T04:40:00.709Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2715,7 +2715,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:40:00.709Z",
       "lastSeenAt": "2026-11-15T04:40:00.709Z",
-      "lastVerifiedAt": "2026-12-14T12:17:22.558Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2830,7 +2830,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:53.622Z",
       "lastSeenAt": "2026-11-17T06:22:53.622Z",
-      "lastVerifiedAt": "2026-12-16T10:56:11.102Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -2946,7 +2946,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:45.362Z",
       "lastSeenAt": "2026-11-19T05:46:45.362Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3062,7 +3062,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:11.521Z",
       "lastSeenAt": "2026-11-21T05:29:11.521Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:46.198Z",
       "lastSeenAt": "2026-11-22T04:54:46.198Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3235,7 +3235,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3330,7 +3330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:30.291Z",
       "lastSeenAt": "2026-11-24T08:13:30.291Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3584,7 +3584,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3641,7 +3641,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:22.263Z",
       "lastSeenAt": "2026-11-27T06:33:22.263Z",
-      "lastVerifiedAt": "2026-12-01T14:05:14.998Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -3879,7 +3879,7 @@
       "title": "Elle empoisonne sa meilleure amie pour lui voler son mari | Film complet en français",
       "description": "😱 Jusqu'où peut aller une femme jalouse pour prendre la place de sa meilleure amie ?\n\nDécouvrez **LE SECRET DE NADÈGE**, un drame en français bouleversant, rempli de suspense, de jalousie, de trahison, de secrets de famille et de rebondissements inattendus.\n\nMarie-Louise mène une vie heureuse auprès de son mari Jean-Marc et de leur fille Sarah. Mais derrière le sourire de sa meilleure amie Nadège se cache une jalousie profonde et un terrible secret.\n\nLorsque Marie-Louise décède mystérieusement, la vie de Jean-Marc et de sa petite fille bascule. Nadège profite de cette tragédie pour se rapprocher de Jean-Marc, sans se douter que Robert, son fidèle ami, commence à avoir des soupçons.\n\nDes messages anonymes, des comportements suspects et des révélations bouleversantes vont progressivement menacer le secret de Nadège.\n\nRobert réussira-t-il à découvrir la vérité ? Jean-Marc comprendra-t-il à temps qui se cache derrière cette tragédie ? La justice finira-t-elle par triompher ?\n\nUne histoire poignante qui nous rappelle que les personnes les plus proches de nous ne sont pas toujours celles en qui nous devrions avoir confiance.\n\nSi vous aimez les films en français, les séries dramatiques, les histoires de trahison, les drames familiaux, les histoires émouvantes et les films à suspense, cette production est faite pour vous.\n\n❤️ Aimez la vidéo si cette histoire vous a touché.\n💬 Partagez votre avis sur le comportement de Nadège.\n🔔 Abonnez-vous à Drama Quotidien pour découvrir nos prochains films et séries en français.\n📲 Partagez cette histoire avec vos amis et votre famille.\n\n🎬 Titre : Le Secret de Nadège\n🎭 Genre : Drame, suspense, jalousie, trahison\n🌍 Langue : Français\n🎥 Production : Drama Quotidien\n\nCette histoire est une œuvre de fiction originale réalisée avec l'assistance de l'intelligence artificielle.\n\n#FilmEnFrançais #Trahison #Jalousie #LeSecretDeNadège #FilmDramatique #Suspense #HistoireÉmouvante #DramaQuotidien",
       "channelId": "UC68pWMV0hG1aPHhziMCUsqA",
-      "channelTitle": "Drama Quotidien",
+      "channelTitle": "Haitian Movie Production",
       "thumbnail": "https://i.ytimg.com/vi/Mf6VBw2D8To/hqdefault.jpg",
       "publishedAt": "2026-11-27T23:10:56Z",
       "durationSeconds": 3571,
@@ -4252,7 +4252,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4273,7 +4273,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:57.194Z",
       "lastSeenAt": "2026-12-06T05:39:57.194Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4349,7 +4349,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:23.882Z",
       "lastSeenAt": "2026-12-07T06:00:23.882Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4426,7 +4426,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:56.828Z",
       "lastSeenAt": "2026-12-08T09:41:56.828Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4466,7 +4466,7 @@
       "status": "available",
       "discoveredAt": "2026-12-09T09:27:27.735Z",
       "lastSeenAt": "2026-12-09T09:27:27.735Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4504,7 +4504,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-19T03:45:23.913Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4524,7 +4524,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4543,7 +4543,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:47.004Z",
       "lastSeenAt": "2026-12-10T12:49:47.004Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4698,7 +4698,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4718,7 +4718,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4757,7 +4757,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:04.617Z",
       "lastSeenAt": "2026-12-13T11:31:04.617Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4814,7 +4814,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4852,7 +4852,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4890,7 +4890,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:22.558Z",
       "lastSeenAt": "2026-12-14T12:17:22.558Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4948,7 +4948,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -4967,7 +4967,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:34.346Z",
       "lastSeenAt": "2026-12-15T18:09:34.346Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5024,7 +5024,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5062,7 +5062,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5081,7 +5081,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5100,7 +5100,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:22.749Z",
       "lastSeenAt": "2026-12-18T03:50:22.749Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5157,7 +5157,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5176,7 +5176,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5195,7 +5195,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5214,7 +5214,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:23.913Z",
       "lastSeenAt": "2026-12-19T03:45:23.913Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5271,7 +5271,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5290,7 +5290,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5310,7 +5310,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5329,7 +5329,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5348,7 +5348,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:23.806Z",
       "lastSeenAt": "2026-12-20T03:31:23.806Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5367,7 +5367,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:02.377Z",
       "lastSeenAt": "2026-12-21T03:51:02.377Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5386,7 +5386,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:02.377Z",
       "lastSeenAt": "2026-12-21T03:51:02.377Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5406,7 +5406,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:02.377Z",
       "lastSeenAt": "2026-12-21T03:51:02.377Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     },
     {
@@ -5425,7 +5425,102 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:02.377Z",
       "lastSeenAt": "2026-12-21T03:51:02.377Z",
-      "lastVerifiedAt": "2026-12-21T03:51:02.377Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "lxPi8YOTkL4",
+      "url": "https://www.youtube.com/watch?v=lxPi8YOTkL4",
+      "title": "Un si charmant docteur | Film Complet | Thriller | Joanne Kelly | M6+ Films & Séries",
+      "description": "Ivy Fisher croit avoir tout sous contrôle. Trentenaire ultrabrillante, attirante et à la tête de sa propre compagnie, elle privilégie sa carrière au détriment de sa vie personnelle. Pendant une réunion cruciale avec des investisseurs, Ivy s’écroule, assaillie par des étourdissements et un mal de tête assourdissant. C’est alors qu’entre en scène le Dr Mark Ryan, un médecin corrompu et avide de pouvoir qui voit en Ivy la patiente parfaite…\n\n✋ Les meilleurs téléfilms et séries TV, c’est sur M6+ Films & Séries - Abonnez-vous! 👉 https://www.youtube.com/channel/UCKJeH6nKtpmu-zHxbjacvHg/?sub_confirmation=1\n\nRetrouvez l'ensemble de nos programmes sur M6+ : https://www.m6.fr/\n\nUN SI CHARMANT DOCTEUR (SECOND OPINION)\nRéalisation : Caroline Labrèche\nDistribution : Joanne Kelly, Shaun Benson, Genelle Williams, Kate McIninch, Sean Tucker et Alysa King\n© INCENDO MEDIA INC - 2017 - Tous droits réservés\n\n#Films #Séries #M6+ #Thriller #Replay\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCKJeH6nKtpmu-zHxbjacvHg",
+      "channelTitle": "M6+ Films & Séries",
+      "thumbnail": "https://i.ytimg.com/vi/lxPi8YOTkL4/hqdefault.jpg",
+      "publishedAt": "2026-12-21T18:00:21Z",
+      "durationSeconds": 5420,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:48.910Z",
+      "lastSeenAt": "2026-12-22T05:25:48.910Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ylHMc9u9DTg",
+      "url": "https://www.youtube.com/watch?v=ylHMc9u9DTg",
+      "title": "Wolf Town | Pris au piège face aux prédateurs | Film Complet | Horreur | ACE",
+      "description": "Kyle et ses amis partent à l’aventure dans une ancienne ville minière abandonnée. Mais leur escapade tourne au cauchemar lorsqu’une meute de loups les prend pour cible. Piégés dans la ville fantôme, les quatre jeunes doivent trouver un moyen de survivre et de s’échapper.\n\n👉 Les films complet ? Ils sont ICI 👉 https://shorturl.at/QEZxz 👈 Abonnez vous 🙏\n\nUn film de John Rebel\nAvec Levi Fiehler, Alicia Ziegler, Josh Kelly\n© ACE - Tous droits réservés\n\n#filmcomplet #WolfTown #filmhorreur #thriller #survie #loups #cinema #filmcompletenfrançais\n\nCertains éléments associés à cette vidéo, notamment sa miniature, son doublage vocal ou ses sous-titres, peuvent avoir été générés ou adaptés à l’aide d’outils d’intelligence artificielle.",
+      "channelId": "UCSBhm8415diORi1meGxF_Qw",
+      "channelTitle": "CINE PULSE",
+      "thumbnail": "https://i.ytimg.com/vi/ylHMc9u9DTg/hqdefault.jpg",
+      "publishedAt": "2026-12-21T17:00:28Z",
+      "durationSeconds": 5082,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:48.910Z",
+      "lastSeenAt": "2026-12-22T05:25:48.910Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "U0Ix-rBJ3CA",
+      "url": "https://www.youtube.com/watch?v=U0Ix-rBJ3CA",
+      "title": "Deux cambrioleurs entrent chez une mamie de 78 ans sans savoir ce qui les attend | Full Movie",
+      "description": "Deux cambrioleurs entrent chez une mamie de 78 ans sans savoir ce qui les attend | Full Movie\n\n🎄 Et si la personne que toute une famille avait oubliée à Noël était celle qu’il ne fallait surtout pas sous-estimer ?\n\nAlors que sa famille s’envole vers les Caraïbes pour les fêtes de fin d’année, Odette, une grand-mère de 78 ans, se retrouve seule dans sa maison au cœur d’un petit village enneigé de Bourgogne.\n\nDeux cambrioleurs pensent alors avoir trouvé la cible idéale. Mais derrière son apparence de grand-mère tranquille se cache une femme pleine de ressources, dotée d’un esprit redoutable et d’un humour irrésistible. Avec la complicité de son fidèle voisin Gaston, Odette leur réserve un Noël qu’ils ne sont pas près d’oublier.\n\nEntre situations hilarantes, rebondissements inattendus, secrets de famille et moments émouvants, cette comédie de Noël nous rappelle qu’il ne faut jamais sous-estimer nos aînés et que les véritables trésors de la vie ne sont pas toujours matériels.\n\n❤️ Un film qui mêle humour, émotion, aventure et magie de Noël, à découvrir en famille.\n\n🎬 Film complet en français  \n🎭 Genre : Comédie familiale, aventure, Noël\n\nSi cette histoire vous a plu, n’oubliez pas de liker la vidéo, de vous abonner à la chaîne et de partager vos impressions dans les commentaires.\n\n💬 Et vous, qu’auriez-vous fait à la place d’Odette ?\n\nCe film est une œuvre de fiction réalisée à l’aide de l’intelligence artificielle. Les personnages et les événements sont fictifs.\n\n#FilmDeNoël #FilmComplet #FilmEnFrançais #ComédieFrançaise #ComédieFamiliale #Mamie #Noël #HistoireDeFamille #FilmIA #MagieDeNoël",
+      "channelId": "UC827npGBmdnoxsblDm1cLhA",
+      "channelTitle": "Rêve de Cinéma",
+      "thumbnail": "https://i.ytimg.com/vi/U0Ix-rBJ3CA/hqdefault.jpg",
+      "publishedAt": "2026-12-21T16:19:09Z",
+      "durationSeconds": 2586,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:48.910Z",
+      "lastSeenAt": "2026-12-22T05:25:48.910Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "yLsSKle_iyI",
+      "url": "https://www.youtube.com/watch?v=yLsSKle_iyI",
+      "title": "🎬 LES FIANÇAILLES ET LE MARIAGE DE BECKY BRANHAM ET GEORGE SMITH _ FILM COMPLET (1963–1966)",
+      "description": "🎬 LES FIANÇAILLES ET LE MARIAGE DE BECKY BRANHAM ET GEORGE SMITH (1963–1966)\n\nComment le prophète William Marrion Branham allait-il réagir face à la relation sentimentale de sa fille Becky avec George Smith, un jeune homme de confession baptiste ? Comment cette relation allait-elle évoluer jusqu'aux fiançailles et au mariage ?\n\nÀ travers ce film, nous vous invitons à découvrir une page particulière de l'histoire familiale du prophète William Branham, racontée sous la forme d'une reconstitution cinématographique.\n\n🎥 UNE PRODUCTION CINÉMATOGRAPHIQUE ORIGINALE\n\nCe film est une création originale réalisée par Zoé Luanga à l'aide de l'intelligence artificielle.\n\nLes différentes séquences cinématographiques, les personnages virtuels, les scènes de vie ainsi que les conversations entre les acteurs ont été conçus et créés spécialement pour cette production.\n\nLe récit est accompagné de ma propre voix narrative et, à certains moments, de mes interventions et commentaires explicatifs afin d'apporter un éclairage historique sur les événements présentés.\n\nNOTE IMPORTANTE : Ce film est une reconstitution artistique et pédagogique. Les scènes, les conversations et les acteurs présentés ne constituent pas des images originales d'archives ni des enregistrements authentiques des personnes historiques. Ils sont le fruit de ma propre création audiovisuelle assistée par l'intelligence artificielle, dans le but d'illustrer et de faire découvrir cette histoire.\n\n📚 SOUTENEZ NOS PRODUCTIONS HISTORIQUES\n\nVous souhaitez découvrir davantage de films consacrés à la vie et au ministère du prophète William Marrion Branham ?\n\nProcurez-vous notre clé USB CHRONIQUES DE BRANHAM, qui rassemble 28 films historiques consacrés à sa vie, à son ministère et aux événements qui ont marqué son parcours.\n\n🎞️ 28 films historiques à découvrir.\n\n📱 Commandes et renseignements par WhatsApp :\n+243 844 366 519\n\nCHRONIQUES DE BRANHAM : PLUS QU'UNE HISTOIRE, UNE MÉMOIRE À DÉCOUVRIR.\n\nRéalisation : Frère Zoé Luanga\nRecherche historique, conception et réalisation cinématographique.",
+      "channelId": "UCJ2OQYBm66V9sbFlezN1R4w",
+      "channelTitle": "WILLIAM BRANHAM BIBLIOTHÈQUE ",
+      "thumbnail": "https://i.ytimg.com/vi/yLsSKle_iyI/hqdefault.jpg",
+      "publishedAt": "2026-12-21T10:05:33Z",
+      "durationSeconds": 1810,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:48.910Z",
+      "lastSeenAt": "2026-12-22T05:25:48.910Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "iJ6bhxp5qIM",
+      "url": "https://www.youtube.com/watch?v=iJ6bhxp5qIM",
+      "title": "FRANCE sous SURVEILLANCE : jusqu'où sommes-nous filmés ? | Documentaire Complet | MG",
+      "description": "Dans les rues, les villages, les transports et jusque dans les halls d'immeubles, les caméras se multiplient. Sommes-nous réellement mieux protégés ou entrons-nous dans une société de surveillance permanente ?\n\nAbonne-toi pour ne rater aucun documentaire : https://www.youtube.com/channel/UC51DMpUES0tF9PerWW2we8A/?sub_confirmation=1\n\n00:00 Des caméras partout en France\n04:11 Sécurité et libertés individuelles\n10:01 Derrière les écrans de surveillance\n16:02 Combien de caméras en France ?\n20:08 Le coût de la surveillance\n26:42 Le modèle chinois\n31:37 Les limites du système\n47:22 Ces voisins qui surveillent\n51:52 La reconnaissance faciale\n59:06 L'intelligence artificielle en action\n\nLa vidéosurveillance s'est progressivement imposée dans le quotidien des Français. Des petites communes rurales aux grandes métropoles comme Nice, les municipalités investissent dans des systèmes de vidéoprotection toujours plus performants. À l'époque de cette enquête, le marché de la vidéosurveillance est estimé à deux milliards d'euros par an. Mais derrière les promesses de sécurité, de nombreuses questions subsistent : combien coûtent réellement ces équipements ? Qui regarde les images ? Les caméras permettent-elles de réduire efficacement la délinquance ? Élus, policiers, installateurs et chercheurs confrontent leurs expériences et leurs arguments.\n\nLa surveillance dépasse désormais les simples caméras installées dans les rues. Reconnaissance faciale, intelligence artificielle, drones, vidéoverbalisation et dispositifs de voisins vigilants ouvrent de nouvelles perspectives, mais soulèvent également des inquiétudes concernant la vie privée et les libertés individuelles. Entre sécurité publique, nouvelles technologies, argent public et participation citoyenne, cette enquête interroge la transformation progressive de notre société et les limites que nous souhaitons fixer à la surveillance.\n\nJusqu'où seriez-vous prêt à accepter d'être surveillé pour vous sentir davantage en sécurité ?\n\n\"FLIQUEZ-VOUS LES UNS LES AUTRES\"\n© TOUS DROITS RÉSERVÉS\nRéalisé par : Camille Clavel\n\n#reportagesetinvestigations #société #documentaire #Videosurveillance #Surveillance #Securite #France #Liberte #ViePrivee #ReconnaissanceFaciale #IntelligenceArtificielle #Police #BigBrother #VoisinsVigilants #CNIL #Technologie #Enquête #Reportage",
+      "channelId": "UC51DMpUES0tF9PerWW2we8A",
+      "channelTitle": "Reportages et investigations",
+      "thumbnail": "https://i.ytimg.com/vi/iJ6bhxp5qIM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T17:30:10Z",
+      "durationSeconds": 4256,
+      "matchedKeywords": [
+        "film complet intelligence artificielle"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:48.910Z",
+      "lastSeenAt": "2026-12-22T05:25:48.910Z",
+      "lastVerifiedAt": "2026-12-22T05:25:48.910Z",
       "unavailableAt": null
     }
   ]

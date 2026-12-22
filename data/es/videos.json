@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:50:52.561Z",
+  "generatedAt": "2026-12-22T05:25:39.244Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -703,11 +703,11 @@
       "matchedKeywords": [
         "película robot completa en español"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-25T03:02:52.185Z",
       "lastSeenAt": "2026-12-15T18:09:24.254Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "unavailableAt": "2026-12-22T05:25:39.244Z"
     },
     {
       "videoId": "jlKkh0jOEvg",
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1092,7 +1092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2072,7 +2072,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-13T11:30:54.679Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2336,11 +2336,11 @@
       "matchedKeywords": [
         "película completa inteligencia artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-16T10:56:01.608Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "unavailableAt": "2026-12-22T05:25:39.244Z"
     },
     {
       "videoId": "kffMbdiwfTM",
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2435,7 +2435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2646,7 +2646,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2762,7 +2762,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2819,7 +2819,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2857,7 +2857,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2895,7 +2895,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:13.517Z",
       "lastSeenAt": "2026-12-20T03:31:13.517Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2914,7 +2914,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:13.517Z",
       "lastSeenAt": "2026-12-20T03:31:13.517Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2933,7 +2933,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2952,7 +2952,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
-      "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     },
     {
@@ -2972,6 +2972,44 @@
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
       "lastVerifiedAt": "2026-12-21T03:50:52.561Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DL59F0XL_dg",
+      "url": "https://www.youtube.com/watch?v=DL59F0XL_dg",
+      "title": "Sus hijos ricos le cerraron la puerta en Navidad… sin saber que tenía una isla | Película completa",
+      "description": "Un sitio en la mesa · Película completa (drama navideño)\n\nAnselmo tiene 78 años y acaba de quedarse viudo. En Navidad llama a la puerta de sus tres hijos ricos: Rodrigo en Madrid, Beatriz en Marbella e Ignacio en Barcelona. Los tres le dicen lo mismo: no hay sitio para él. Ninguno sabe que su padre es el dueño secreto de Illa da Lúa, una isla de las Rías Baixas que vale millones. Solo Ainara, la nieta a la que la familia dio la espalda, le abre la puerta de su pequeño piso en Bueu… y le hace sitio en su mesa.\n\nAnselmo is 78 and newly widowed. At Christmas his three wealthy children all turn him away, never knowing he secretly owns an island worth millions. Only Ainara, the granddaughter the family rejected, opens her small home to him. A Spanish Christmas family drama, with Spanish and English subtitles.\n\nCapítulos / Chapters\n0:00 La silla vacía\n5:32 Primera puerta\n10:30 Segunda y tercera puerta\n14:54 Las cartas de Carmiña\n19:51 Ainara\n25:03 Una casa pequeña\n30:28 Nochebuena\n35:45 Illa da Lúa\n41:05 La noticia\n45:32 Lo que vale un padre\n49:51 La audiencia\n53:42 Un sitio en la mesa\n\nLa familia no es quien comparte tu apellido, sino quien te hace sitio en su mesa.\n\nHistoria de ficción. Imágenes y voces creadas con inteligencia artificial.\nFictional story. Images and voices made with AI.\n\nYVE PRODUCTION\n\n#drama #navidad #peliculacompleta #dramafamiliar #pelicula #españa #galicia",
+      "channelId": "UC3ZcQWWlZNxCV_CSACaPlug",
+      "channelTitle": "Yve",
+      "thumbnail": "https://i.ytimg.com/vi/DL59F0XL_dg/hqdefault.jpg",
+      "publishedAt": "2026-12-20T17:00:05Z",
+      "durationSeconds": 3414,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:39.244Z",
+      "lastSeenAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Jqh6URgHoJ8",
+      "url": "https://www.youtube.com/watch?v=Jqh6URgHoJ8",
+      "title": "EL NACIMIENTO DE JESÚS | La Historia que Cambió el Mundo | Película Bíblica 4K",
+      "description": "Durante siglos, el pueblo de Israel esperó el cumplimiento de una promesa. Y en la humildad de un pesebre, en Belén, nació quien cambiaría la historia del mundo para siempre: Jesucristo, el Salvador.\n\nRevive el nacimiento de Jesús en una emocionante producción cinematográfica que recrea los acontecimientos narrados en los Evangelios: la anunciación del ángel Gabriel a María, el viaje a Belén, el nacimiento del Mesías, el anuncio celestial a los pastores, la llegada de los sabios de Oriente, la amenaza del rey Herodes y la huida a Egipto.\n\nUna historia de fe, obediencia, amor y esperanza que nos recuerda el cumplimiento de las promesas de Dios.\n\n📖 Basada en los relatos bíblicos de Mateo 1–2 y Lucas 1–2.\n\n«Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor».\n— Lucas 2:11\n\nEsta producción cinematográfica ha sido realizada con herramientas de inteligencia artificial, procurando respetar el mensaje de las Sagradas Escrituras.\n\nSuscríbete al canal y comparte esta película con tu familia y amigos para que más personas conozcan las maravillosas historias de la Biblia.\n\n\n#ElNacimientoDeJesús #Jesucristo #PelículasBíblicas #NacimientoDeCristo #Biblia #Navidad #HistoriasBíblicas #Jesús",
+      "channelId": "UCzT5-6EQeygHN1pI0rbxlEg",
+      "channelTitle": "Enseñando Bíblicamente Oficial",
+      "thumbnail": "https://i.ytimg.com/vi/Jqh6URgHoJ8/hqdefault.jpg",
+      "publishedAt": "2026-12-17T02:44:06Z",
+      "durationSeconds": 3855,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:39.244Z",
+      "lastSeenAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
       "unavailableAt": null
     }
   ]

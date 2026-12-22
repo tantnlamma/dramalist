@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:50:57.181Z",
+  "generatedAt": "2026-12-22T05:25:43.767Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -500,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -654,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -673,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -768,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -788,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -845,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1246,7 +1246,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1265,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1284,7 +1284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1317,12 +1317,13 @@
       "publishedAt": "2026-10-23T10:02:36Z",
       "durationSeconds": 5628,
       "matchedKeywords": [
-        "filme completo inteligência artificial"
+        "filme completo inteligência artificial",
+        "filme de ficção científica IA completo"
       ],
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1341,7 +1342,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1361,7 +1362,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1457,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1798,7 +1799,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1818,7 +1819,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:06.098Z",
       "lastSeenAt": "2026-12-16T10:56:06.098Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1837,7 +1838,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1875,7 +1876,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1894,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -1970,7 +1971,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:18.415Z",
       "lastSeenAt": "2026-12-20T03:31:18.415Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -2008,7 +2009,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:18.415Z",
       "lastSeenAt": "2026-12-20T03:31:18.415Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -2027,7 +2028,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     },
     {
@@ -2046,7 +2047,83 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "wYW2i7mtnvU",
+      "url": "https://www.youtube.com/watch?v=wYW2i7mtnvU",
+      "title": "O Sistema Secreto — A Vida Paralela de Renato | Filme completo",
+      "description": "🎬 O Sistema Secreto — A Vida Paralela de Renato\n\nE se, aos 13 anos, eu tivesse ganhado em segredo um sistema de inteligência artificial que ninguém mais sabe que existe? Esta é a história dessa vida paralela: enriquecendo década após década, escondendo o segredo de todo mundo, até o casamento com a Maria Fernanda.\n\n⚠️ Esta é uma obra de ficção, inspirada na minha vida real. Não é a minha história de verdade — essa está no filme \"Só a gente sabe o que sente\", aqui no canal.\n\nCapítulos:\n00:00 Capítulo 1 — A voz (13 anos)\n04:55 Capítulo 2 — A primeira fortuna (16 anos)\n11:25 Capítulo 3 — A prova da vida (18 anos)\n17:49 Capítulo 4 — O império começa numa garagem (21 anos)\n24:48 Capítulo 5 — Rico, mas escondido (25 anos)\n31:38 Capítulo 6 — A crise em que o sistema calou (30 anos)\n38:31 Capítulo 7 — O corpo que dança (35 anos)\n45:31 Capítulo 8 — A quase-descoberta (40 anos)\n52:22 Capítulo 9 — O casamento\n\n#OSistemaSecreto #UniversoParalelo #FilmeCompleto #Uberaba",
+      "channelId": "UC8TexdaIB0i2qC2hLIKO9Kw",
+      "channelTitle": "Renato Alexandre",
+      "thumbnail": "https://i.ytimg.com/vi/wYW2i7mtnvU/hqdefault.jpg",
+      "publishedAt": "2026-12-21T18:36:25Z",
+      "durationSeconds": 3502,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:43.767Z",
+      "lastSeenAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "XEf05BX34Gg",
+      "url": "https://www.youtube.com/watch?v=XEf05BX34Gg",
+      "title": "O Retorno da Mãe Dragão | Parte 4 | Filme Completo Dublado 4K",
+      "description": "Eira e Solren deixam o ninho dos dragões e partem em uma nova jornada rumo ao desconhecido.\n\nUma manada de ancestrais Chifres de Cinza (Ashhorns) emerge das montanhas, seguindo uma rota migratória mais antiga que a própria civilização humana. Quando a violência ameaça essas criaturas mitológicas, Eira e Solren precisam arriscar tudo para salvá-las.\n\nMas, nas profundezas das minas, repousa algo ainda mais antigo. Ao romper um veio vulcânico oculto, os mineradores descobrem o ancestral Núcleo de Pedra-Coração: uma colossal câmara subterrânea com canais de magma que esconde os maiores segredos de civilizações perdidas. E a escavação já começou. A batalha por esse poder está apenas começando.\n\nAssista a este filme de fantasia épica e aventura criado com inteligência artificial — uma história intensa de dragões, criaturas mitológicas, civilizações perdidas e magia ancestral.\n\n#TheMothersMonster #TheAshRoad #Dragões #FilmeDeFantasia #FilmeComIA #FantasiaÉpica #FilmesDeDragões #CinemaFantástico #AventuraÉpica #CivilizaçõesPerdidas #InteligênciaArtificial #CurtaMetragem",
+      "channelId": "UCHyCdiFf3Ekbz0ozkzMu-tg",
+      "channelTitle": "Pipoca Animada",
+      "thumbnail": "https://i.ytimg.com/vi/XEf05BX34Gg/hqdefault.jpg",
+      "publishedAt": "2026-12-21T07:00:19Z",
+      "durationSeconds": 1821,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:43.767Z",
+      "lastSeenAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "_QUwlb9DxUE",
+      "url": "https://www.youtube.com/watch?v=_QUwlb9DxUE",
+      "title": "A Fuga Para o Egito | Filme Bíblico Completo em Português",
+      "description": "A Fuga Para o Egito — filme bíblico completo em português. Quando os magos partem sem voltar ao palácio, o rei Herodes não consegue mais dormir. Em Belém, um anjo aparece a José em sonho: \"Levanta-te, toma o menino e sua mãe e foge para o Egito.\" Naquela mesma noite, José, Maria e o Menino Jesus deixam tudo para trás.\n\nAcompanhe a Sagrada Família na fuga pelo deserto, a fúria de Herodes, a noite de Raquel em Belém, a vida como estrangeiros no Egito e o caminho de volta para Nazaré. Um épico bíblico baseado em Mateus 2:13-23 — uma história de fé, obediência e da proteção de Deus sobre o menino que veio salvar o mundo.\n\n📖 Baseado em: Mateus 2:13-23\n\n⏱️ Capítulos\n00:00 Prólogo – O berço vazio\n01:28 Uma casa em Belém\n04:56 O sonho de José\n08:20 A partida na noite\n12:03 Capítulo 2 – A fúria de Herodes\n15:44 A noite de Raquel\n19:38 O deserto\n24:59 Capítulo 3 – Estrangeiros no Egito\n29:30 A morte do rei\n33:20 O caminho de Nazaré\n\n🎬 Assista também: O Primeiro Natal e Os Reis Magos – A Longa Jornada Até Belém, aqui no Épicos da Bíblia.\n🔔 Inscreva-se no canal e ative o sininho para não perder o próximo épico: Davi e Golias.\n\nFilme dramatizado com recursos de inteligência artificial, inspirado no relato bíblico.\n\n#FilmeBíblico #FugaParaOEgito #MeninoJesus",
+      "channelId": "UCFYOVNUG_SFh9qBnVGcFDGA",
+      "channelTitle": "Épicos da Bíblia",
+      "thumbnail": "https://i.ytimg.com/vi/_QUwlb9DxUE/hqdefault.jpg",
+      "publishedAt": "2026-12-20T00:00:24Z",
+      "durationSeconds": 2176,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:43.767Z",
+      "lastSeenAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "azHvuAsZYUM",
+      "url": "https://www.youtube.com/watch?v=azHvuAsZYUM",
+      "title": "FILME FEITO COM INTELIGÊNCIA ARTIFICIAL - A TURMA DO CHAVES NO PARAGUAI #ia #filme #chaves",
+      "description": "Este filme de média-metragem foi produzido 100% com Inteligência Artificial, utilizando técnicas profissionais e explorando ao máximo os recursos que a tecnologia permite em 2026.\n\nAcesse ao Curso de Espanhol para Brasileiros:\nhttps://tvbrasiguaios.com/cursos\n\nUma história cheia de aventuras, suspense, humor e emoção! Seu Barriga compra uma fazenda no interior do Paraguai e decide levar toda a turma para conhecer a nova propriedade. Mas o que parecia ser uma simples viagem acaba se transformando em uma sequência de confusões, surpresas, aventuras e situações inesperadas.\n\nPrepare-se para embarcar nessa jornada divertida e emocionante. Dê o play e confira essa história! #chaves  #ias  #filme #madrugada #paraguai #cinematic \n\nAcesse ao Curso de Espanhol para Brasileiros:\nhttps://tvbrasiguaios.com/cursos",
+      "channelId": "UCnp8Jp1O5fBnAunH-LSh3kg",
+      "channelTitle": "Samuel Rocha Produtor",
+      "thumbnail": "https://i.ytimg.com/vi/azHvuAsZYUM/hqdefault.jpg",
+      "publishedAt": "2026-12-19T19:09:42Z",
+      "durationSeconds": 2154,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-22T05:25:43.767Z",
+      "lastSeenAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
       "unavailableAt": null
     }
   ]
