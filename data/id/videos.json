@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:26:00.322Z",
+  "generatedAt": "2026-12-23T04:41:19.360Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -1425,7 +1425,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -1653,7 +1653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -1729,7 +1729,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -2053,7 +2053,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:29:30.054Z",
       "lastSeenAt": "2026-11-09T04:29:30.054Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:51.367Z",
       "lastSeenAt": "2026-11-10T05:50:51.367Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -2452,7 +2452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -2642,7 +2642,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -3024,7 +3024,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -3290,7 +3290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -3670,7 +3670,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -3708,7 +3708,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -3860,7 +3860,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:52.598Z",
       "lastSeenAt": "2026-12-04T12:49:52.598Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4032,7 +4032,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4051,7 +4051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4203,7 +4203,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4355,7 +4355,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:23.709Z",
       "lastSeenAt": "2026-12-12T13:34:23.709Z",
-      "lastVerifiedAt": "2026-12-21T03:51:13.027Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4412,7 +4412,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:15.096Z",
       "lastSeenAt": "2026-12-13T11:31:15.096Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4450,7 +4450,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4469,7 +4469,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4488,7 +4488,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4545,7 +4545,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4640,7 +4640,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:22.254Z",
       "lastSeenAt": "2026-12-16T10:56:22.254Z",
-      "lastVerifiedAt": "2026-12-21T03:51:13.027Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4678,7 +4678,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4716,7 +4716,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4754,7 +4754,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4792,7 +4792,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4868,7 +4868,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4906,7 +4906,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-19T03:45:35.479Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4925,7 +4925,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -4982,7 +4982,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5001,7 +5001,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:34.628Z",
       "lastSeenAt": "2026-12-20T03:31:34.628Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5020,7 +5020,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:34.628Z",
       "lastSeenAt": "2026-12-20T03:31:34.628Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5096,7 +5096,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:34.628Z",
       "lastSeenAt": "2026-12-20T03:31:34.628Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5115,7 +5115,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5153,7 +5153,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5172,7 +5172,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-21T03:51:13.027Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5188,11 +5188,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": "2026-12-23T04:41:19.360Z"
     },
     {
       "videoId": "ze59JvBB_-U",
@@ -5229,7 +5229,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5283,11 +5283,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-21T03:51:13.027Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": "2026-12-23T04:41:19.360Z"
     },
     {
       "videoId": "q87cjKXlFNs",
@@ -5324,7 +5324,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5343,7 +5343,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5362,7 +5362,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5381,7 +5381,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     },
     {
@@ -5400,7 +5400,102 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "AbvRpZyqN9I",
+      "url": "https://www.youtube.com/watch?v=AbvRpZyqN9I",
+      "title": "Shareek E Hayaat | Pakistani Series | Ai Video | Ai Stories | Complete AI Drama | AI Drama",
+      "description": "Complete Ai Drama | Ai Video | Ai Drama | Ai Stories \nMaa baap ka saya sar par na ho to insaan apnon ke ghar mein bhi kitna bebas ho jata hai… yehi dastaan hai Muntaha ki! Jis ne doctor banne ka khwab dekha tha, magar apnon ki khudgharzi ne usay ek aise nikah mein bandh diya jahan woh apne sharik-e-hayaat ko dekh tak na saki.\n​Doosri janib Azlan Sikandar hai — ek mahal numa ghar ka wahid maalik, magar apni hi chhat talay qaid aur tanhai ka shikar. Bachpan ke ek khaufnak haadsay aur sleep paralysis ke dauron ne usay duniya se kaat diya, aur apnon ne usay \"pagal\" ka laqab de kar kamray tak mehdood kar diya. Sirf Bi Jaan hi woh wahid sahara hain jo Muntaha ko Azlan ki zindagi mein ek aakhri umeed bana kar layi hain.\n​Magar jis sachai se Muntaha abhi nawaqif hai, woh kya hai?\nKya Azlan ki takleef mehz ek bimari hai, ya is ke peechay apnon ki koi gehri sazish chhupi hai?\nAur kya Muntaha ki mohabbat aur hausla do adhooray logon ko mukammal kar payega?\n​Jazbaat, suspense, qurbani aur sachi mohabbat se bharpoor mukammal Urdu kahani \"Sharik-e-Hayaat\" dekhne ke liye hamaray saath juray rahiye — sirf AI Drama Channel par!\n​Is kahani ki khaas jhalkiyan:\n​Muntaha ke sabr, qurbani aur adhooray khwabon ka safar\n​Azlan Sikandar ke maazi ka zakhm aur kamray ki qaid ki asal haqeeqat\n​Khandani laalach aur chhupi hui sazishon ka dilchasp mor\n​Mohabbat, aitmaad aur nayi shuruaat ki ek dil ko chhoo lene wali kahani\nAI Drama par hum aapke liye laate hain dil ko choo lene wali Pakistani romantic, family, aur emotional kahaniyan. Mazeed mukammal dramas dekhne ke liye channel ko Subscribe zaroor karein!\n\nDisclaimer: Yeh kahani aur iske tamam kirdar khayali (fictional) hain, jinhein sirf entertainment ke maqsad se AI ki madad se banaya gaya hai.\n\n#AIDrama #PakistaniDrama #PakistaniSerial #AIStories  #PakistaniSeries #AiVideo #AiDramas  #PakistaniNatak  #CompleteAiDrama #SharikEHayaat",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/AbvRpZyqN9I/hqdefault.jpg",
+      "publishedAt": "2026-12-22T13:30:23Z",
+      "durationSeconds": 2265,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:19.360Z",
+      "lastSeenAt": "2026-12-23T04:41:19.360Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "PIjr2MhLt3M",
+      "url": "https://www.youtube.com/watch?v=PIjr2MhLt3M",
+      "title": "First Love FULL SEASON (SUBT) - Drama Real People No AI",
+      "description": "Linlada grew up in a broken home, left with a difficult mother after her father and older sister walked away. When an accident changes everything, she finds shelter with her estranged sister and meets cheerful, optimistic Torfhan, who shows her what happiness can feel like. Their friendship slowly turns into something deeper, while her best friend Muangman finds a first love of her own. But a childhood friend with secret feelings for Torfhan is about to complicate everything. First love is never simple, and these two couples will have to face it together.\n\nAlso Known As: First Love, Rak Khrang Raek\nGenres: Romance, Drama, Girls' Love\nCountry: Thailand, 2026 · 6 episodes\n\nEpisodes:\n00:00:00 Episode 1\n00:41:53 Episode 2\n01:24:26 Episode 3\n02:04:28 Episode 4\n02:45:37 Episode 5\n03:28:20 Episode 6 (Finale)",
+      "channelId": "UCIThd19R0XLU2XypQ6gZqNQ",
+      "channelTitle": "KissZeries",
+      "thumbnail": "https://i.ytimg.com/vi/PIjr2MhLt3M/hqdefault.jpg",
+      "publishedAt": "2026-12-21T16:38:38Z",
+      "durationSeconds": 15164,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:19.360Z",
+      "lastSeenAt": "2026-12-23T04:41:19.360Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "n1VCb1stF8g",
+      "url": "https://www.youtube.com/watch?v=n1VCb1stF8g",
+      "title": "Menolong Nenek Pengemis, Gadis Miskin Malah Jadi Menantu Miliarder!  Full Movie",
+      "description": "Menolong Nenek Pengemis, Gadis Miskin Malah Jadi Menantu Miliarder!  Full Movie\n\nHanya karena sepiring nasi, takdir seorang gadis miskin berubah selamanya!\n\nAlya adalah seorang gadis sederhana yang berjualan nasi untuk menghidupi keluarganya. Suatu hari, ia dengan tulus menolong seorang nenek pengemis yang kelaparan tanpa mengharapkan imbalan.\n\nSiapa sangka, nenek yang ditolongnya menyimpan rahasia besar? Kebaikan Alya mempertemukannya dengan Raka, seorang CEO miliarder yang kemudian jatuh cinta kepadanya.\n\nNamun, perjalanan cinta mereka tidaklah mudah. Perbedaan status sosial, kecemburuan, fitnah kejam dan perebutan kekuasaan mengancam kebahagiaan mereka.\n\nAkankah ketulusan Alya mampu mengalahkan keserakahan dan kebencian? Saksikan kisah lengkapnya hingga akhir!\n\nDAFTAR EPISODE:\n00:00 — Kebaikan yang Mengubah Takdir\n07:00 — CEO Jatuh Cinta pada Gadis Penjual Nasi\n14:00 — Nenek Pengemis Ternyata Ratu Bisnis\n21:00 — Fitnah Kejam Calon Menantu Miliarder\n28:00 — Kebaikan Berbuah Cinta dan Kebahagiaan\n\nPesan moral: Jangan pernah meremehkan seseorang karena penampilannya. Kebaikan yang tulus dapat mengubah kehidupan.\n\nJika menyukai drama ini, jangan lupa LIKE, SUBSCRIBE, COMMENT dan SHARE kepada orang-orang terdekat Anda.\n\nFilm ini merupakan karya drama fiksi yang diproduksi dengan bantuan teknologi kecerdasan buatan (AI).\n\ndrama Indonesia terbaru, menolong nenek pengemis, gadis miskin menjadi menantu miliarder, CEO jatuh cinta pada gadis miskin, gadis penjual nasi, nenek pengemis ternyata miliarder, drama CEO Indonesia, drama romantis Indonesia, drama keluarga mengharukan, film pendek inspiratif, kisah cinta beda kasta, karma orang sombong, drama cinta CEO kaya raya, film drama Indonesia full movie, drama AI bahasa Indonesia, drama pendek terbaru\n\n#DramaIndonesia #DramaCEO #GadisMiskin #Miliarder #DramaRomantis #FilmPendek #DramaKeluarga #KisahInspiratif #DramaAI #FullMovie",
+      "channelId": "UCuua3PiPRrhFOGctkeZk0Uw",
+      "channelTitle": "FAISAL MEDIA",
+      "thumbnail": "https://i.ytimg.com/vi/n1VCb1stF8g/hqdefault.jpg",
+      "publishedAt": "2026-12-21T13:27:35Z",
+      "durationSeconds": 1930,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:19.360Z",
+      "lastSeenAt": "2026-12-23T04:41:19.360Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "5Yr44PS3sMc",
+      "url": "https://www.youtube.com/watch?v=5Yr44PS3sMc",
+      "title": "Tindera Nainlove Sa Kargador, Di Nya Alam Bilyunaryong Engineer Ito?! | Ai Movie | Ai Movie Tagalog",
+      "description": "AI DRAMA | AI TAGALOG MOVIE #tagalogstories #tagalogstories #aidrama",
+      "channelId": "UC3dLT_Ai6h-lifYnVXPCkSw",
+      "channelTitle": "Miss Sunset",
+      "thumbnail": "https://i.ytimg.com/vi/5Yr44PS3sMc/hqdefault.jpg",
+      "publishedAt": "2026-12-18T06:10:28Z",
+      "durationSeconds": 3716,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:19.360Z",
+      "lastSeenAt": "2026-12-23T04:41:19.360Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "aKOwwGRTuJ0",
+      "url": "https://www.youtube.com/watch?v=aKOwwGRTuJ0",
+      "title": "CorHearts: Between Hate & Love - Episode 12 | AI Drama Korea",
+      "description": "CorHearts: Between Hate & Love - Episode 12 | AI Drama Korea\n\nThis is purely a fictional drama/AU made for fun and storytelling. None of the events or portrayals are real or connected to the actual artists. Thank you for watching and keeping the comment section respectful!\n\nVideo ini merupakan fictional story yang dibuat untuk hiburan. Cerita, hubungan antar karakter, dialog, maupun kejadian di dalam video sepenuhnya fiksi dan tidak menggambarkan kehidupan pribadi, hubungan nyata, atau kejadian sebenarnya yang melibatkan member.",
+      "channelId": "UCK_J9TwmPrs35c5rCEUDVWg",
+      "channelTitle": "Rara Rolly",
+      "thumbnail": "https://i.ytimg.com/vi/aKOwwGRTuJ0/hqdefault.jpg",
+      "publishedAt": "2026-12-07T10:28:50Z",
+      "durationSeconds": 2293,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:19.360Z",
+      "lastSeenAt": "2026-12-23T04:41:19.360Z",
+      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
       "unavailableAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:25:39.244Z",
+  "generatedAt": "2026-12-23T04:40:56.028Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1092,7 +1092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1574,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-19T03:45:14.034Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2072,7 +2072,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2646,7 +2646,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2762,7 +2762,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2819,7 +2819,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2857,7 +2857,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2914,7 +2914,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:13.517Z",
       "lastSeenAt": "2026-12-20T03:31:13.517Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2933,7 +2933,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2952,7 +2952,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -2985,12 +2985,13 @@
       "publishedAt": "2026-12-20T17:00:05Z",
       "durationSeconds": 3414,
       "matchedKeywords": [
+        "drama IA película completa",
         "película completa inteligencia artificial"
       ],
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:39.244Z",
       "lastSeenAt": "2026-12-22T05:25:39.244Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     },
     {
@@ -3009,7 +3010,64 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:39.244Z",
       "lastSeenAt": "2026-12-22T05:25:39.244Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "HkPjEmZZdkA",
+      "url": "https://www.youtube.com/watch?v=HkPjEmZZdkA",
+      "title": "Sudor con olor a cafetal | El patrón y la pizcadora orgullosa · Película completa",
+      "description": "En las montañas cafetaleras de Veracruz, Isabel, una pizcadora orgullosa y de lengua afilada, choca desde la primera feria con Don Darío Montenegro, el patrón más rico y más soberbio de la región. Entre deudas, chismes, un capataz encantador que esconde mucho y una hermana que se fuga, los dos tendrán que tragarse su orgullo… o perderlo todo.\n\nUna novela ranchera completa de Conco Films, de principio a fin, sin cortes.\n\nCapítulos:\n0:00 Conco Films presenta\n0:06 Bajo la lluvia\n0:31 Amanecer en el cafetal\n1:50 La carta del patrón\n3:50 Confidencias de hermanas\n4:25 Llegan los Montenegro\n5:03 La madre casamentera\n5:22 El baile de Juana y Bernardo\n6:06 Carolina y el patrón\n6:28 «No es tan bonita»\n7:00 El desplante\n7:52 La fuente\n8:31 De vuelta a caballo\n9:05 Juana enferma: Isabel en El Mirador\n15:17 Julián, el capataz encantador\n19:35 La deuda aprieta\n21:51 Bernardo se va\n22:47 Domingo en la iglesia\n23:26 La pizca y la declaración bajo la lluvia\n26:16 La carta de Darío\n27:44 La venta en El Mirador\n29:28 El patio de secado\n30:39 La noticia de Lidia\n31:10 Isabel llora ante Darío\n31:40 La cantina del puerto\n32:42 Lidia vuelve casada\n33:47 El día del pago\n35:01 Catalina en el cafetal\n36:11 Bernardo pide la mano\n37:12 Amanecer en la niebla\n38:19 La doble boda\n38:56 Créditos\n\nSuscríbete para más novelas completas.\n\nHistoria de ficción. Personajes, imágenes y voces creados con inteligencia artificial.\n\n#novelacompleta #películacompleta #novelamexicana #ranchera #telenovela",
+      "channelId": "UCGZgkj9fDfVKCCMOmsw_nRw",
+      "channelTitle": "Novelas Conco Films",
+      "thumbnail": "https://i.ytimg.com/vi/HkPjEmZZdkA/hqdefault.jpg",
+      "publishedAt": "2026-12-22T01:00:07Z",
+      "durationSeconds": 2396,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:56.028Z",
+      "lastSeenAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "L7ATKf6_W9k",
+      "url": "https://www.youtube.com/watch?v=L7ATKf6_W9k",
+      "title": "Maltrataron a un Anciano Sin Saber Quién Era Su Hijo | Película Completa en Español",
+      "description": "Tres motociclistas detuvieron a Don Eusebio en la carretera del desierto. Le tiraron sus mangos, le quitaron los ahorros de toda su vida y le arrancaron la medalla de oro del jaguar que fue de su esposa. Se rieron de él y lo dejaron tirado en la zanja.\n\nNo sabían que esa medalla tenía dueño. Y que el hijo del viejito de los mangos era Rafael, \"El Jaguar\", el hombre más temido de toda la región.\n\nEsa misma noche, las camionetas negras salieron de la mansión del cerro…\n\n\"Maltrataron a un anciano sin saber quién era su hijo\" es una película completa de drama y acción mexicana sobre el respeto, la humildad y el amor de un padre y un hijo. Una historia de justicia, traición y perdón donde nada es lo que parece: ni la cantinera Valentina, ni el fiel Licenciado Tomás.\n\n👉 Si te gustó, suscríbete y activa la campanita para ver nuestra próxima película.\n💬 Cuéntanos en los comentarios: ¿tú habrías perdonado a los motociclistas?\n\n⏱ CAPÍTULOS\n0:00 El viejito de los mangos\n3:18 El bar de Doña Chayo\n6:24 La llamada secreta de Valentina\n7:10 El Jaguar se entera\n8:08 Don Eusebio llega a la mansión\n9:17 Padre e hijo\n12:20 La llamada que hizo temblar a Coyote\n14:26 La noche del Jaguar\n18:53 El deshuesadero\n19:53 Cara a cara\n22:45 El traidor\n25:43 Lo que se regala, regresa\n27:20 Mangos en la carretera\n29:58 Rafael vuelve al bar\n31:02 La huerta\n\n🎬 Reparto: Don Eusebio · Rafael \"El Jaguar\" · Valentina · Doña Chayo · Coyote · Toro · Flaco · Licenciado Tomás\n\n⚠️ Esta es una obra de ficción creada con ayuda de inteligencia artificial. Personajes, lugares y hechos son inventados. Cualquier parecido con la realidad es coincidencia.\n\n#películacompleta #películamexicana #dramaenespañol #acción #historiasquemotivan",
+      "channelId": "UC3CFhcYCJk1MIhfyvKK1Scw",
+      "channelTitle": "MISTERIOS CRIMINALES",
+      "thumbnail": "https://i.ytimg.com/vi/L7ATKf6_W9k/hqdefault.jpg",
+      "publishedAt": "2026-12-16T20:45:23Z",
+      "durationSeconds": 1864,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:56.028Z",
+      "lastSeenAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tTNlp9emhlQ",
+      "url": "https://www.youtube.com/watch?v=tTNlp9emhlQ",
+      "title": "Quince Niñeras Huyeron De La Hija Sorda Del Millonario Viudo… Hasta Que La Nueva Sirvienta Le Habló",
+      "description": "Quince Niñeras Huyeron De La Hija Sorda Del Millonario Viudo… Hasta Que La Nueva Sirvienta Le Habló\n\nEn una mansión de San Pedro Garza García, Monterrey, la decimoquinta niñera renuncia gritando que Valentina, la hija de siete años del viudo Rodrigo Santillán, es imposible.\n\n En un barrio humilde, Marisol Ibarra, de 26 años, hace cuentas con su madre Inés, cuida a su hermano sordo Mateo y sueña con ser maestra de niños sordos. Una agencia ya no ofrece puestos de niñera para esa casa, así que Marisol acepta entrar como sirvienta de planta. Fernanda Lazcano, la elegante prometida de Rodrigo, le impone una regla: jamás hablarle ni tocar a la niña. \n\nMientras limpia, Marisol descubre a Valentina escondida bajo un piano y le habla en lengua de señas. La niña le responde con la seña de 'mamá', la misma que usaba su madre muerta, Camila. Con ayuda de doña Chayo, la cocinera, Marisol descubre que el audífono de Valentina siempre está sin pila. Gasta su sueldo en pilas nuevas y Valentina vuelve a oír, ríe y canta la canción del colibrí que le cantaba su madre. Rodrigo, conmovido, aprende señas con Marisol, y Mateo se vuelve el primer amigo de Valentina.\n\n Fernanda, que planea internar a la niña en un colegio suizo para quedarse con el fideicomiso de Camila con ayuda del abogado Esteban Arriaga, sabotea el audífono y acusa a Marisol de quemarlo. Rodrigo cree a Fernanda y aparta a Marisol de su hija, y Valentina vuelve a encerrarse en su silencio. Marisol y Chayo encuentran pilas escondidas en el estuche de maquillaje de Fernanda y una cámara en la caja musical de Camila que lo grabó todo. \n\nEn la cena del aniversario de la muerte de Camila, con el boleto a Suiza ya comprado, Valentina rompe el silencio, grita el nombre de Marisol y su padre ve el video. Rodrigo echa a Fernanda y a Arriaga, que terminan denunciados, y le pide perdón a Marisol con señas. Meses después, Marisol estudia pedagogía con una beca de la fundación Camila Santillán, Valentina canta en su escuela y Rodrigo, ya enamorado, le declara su amor con las manos.\n\nHistoria de ficción original ambientada en Puebla, México. Personajes e imágenes creados con inteligencia artificial para esta historia.\n\n#cuentosconmovedores #historiasdesuperación",
+      "channelId": "UC_HbAyR5eBwmg193nQpERGA",
+      "channelTitle": "Azulejo Films",
+      "thumbnail": "https://i.ytimg.com/vi/tTNlp9emhlQ/hqdefault.jpg",
+      "publishedAt": "2026-11-24T21:57:22Z",
+      "durationSeconds": 3821,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:56.028Z",
+      "lastSeenAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
       "unavailableAt": null
     }
   ]

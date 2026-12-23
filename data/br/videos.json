@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:25:43.767Z",
+  "generatedAt": "2026-12-23T04:41:00.914Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -500,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -654,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -673,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -768,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -788,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -845,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1246,7 +1246,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1265,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1284,7 +1284,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:10.471Z",
       "lastSeenAt": "2026-11-28T06:08:10.471Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1323,7 +1323,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1342,7 +1342,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1362,7 +1362,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1454,11 +1454,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "unavailableAt": "2026-12-23T04:41:00.914Z"
     },
     {
       "videoId": "AvyorTjFJ0s",
@@ -1799,7 +1799,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1838,7 +1838,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1876,7 +1876,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1895,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -1987,11 +1987,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-20T03:31:18.415Z",
       "lastSeenAt": "2026-12-20T03:31:18.415Z",
-      "lastVerifiedAt": "2026-12-21T03:50:57.181Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "unavailableAt": "2026-12-23T04:41:00.914Z"
     },
     {
       "videoId": "eUz_AVsv3zU",
@@ -2009,7 +2009,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:18.415Z",
       "lastSeenAt": "2026-12-20T03:31:18.415Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -2028,7 +2028,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -2047,7 +2047,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -2066,7 +2066,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:43.767Z",
       "lastSeenAt": "2026-12-22T05:25:43.767Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -2085,7 +2085,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:43.767Z",
       "lastSeenAt": "2026-12-22T05:25:43.767Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     },
     {
@@ -2123,7 +2123,45 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:43.767Z",
       "lastSeenAt": "2026-12-22T05:25:43.767Z",
-      "lastVerifiedAt": "2026-12-22T05:25:43.767Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zwjIP3piseI",
+      "url": "https://www.youtube.com/watch?v=zwjIP3piseI",
+      "title": "SEGREDOS da FLORESTA       Filme Completo de: Badú Lymah       ",
+      "description": "SEGREDOS da FLORESTA       Filme Completo de: Badú Lymah       Primeiro filme Alagoano criado por: IA ( Inteligência Artificial )      Para toda família. \nMACEIÓ-AL  Junho 2026",
+      "channelId": "UCPaCS7EfDhe21L_FbcHo16A",
+      "channelTitle": "Badu Lymah",
+      "thumbnail": "https://i.ytimg.com/vi/zwjIP3piseI/hqdefault.jpg",
+      "publishedAt": "2026-12-23T00:21:47Z",
+      "durationSeconds": 2443,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:00.914Z",
+      "lastSeenAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "02DCd1iq_bo",
+      "url": "https://www.youtube.com/watch?v=02DCd1iq_bo",
+      "title": "​O Segredo da Amazônia: A Fúria dos Monstros (1h10) | Filme Completo em IA",
+      "description": "Bem-vindo a uma jornada de 1 hora e 10 minutos pelas profundezas desconhecidas da floresta amazônica. Em \"[Insira o Título do Filme]\", um grupo [descreva o grupo: exploradores / cientistas / sobreviventes] enfrenta criaturas gigantescas e misteriosas que habitam regiões onde o sol mal alcança o chão.\n\nNeste filme completo de 1h10 criado com inteligência artificial, cada cena foi produzida para levar você ao coração da selva mais temida e fascinante do planeta, onde lendas antigas parecem ganhar vida à medida que a noite cai.\n\n⏱️ Capítulos / Fases do Filme:\n00:00 A Chegada à Amazônia\n12:00 Os Primeiros Sinais na Selva\n28:00 O Ataque das Criaturas\n45:00 Nas Profundezas do Desconhecido\n58:00 O Confronto Final\n\n🎬 Produção: Filme completo feito com Inteligência Artificial (IA) em Português do Brasil.\n💬 Comente qual criatura mais chamou a sua atenção e se você sobreviveria nessa selva!\n👍 Se curtiu a experiência, deixe o like, inscreva-se no canal e ative o sininho para não perder os próximos filmes.\n\n#Amazônia #FilmeCompleto #InteligênciaArtificial #Monstros #Aventura #Suspense",
+      "channelId": "UCHu5CWa4Ed2y7n_rqpo9dnA",
+      "channelTitle": "Cine Neural",
+      "thumbnail": "https://i.ytimg.com/vi/02DCd1iq_bo/hqdefault.jpg",
+      "publishedAt": "2026-12-22T18:48:03Z",
+      "durationSeconds": 4201,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:41:00.914Z",
+      "lastSeenAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
       "unavailableAt": null
     }
   ]

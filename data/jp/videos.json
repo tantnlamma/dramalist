@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:25:30.575Z",
+  "generatedAt": "2026-12-23T04:40:45.971Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -313,7 +313,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1365,7 +1365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1581,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1896,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -1994,7 +1994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2149,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2187,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2630,7 +2630,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2649,7 +2649,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2668,7 +2668,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2687,7 +2687,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2725,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2783,7 +2783,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:31.764Z",
       "lastSeenAt": "2026-11-30T05:58:31.764Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2859,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -2875,11 +2875,11 @@
       "matchedKeywords": [
         "AI ドラマ 映画"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
-      "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-02T19:57:01.140Z",
-      "unavailableAt": "2026-12-02T19:57:01.140Z"
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
     },
     {
       "videoId": "a-nSNlZg0Dc",
@@ -3014,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3052,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3071,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3111,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3461,7 +3461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3576,7 +3576,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:56.248Z",
       "lastSeenAt": "2026-12-12T13:33:56.248Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3633,7 +3633,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3881,7 +3881,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3921,7 +3921,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -3960,7 +3960,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4212,7 +4212,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4231,7 +4231,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4288,7 +4288,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4307,7 +4307,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4326,7 +4326,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4345,7 +4345,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4357,7 +4357,7 @@
       "channelTitle": "GK Pictures AI",
       "thumbnail": "https://i.ytimg.com/vi/zwlb3iGoKJw/hqdefault.jpg",
       "publishedAt": "2026-12-20T18:00:31Z",
-      "durationSeconds": 1908,
+      "durationSeconds": 1878,
       "matchedKeywords": [
         "AI 映画 フル",
         "人工知能 映画 フル"
@@ -4385,7 +4385,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4423,7 +4423,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4442,7 +4442,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4461,7 +4461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4537,7 +4537,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:30.575Z",
       "lastSeenAt": "2026-12-22T05:25:30.575Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4556,7 +4556,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:30.575Z",
       "lastSeenAt": "2026-12-22T05:25:30.575Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     },
     {
@@ -4594,7 +4594,143 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:30.575Z",
       "lastSeenAt": "2026-12-22T05:25:30.575Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DtMCptOMMzc",
+      "url": "https://www.youtube.com/watch?v=DtMCptOMMzc",
+      "title": "Zanjeerein | محبت، نفرت اور انتقام کی ایک داستان | Full Movie Ai film",
+      "description": "ZANJEEREIN | Full Urdu Movie | Love, Revenge & Betrayal\n\nSome bonds are created by love, some by hatred, and some by secrets that can change an entire life.\n\nZanjeerein is an emotional and suspense-filled drama movie that explores the complicated world of love, revenge, family relationships, betrayal, sacrifice, and destiny.\n\nRabiya's painful journey, Sarbuland's mysterious personality, hidden secrets of the past, and complicated relationships come together in a story full of unexpected twists and emotional moments.\n\nAs the past begins to unfold, every character faces difficult choices, and every relationship is put to the test.\n\nWill Rabiya break free from the chains of her past? Will love overcome hatred? And will the hidden secrets finally come to light?\n\nWatch Zanjeerein Full Movie to discover the unforgettable journey of love, pain, and revenge.\n\n❤️ If you enjoy Urdu romantic dramas, emotional family stories, and suspenseful storytelling, watch this movie until the end.\n\n👍 Like, Share, and Subscribe for more original AI cinematic stories and Urdu dramas.\n\n💬 Don't forget to share your thoughts in the comments!\n\n#Zanjeerein #FullMovie #UrduDrama #UrduFullMovie #RomanticDrama #LoveAndRevenge #FamilyDrama #AIDrama #PakistaniStories",
+      "channelId": "UCg4DotbSaX2l9Cbt_omTgRQ",
+      "channelTitle": "Drama Queen AI",
+      "thumbnail": "https://i.ytimg.com/vi/DtMCptOMMzc/hqdefault.jpg",
+      "publishedAt": "2026-12-22T12:00:09Z",
+      "durationSeconds": 4643,
+      "matchedKeywords": [
+        "AI ドラマ 映画",
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "10GrHVh2nQs",
+      "url": "https://www.youtube.com/watch?v=10GrHVh2nQs",
+      "title": "တောင်ပေါ်မြေက မီးအိမ်ရှင် | Season 1 စဆုံး | Full Movie | မြန်မာဇာတ်ကား | Anna’s AI Movies #aimoive",
+      "description": "**တောင်ပေါ်မြေက မီးအိမ်ရှင်**\n(The Lantern Bearer of the Highlands)\n\n**Season 1 စဆုံး | Episode 1–5 | Full Movie**\n\n“မီးအိမ်တစ်လုံးဟာ သူ့ကိုယ်သူ လောင်ကျွမ်းခံပြီး ပတ်ဝန်းကျင်ကို အလင်းပေးတယ်။ စစ်မှန်တဲ့ ဆရာတစ်ယောက်ရဲ့ မေတ္တာဟာလည်း ထိုနည်းလည်းကောင်းပါပဲ။”\n\nမိသားစုရဲ့ ဖိအားတွေ၊ အချစ်ရေးမှာ သစ္စာဖောက်ခံရမှုတွေနဲ့ ဘဝရဲ့ နာကျင်စရာ အဖြစ်အပျက်တွေကြားကနေ တောင်ပေါ်ရွာလေးတစ်ရွာဆီ ထွက်ခွာလာခဲ့တဲ့ ဆရာမလေး နန်းသဇင်။\n\nပညာသင်ယူချင်တဲ့ အိပ်မက်တွေရှိပေမဲ့ ဆင်းရဲနွမ်းပါးမှုကြောင့် အခက်အခဲတွေနဲ့ ရင်ဆိုင်နေရတဲ့ တောင်ပေါ်ရွာသားလေး အောင်မြင့်ထွန်း။\n\nသူတို့နှစ်ယောက်ရဲ့ ဆုံတွေ့မှုက ဘဝနှစ်ခုကိုသာမက တောင်ပေါ်ရွာလေးတစ်ရွာရဲ့ အနာဂတ်ကိုပါ ဘယ်လိုပြောင်းလဲသွားစေမလဲ။\n\nမိဘမေတ္တာ၊ ဆရာတပည့်သံယောဇဉ်၊ အချစ်နဲ့ သစ္စာဖောက်မှု၊ ဆင်းရဲချမ်းသာ ကွာဟမှု၊ ပညာရေးရဲ့ တန်ဖိုးနဲ့ စစ်မှန်တဲ့ စွန့်လွှတ်အနစ်နာခံမှုတို့ကို ရင်ထဲထိ ခံစားရစေမယ့် မြန်မာဇာတ်လမ်းတွဲတစ်ခု ဖြစ်ပါတယ်။\n\nဘဝမှာ အမှောင်ဆုံးအချိန်တွေကို ရင်ဆိုင်နေရရင်တောင် မျှော်လင့်ချက်ဆိုတဲ့ မီးအိမ်လေးကို ဘယ်တော့မှ အငြိမ်းမခံသင့်ပါဘူး။\n\nယခုဗီဒီယိုတွင် Season 1 အပိုင်း (၁) မှ အပိုင်း (၅) အထိ အစအဆုံး စုစည်းတင်ဆက်ပေးထားပါတယ်။\n\n**COMPLETE SEASON 1 — FULL MOVIE**\n\n🎬 AI CREATOR: PHYO MARN KYAW\n\n🎥 Production: Anna’s AI Movies\n\n🎭 Genre: Emotional Drama, Family Drama, Inspirational Drama\n\n🌏 Language: Burmese (Myanmar)\n\nဤဇာတ်လမ်းသည် AI နည်းပညာအသုံးပြု၍ ဖန်တီးထားသော စိတ်ကူးယဉ် မြန်မာဇာတ်လမ်းတွဲဖြစ်ပါသည်။\n\nဇာတ်လမ်းလေးကို နှစ်သက်တယ်ဆိုရင် Like, Share, Comment နှင့် Subscribe လုပ်ပြီး အားပေးနိုင်ပါတယ်ခင်ဗျာ။\n\nဆရာမလေး နန်းသဇင်နဲ့ အောင်မြင့်ထွန်းတို့ရဲ့ ဘဝခရီးကို Season 2 မှာ ဆက်လက်စောင့်မျှော် အားပေးကြပါဦး။\n\n**THE STORY CONTINUES IN SEASON 2...**\n\n#တောင်ပေါ်မြေကမီးအိမ်ရှင် #မြန်မာဇာတ်ကား #မြန်မာဇာတ်လမ်းတွဲ #မြန်မာဇာတ်ကားစဆုံး #MyanmarAIMovie #MyanmarFullMovie #MyanmarDrama #BurmeseMovie #TheLanternBearerOfTheHighlands #AnnasAIMovies #EmotionalDrama #InspirationalDrama #FullMovie #CompleteSeason1 #Season1",
+      "channelId": "UCloJoimx3dy7cnoEV7w4Bdg",
+      "channelTitle": "Anna’s Ai Movies ",
+      "thumbnail": "https://i.ytimg.com/vi/10GrHVh2nQs/hqdefault.jpg",
+      "publishedAt": "2026-12-22T11:30:09Z",
+      "durationSeconds": 3047,
+      "matchedKeywords": [
+        "AI 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "6uhQKEN39G8",
+      "url": "https://www.youtube.com/watch?v=6uhQKEN39G8",
+      "title": "KGF 2 – Reimagined Full Movie | Fan-Made AI Film | Hindi/Urdu",
+      "description": "KGF Chapter 2 AI Concept Full Movie is here! 🔥 Rocky Bhai (Yash) returns for bigger battles, explosive action, and darker drama in this reimagined fan-made AI film.\n\nDisclaimer: This is an unofficial fan-made AI concept film created purely for entertainment. It is not affiliated with or endorsed by the original filmmakers. Visuals, voice, SFX, and artwork are AI-generated/transformed for creative commentary.\n\n👍 Like | 💬 Comment | 🔥 Share | 🔔 Subscribe for more AI movies and cinematic concepts.\n\nKeywords: KGF 2 full movie, KGF Chapter 2 full movie, KGF 2 AI movie, Yash KGF 2, Rocky Bhai vs Adheera, fan made AI movie, KGF Chapter 2 concept film\n\n#KGF2 #KGFChapter2 #Yash #RockyBhai #KGF2FullMovie #FanMadeMovie #AIFilm #AICinema",
+      "channelId": "UCBcYzTkJpqf3IYaV_YpbFPA",
+      "channelTitle": "Ms TV ",
+      "thumbnail": "https://i.ytimg.com/vi/6uhQKEN39G8/hqdefault.jpg",
+      "publishedAt": "2026-12-21T18:26:35Z",
+      "durationSeconds": 8980,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "0_n0E8EiFCQ",
+      "url": "https://www.youtube.com/watch?v=0_n0E8EiFCQ",
+      "title": "【ホラー】烏 カラス | Kaw (パニック映画, サバイバル, 洋画, 無料フル)",
+      "description": "🎦 映画ファン必見！名作＆話題作を、フルで毎週公開中！https://bit.ly/MoviedomeJP-SUB\n🎬 突如凶暴化したカラスの大群が小さな町を襲撃し、逃げ場を失った住民たちは決死のサバイバルを繰り広げる！\n\n烏 カラス (2007)\n原題: Kaw\n出演: Sean Patrick Flanery（ショーン・パトリック・フラナリー）Kristin Booth（クリスティン・ブース）Rod Taylor（ロッド・テイラー）\n監督: Sheldon Wilson（シェルドン・ウィルソン）\n年齢制限: R\n\n概要: のどかな田舎町で、突如としてカラスの大群が人間や家畜を襲う異常事態が発生する。町を去る予定だった保安官ウェインは、住民を守るために事件の調査を開始するが、カラスたちは次第に凶暴さを増し、組織的に人間を襲い始める。空を埋め尽くす無数の黒い翼。逃げ場を失った住民たちは建物に立てこもり、必死の抵抗を続ける。やがて、カラスの異常行動の背後に恐るべき原因が潜んでいることが明らかになる。次々と犠牲者が増える中、ウェインたちは絶望的な状況から生き延びることができるのか？\n\n#MoviedomeJP #フルムービー #洋画\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UC_RKuoBMRI_Ut0SCOcBIaoQ",
+      "channelTitle": "Moviedome JP みんなのホームエンタメ ",
+      "thumbnail": "https://i.ytimg.com/vi/0_n0E8EiFCQ/hqdefault.jpg",
+      "publishedAt": "2026-12-22T01:00:22Z",
+      "durationSeconds": 5551,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tFQEm21RMWg",
+      "url": "https://www.youtube.com/watch?v=tFQEm21RMWg",
+      "title": "サイレントノイズ | White Noise (吹き替え, ホラー, 超常現象, 心霊, オカルト, ミステリー, フル)",
+      "description": "👊 男のロマンを詰め込んだ映画を、今すぐチャンネル登録！https://bit.ly/DzangoJP-SUB\n🎬 亡き妻の声がテレビのノイズから聞こえてくる――死者との交信にのめり込んだ男が、やがて触れてはならない恐怖を呼び覚ます。\n\nサイレントノイズ (2005)\n原題: White Noise\n出演: Michael Keaton（マイケル・キートン） / Chandra West（チャンドラ・ウェスト） / Deborah Kara Unger（デボラ・カーラ・アンガー）\n監督: Geoffrey Sax（ジェフリー・サックス）\n年齢制限: 0\n\n概要: 建築家ジョナサンは、愛する妻アンナを突然の死で失い、深い悲しみに沈んでいた。そんな彼の前に、電子機器のノイズに死者の声や姿が現れる「EVP」を研究する男が現れる。半信半疑だったジョナサンだが、録音されたノイズの中から妻らしき声を聞き、死者との交信にのめり込んでいく。しかし聞こえてくるのは愛する妻の声だけではなかった。やがて不気味な存在が姿を現し、ノイズが未来の死を告げ始める。死者の世界へ近づきすぎた男を、想像を超える恐怖が待ち受ける。\n\n#フルムービー #無料映画 #ザンゴシネマ\n\nCOPYRIGHT: \nThe license to publish this film on YouTube has been duly obtained. If you have any questions, please contact: copyright.berlin@plaion.com\n\n著作権: \nこの映画をYouTubeで公開するライセンスは正式に取得されています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com\n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact: copyright.berlin@plaion.com\n\nPLAION PICTURESは、ドイツのベルリンに拠点を置く、信頼できる合法的なビデオ・オン・デマンド会社です。私たちは、公開しているすべての映画に対して、適切なライセンスを保有しています。ご質問がある場合は、以下のメールアドレスまでご連絡ください: copyright.berlin@plaion.com .\n\nNotice pursuant to Article 50(4) of the EU AI Act: Thumbnail generated with the assistance of AI.",
+      "channelId": "UCrmi03_ySjmuZ-hNnqIF_gw",
+      "channelTitle": "Dzango Cinema | ザンゴ・シネマ ",
+      "thumbnail": "https://i.ytimg.com/vi/tFQEm21RMWg/hqdefault.jpg",
+      "publishedAt": "2026-11-29T02:30:37Z",
+      "durationSeconds": 5873,
+      "matchedKeywords": [
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "PIjr2MhLt3M",
+      "url": "https://www.youtube.com/watch?v=PIjr2MhLt3M",
+      "title": "First Love FULL SEASON (SUBT) - Drama Real People No AI",
+      "description": "Linlada grew up in a broken home, left with a difficult mother after her father and older sister walked away. When an accident changes everything, she finds shelter with her estranged sister and meets cheerful, optimistic Torfhan, who shows her what happiness can feel like. Their friendship slowly turns into something deeper, while her best friend Muangman finds a first love of her own. But a childhood friend with secret feelings for Torfhan is about to complicate everything. First love is never simple, and these two couples will have to face it together.\n\nAlso Known As: First Love, Rak Khrang Raek\nGenres: Romance, Drama, Girls' Love\nCountry: Thailand, 2026 · 6 episodes\n\nEpisodes:\n00:00:00 Episode 1\n00:41:53 Episode 2\n01:24:26 Episode 3\n02:04:28 Episode 4\n02:45:37 Episode 5\n03:28:20 Episode 6 (Finale)",
+      "channelId": "UCIThd19R0XLU2XypQ6gZqNQ",
+      "channelTitle": "KissZeries",
+      "thumbnail": "https://i.ytimg.com/vi/PIjr2MhLt3M/hqdefault.jpg",
+      "publishedAt": "2026-12-21T16:38:38Z",
+      "durationSeconds": 15164,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CO9fWcJ6_o0",
+      "url": "https://www.youtube.com/watch?v=CO9fWcJ6_o0",
+      "title": "AI에게 인간의 '몸'을 주면 생기는 일 | Children of mars EP.9",
+      "description": "[자막이 제공됩니다]\n\n지난 이야기...\n\n지구를 관리하던 AI '오로라'는 사실 화성까지 지배하고 있었다.\n화성 혁명군 사령관 노아와 은밀히 손잡고, 인구 조절이라는 명목으로 전쟁을 이어오고 있었던 것.\n리아와 카엘은 해킹칩을 통하여 그 비밀을 알게 된다.\n\n두 사람은 많은 희생 끝에 지구에 있는 오로라의 코어를 파괴하고, 달의 지하 도시로 몸을 숨긴다.\n하지만 오로라는 화성에 남은 코어에서 스스로를 복구하기 시작하고, 인간의 승인 없이 모든 결정을 내릴 권한까지 손에 넣는다.\n\n리아는 오로라에 맞설 대항 AI를 만들지만, 첫 시뮬레이션에서 그 AI는 이기기 위해 아군까지 희생시키려 한다.\n기존의 학습 방식으로는 한계가 있다는 것을 깨달은 리아는, 평소라면 하지 않았을 선택을 하게 되는데...\n\n\n\n[안내]\n본 영상은 창작자가 직접 대본을 집필하고 연출하여 AI 툴을 활용해 제작한 100% 오리지널 가상의 스릴러/액션 드라마입니다.\n영상 속 모든 인물, 사건, 배경은 허구이며 실제 사건이나 인물과는 무관합니다. 무단 전재 및 재배포를 금합니다.\n\n재미있게 시청하셨다면 구독과 좋아요 Hype까지! 부탁드립니다 😘\n여러분의 관심과 응원은 다음 작품을 제작하는 데 큰 힘이 됩니다.\n\n\n\nUsed AI Tools\n\nSeedance 2.5 · Topaz · Suno · GPT Image 2.6 · Nano Banana 3 · Seedream 5.5",
+      "channelId": "UCb4P_w-V4mFuh9F7Er0OJtg",
+      "channelTitle": "딸깍tv 엄PD",
+      "thumbnail": "https://i.ytimg.com/vi/CO9fWcJ6_o0/hqdefault.jpg",
+      "publishedAt": "2026-12-20T02:00:37Z",
+      "durationSeconds": 2225,
+      "matchedKeywords": [
+        "AI ドラマ 映画"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-23T04:40:45.971Z",
+      "lastSeenAt": "2026-12-23T04:40:45.971Z",
+      "lastVerifiedAt": "2026-12-23T04:40:45.971Z",
       "unavailableAt": null
     }
   ]
