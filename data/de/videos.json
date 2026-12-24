@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:41:12.306Z",
+  "generatedAt": "2026-12-24T04:46:37.259Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -263,7 +263,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:08:28.750Z",
       "lastSeenAt": "2026-10-22T03:08:28.750Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -283,7 +283,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -302,7 +302,7 @@
       "status": "available",
       "discoveredAt": "2026-10-26T03:02:09.958Z",
       "lastSeenAt": "2026-10-26T03:02:09.958Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -341,7 +341,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:11.514Z",
       "lastSeenAt": "2026-11-01T04:09:11.514Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -379,7 +379,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -398,7 +398,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:02.310Z",
       "lastSeenAt": "2026-11-03T05:12:02.310Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -474,7 +474,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:42:22.962Z",
       "lastSeenAt": "2026-11-04T04:42:22.962Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -512,7 +512,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -531,7 +531,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:53.542Z",
       "lastSeenAt": "2026-11-16T04:36:53.542Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -550,7 +550,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -569,7 +569,7 @@
       "status": "available",
       "discoveredAt": "2026-11-17T06:22:58.355Z",
       "lastSeenAt": "2026-11-17T06:22:58.355Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -589,7 +589,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:52.524Z",
       "lastSeenAt": "2026-11-18T05:47:52.524Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -665,7 +665,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:29:16.595Z",
       "lastSeenAt": "2026-11-21T05:29:16.595Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -684,7 +684,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:08:20.502Z",
       "lastSeenAt": "2026-11-28T06:08:20.502Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -703,7 +703,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -722,7 +722,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:27:02.531Z",
       "lastSeenAt": "2026-11-29T05:27:02.531Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -798,7 +798,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:21.562Z",
       "lastSeenAt": "2026-12-01T14:05:21.562Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -874,7 +874,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:40:02.175Z",
       "lastSeenAt": "2026-12-06T05:40:02.175Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -931,7 +931,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:54.560Z",
       "lastSeenAt": "2026-12-22T05:25:54.560Z",
-      "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     },
     {
@@ -951,6 +951,44 @@
       "discoveredAt": "2026-12-23T04:41:12.306Z",
       "lastSeenAt": "2026-12-23T04:41:12.306Z",
       "lastVerifiedAt": "2026-12-23T04:41:12.306Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "v5h4Jp_IzbQ",
+      "url": "https://www.youtube.com/watch?v=v5h4Jp_IzbQ",
+      "title": "KI - Die letzte Erfindung der Menschheit? | Doku HD | ARTE",
+      "description": "Künstliche Intelligenz (KI) entwickelt sich in atemberaubendem Tempo. Gleichzeitig häufen sich Warnungen vor beunruhigenden Fähigkeiten und katastrophalen Risiken. Verlieren wir die Kontrolle? Der Dokumentarfilm beschäftigt sich mit wichtigen Fragen unserer Zeit – und mit den drei \"Godfathers of AI\" Geoffrey Hinton, Yoshua Bengio und Yann LeCun, alle drei Träger des Turing Awards.\r\n\r\nSysteme basierend auf Künstlicher Intelligenz (KI) hacken Unternehmen, täuschen ihre Entwickler oder wehren sich in Tests gegen ihre Abschaltung. Führende Forscherinnen und Forscher warnen vor existenziellen Risiken – bis hin zum Verlust der Kontrolle über eine Technologie, die bald intelligenter sein könnte als wir.\nWas geschieht hier gerade? \"KI – Die letzte Erfindung der Menschheit?\" ein Dokumentarfilm zu einer der wichtigsten Fragen unserer Zeit. Er erklärt, wie wir an diesen Punkt gekommen sind, welche Gefahren tatsächlich bestehen – und warum die jetzigen Weichenstellungen entscheidend für die Zukunft der Menschheit sein könnten.\nIn dem Dokumentarfilm äußern sich die drei Wegbereiter der modernen KI, die \"Godfathers of AI\" Geoffrey Hinton, Yoshua Bengio und Yann LeCun – alle drei Gewinner des Turing Awards. Während LeCun die Risiken für beherrschbar hält, gehören Hinton und Bengio heute zu den wichtigsten Warnern vor einer Technologie, die sie selbst mitentwickelt haben.\nDer Film blickt hinter die Kulissen der KI-Entwicklung: Ehemalige Mitarbeiterinnen und Mitarbeiter führender Unternehmen sprechen über ihre Bedenken. Forschungsteams zeigen, wie KI-Systeme Sicherheitsmechanismen umgehen. Und betroffene Eltern berichten von den verheerenden Folgen von KI-Chatbots für das Leben ihrer Kinder.\nDer Dokumentarfilm erzählt die Geschichte einer Technologie, die unsere Zukunft radikal verändern könnte – und fragt: Können wir sicherstellen, dass immer intelligentere Maschinen unter unserer Kontrolle bleiben?\r\n\r\nDokumentarfilm von Philipp Grüll (D 2026, 90 Min)\r\n\n#ki #Technologie #Zukunft  \nVideo auf Youtube verfügbar bis zum 17/11/2027\n\nLink zur Mediathek: https://www.arte.tv/de/videos/128061-000-A/ki-die-letzte-erfindung-der-menschheit/\r\nAbonniert den Youtube-Kanal von ARTE: http://www.youtube.com/user/ARTEde\n\nFolgt uns in den sozialen Netzwerken:\nFacebook: http://www.facebook.com/ARTE.tv\nTwitter: https://twitter.com/ARTEde\nInstagram: https://www.instagram.com/arte.tv/",
+      "channelId": "UCLLibJTCy3sXjHLVaDimnpQ",
+      "channelTitle": "ARTEde",
+      "thumbnail": "https://i.ytimg.com/vi/v5h4Jp_IzbQ/hqdefault.jpg",
+      "publishedAt": "2026-12-11T17:30:09Z",
+      "durationSeconds": 5348,
+      "matchedKeywords": [
+        "künstliche Intelligenz Film komplett"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-24T04:46:37.259Z",
+      "lastSeenAt": "2026-12-24T04:46:37.259Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "1W8HKYJnUa0",
+      "url": "https://www.youtube.com/watch?v=1W8HKYJnUa0",
+      "title": "Romys Salon | BEWEGENDER FAMILIENFILM | ganzer Film auf Deutsch komplett | Drama Filme",
+      "description": "🌹 ROTE ROSEN auf ARD Plus – jetzt anschauen! ▶️ https://rebrand.ly/ROTEROSEN (Werbung)\n\n😢Berührende Dramen & emotionale Geschichten auf Deutsch – jetzt abonnieren: https://bit.ly/3zeb40X\n✨Die junge Romy verbringt viel Zeit mit ihrer an Alzheimer erkrankten Großmutter Stine und erlebt, wie sich deren Leben langsam verändert. Gemeinsam wachsen sie enger zusammen, und Romy setzt alles daran, ihrer Oma einen letzten Herzenswunsch zu erfüllen. ❤️👵✂️\n\nROMYS SALON (2019)\nOriginaltitel: Kapsalon Romy\nMit: Vita Heijmen, Beppie Melissen, Noortje Herlaar\nRegie: Mischa Kamp\nFSK: Freigegeben ab 0 Jahren\n\nINHALTSANGABE:\nOma Stine (Beppie Melissen) erklärt sich widerwillig bereit, sich um die Enkelin Romy (Vita Heijmen) zu kümmern, wenn die kürzlich geschiedene Tochter Margot (Noortje Herlaar) bei der Arbeit ist. Oma, die immer noch aktiv als Friseurin arbeitet, hat mit den frühen Stadien der Alzheimer-Krankheit zu kämpfen. Romy mag es nicht, jeden Tag in den Friseursalon gehen zu müssen, aber das ändert sich, als sich Oma Stine ihrer Enkelin anvertraut und ihr von ihrer zunehmenden Verwirrung erzählt. Romy wird klar, dass Oma sich nicht nur um sie kümmert, sie wird sich im Gegenzug auch um ihre Oma kümmern müssen. Die Bindung zwischen Großmutter und Enkelin wird stärker, da sich Oma immer mehr zu verändern scheint: Sie ist süßer als zuvor, leichter und sie erzählt Geschichten aus ihrer Kindheit in Dänemark. Romy hilft Oma, den Salon so gut sie kann zu leiten, aber als sie es nicht mehr gemeinsam schaffen, schmiedet Romy einen Plan. Sie beschließt, Omas sehnlichsten Wunsch zu erfüllen.\n#märchen #holidays #drama \n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. \n\nBei Fragen wenden Sie sich bitte an:  copyright.berlin@plaion.com \n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact copyright.berlin@plaion.com\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+      "channelId": "UCJ0Fph0KNHW8TY9ktFU-fvA",
+      "channelTitle": "Weihnachtskino - Märchen & Weihnachtsfilme",
+      "thumbnail": "https://i.ytimg.com/vi/1W8HKYJnUa0/hqdefault.jpg",
+      "publishedAt": "2026-12-22T12:00:38Z",
+      "durationSeconds": 5443,
+      "matchedKeywords": [
+        "KI Drama Film vollständig"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-24T04:46:37.259Z",
+      "lastSeenAt": "2026-12-24T04:46:37.259Z",
+      "lastVerifiedAt": "2026-12-24T04:46:37.259Z",
       "unavailableAt": null
     }
   ]

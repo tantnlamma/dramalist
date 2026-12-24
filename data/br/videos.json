@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:41:00.914Z",
+  "generatedAt": "2026-12-24T04:46:27.285Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -500,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -654,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -673,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -768,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -788,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -845,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1168,7 +1168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-11-29T05:26:52.207Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1246,7 +1246,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1265,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1323,7 +1323,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1342,7 +1342,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1362,7 +1362,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1495,7 +1495,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-14T12:17:17.565Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1799,7 +1799,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -1895,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -2009,7 +2009,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:18.415Z",
       "lastSeenAt": "2026-12-20T03:31:18.415Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -2028,7 +2028,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -2047,7 +2047,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -2066,7 +2066,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:43.767Z",
       "lastSeenAt": "2026-12-22T05:25:43.767Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -2142,7 +2142,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:41:00.914Z",
       "lastSeenAt": "2026-12-23T04:41:00.914Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     },
     {
@@ -2161,7 +2161,64 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:41:00.914Z",
       "lastSeenAt": "2026-12-23T04:41:00.914Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ch9esLmAa10",
+      "url": "https://www.youtube.com/watch?v=ch9esLmAa10",
+      "title": "A FLORESTA ACORDOU — Árvores Gigantes Atacam a Cidade | Filme Completo Dublado",
+      "description": "🌳 A FLORESTA ACORDOU — Filme Completo\n\nUm experimento secreto na Amazônia desperta a floresta. Raízes colossais e árvores gigantes avançam sobre uma cidade ribeirinha, e o rio muda de curso.\n\nA botânica Dra. Lívia Prado, o capitão dos bombeiros Tomás Rocha e a guia fluvial Iara Mendes têm uma única noite para salvar os moradores e levar o coração da Árvore-Mãe até uma reserva, antes que a floresta engula a cidade inteira.\n\n⏱️ Capítulos:\n0:00 Raízes Que Andam\n10:00 A Cidade Verde\n20:00 O Coração da Mãe\n30:00 Noite Sem Lua\n40:00 A Marcha das Árvores\n50:00 Quando o Rio Parou\n1:00:00 Amanhecer na Floresta\n\n🔔 Inscreva-se na Sessão IA e ative o sininho!\n💬 Você salvaria a cidade ou a floresta?\n\n⚠️ Obra de ficção produzida com o auxílio de inteligência artificial.\n\n#FilmeCompleto #Amazonia #FilmeDeAcao",
+      "channelId": "UCU8j8vhuYaJTzle67L6qo9Q",
+      "channelTitle": "Sessão IA | Filmes Completos",
+      "thumbnail": "https://i.ytimg.com/vi/ch9esLmAa10/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:31:12Z",
+      "durationSeconds": 4201,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-24T04:46:27.285Z",
+      "lastSeenAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "nZvoiPlD6lk",
+      "url": "https://www.youtube.com/watch?v=nZvoiPlD6lk",
+      "title": "Ana – A História de uma Nordestina | Filme Completo",
+      "description": "🌹 ANA – A HISTÓRIA DE UMA NORDESTINA\n\nUma mulher, muitos sonhos e uma vida inteira de desafios.\n\nAna saiu do Nordeste em busca de uma vida melhor no Rio de Janeiro. Depois de enfrentar dificuldades, decepções e obstáculos, encontrou o amor, construiu uma família e conquistou a casa dos seus sonhos.\n\nMas quando tudo parecia perfeito, o destino colocou sua felicidade à prova.\n\nGrávida do segundo filho, Ana precisou enfrentar o medo de perder o marido, a solidão e a ausência daqueles que sempre estiveram presentes nos momentos de alegria.\n\nUma história emocionante sobre amor, família, coragem, ingratidão e recomeços.\n\n🎬 Pela primeira vez, os quatro primeiros episódios reunidos em um único filme.\n\nCAPÍTULOS\n\n00:00 – Episódio 1 – A história de Ana\n17:01 – Episódio 2 – Novos caminhos no Rio de Janeiro\n21:18 – Episódio 3 – O casamento e a casa dos sonhos\n27:51 – Episódio 4 – O infarto e a decisão de partir\n\n❤️ Se esta história tocou seu coração, compartilhe com alguém especial.\n\n👍 Deixe seu like.\n💬 Conte nos comentários qual momento mais emocionou você.\n🔔 Inscreva-se para acompanhar a continuação da história de Ana na Itália.\n\nHistória ou Realidade – Porque cada vida tem uma história que merece ser contada.\n\nImagens ilustrativas e narração produzidas com auxílio de inteligência artificial.\n\n#AnaAHistoriaDeUmaNordestina #FilmeCompleto #HistoriaOuRealidade #Superacao #HistoriasEmocionantes #Nordestina #DramaFamiliar #Recomeco",
+      "channelId": "UCis2EothpenHhHntiHkEViw",
+      "channelTitle": "História ou realidade?",
+      "thumbnail": "https://i.ytimg.com/vi/nZvoiPlD6lk/hqdefault.jpg",
+      "publishedAt": "2026-12-23T14:27:41Z",
+      "durationSeconds": 2063,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-24T04:46:27.285Z",
+      "lastSeenAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "HfFjUSTBJr4",
+      "url": "https://www.youtube.com/watch?v=HfFjUSTBJr4",
+      "title": "MOISÉS – O Filme Completo | A História do Êxodo",
+      "description": "A história completa de Moisés em filme: do bebé salvo das águas do Nilo ao príncipe do Egito, da sarça ardente às dez pragas, até à travessia do Mar Vermelho. Um filme bíblico sobre o Êxodo, a fé e a libertação do povo de Israel.\n\n0:00 Abertura\n1:33 A promessa e o decreto do Faraó\n10:54 Salvo das águas\n22:30 O príncipe do Egito e a fuga\n34:27 Os anos em Midiã\n46:22 A sarça ardente\n58:17 \"Deixa ir o meu povo\"\n1:10:42 As dez pragas\n1:27:56 A Páscoa\n1:40:35 O Mar Vermelho e o cântico de Miriam\n\nImagens e vídeo gerados por IA; música original criada com Suno.\n\nQual foi o momento da história de Moisés que mais vos tocou?\n\n#Moisés #FilmeBíblico #Êxodo",
+      "channelId": "UCRKSNBJmjfCqUywiXgCt8nA",
+      "channelTitle": "Echoes of Revelation -",
+      "thumbnail": "https://i.ytimg.com/vi/HfFjUSTBJr4/hqdefault.jpg",
+      "publishedAt": "2026-12-06T18:30:54Z",
+      "durationSeconds": 6747,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-24T04:46:27.285Z",
+      "lastSeenAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
       "unavailableAt": null
     }
   ]

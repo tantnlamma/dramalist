@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:40:56.028Z",
+  "generatedAt": "2026-12-24T04:46:22.796Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1092,7 +1092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1272,7 +1272,7 @@
       "videoId": "DgD_cPbYsD8",
       "url": "https://www.youtube.com/watch?v=DgD_cPbYsD8",
       "title": "EL CONDE DE MONTECRISTO: Las máscaras y los disfraces de una venganza | Película Completa | 6/12",
-      "description": "Suscríbete 👉 https://www.youtube.com/@TheChroniclesOfLegendsES?sub_confirmation=1\nParte 1/12 👉 https://youtu.be/PZGfcX6pUgA\nParte 2/12 👉 https://youtu.be/75H0QYQ_5uM\nParte 3/12 👉 https://youtu.be/SCYZmUU4WpE\nParte 4/12 👉 https://youtu.be/0CJlqmBX7XY\nParte 5/12 👉 https://youtu.be/o438L2jCLF4\nParte 6/12 👉 https://youtu.be/DgD_cPbYsD8\nParte 7/12 👉 https://youtu.be/lZ0ejlzVvGg\n\n\nUn misterioso sacerdote ofrece un diamante de valor incalculable a cambio de una sola cosa: la verdad sobre el Conde de Montecristo.\n\nCatorce años después de ser traicionado, el antiguo marinero Edmond Dantès regresa bajo nuevos disfraces para desentrañar su pasado. Bajo la apariencia del abate Busoni, confronta a Caderousse en una posada aislada, utilizando una joya de inmenso valor para arrancar la confesión sobre la carta que destruyó su juventud.\n\nMientras tanto, la antaño orgullosa casa comercial Morrel se enfrenta a la ruina absoluta. Con sus navíos hundidos y los acreedores exigiendo el pago, el patriarca se prepara para un desenlace fatal con el fin de limpiar el honor de su familia ante la inminente bancarrota. Es en este instante crítico cuando la intervención secreta que el Conde de Montecristo ejecuta altera el destino de todos. Una vieja bolsa de seda roja y la llegada de una réplica exacta del navío Pharaon al puerto de Marsella sirven para saldar antiguas deudas de lealtad.\n\nLa bondad y la protección han sido entregadas a los justos. Ahora, los verdaderos traidores que prosperaron en París aguardan sin saber lo que se avecina, ignorando que el Conde de Montecristo ya ha comenzado a mover sus piezas. El tiempo de la gratitud ha terminado; la verdadera venganza está por desatarse.\n\nSi te ha apasionado este episodio, deja tu me gusta, suscríbete al canal y cuéntanos en los comentarios qué habrías hecho tú en el lugar de la familia Morrel.\n\n0:00 El sacerdote y el diamante\n6:18 La confesión de la traición\n13:02 El inspector de prisiones\n17:12 El colapso de la casa Morrel\n22:04 La trágica noticia del Pharaon\n26:24 La carta de Simbad el Marino\n31:51 La misión secreta de Julie\n35:08 La bolsa de seda roja\n40:02 El último instante del armador\n45:00 El milagro en el puerto\n48:58 El juramento contra los enemigos\n\n#CondeDeMontecristo #EdmondDantes #LiteraturaClasica #Venganza #AlexandreDumas\n\n🎬 Una producción de The Chronicles Of Legends\n⚔️ Grandes historias clásicas, mitos y leyendas narradas como una película, capítulo por capítulo.\n\nAviso importante: nuestros videos son adaptaciones narradas, con fines de entretenimiento y cultura. Las historias se basan en obras clásicas y relatos históricos o mitológicos, y pueden condensar, ordenar o reinterpretar episodios para la narración. No promovemos ni glorificamos la violencia, y no ofrecemos consejos de ningún tipo. Las imágenes son ilustraciones, no registros reales de personas, lugares ni hechos.\n\n📜 Aviso legal: las imágenes y la narración de este video son creaciones propias, producidas con ayuda de inteligencia artificial. Los nombres, fechas y hechos se basan en las obras y fuentes en que se inspira cada historia.\n\n📚 Obra en que se basa este video: El Conde de Montecristo.\n\n🚫 Cualquier reclamo de derechos de autor injustificado o uso abusivo de este video será impugnado por las vías que YouTube prevé y, si es necesario, judicialmente.\n\n#TheChroniclesOfLegends #HistoriasClásicas #Mitología #Leyendas #Narración",
+      "description": "Suscríbete 👉 https://www.youtube.com/@TheChroniclesOfLegendsES?sub_confirmation=1\nParte 1/12 👉 https://youtu.be/PZGfcX6pUgA\nParte 1/12 👉 https://youtu.be/PZGfcX6pUgA \nParte 2/12 👉 https://youtu.be/75H0QYQ_5uM \nParte 3/12 👉 https://youtu.be/SCYZmUU4WpE \nParte 4/12 👉 https://youtu.be/0CJlqmBX7XY \nParte 5/12 👉 https://youtu.be/o438L2jCLF4 \nParte 6/12 👉 https://youtu.be/DgD_cPbYsD8 \nParte 7/12 👉 https://youtu.be/lZ0ejlzVvGg\nParte 8/12 👉 https://youtu.be/3DaOibxEoe0\nEspecial Navidade 👉 https://youtu.be/K36YW0DsT3U\nParte 9/12 👉 https://youtu.be/_aKb_p818CU\nParte 10/12 👉 https://youtu.be/JLxmOUTWQRI\nParte 11/12 👉 https://youtu.be/mBNskjMOPFQ\nParte 12/12 👉 https://youtu.be/HRuYjgT8yDk\n\nUn misterioso sacerdote ofrece un diamante de valor incalculable a cambio de una sola cosa: la verdad sobre el Conde de Montecristo.\n\nCatorce años después de ser traicionado, el antiguo marinero Edmond Dantès regresa bajo nuevos disfraces para desentrañar su pasado. Bajo la apariencia del abate Busoni, confronta a Caderousse en una posada aislada, utilizando una joya de inmenso valor para arrancar la confesión sobre la carta que destruyó su juventud.\n\nMientras tanto, la antaño orgullosa casa comercial Morrel se enfrenta a la ruina absoluta. Con sus navíos hundidos y los acreedores exigiendo el pago, el patriarca se prepara para un desenlace fatal con el fin de limpiar el honor de su familia ante la inminente bancarrota. Es en este instante crítico cuando la intervención secreta que el Conde de Montecristo ejecuta altera el destino de todos. Una vieja bolsa de seda roja y la llegada de una réplica exacta del navío Pharaon al puerto de Marsella sirven para saldar antiguas deudas de lealtad.\n\nLa bondad y la protección han sido entregadas a los justos. Ahora, los verdaderos traidores que prosperaron en París aguardan sin saber lo que se avecina, ignorando que el Conde de Montecristo ya ha comenzado a mover sus piezas. El tiempo de la gratitud ha terminado; la verdadera venganza está por desatarse.\n\nSi te ha apasionado este episodio, deja tu me gusta, suscríbete al canal y cuéntanos en los comentarios qué habrías hecho tú en el lugar de la familia Morrel.\n\n0:00 El sacerdote y el diamante\n6:18 La confesión de la traición\n13:02 El inspector de prisiones\n17:12 El colapso de la casa Morrel\n22:04 La trágica noticia del Pharaon\n26:24 La carta de Simbad el Marino\n31:51 La misión secreta de Julie\n35:08 La bolsa de seda roja\n40:02 El último instante del armador\n45:00 El milagro en el puerto\n48:58 El juramento contra los enemigos\n\n#CondeDeMontecristo #EdmondDantes #LiteraturaClasica #Venganza #AlexandreDumas\n\n🎬 Una producción de The Chronicles Of Legends\n⚔️ Grandes historias clásicas, mitos y leyendas narradas como una película, capítulo por capítulo.\n\nAviso importante: nuestros videos son adaptaciones narradas, con fines de entretenimiento y cultura. Las historias se basan en obras clásicas y relatos históricos o mitológicos, y pueden condensar, ordenar o reinterpretar episodios para la narración. No promovemos ni glorificamos la violencia, y no ofrecemos consejos de ningún tipo. Las imágenes son ilustraciones, no registros reales de personas, lugares ni hechos.\n\n📜 Aviso legal: las imágenes y la narración de este video son creaciones propias, producidas con ayuda de inteligencia artificial. Los nombres, fechas y hechos se basan en las obras y fuentes en que se inspira cada historia.\n\n📚 Obra en que se basa este video: El Conde de Montecristo.\n\n🚫 Cualquier reclamo de derechos de autor injustificado o uso abusivo de este video será impugnado por las vías que YouTube prevé y, si es necesario, judicialmente.\n\n#TheChroniclesOfLegends #HistoriasClásicas #Mitología #Leyendas #Narración",
       "channelId": "UCxyvzoPJc1bFO51Gjh8FHUA",
       "channelTitle": "The Chronicles Of Legends ES",
       "thumbnail": "https://i.ytimg.com/vi/DgD_cPbYsD8/hqdefault.jpg",
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1477,14 +1477,14 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
       "videoId": "E1jxQ0mSLR8",
       "url": "https://www.youtube.com/watch?v=E1jxQ0mSLR8",
       "title": "Mission Pandora: The Flare | Full AI Sci-Fi Movie",
-      "description": "At Styx the ark needs metal, so Ari and the robot Seven take an old harvester into a burning tributary of the rift to get it. Meanwhile, back on the ark, the plasma in the reactor is somehow whiter than usual today.\n\nThe season finale in one film.\n\n0:00 The ark at Styx\n1:28 The pump room\n3:36 The pilot's cabin\n8:03 The lab\n11:17 The bridge\n13:11 Deck chiefs' meeting\n14:39 The Drain bar\n16:07 Seven\n17:07 The Reef\n19:56 Episode 84. The Flare\n26:19 The robot guitarist contest\n\nMission Pandora is a sci-fi series created and voiced with artificial intelligence, with human participation: the images, video, voices and music are generated, while the story, direction and editing are ours.\n\nThe visuals and audio in this video were generated with artificial intelligence.",
+      "description": "At Styx the ark needs metal, so Ari and the robot Seven take an old harvester into a burning tributary of the rift to get it. Meanwhile, back on the ark, the plasma in the reactor is somehow whiter than usual today.\n\nThe season finale in one film.\n\n0:00 The ark at Styx\n1:28 The pump room\n3:36 The pilot's cabin\n8:03 The lab\n11:17 The bridge\n13:11 Deck chiefs' meeting\n14:39 The Drain bar\n16:07 Seven\n17:07 The Reef\n19:56 Episode 84. The Flare\n26:19 The robot guitarist contest\n\nMission Pandora is a sci-fi series created and voiced with artificial intelligence, with human participation: the images, video, voices and music are generated, while the story, direction and editing are ours.\n\nThe visuals and audio in this video were generated with artificial intelligence.\n\nAll our films are free to watch. If you feel like adding some fuel for the next flight, the fuel hatch is open: https://www.patreon.com/MissionPandora",
       "channelId": "UCNJXg4qt2kp53fzx-4xZOdQ",
       "channelTitle": "Mission Pandora",
       "thumbnail": "https://i.ytimg.com/vi/E1jxQ0mSLR8/hqdefault.jpg",
@@ -1554,7 +1554,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-02T19:57:08.001Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1574,7 +1574,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:20.280Z",
       "lastSeenAt": "2026-11-24T08:13:20.280Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -1995,7 +1995,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:35:06.751Z",
       "lastSeenAt": "2026-12-03T23:35:06.751Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2072,7 +2072,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2435,7 +2435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-22T05:25:39.244Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2762,7 +2762,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2857,7 +2857,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:14.034Z",
       "lastSeenAt": "2026-12-19T03:45:14.034Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2914,7 +2914,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:13.517Z",
       "lastSeenAt": "2026-12-20T03:31:13.517Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2933,7 +2933,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -2991,7 +2991,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:39.244Z",
       "lastSeenAt": "2026-12-22T05:25:39.244Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -3029,7 +3029,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:56.028Z",
       "lastSeenAt": "2026-12-23T04:40:56.028Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -3048,7 +3048,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:56.028Z",
       "lastSeenAt": "2026-12-23T04:40:56.028Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     },
     {
@@ -3067,7 +3067,26 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:56.028Z",
       "lastSeenAt": "2026-12-23T04:40:56.028Z",
-      "lastVerifiedAt": "2026-12-23T04:40:56.028Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "sgxvIR2mT0c",
+      "url": "https://www.youtube.com/watch?v=sgxvIR2mT0c",
+      "title": "Una avalancha los separó en Navidad… y entonces el viento se detuvo | Película completa",
+      "description": "Emma y Liam, amigos desde hace veinte años, suben a la montaña en Navidad. Una avalancha los separa. Él, herido, oye a los lobos fuera de la cabaña. Ella espera en la nieve, sola en la oscuridad. Mientras el pueblo reza, el viento se detiene de golpe… y una estrella ilumina el camino a casa.\n\n«Os ha nacido hoy, en la ciudad de David, un Salvador, que es Cristo el Señor.» Lucas 2:11\n\nEL MILAGRO DE NAVIDAD DE LAS MONTAÑAS DE SAN JUAN 2026\nTHE CHRISTMAS MIRACLE OF THE SAN JUAN MOUNTAINS 2026\nPelícula en español con subtítulos en inglés y español.\nSpanish audio with English and Spanish subtitles.\nUna película de YVE Productions.\n\nEsta es una historia de ficción. Las imágenes y las voces se han creado con inteligencia artificial.\nThis is a fictional story. Picture and voices were made with AI.\n\nSound credits:\nWolf recordings courtesy of the U.S. National Park Service.\n\"panther.wav\" by XHwZQ6GV (https://freesound.org/s/536331), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), remix of \"Cat, Screaming, A.wav\" by InspectorJ (https://freesound.org/s/415209), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited for this film.\nMountain lion sounds by redaxoid (https://freesound.org/s/881060) and craigsmith (https://freesound.org/s/437978), CC0.\n\n#PelículaDeNavidad #PelículaCompleta #MilagroDeNavidad",
+      "channelId": "UC3ZcQWWlZNxCV_CSACaPlug",
+      "channelTitle": "Yve",
+      "thumbnail": "https://i.ytimg.com/vi/sgxvIR2mT0c/hqdefault.jpg",
+      "publishedAt": "2026-12-21T18:00:35Z",
+      "durationSeconds": 3664,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-24T04:46:22.796Z",
+      "lastSeenAt": "2026-12-24T04:46:22.796Z",
+      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
       "unavailableAt": null
     }
   ]
