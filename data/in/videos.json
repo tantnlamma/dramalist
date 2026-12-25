@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:46:03.425Z",
+  "generatedAt": "2026-12-25T04:30:36.982Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -248,7 +248,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -347,7 +347,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:59.257Z",
       "lastSeenAt": "2026-10-15T10:28:59.257Z",
-      "lastVerifiedAt": "2026-12-23T04:40:35.342Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:32.634Z",
       "lastSeenAt": "2026-10-21T03:09:32.634Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -1628,7 +1628,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:31.096Z",
       "lastSeenAt": "2026-10-31T03:54:31.096Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -2067,7 +2067,7 @@
       "status": "available",
       "discoveredAt": "2026-11-05T04:56:53.073Z",
       "lastSeenAt": "2026-11-05T04:56:53.073Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -2467,7 +2467,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:25.125Z",
       "lastSeenAt": "2026-11-11T04:32:25.125Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -2601,7 +2601,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -2734,7 +2734,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -2772,7 +2772,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:08.050Z",
       "lastSeenAt": "2026-11-13T04:54:08.050Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -2849,7 +2849,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:48:05.232Z",
       "lastSeenAt": "2026-11-14T04:48:05.232Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -3332,7 +3332,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:16.649Z",
       "lastSeenAt": "2026-11-22T04:54:16.649Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -3522,7 +3522,7 @@
       "status": "available",
       "discoveredAt": "2026-11-24T08:13:02.221Z",
       "lastSeenAt": "2026-11-24T08:13:02.221Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -3791,7 +3791,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:30.089Z",
       "lastSeenAt": "2026-11-29T05:26:30.089Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:22.979Z",
       "lastSeenAt": "2026-11-30T05:58:22.979Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -3964,7 +3964,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:56:51.004Z",
       "lastSeenAt": "2026-12-02T19:56:51.004Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4231,7 +4231,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:29.316Z",
       "lastSeenAt": "2026-12-06T05:39:29.316Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4425,7 +4425,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:20.235Z",
       "lastSeenAt": "2026-12-10T12:49:20.235Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4542,7 +4542,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:30.719Z",
       "lastSeenAt": "2026-12-11T13:31:30.719Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4657,7 +4657,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4676,7 +4676,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:45.778Z",
       "lastSeenAt": "2026-12-12T13:33:45.778Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -4812,7 +4812,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:53.503Z",
       "lastSeenAt": "2026-12-14T12:16:53.503Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5100,7 +5100,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:51.966Z",
       "lastSeenAt": "2026-12-18T03:49:51.966Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5139,7 +5139,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:51.966Z",
       "lastSeenAt": "2026-12-24T04:46:03.425Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5286,12 +5286,13 @@
       "publishedAt": "2026-12-17T19:35:59Z",
       "durationSeconds": 7553,
       "matchedKeywords": [
+        "AI drama movie hindi full",
         "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-19T03:44:55.423Z",
       "lastSeenAt": "2026-12-19T03:44:55.423Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5311,7 +5312,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:44:55.423Z",
       "lastSeenAt": "2026-12-19T03:44:55.423Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5540,7 +5541,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:31.269Z",
       "lastSeenAt": "2026-12-21T03:50:31.269Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5579,7 +5580,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:31.269Z",
       "lastSeenAt": "2026-12-21T03:50:31.269Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5618,7 +5619,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:31.269Z",
       "lastSeenAt": "2026-12-21T03:50:31.269Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5637,7 +5638,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:31.269Z",
       "lastSeenAt": "2026-12-21T03:50:31.269Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5695,7 +5696,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:20.142Z",
       "lastSeenAt": "2026-12-22T05:25:20.142Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5752,7 +5753,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:35.342Z",
       "lastSeenAt": "2026-12-23T04:40:35.342Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5829,7 +5830,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:35.342Z",
       "lastSeenAt": "2026-12-23T04:40:35.342Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5849,7 +5850,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:35.342Z",
       "lastSeenAt": "2026-12-23T04:40:35.342Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5882,12 +5883,13 @@
       "publishedAt": "2026-12-20T09:52:32Z",
       "durationSeconds": 2239,
       "matchedKeywords": [
+        "AI drama movie hindi full",
         "AI movie full hindi"
       ],
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:03.425Z",
       "lastSeenAt": "2026-12-24T04:46:03.425Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5946,7 +5948,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:03.425Z",
       "lastSeenAt": "2026-12-24T04:46:03.425Z",
-      "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     },
     {
@@ -5966,6 +5968,177 @@
       "discoveredAt": "2026-12-24T04:46:03.425Z",
       "lastSeenAt": "2026-12-24T04:46:03.425Z",
       "lastVerifiedAt": "2026-12-24T04:46:03.425Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "zFfp5DztbNk",
+      "url": "https://www.youtube.com/watch?v=zFfp5DztbNk",
+      "title": "Allu Arjun (HD) - New Released Full Hindi Dubbed Movies | Shruti Haasan New South Blockbuster Movie",
+      "description": "Allu Arjun (HD) - New Released Full Hindi Dubbed Movies | Shruti Haasan New South Blockbuster Movie\n\nMovie:- Main Hoon Lucky The Racer\n\nStarcast:- Allu Arjun, Shruti Haasan, Prakash Raj, Ravi Kishan\n\nDirected by:- Surender Reddy\n\nMusic by:- S. Thaman\n\nLabel: DRJ Records\n\nLabel: DRJ Records\n\nSUBSCRIBE for the Latest Videos, Movies and scenes, all in ONE channel:",
+      "channelId": "UChETmKTwYzDF58u99802D2Q",
+      "channelTitle": "Ai suresh 8",
+      "thumbnail": "https://i.ytimg.com/vi/zFfp5DztbNk/hqdefault.jpg",
+      "publishedAt": "2026-12-24T04:33:16Z",
+      "durationSeconds": 7977,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "wB6Xt7_sVDw",
+      "url": "https://www.youtube.com/watch?v=wB6Xt7_sVDw",
+      "title": "AI Takes Control of the World (Robot apocalypse) Hollywood Movie Hindi Dubbed | Sci-fi Movie #movie",
+      "description": "🎬 ABOUT MOVIE🎬\n\nWhen expert hacker Tara tries to stop a powerful, sentient A.I. as it takes over the world's military, the A.I. marks her as a terrorist that must be exterminated.\n\n⦿ Director: Marcus Friendlander\n⦿ Writer: Lauren Pritchard, Joe Roche\n⦿ Cast: Tito Ortiz, Katalina Viteri, DeAngelo Davis\n\nSubscribe: www.youtube.com/@cubtvhindi\n\n#robotapocalypse #hollywood #movie #hindi #dubbed #hollywoodmovies #hollywoodmoviehindidubbed #newmovie #new #bestmovies #thriller #movie #hindidubbed #fullmovie #creature #actionmovies #englishmovies #cubtv #cubtvchannel #cubtvyoutube #youtubechannel #youtube #cubtvnewchannel #cubtvhollywoodmovies #cubtvhindidubbed \n\nAI Takes Control of the World (Robot apocalypse) Hollywood Movie Hindi Dubbed | Sci-fi Movie #movie",
+      "channelId": "UCOB916jseFtcp52mvLVqaLQ",
+      "channelTitle": "Cub Tv - Hindi",
+      "thumbnail": "https://i.ytimg.com/vi/wB6Xt7_sVDw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T06:30:35Z",
+      "durationSeconds": 4969,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YElZifROYGQ",
+      "url": "https://www.youtube.com/watch?v=YElZifROYGQ",
+      "title": "Losing Control FULL MOVIE (SUBT) Girl Love Real People No AI",
+      "description": "A relationship that starts with loneliness, money and deception—how will it conclude? The outcome lies in the hands of Queen, Bam and Sea.\n\nWhen loneliness causes them to meet, how will this relationship end? Find out in Music Story: Losing Control.\n\nStarring:\nBeemay Jiranaya as Queen\nMekhala Narutthai as C\nMaji Pornthipat as Bam\n\nNative Title: Music Story: Losing Control\nAlso Known As: História Musical: Perdendo o Controle\nGenres: Romance\nCountry: Thailand, 2025 · 3 episodes",
+      "channelId": "UCIThd19R0XLU2XypQ6gZqNQ",
+      "channelTitle": "KissZeries",
+      "thumbnail": "https://i.ytimg.com/vi/YElZifROYGQ/hqdefault.jpg",
+      "publishedAt": "2026-12-23T15:35:19Z",
+      "durationSeconds": 7980,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "bJhlA7l8o-I",
+      "url": "https://www.youtube.com/watch?v=bJhlA7l8o-I",
+      "title": "गरीब वेटर ने बचाई करोड़ों की कंपनी, बाद में निकला होटल का असली मालिक! 😱 | KISSA KAAL",
+      "description": "😱 एक मामूली वेटर… लेकिन उसके पास था करोड़ों की कंपनी को बचाने का हुनर!\n\nजब एक होटल की कंपनी बर्बादी की कगार पर पहुंच जाती है, तब एक साधारण सा दिखने वाला वेटर अपनी बुद्धिमानी से सबको हैरान कर देता है। लेकिन कोई नहीं जानता कि इस वेटर की असली पहचान क्या है!\n\nआरव और अनाया की इस दिलचस्प कहानी में प्यार है, धोखा है, अपमान है और एक ऐसा बड़ा राज है, जिसके खुलते ही सबके होश उड़ जाएंगे। ❤️\n\nआखिर कौन है आरव? क्या अनाया को उसकी सच्चाई पता चल पाएगी? और जब उसकी असली पहचान सामने आएगी, तब क्या होगा?\n\nइस कहानी का अंत तक जरूर इंतजार करना, क्योंकि आखिरी ट्विस्ट आपका दिल जीत लेगा!\n\n🎬 कहानी को अंत तक देखें।\n\n❤️ वीडियो पसंद आए तो Like करें।\n💬 Comment में बताएं कि आपको आरव का किरदार कैसा लगा।\n🔔 ऐसी ही रोमांटिक, इमोशनल और सस्पेंस भरी कहानियों के लिए KISSAKAAL को Subscribe करें और Bell Icon दबाएं।\n\n📅 हर रविवार एक नई कहानी!\n\nKISSAKAAL ❤️👻\nHar Kisse Mein Ek Naya Raaz!\n\npoor waiter story, billionaire waiter story, गरीब वेटर की कहानी, होटल का असली मालिक, करोड़पति वेटर की कहानी, अमीर लड़के की कहानी, hidden billionaire story, secret billionaire identity, rich businessman story, waiter becomes billionaire, गरीब वेटर निकला मालिक, Hindi love story, romantic love story in Hindi, emotional love story, suspense love story, Hindi kahani, Hindi story, Aarav Anaya story, Aarav Anaya love story, hotel owner story, billionaire love story, rich girl poor boy love story, गरीब लड़का अमीर लड़की की कहानी, businessman disguised as waiter, secret identity story, company owner story, करोड़ों की कंपनी का मालिक, दिल छू लेने वाली कहानी, प्यार और धोखे की कहानी, Hindi emotional story, Hindi suspense story, Hindi motivational story, cinematic Hindi story, AI generated Hindi story, Hindi story full video, romantic Hindi kahani, unexpected twist story, shocking reality story, rich man hidden identity, KISSAKAAL, KISSAKAAL Hindi Stories, Hindi love story 2026\n\n#HindiStory #LoveStory #EmotionalStory #SuspenseStory #HindiKahani #AaravAnaya #RichManStory #WaiterStory #AICinematicStory #KISSAKAAL #HindiStory #LoveStory #BillionaireStory #WaiterStory #HindiKahani #EmotionalStory #SuspenseStory #AaravAnaya #SecretBillionaire #RomanticStory #AIStory #cinematicstory \n\n​⁠ @StoryTimeStudio-n6v @DarkStoryHub2m @DeepTales-s2x @KATHAYA-t8m @CHAUPALIYA @TunyStory @RajStoryTv-t1g @aAlpha.Gen.Tv21 @SarthakStory2",
+      "channelId": "UCciqusWEjV__gDnIJbm2i8w",
+      "channelTitle": "KISSA KAAL",
+      "thumbnail": "https://i.ytimg.com/vi/bJhlA7l8o-I/hqdefault.jpg",
+      "publishedAt": "2026-12-20T12:30:20Z",
+      "durationSeconds": 4111,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "XEfXo5VPSEc",
+      "url": "https://www.youtube.com/watch?v=XEfXo5VPSEc",
+      "title": "😱भिखारी पति का राज़ |Part 1🥲भिखारी समझकर ठुकराया, वो निकला करोड़ों का मालिक | Part 1",
+      "description": "क्या होता है जब एक घमंडी अमीरज़ादी अपने भिखारी पति को उसके कपड़ों से परख लेती है?\n\nजन्मदिन की रात शिप्रा ने अपने पति शौर्य का तोहफ़ा, एक पुराना पीतल का कटोरा, ग़ुस्से में फेंक दिया। उसी कटोरे से निकला एक ऐसा राज़, जिसने पूरे राय परिवार की नींद उड़ा दी।\n\nकौन है ये भिखारी पति? वो फटे कपड़ों में क्यों रहता है? और उस कटोरे के अंदर क्या छुपा है?\n\nइस कहानी में देखिए:\n✔ सच्चा प्यार और भरोसे की परीक्षा\n✔ अपनों का धोखा और लालच\n✔ इंसान की पहचान उसके दिल से, कपड़ों से नहीं\n✔ एक ऐसा क्लाइमैक्स जो आपको रुला देगा\n\nअगर कहानी पसंद आई तो वीडियो को लाइक और शेयर करें।\n\nअगर इस वीडियो पर 10000 कमेंट और 5000 सब्सक्राइबर पूरे हो गए, तो आप सबकी दुआ से पार्ट 2 और पार्ट 3 जल्दी आएगा।\n\nचैनल को सब्सक्राइब करें और बेल आइकन दबाएँ, ताकि अगला पार्ट सबसे पहले आप तक पहुँचे।\n\nकमेंट में बताइए: आपको कहानी का कौन सा हिस्सा सबसे ज़्यादा पसंद आया?\n\nनोट: ये कहानी पूरी तरह काल्पनिक है। इसके सभी पात्र, नाम और घटनाएँ काल्पनिक हैं।\n\n#हिंदीकहानी #भिखारीपतिकाराज़ #फैमिलीड्रामा #इमोशनलकहानी #सच्चाप्यार #हिंदीड्रामा #कहानी\n\nभिखारी पति का राज़, हिंदी कहानी, फैमिली ड्रामा, इमोशनल कहानी, सच्ची प्रेम कहानी, हिंदी ड्रामा, अमीर लड़की ग़रीब लड़का, भिखारी से शादी, घमंडी अमीरज़ादी, पति पत्नी की कहानी, भावुक कहानी, सास बहू और परिवार, रोमांचक कहानी, कटोरे का राज़, शौर्य और शिप्रा, राय परिवार, रॉयल क्राउन, Hindi kahani, Hindi story, family drama, emotional story, love story Hindi, bhikhari pati ka raaz, Hindi drama",
+      "channelId": "UCVMsxTictR3Z3X0ALoZeLCA",
+      "channelTitle": "AI Kanchan ",
+      "thumbnail": "https://i.ytimg.com/vi/XEfXo5VPSEc/hqdefault.jpg",
+      "publishedAt": "2026-12-18T04:30:15Z",
+      "durationSeconds": 2432,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "W9ikZKJJRZo",
+      "url": "https://www.youtube.com/watch?v=W9ikZKJJRZo",
+      "title": "KRAMPUS EVE | Christmas Horror Movie (2026)",
+      "description": "KRAMPUS EVE | Full Christmas Horror Movie (2026)\nThis Christmas Eve, something is coming home.\nWatch Krampus Eve, a full-length supernatural Christmas horror movie inspired by the terrifying folklore of Krampus, the ancient Christmas demon.\nOn the night of her seventieth birthday, Ruth is convinced that a terrifying figure from her childhood is coming back for her. Her family dismisses her fears as the troubled memories of an ageing woman. But as Christmas Eve unfolds and strange occurrences begin inside the house, what seemed like an old superstition becomes increasingly difficult to ignore.\n\nSome Christmas stories were never meant to be told.\n\nAnd some promises are never forgotten.\n\nFrom Jiya Kapur Films comes a chilling Christmas horror experience that explores family secrets, childhood nightmares, ancient folklore and the terrifying consequences of the past.\n\nPowered by Higgsfield @higgsfield.ai \nCheck out Higgsfield here : https://higgsfield.ai?fpr=jiyakapurfilms\n\n\nIf you enjoy psychological horror movies, supernatural thrillers, demonic entities, disturbing Christmas legends, atmospheric horror and slow-burning suspense, Krampus Eve will take you into the darkest side of the festive season.\n\nTurn off the lights. Turn up the volume. And whatever you hear tonight, don't open the door.\n\n🎬 FILM CREDITS\n\nWritten, Directed & Edited by Jiya Kapur and Powered by Higgsfield AI\nSound Design by Macky \nProduced by Jiya Kapur Films\n\n\n\nGenre · Christmas Horror, Supernatural Horror, Psychological Horror, Mystery, Thriller\nLanguage · English\nRelease Year · 2026\n\nSubscribe to Jiya Kapur Films for original horror movies, terrifying short horror films, supernatural mysteries and full-length horror experiences.\n\n🔔 Subscribe here\nhttps://www.youtube.com/@jiyakapurfilms\n\nThis is an original fictional horror film inspired by centuries old Alpine folklore of the Krampus.\n\n© 2026 Jiya Kapur Films. All rights reserved.\n\n\nSubscribe for more original horror short films, suspense thrillers, and cinematic scary stories.\n\n#KrampusEve #Krampus #ChristmasHorror #FullHorrorMovie #HorrorMovie #ChristmasHorrorMovie #HorrorMovies2026 #SupernaturalHorror #PsychologicalHorror #ScaryMovies #JiyaKapurFilms",
+      "channelId": "UCtR2ZYNAwcaOUzOVS-N99CA",
+      "channelTitle": "Jiya Kapur Films",
+      "thumbnail": "https://i.ytimg.com/vi/W9ikZKJJRZo/hqdefault.jpg",
+      "publishedAt": "2026-12-19T06:03:40Z",
+      "durationSeconds": 3891,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Vk1WJivc-_4",
+      "url": "https://www.youtube.com/watch?v=Vk1WJivc-_4",
+      "title": "जब स्वयं श्रीकृष्ण बने भक्त के सेवक! | Sant Narsi Mehta | Episode 0",
+      "description": "🕉️ संत नरसी मेहता | श्रीकृष्ण की अद्भुत कृपा, महादेव के दर्शन और भक्ति के चमत्कार | Episode 01\n\nक्या एक भक्त की भक्ति में इतनी शक्ति हो सकती है कि स्वयं भगवान श्रीकृष्ण उसके घर के सेवक बन जाएँ? 🥹🙏\n\nएक ओर राजा का अहंकार, समाज का तिरस्कार और मृत्यु की चुनौती... दूसरी ओर अपने द्वारकाधीश पर अटूट विश्वास!\n\nभक्तवत्सल प्रोडक्शन प्रस्तुत करता है — “संत नरसी मेहता : एक भक्त की दिव्य जीवन यात्रा” Episode 01।\n\n🌺 एक भक्त का समर्पण, महादेव की कृपा और श्रीकृष्ण की अद्भुत लीलाएँ!\n\n🔱 जूनागढ़ की कालकोठरी — भक्ति की अग्निपरीक्षा\n\nराजा रा मांडलिक ने नरसी मेहता को बंदी बनाकर उनकी भक्ति के सामने एक कठिन चुनौती रखी।\n\nयदि उनकी भक्ति सच्ची है, तो बंद मंदिर के कपाट स्वयं खुलेंगे और भगवान दामोदर राय की वैजयंती माला उनके गले में आ जाएगी। अन्यथा उन्हें मृत्युदंड का सामना करना होगा।\n\nपरंतु नरसी मेहता अपने प्रिय राग केदार को किसी की पीड़ा दूर करने के लिए पहले ही गिरवी रख चुके थे।\n\nएक ओर अपने वचन की मर्यादा और दूसरी ओर अपने प्रभु की भक्ति की प्रतिष्ठा!\n\n🙏 बाल्यकाल — जब संत की कृपा से प्राप्त हुई वाणी\n\nआठ वर्ष की आयु तक मौन रहने वाले बालक नरसी को उनकी दादी एक वैष्णव संत के पास लेकर गईं।\n\nसंत की दिव्य कृपा और कृष्ण मंत्र के प्रभाव से बालक नरसी के मुख से पहली बार शब्द निकले —\n\n“राधे कृष्ण... राधे कृष्ण!”\n\nयहीं से प्रारंभ हुई श्रीकृष्ण के अनन्य भक्त की अलौकिक जीवन यात्रा।\n\n🌺 परिवार का तिरस्कार और गृहत्याग\n\nसांसारिक अपेक्षाओं और निरंतर अपमान के बीच नरसी मेहता का मन केवल अपने आराध्य श्रीकृष्ण में रमा रहता था।\n\nभाभी के कठोर वचनों से आहत होकर उन्होंने घर छोड़ दिया और भगवान की खोज में निकल पड़े।\n\n🔱 गोपनाथ महादेव — कठोर तपस्या और दिव्य महारास\n\nनिर्जन वन में नरसी मेहता ने भगवान शिव की कठोर साधना की।\n\nउनकी निष्काम भक्ति से प्रसन्न होकर स्वयं महादेव ने उन्हें दर्शन दिए और भगवान श्रीकृष्ण की दिव्य महारास लीला का साक्षी बनाया।\n\nनरसी का जीवन अब पूर्णतः अपने गिरधर गोपाल को समर्पित हो चुका था।\n\n🦚 स्वर्ण झारी का चमत्कार — जब भगवान बने भक्तों के सेवक!\n\nजूनागढ़ में हरि कीर्तन के दौरान भक्त प्यास से व्याकुल हो उठे।\n\nतभी स्वयं भगवान श्रीकृष्ण और माता रुक्मिणी साधारण मनुष्यों का रूप धारण कर स्वर्ण झारी में जल लेकर आए और अपने भक्तों की सेवा करने लगे।\n\n“मिट्टी के मटके तो सूख सकते हैं नरसी... पर तेरे भरोसे का झरना भला कैसे सूखने दूँ?”\n\n🙏 पिता का श्राद्ध — जब स्वयं द्वारकाधीश ने संभाली रसोई\n\nसमाज के षड्यंत्रों के बीच नरसी मेहता के पिता के श्राद्ध का दिन आया।\n\nअपने भक्त की लाज रखने के लिए स्वयं भगवान श्रीकृष्ण ने नरसी मेहता का रूप धारण किया, अतिथियों को छप्पन भोग परोसा और उनकी सेवा की।\n\nजिस भक्त का संसार ने तिरस्कार किया, उसी भक्त के लिए त्रिलोकीनाथ स्वयं सेवक बन गए!\n\n🌺 सच्ची भक्ति वह है, जहाँ भक्त अपना सर्वस्व भगवान को समर्पित कर देता है और भगवान स्वयं अपने भक्त का सहारा बन जाते हैं।\n\nयह Episode निष्काम कृष्ण भक्ति, महादेव की कृपा, दिव्य चमत्कार, सेवा, त्याग और ईश्वर के प्रति अटूट समर्पण की प्रेरणादायक यात्रा है।\n\n🙏 वीडियो अंत तक देखें और कमेंट करें — जय श्री कृष्ण! राधे राधे!\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎬 BHAKTAVATSAL PRODUCTION PRESENTS\n\nSeries: संत नरसी मेहता – एक भक्त की दिव्य जीवन यात्रा\nEpisode: 01 – भक्ति की अग्निपरीक्षा और श्रीकृष्ण की दिव्य कृपा\nGenre: Spiritual | Devotional | Historical | Sanatan Dharma\nDirected By: Dadasaheb Bhagat\nProduction: Bhaktavatsal Production / Doographics Pvt. Ltd.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🚀 LEARN AI FILMMAKING WITH BHAKTAVATSAL!\n\nक्या आप भी AI से Cinematic Web Series, 3D Animation और Professional Films बनाना सीखना चाहते हैं?\n\n🎬 AI Filmmaking & Cinematic Storytelling\n🤖 AI Automation Tools & Workflows\n🎨 AI Visual Creation & Animation\n🎞️ Cinematic Editing & Production\n\n🔥 DON'T JUST WATCH AI FILMS — LEARN TO CREATE THEM!\n\n🎓 JOIN BHAKTAVATSAL AI FILMMAKING ACADEMY\n\n🔗 ENROLL NOW:\nhttps://superprofile.bio/course/bhaktavatsal-ai-filmmaking\n\n━━━━━━━━━━━━━━━━━━━━\n\n🌐 CONNECT WITH BHAKTAVATSAL\n\n📸 Instagram:\nhttps://www.instagram.com/bhaktavatsal_production\n\n▶️ YouTube: Bhaktavatsal Production\n\n🎓 AI Filmmaking Course:\nhttps://superprofile.bio/course/bhaktavatsal-ai-filmmaking\n\n━━━━━━━━━━━━━━━━━━━━\n\n⚠️ AI-GENERATED CONTENT DISCLAIMER\n\nयह वेब सीरीज़ AI, CGI और 3D Animation द्वारा निर्मित एक आध्यात्मिक सिनेमैटिक प्रस्तुति है।\n\nदिखाए गए दृश्य, संवाद, आवाज़ें और घटनाएँ प्रचलित संत चरित्रों, भक्तिपरक कथाओं एवं धार्मिक परंपराओं पर आधारित रचनात्मक नाट्य पुनर्निर्माण हैं, प्रमाणित ऐतिहासिक रिकॉर्डिंग नहीं।\n\nइसका उद्देश्य पूज्य संत नरसी मेहता के जीवन से प्रेरित श्रीकृष्ण भक्ति, सेवा, त्याग, समर्पण और सनातन मूल्यों को श्रद्धापूर्वक प्रस्तुत करना है।\n\n━━━━━━━━━━━━━━━━━━━━\n\n© COPYRIGHT NOTICE\n\n© 2026 Bhaktavatsal Production / Doographics Pvt. Ltd. All Rights Reserved.\n\nमूल रचनात्मक प्रस्तुति, एनीमेशन और संपादन के अधिकार जहाँ लागू हों, सुरक्षित हैं। अनधिकृत पुनः अपलोड या व्यावसायिक पुनर्वितरण न करें।\n\n━━━━━━━━━━━━━━━━━━━━\n\n❤️ LIKE | SHARE | SUBSCRIBE\n\nऐसी आध्यात्मिक और प्रेरणादायक Web Series के लिए Bhaktavatsal Production को SUBSCRIBE करें और Bell Icon दबाएँ।\n\n🌺 जय श्री कृष्ण! जय द्वारकाधीश! राधे राधे! हर हर महादेव! 🙏\n\n#NarsiMehta #narsinhmehta  #dwarkadhish  #BhaktavatsalProduction #SanatanDharma  #aifilmmaking #iskon",
+      "channelId": "UCLjZzIUnt4lPeFJEwk5dqvg",
+      "channelTitle": "Bhaktavatsal Productions",
+      "thumbnail": "https://i.ytimg.com/vi/Vk1WJivc-_4/hqdefault.jpg",
+      "publishedAt": "2026-12-19T01:30:38Z",
+      "durationSeconds": 1870,
+      "matchedKeywords": [
+        "AI movie full hindi"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "4mR243BO5IU",
+      "url": "https://www.youtube.com/watch?v=4mR243BO5IU",
+      "title": "STRANGERS AT CHRISTMAS | Full Movie | A Christmas Special",
+      "description": "**STRANGERS AT CHRISTMAS — A Christmas Special 🎄❤️**\n\nWestchester County, New York. Christmas, 1999.\n\nEmily Prescott has spent years putting her family, responsibilities and family business before herself. But when an unexpected stranger named Jasper enters her life during Christmas, everything begins to change.\n\nWhat starts as an unexpected encounter turns into something neither of them could have imagined. Between family traditions, snowy Christmas markets, missed opportunities and second chances, Emily must discover whether she can make room for love without losing everything she has worked so hard to protect.\n\nA heartwarming Christmas romance about family, unexpected connections, finding yourself and falling in love when you least expect it.\n\nPour yourself a cup of hot chocolate, grab a blanket and enjoy this original Christmas movie. ☕🎄\n\n**🎬 ABOUT THE MOVIE**\n\nTitle: Strangers at Christmas  \nGenre: Romance, Christmas, Family Drama  \nSetting: Westchester County, New York, 1999–2000  \nLanguage: English  \nProduction: Little Still Studio  \nWritten, Created & Directed by Amara Voss\n\nAn original AI-assisted cinematic production.\n\n**🎥 WANT TO CREATE YOUR OWN AI MOVIES?**\n\nDiscover how I create cinematic AI videos, develop consistent characters, bring stories to life and build an audience through AI content creation.\n\nGet **AMARA'S BLUEPRINT** and start your own creative journey today.\n\n👉 My course, AI creation tools and resources:  \n[https://stan.store/amara__voss/p/get-started-with-amaras-blueprint]\n\n**❤️ SUPPORT OUR STORIES**\n\nIf you enjoyed this movie:\n\n• Like this video  \n• Subscribe to our channel  \n• Turn on notifications  \n• Share this movie with someone who loves Christmas romances  \n• Tell me your favorite scene in the comments\n\nYour support helps us continue creating original movies and bringing new stories to life.\n\n**📱 FOLLOW US**\n\nInstagram: @amara_voss  \nFacebook: @amara_voss  \nTikTok: @amara_voss  \nYouTube: @amara_voss\n\n**📩 BUSINESS INQUIRIES**\n\nFor brand partnerships, sponsorships, commercial productions and creative collaborations:\n\nlittlestillstudio5@gmail.com\n\n**DISCLAIMER**\n\nThis film is an original fictional, AI-assisted production. All characters, dialogue and events are fictional. Certain locations and establishments, including Greenwich Galleria, were created for storytelling purposes.\n\n© 2026 Little Still Studio. All rights reserved.\n\nUnauthorized reproduction, reuploading or redistribution of this film is prohibited.\n\nMerry Christmas and a Happy New Year! 🎄\n\nWith love,  \nLittle Still Studio 🤍\n\nCarol Of The Bells by Audionautix is licensed under a Creative Commons Attribution 4.0 license. https://creativecommons.org/licenses/by/4.0/\n\n\nCanon & Variation (Holiday Fun Times) by Christmas Classics Remix is licensed under a Creative Commons Attribution 4.0 license. https://creativecommons.org/licenses/by/4.0/\n\n#ChristmasMovie #StrangersAtChristmas #RomanticMovie #AIFilm",
+      "channelId": "UCSSgavSfKBPBlcUDVQxut8g",
+      "channelTitle": "Little Still Studio",
+      "thumbnail": "https://i.ytimg.com/vi/4mR243BO5IU/hqdefault.jpg",
+      "publishedAt": "2026-12-15T19:05:27Z",
+      "durationSeconds": 3665,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DpYwmAlbSxM",
+      "url": "https://www.youtube.com/watch?v=DpYwmAlbSxM",
+      "title": "They Laughed at Her Husband|Pashto Ai Drama| Pashto Drama| Azeem Story Telling",
+      "description": "DISCLAIMER\n\nThis video is created with the dedication, creativity, and hard work of a real human editor. Although the images and visuals are AI-generated, the storytelling, editing, scene arrangement, and overall production involve significant human effort.\n\nOur primary purpose is to educate, entertain, and spread positive moral and social messages. This story is fictional and is not intended to hurt anyone’s feelings or disrespect any individual or community.\n\nThank you for watching and supporting our creative work.\n\n\nExperience a beautiful Pashto emotional story filled with love, patience, kindness, loyalty, and inspiring life lessons. Nusrat’s journey teaches us that true happiness comes from a pure heart, sincere relationships, and unwavering faith. Her courage, honesty, and dedication transform her life in an extraordinary way. This heartwarming drama highlights the importance of respecting others, valuing humanity, and believing in the power of patience. Enjoy cinematic visuals, emotional storytelling, powerful dialogues, and a memorable ending. Our mission is to spread positivity, inspire kindness, promote moral values, and provide meaningful entertainment. Watch, enjoy, share, and subscribe for more inspiring Pashto stories and dramas.\n\n#PashtoMoralStory\n#PashtoMoral\nPashtoaidrama\n#Pashtodrama\n#PashtoQesi\n#Pashtokahani\n#AIviralStory",
+      "channelId": "UCe7rX0wx_FaKNR8o-Adh5MA",
+      "channelTitle": "Azeem story telling ",
+      "thumbnail": "https://i.ytimg.com/vi/DpYwmAlbSxM/hqdefault.jpg",
+      "publishedAt": "2026-12-12T13:31:22Z",
+      "durationSeconds": 2181,
+      "matchedKeywords": [
+        "AI drama movie hindi full"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:36.982Z",
+      "lastSeenAt": "2026-12-25T04:30:36.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:36.982Z",
       "unavailableAt": null
     }
   ]

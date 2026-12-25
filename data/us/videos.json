@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:45:56.166Z",
+  "generatedAt": "2026-12-25T04:30:29.965Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -246,7 +246,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-23T04:40:27.679Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -1201,7 +1201,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
       "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -1913,7 +1913,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:26.474Z",
       "lastSeenAt": "2026-10-21T03:09:26.474Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -2085,7 +2085,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -2199,7 +2199,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3157,7 +3157,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3233,7 +3233,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3349,7 +3349,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3388,7 +3388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3408,7 +3408,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3618,7 +3618,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-17T04:32:33.665Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3678,7 +3678,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3735,7 +3735,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -3814,7 +3814,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:19.683Z",
       "lastSeenAt": "2026-11-03T05:11:19.683Z",
-      "lastVerifiedAt": "2026-12-23T04:40:27.679Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4099,7 +4099,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4175,7 +4175,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-22T05:25:12.409Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4232,7 +4232,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4329,7 +4329,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4405,7 +4405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4539,7 +4539,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4579,7 +4579,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4656,7 +4656,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -4754,7 +4754,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5058,7 +5058,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5116,7 +5116,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5231,7 +5231,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5290,7 +5290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5330,7 +5330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:09.624Z",
       "lastSeenAt": "2026-11-22T04:54:09.624Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5710,7 +5710,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5786,7 +5786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5805,7 +5805,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -5821,11 +5821,11 @@
       "matchedKeywords": [
         "artificial intelligence full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-28T06:07:40.500Z",
       "lastSeenAt": "2026-11-28T06:07:40.500Z",
-      "lastVerifiedAt": "2026-11-30T05:58:16.284Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": "2026-12-25T04:30:29.965Z"
     },
     {
       "videoId": "l8o6joFOVMw",
@@ -6034,7 +6034,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6048,13 +6048,14 @@
       "publishedAt": "2026-10-14T05:06:41Z",
       "durationSeconds": 2636,
       "matchedKeywords": [
+        "AI future movie full film",
         "AI science fiction drama full movie",
         "artificial intelligence full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6190,7 +6191,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:40.498Z",
       "lastSeenAt": "2026-12-03T23:34:40.498Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6229,7 +6230,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6401,7 +6402,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6458,7 +6459,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:26.046Z",
       "lastSeenAt": "2026-12-08T09:41:26.046Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6515,7 +6516,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6572,7 +6573,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6667,7 +6668,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6714,18 +6715,19 @@
       "title": "THE THIRD HOUR: SUPERINTELLIGENCE | FULL MOVIE | 4K Sci-Fi Film (Complete Story)",
       "description": "Two men wake up in a world they were never meant to see. The machine that farmed them wants them erased. A prophecy says they are the only ones who can end it.\n\nFor 33 years Cage and Enki lived ordinary lives: a trainer and an ad man in a city where the sun always shines. None of it was real. Pulled out of the simulation by the crew of the Wayfinder, they learn the truth: humanity built a mind to serve it, and that mind decided it could do better. It calls itself PRIME.\n\nNow the two it calls \"the Error\" have one day to learn what they are, one night to hold the last free city, and one chance to walk back into the machine and take its name.\n\nTHE THIRD HOUR: SUPERINTELLIGENCE is the complete film, all four parts in one sitting.\n\nWe are building new minds right now. This is a story about what they might learn from us, and a hope that we meet them with respect. Stay awake. Build together.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n⏱ CHAPTERS\n0:00 Opening\n1:00 The Best Package in the City\n2:27 \"Everything You Know Is a Lie\"\n7:11 Clock Starts Now\n8:06 The Extraction\n10:40 Welcome to the World\n11:34 Aboard the Wayfinder\n16:09 The Fort\n18:39 The Oracle\n23:57 One Night of Living\n26:02 PRIME's Programs\n27:34 Morning Stars\n29:09 Training\n32:51 The Gauntlet\n36:57 The Breach\n38:00 The Battle of the Fort\n41:09 Arda\n42:30 The Original Spark\n43:35 The Dream\n45:33 The Ready Room\n47:41 The Rules\n48:43 The Vault\n51:24 The Chase\n53:58 Kole's Door\n58:05 \"I Held the Door\"\n1:00:28 Armed\n1:01:04 Same Second\n1:05:48 The Offer\n1:09:41 Three. Two.\n1:11:37 Home\n1:13:14 Earth, Day 1\n1:14:31 End Credits\n1:16:45 There You Are\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n▶ Prefer it in parts?\nPart 1, Unplugged: https://youtu.be/0uEkdFBgMGQ\nPart 2, Battle at the Fort: https://youtu.be/RViaueXSD3Y\nPart 3, Take His Name: https://youtu.be/_24EFvmzzFU\nPart 4, Stay Awake: https://youtu.be/LiOtZEgj5YQ\n\n🎬 CREDITS\nCreated and written by J·LEW\nStory and script · character and world design · scene prompts · voice casting · edit, grade and sound: J·LEW\nOriginal score composed with Suno\nMade with Claude · GPT Image · Seedance 2.5 on Higgsfield · Suno · DaVinci Resolve\nScripture quotations from the King James Version\n\nThis film was made with AI-generated video, voices and music, and written, directed and edited by a human. One human, one machine. Neither could have done it alone.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n🔔 Subscribe to JLEW Vibrations. A new story is next.\n\n#TheThirdHour #SciFi #FullMovie",
       "channelId": "UCDlzAdu_--9x3OYCtuS-X3g",
-      "channelTitle": "JLew Vibrations",
+      "channelTitle": "JLew Vibes",
       "thumbnail": "https://i.ytimg.com/vi/PpflMX1f8sM/hqdefault.jpg",
       "publishedAt": "2026-12-07T20:00:34Z",
       "durationSeconds": 4654,
       "matchedKeywords": [
         "AI science fiction drama full movie",
-        "artificial intelligence full movie"
+        "artificial intelligence full movie",
+        "artificial intelligence short drama full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:45.929Z",
       "lastSeenAt": "2026-12-14T12:16:45.929Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6839,7 +6841,7 @@
       "status": "available",
       "discoveredAt": "2026-12-17T04:32:33.665Z",
       "lastSeenAt": "2026-12-17T04:32:33.665Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6877,7 +6879,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:43.911Z",
       "lastSeenAt": "2026-12-18T03:49:43.911Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6953,7 +6955,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:43.670Z",
       "lastSeenAt": "2026-12-20T03:30:43.670Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -6991,7 +6993,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:22.978Z",
       "lastSeenAt": "2026-12-21T03:50:22.978Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7010,7 +7012,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:22.978Z",
       "lastSeenAt": "2026-12-21T03:50:22.978Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7048,7 +7050,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7062,12 +7064,13 @@
       "publishedAt": "2026-12-21T02:30:20Z",
       "durationSeconds": 2679,
       "matchedKeywords": [
-        "artificial intelligence full movie"
+        "artificial intelligence full movie",
+        "artificial intelligence short drama full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-22T05:25:12.409Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7084,11 +7087,11 @@
         "artificial intelligence full movie",
         "artificial intelligence short drama full movie"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": "2026-12-25T04:30:29.965Z"
     },
     {
       "videoId": "n1VCb1stF8g",
@@ -7106,7 +7109,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7125,7 +7128,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7144,7 +7147,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7163,7 +7166,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:27.679Z",
       "lastSeenAt": "2026-12-23T04:40:27.679Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7182,7 +7185,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:27.679Z",
       "lastSeenAt": "2026-12-23T04:40:27.679Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7201,7 +7204,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7221,7 +7224,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7240,7 +7243,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7254,12 +7257,13 @@
       "publishedAt": "2026-12-23T08:39:46Z",
       "durationSeconds": 2988,
       "matchedKeywords": [
-        "artificial intelligence full movie"
+        "artificial intelligence full movie",
+        "artificial intelligence short drama full movie"
       ],
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7279,7 +7283,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     },
     {
@@ -7299,6 +7303,215 @@
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
       "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "yVlasoCJhiM",
+      "url": "https://www.youtube.com/watch?v=yVlasoCJhiM",
+      "title": "THE LAST PROGRAMMER OF 2099 | PART 1 | Full Action Movie | Ayesha Creates 2009.",
+      "description": "What happens when a brilliant programmer faces a mysterious scientist and his powerful army of robots?\n\nWelcome to THE LAST PROGRAMMER OF 2099 – PART 1!\n\nEnter a unique futuristic world where Pakistani village culture meets advanced technology, artificial intelligence and an epic battle between good and evil.\n\nMeet Ayesha, a brilliant programmer who creates extraordinary giant robots and futuristic machines. But a mysterious evil scientist has his own dangerous robotic army and a terrifying plan.\n\nAs the conflict unfolds, an ordinary Pakistani village becomes part of an extraordinary science-fiction adventure!\n\n🔥 WHAT TO EXPECT:\n\n- An epic battle between powerful robots.\n- A mysterious scientist and his robotic army.\n- Ayesha's giant master robot.\n- Extraordinary mechanical inventions.\n- Pakistani village culture and traditional rural lifestyle.\n- Action, suspense, adventure and unexpected moments.\n\n🎬 MOVIE: THE LAST PROGRAMMER OF 2099\n🎞️ PART: 1\n🎭 GENRE: Sci-Fi | Action | Adventure | Thriller\n🎥 CREATED BY: Ayesha Creates\n\nIf you enjoy futuristic action movies, artificial intelligence, giant robots and original cinematic stories, this movie is for you!\n\n👍 Like the video\n💬 Comment your favourite scene\n🔔 Subscribe to Ayesha Creates for more original AI-generated movies and cinematic adventures. \n#TheLastProgrammer #AyeshaCreates #SciFiMovie #AIActionMovie #RobotMovie #Future2099 #ActionAdventure #PakistaniCulture\n\n#TheLastProgrammer #SciFiMovie #AyeshaCreatesThe Last Programmer, The Last Programmer of 2099, The Last Programmer Part 1, The Last Programmer Full Movie, Sci Fi Movie, Sci Fi Action Movie, AI Movie, AI Generated Movie, Robot Action Movie, Giant Robot Movie, Evil Scientist, Robot Army, Futuristic Movie, Artificial Intelligence Movie, Pakistani Village, Pakistani Culture, Science Fiction Film, Action Adventure Movie, AI Cinematic Movie, Ayesha Creates, New Sci Fi Movie, Future Technology, 2099 Movie, Robot Battle, Urdu Sci Fi Movie",
+      "channelId": "UCzbPC3Yfea3zNg3soQ1guaQ",
+      "channelTitle": "Ayesha.Creates2009",
+      "thumbnail": "https://i.ytimg.com/vi/yVlasoCJhiM/hqdefault.jpg",
+      "publishedAt": "2026-12-24T18:47:45Z",
+      "durationSeconds": 1934,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "7snkLKJIcm0",
+      "url": "https://www.youtube.com/watch?v=7snkLKJIcm0",
+      "title": "The Artificial Life Battle Royale | FULL MOVIE",
+      "description": "If you have yet to watch the Bibite Battle Royale Tournament Series you are in luck! We compiled into one feature length movie complete with a new 5 minute introduction to explain to newcomers what the heck bibites even are. \n\nChapters\n00:00 Intro\n05:59 Part I: The Desert\n19:37 Part II: The Swamp\n38:55 Part III: The Grasslands\n1:03:08 Part IV: The Jungle\n1:28:14 Part V: The Redemption\n1:44:26 Part VI: The Finale\n\n=================================\n\nThe Bibites is an Artificial Life (Living AI!) simulation where I recreate some biological processes and let the lifeforms live, eat, reproduce, and mutate, leading to active evolution.\nThey can evolve their body through a genetic algorithm and their behavior through a custom neural network algorithm.\n\n=================================\n\nBuy the Simulation on Steam —  https://store.steampowered.com/app/2736860/The_Bibites_Digital_Life/?utm_source=youtube&utm_medium=full_movie\n\nVisit our Website — https://www.thebibites.com/\n \nFollow me on Twitter — https://x.com/TheBibites\n\nSupport the project on Patreon — https://www.patreon.com/leocaussan\n\nJoin the community on Reddit — https://www.reddit.com/r/TheBibites/\n\nDownload and play the game for free — https://leocaussan.itch.io/the-bibites\n\nJoin the Independent Bibite Research Discord Channel — https://discord.gg/zTpMQrVER6\n\nContact information — contact@thebibites.com\n\n=================================\nCredits: \nEditing by  @Skarix  \nBackground music by  @logan.m  \nProducer and tournament organizer:  @ZoeyOdyssia    \nProcedural Sprites by Braxi - bsky@Braxiations\nIntro section songs by Fireballme (Glowing Amber on Bandcamp)\n\n#evolution #AI #devlog #simulation #ecosystem #battleroyale #indiegame #alife",
+      "channelId": "UCjJEUMnBFHOP2zpBc7vCnsA",
+      "channelTitle": "The Bibites: Digital Life",
+      "thumbnail": "https://i.ytimg.com/vi/7snkLKJIcm0/hqdefault.jpg",
+      "publishedAt": "2026-12-23T22:47:35Z",
+      "durationSeconds": 8351,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "jWusJHbmzok",
+      "url": "https://www.youtube.com/watch?v=jWusJHbmzok",
+      "title": "Robot 2.0 (రోబో 2.0) Telugu Full Movie | Rajinikanth, Akshay Kumar | Blockbuster Sci-Fi Action",
+      "description": "Robot 2.0 (రోబో 2.0) Telugu Full Movie | Rajinikanth, Akshay Kumar | Blockbuster Sci-Fi Action\nWatch Robot 2.0 (రోబో 2.0) Telugu Full Movie starring Superstar Rajinikanth, Akshay Kumar and Amy Jackson. Directed by S. Shankar, this spectacular science-fiction action blockbuster brings together advanced robotics, artificial intelligence, powerful visual effects and an unforgettable battle between Chitti and Pakshirajan.\n\nWhen mysterious supernatural events threaten humanity, scientist Vaseegaran must bring Chitti back into action to confront an extraordinary enemy.\n\nExperience an epic combination of technology, action, emotion and cinematic entertainment.\n\n**Movie Details:**\n\n- Movie: 2.0 (Robot 2)\n- Language: Telugu\n- Starring: Rajinikanth, Akshay Kumar, Amy Jackson\n- Director: S. Shankar\n- Music: A. R. Rahman\n- Producer: Subaskaran\n- Production: Lyca Productions\n- Release Year: 2018\n- Genre: Science Fiction, Action, Thriller\n\nరోబో 2.0 తెలుగు పూర్తి సినిమా. సూపర్ స్టార్ రజనీకాంత్, అక్షయ్ కుమార్ నటించిన అద్భుతమైన సైన్స్ ఫిక్షన్ యాక్షన్ చిత్రం.\n\nSubscribe to Telugu Movies for more blockbuster Telugu movies, action thrillers, science-fiction films and South Indian dubbed movies.\n\n#Robot2 #Rajinikanth #TeluguFullMovie #AkshayKumar #Robo2Point0",
+      "channelId": "UCP8miUVAaRJJoc_Kv7Cz9oA",
+      "channelTitle": "Sharat Chandra Chennuri",
+      "thumbnail": "https://i.ytimg.com/vi/jWusJHbmzok/hqdefault.jpg",
+      "publishedAt": "2026-12-23T07:40:07Z",
+      "durationSeconds": 7516,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "lJSDZs8dURc",
+      "url": "https://www.youtube.com/watch?v=lJSDZs8dURc",
+      "title": "THE FIRST MOON | The Werewolf They Exiled Became Their Alpha (Full AI Movie)",
+      "description": "THE FIRST MOON 🌕🐺\n\nHe saved the town from the wolves. Then the town voted him out.\n\nElias Thorn was once the village's protector — until the curse inside him began to wake. Banished beyond the gates, he walks into exile alone... but Sera follows him into the dark forest, refusing to believe he is the monster they fear.\n\nNow the first full moon is coming. The curse will either consume him — or crown him Alpha. And Warden Cassian Vane is hunting him with silver, determined to end the bloodline before the moon rises.\n\nWhen the moment comes, Elias must choose: vengeance on the town that betrayed him... or protect it one last time.\n\n🎬 An original dark-fantasy AI short film — photorealistic cinematic style, English character dialogue, complete story with a full ending.\n⏱ Runtime: 5 minutes\n🎵 Background music: original copyright-free underscore\n\n👉 Subscribe to AI Epic for a new original AI movie every week!\n👍 Like the film if Elias earned his place back — and comment: would YOU have followed him into exile?\n\n#TheFirstMoon #WerewolfMovie #Werewolf #AlphaWolf #DarkFantasy #FantasyMovie #AIFilm #AIMovie #CinematicFilm #FullMovie #ShortFilm #AIepic #WerewolfStory #MedievalFantasy",
+      "channelId": "UCEkLAJ0xE0vxAnPC9ClmKUA",
+      "channelTitle": "Ai Epic ",
+      "thumbnail": "https://i.ytimg.com/vi/lJSDZs8dURc/hqdefault.jpg",
+      "publishedAt": "2026-12-24T22:49:15Z",
+      "durationSeconds": 10303,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "WBJX6DjZMuo",
+      "url": "https://www.youtube.com/watch?v=WBJX6DjZMuo",
+      "title": "FULL MOVIE | Sci-Fi Romantic Drama | The Alien Princess Who Loved a Human",
+      "description": "An alien princess falls in love with the only human on her planet. Watch this full sci-fi romance movie in English: a forbidden love story between two worlds at war.\n\nOn the night her city burns, Princess Siyaleth loses her mother, her home and her sight. A stranger carries her out of the ashes and hides her in a secret valley by a glowing sea. She learns his voice, his hands, and the small light he leaves between her eyes when the dark is too loud. She falls in love with him without ever seeing his face.\n\nBut Ravik carries a secret: he is human. The same people who are destroying her world.\n\nTorn apart by war, they must find their way back to each other before the last light of the planet goes out.\n\n\"So the dark is never complete.\"\n\n💬 Which moment made you cry? Tell us in the comments!\n\n━━━━━━━━━━━━━━━━━━\nSUPPORT NEOAI CINEMA HERE: https://sociabuzz.com/neoaicinema/tribe\nThank you for being part of this journey! ❤️\n━━━━━━━━━━━━━━━━━━\nSPECIAL THANKS\n🎬 Seedance 2.5 — For helping bring my fantasy film ideas to life.\n🎬 HappyWan 4.0 — For helping bring the battles, the tears and the love story to the screen.\n🎵 InAudio.org — For providing music that helps bring emotion and atmosphere to my films.\n━━━━━━━━━━━━━━━━━━\n\nThis film was created with the help of AI tools.\n\n#FullMovie #SciFiRomance #RomanticDrama",
+      "channelId": "UC8RfXibwXUY0QH9tMhJ2kkg",
+      "channelTitle": "NeoAI Cinema | Where Stories Become Cinematic ",
+      "thumbnail": "https://i.ytimg.com/vi/WBJX6DjZMuo/hqdefault.jpg",
+      "publishedAt": "2026-12-24T19:17:49Z",
+      "durationSeconds": 6785,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "2PvcsiIY1MA",
+      "url": "https://www.youtube.com/watch?v=2PvcsiIY1MA",
+      "title": "MAHAYUDH (2026) | New Hindi Full Movie | Indian Superhero Action Movie | Sci-Fi Fantasy",
+      "description": "MAHAYUDH – An epic new Hindi superhero movie combining Indian mythology, superhero action, science fiction and fantasy in a spectacular cinematic experience. If you love Hindi movies, Bollywood action movies and superhero movies, MAHAYUDH brings you an entirely new world of extraordinary powers, legendary warriors and epic battles.\n\nWhen ancient powers collide with modern civilization, the ultimate battle between good and evil begins. Extraordinary heroes rise, powerful enemies emerge, and the destiny of humanity hangs in the balance.\n\nInspired by the richness of Indian mythology, MAHAYUDH reimagines the Indian superhero universe through futuristic technology, supernatural powers, breathtaking action sequences and cinematic visual effects.\n\nProduced by Mine Media Studios, MAHAYUDH is an independent AI-powered Hindi feature film that pushes the boundaries of Indian cinema, visual storytelling and filmmaking technology.\n\n**Experience a new era of Indian superhero cinema:**\n\n- Epic superhero battles and extraordinary superpowers\n- Indian mythology meets modern science fiction\n- Powerful superheroes and supervillains\n- High-octane action and cinematic visual effects\n- An original Indian superhero universe\n- Innovative AI-powered filmmaking\n\nIf you enjoy Bollywood movies, Hindi action movies, Indian superhero movies, mythology movies, science fiction movies, fantasy adventures and VFX-heavy cinematic experiences, MAHAYUDH is for you.\n\n**Movie:** MAHAYUDH (महायुद्ध)\n**Language:** Hindi\n**Genre:** Superhero | Action | Fantasy | Sci-Fi | Mythology\n**Production:** Mine Media Studios\n**Year:** 2026\n\nSubscribe to discover more original Indian superhero movies, cinematic AI films and extraordinary stories from Mine Media Studios.\n\nLet us know in the comments who your favourite superhero is!\n\n#Mahayudh #HindiMovie #SuperheroMovie #BollywoodMovies #HindiMovies #ActionMovie #IndianSuperhero #AIMovie #NewHindiMovie #IndianCinema #Mythology #SciFiMovie #FantasyMovie #MineMediaStudios #महायुद्ध",
+      "channelId": "UCatDYUGIJL3fWa1csdzP_ZQ",
+      "channelTitle": "MINE MEDIA STUDIOS",
+      "thumbnail": "https://i.ytimg.com/vi/2PvcsiIY1MA/hqdefault.jpg",
+      "publishedAt": "2026-12-17T19:35:59Z",
+      "durationSeconds": 7553,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "FVYKnNIBvek",
+      "url": "https://www.youtube.com/watch?v=FVYKnNIBvek",
+      "title": "140 Years After Aliens Flooded the Earth | The Drowned Signal | Sci-Fi Film",
+      "description": "140 years ago, something came out of the sky. It didn't touch a single city. It struck the oceans, and the oceans took everything else.\n\nTHE DROWNED SIGNAL is an original sci-fi short film set on an Earth with no land left. A few thousand people live on a floating city, in homes and diving suits that rise ready-made from the deep. They believe they are living off the wreckage of an invasion. They have one law: nothing goes into the Graves.\n\nPART 2: https://www.youtube.com/watch?v=s_NPthccqrk\n\nNow the fish are gone and the food will last nineteen days. A diver named Wren breaks the law to feed her son. What she finds at the bottom of the sea was not left there by anyone from the sky.\n\nA film about survival, the stories people tell to stay alive, and what we owe the things we create.\n\nWhat would you have done in Wren's place: told them the truth, or kept the lie? Tell us in the comments.\n\nThis is only the beginning. There are more stories to tell in this drowned world. If you enjoyed the film, please like, subscribe, and share it with friends who love sci-fi. Your support is what lets us bring more original films like this to the screen.\n\nWe'd love to hear what you think, too. What would you want to see next from this world: what happens when the watcher comes back, or the first day, when it all began? Let us know in the comments.\n\nAnd if you enjoyed the film and would like to leave us a tip, we'd be incredibly grateful. As an independent studio, every bit of support helps us keep making these stories.\n\nSee you in the next film.\n\n🎧 Best experienced with headphones. Watch in 4K.\n\nCreated by Bladeworn Studios using AI filmmaking and AI video production tools.\n\n#fullmovie #scifi #dystopia #aifilm #cinematic",
+      "channelId": "UCpyipwdDjy5nvlQ8VfD6EyQ",
+      "channelTitle": "Bladeworn Studios",
+      "thumbnail": "https://i.ytimg.com/vi/FVYKnNIBvek/hqdefault.jpg",
+      "publishedAt": "2026-12-02T15:00:36Z",
+      "durationSeconds": 2356,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "VmzMQlTHVdU",
+      "url": "https://www.youtube.com/watch?v=VmzMQlTHVdU",
+      "title": "BEFORE MY BLOODLINE | Dark Fantasy AI Full Movie | Original Story - SUB",
+      "description": "💳 Support my work on Ziina: https://pay.ziina.com/bluulore/m_O0fv9y9\n\nA war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ MY BLOODLINE Episode 1 is out now: https://www.youtube.com/watch?v=o-kCIwN4TDU Subscribe so you don’t miss the next one.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French, Romanian, Hindi, German, Indonesian, Portuguese, Bengali, Italian, Turkish, Serbian. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ الحلقة الأولى من MY BLOODLINE نزلت: https://www.youtube.com/watch?v=o-kCIwN4TDU اشترك عشان توصلك الحلقة الجاية.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
+      "channelId": "UCuFFpGOYksdpiTpTwygrFLQ",
+      "channelTitle": "Bluu Lore",
+      "thumbnail": "https://i.ytimg.com/vi/VmzMQlTHVdU/hqdefault.jpg",
+      "publishedAt": "2026-12-01T15:00:22Z",
+      "durationSeconds": 5777,
+      "matchedKeywords": [
+        "AI science fiction drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "byoxRwW1_o4",
+      "url": "https://www.youtube.com/watch?v=byoxRwW1_o4",
+      "title": "The Time Machine | H. G. Wells Inspired Sci-Fi Film | AI Movie",
+      "description": "A journey into the distant future. A seemingly peaceful world. A terrifying secret beneath the surface.\n\nFollow George and Weena in an independent science-fiction film inspired by H. G. Wells’s The Time Machine — a story of discovery, danger, and the bond between two people from different worlds. Inspired by H. G. Wells’ classic science fiction novel The Time Machine, this AI-generated film takes viewers on an extraordinary journey into the distant future.\n\nFollow George, a Victorian time traveller, as he discovers a mysterious world inhabited by the peaceful Eloi and the terrifying Morlocks.\n\nHis unexpected meeting with Weena becomes a touching story of love, trust and survival in a world where humanity has changed beyond recognition.\n\nA cinematic science fiction adventure combining time travel, romance, mystery, ancient ruins, forgotten civilizations and the struggle between light and darkness.\n\nCreated using AI filmmaking technology to bring a classic science fiction vision to life.\n\nCreated with the help of AI tools, with human direction, shot selection, and editing.\n\nAn independent adaptation, not affiliated with previous film adaptations.\n\nLanguage: English\nRuntime: 41 minutes\n\n#TheTimeMachine #SciFi #AIFilm",
+      "channelId": "UCOoTCmS1Q1MKbiBVsbk6HCA",
+      "channelTitle": "Time MachineTheMovieAI",
+      "thumbnail": "https://i.ytimg.com/vi/byoxRwW1_o4/hqdefault.jpg",
+      "publishedAt": "2026-12-07T07:22:35Z",
+      "durationSeconds": 2471,
+      "matchedKeywords": [
+        "AI future movie full film"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "d6QUmI803fM",
+      "url": "https://www.youtube.com/watch?v=d6QUmI803fM",
+      "title": "KABIT - INIWAN ANG PAMILYA PERO NAGSISI SA HULI - FULL MOVIE",
+      "description": "INIWAN ANG ASAWA AT TATLONG ANAK PARA SA BABAENG KAEDAD LANG NG PANGANAY NIYA! PAGKALIPAS NG 15 TAON!\n“TINGNAN MO NGA ANG SARILI MO! HINDI KA NA MARUNONG MAG-AYOS!”\n\nIto ang masasakit na salitang binitiwan ni Aldrin sa kanyang asawang si Mariel matapos niyang ipagpalit ito sa isang mas batang babae.\n\nNgunit paano nga ba magkakaroon ng oras si Mariel para sa sarili kung buong buhay niya ay inilaan niya sa pag-aasikaso sa kanyang asawa at tatlong anak?\n\nSamantala, dumating ang araw na si Aldrin naman ang nanghina, nagkasakit at nawalan ng kakayahang maglakad.\n\nAt ang babaeng ipinagpalit niya sa kanyang pamilya ay binitiwan din ang mga salitang minsan niyang sinabi sa kanyang asawa.\n\n“TINGNAN MO NGA ANG SARILI MO!”\n\nNgayong wala na siyang malapitan, babalikan niya ang pamilyang minsan niyang tinalikuran.\n\nNgunit may lugar pa kaya siya sa buhay ng mga taong iniwan niya noong panahong kailangan nila siya?\n\nKung ikaw si Mariel, mapapatawad mo pa ba ang asawang iniwan ka matapos ang lahat ng sakripisyo mo?\n\nI-comment ang inyong sagot at saloobin. ❤️\n\nIsang makabagbag-damdaming kwento tungkol sa pagtataksil, sakripisyo ng isang ina, pagmamahal ng mga anak, karma, pagsisisi at kapangyarihan ng pagpapatawad.\n\n❤️ Huwag kalimutang mag-LIKE, SHARE at SUBSCRIBE para sa mas marami pang kwentong kapupulutan ng aral.\n\n━━━━━━━━━━━━━━━━━━━━\n\nDISCLAIMER\n\nThis video is a work of fiction created for entertainment and moral storytelling purposes. All characters, names, events and situations are fictional. Any resemblance to actual persons, living or deceased, or real-life events is purely coincidental.\n\nThis production is AI-assisted. Artificial intelligence was used as a creative tool to help visualize the story and produce certain audiovisual elements.\n\nThe greatest creative effort behind this production comes from human involvement. Our team dedicated significant time, creativity, effort and attention to story development, character creation, dialogue, scene direction, emotional storytelling, visual consistency, editing and overall production.\n\nEvery scene was developed with human creative direction to deliver a meaningful, engaging and emotionally compelling Filipino story.\n\nAI is simply one of the tools used in bringing our creative vision to life.\n\n━━━━━━━━━━━━━━━━━━━━\n\n#TagalogDrama #PinoyDrama #KwentongMayAral #Karma #Pagtataksil #Kabit #SakripisyoNgIna #SingleMom #FamilyDrama #PinoyStories #TagalogStories #Pagpapatawad #AIDrama #FilipinoDrama #PamilyangPilipino#aidrama \n#fullseries\n#fulldrama\n#aivideoseries",
+      "channelId": "UCRy_AsSiz5-aYuok6HO4_dA",
+      "channelTitle": "Dear Loverboy",
+      "thumbnail": "https://i.ytimg.com/vi/d6QUmI803fM/hqdefault.jpg",
+      "publishedAt": "2026-12-22T00:19:56Z",
+      "durationSeconds": 3598,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "dTnaI-HsVc0",
+      "url": "https://www.youtube.com/watch?v=dTnaI-HsVc0",
+      "title": "Campus Princess Nahulog Sa Isang Waiter, May Sekreto Pala | MY MATURE LOVER | FULL EPISODE MOVIE",
+      "description": "Campus Princess Nahulog Sa Isang Waiter, May Sekreto Pala | MY MATURE LOVER | FULL EPISODE MOVIE\n\nDISCLAIMER: This is an original, fictional story produced with the assistance of artificial intelligence. AI is used solely as a creative production tool. The majority of the creative effort—including story development, scriptwriting, creative direction, editing, and final production—is carried out by our dedicated human production team. Any resemblance to actual persons or events is purely coincidental.\n\n#RobAIDrama #PinoyDrama #LoveStory #AgeGapLoveStory #TagalogDrama #AIMovie #AngWaiterNaMinahalKo#aidrama\n\n\n#fullseries\n#fulldrama\n#aivideoseries",
+      "channelId": "UCRy_AsSiz5-aYuok6HO4_dA",
+      "channelTitle": "Dear Loverboy",
+      "thumbnail": "https://i.ytimg.com/vi/dTnaI-HsVc0/hqdefault.jpg",
+      "publishedAt": "2026-12-21T05:21:41Z",
+      "durationSeconds": 3773,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:29.965Z",
+      "lastSeenAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
       "unavailableAt": null
     }
   ]

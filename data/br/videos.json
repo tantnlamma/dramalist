@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:46:27.285Z",
+  "generatedAt": "2026-12-25T04:31:00.634Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -93,7 +93,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -113,7 +113,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:12.167Z",
       "lastSeenAt": "2026-10-15T10:29:12.167Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -500,7 +500,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:08:05.377Z",
       "lastSeenAt": "2026-10-24T03:08:05.377Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:28.665Z",
       "lastSeenAt": "2026-10-28T03:50:28.665Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -654,7 +654,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -673,7 +673,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:09:01.631Z",
       "lastSeenAt": "2026-11-01T04:09:01.631Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -768,7 +768,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -788,7 +788,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:13.077Z",
       "lastSeenAt": "2026-11-07T04:29:13.077Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -845,7 +845,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:54.012Z",
       "lastSeenAt": "2026-11-08T04:14:54.012Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1168,7 +1168,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:39.786Z",
       "lastSeenAt": "2026-11-22T04:54:39.786Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1246,7 +1246,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1265,7 +1265,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:17.780Z",
       "lastSeenAt": "2026-11-27T06:33:17.780Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1323,7 +1323,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1342,7 +1342,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:43.662Z",
       "lastSeenAt": "2026-11-30T05:58:43.662Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1362,7 +1362,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:05:09.236Z",
       "lastSeenAt": "2026-12-01T14:05:09.236Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1495,7 +1495,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:52.346Z",
       "lastSeenAt": "2026-12-06T05:39:52.346Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1799,7 +1799,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:29.334Z",
       "lastSeenAt": "2026-12-15T18:09:29.334Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -1895,7 +1895,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:16.804Z",
       "lastSeenAt": "2026-12-18T03:50:16.804Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2047,7 +2047,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:57.181Z",
       "lastSeenAt": "2026-12-21T03:50:57.181Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2063,11 +2063,11 @@
       "matchedKeywords": [
         "filme completo inteligência artificial"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-22T05:25:43.767Z",
       "lastSeenAt": "2026-12-22T05:25:43.767Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
+      "unavailableAt": "2026-12-25T04:31:00.634Z"
     },
     {
       "videoId": "XEf05BX34Gg",
@@ -2123,7 +2123,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:43.767Z",
       "lastSeenAt": "2026-12-22T05:25:43.767Z",
-      "lastVerifiedAt": "2026-12-23T04:41:00.914Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2142,7 +2142,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:41:00.914Z",
       "lastSeenAt": "2026-12-23T04:41:00.914Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2161,7 +2161,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:41:00.914Z",
       "lastSeenAt": "2026-12-23T04:41:00.914Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2180,7 +2180,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:27.285Z",
       "lastSeenAt": "2026-12-24T04:46:27.285Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2199,7 +2199,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:27.285Z",
       "lastSeenAt": "2026-12-24T04:46:27.285Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     },
     {
@@ -2218,7 +2218,45 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:27.285Z",
       "lastSeenAt": "2026-12-24T04:46:27.285Z",
-      "lastVerifiedAt": "2026-12-24T04:46:27.285Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3g148N3Jg2g",
+      "url": "https://www.youtube.com/watch?v=3g148N3Jg2g",
+      "title": "O Último Natal de Augusto Montenegro | Filme Completo de Natal",
+      "description": "Augusto Montenegro tinha tudo: dinheiro, poder e uma empresa inteira aos seus pés. Só não tinha ninguém esperando por ele na noite de Natal.\n\nNa véspera de Natal, uma visita impossível muda tudo. O antigo sócio volta carregando as correntes de uma vida inteira — e Augusto é levado a revisitar o passado, encarar o presente e olhar de frente o futuro que o espera se nada mudar.\n\nUma história de redenção, perdão e segunda chance, para assistir com a família nesta noite de Natal.\n\n⏱️ Capítulos:\n00:05 A cidade que esperava pelo Natal\n02:18 O homem que não tinha nada\n03:54 A visita impossível\n06:35 O Espírito do Natal Passado\n09:45 O Espírito do Natal Presente\n14:20 O Espírito do Natal Futuro\n18:35 A manhã de Natal\n21:31 O presente mais importante\n24:29 A cadeira vazia\n27:25 O verdadeiro milagre do Natal\n\nSe essa história tocou você, compartilhe com alguém que precisa de uma segunda chance neste Natal. 🎄\n\nUm filme VESKA — cinema com IA. Obra de ficção produzida com inteligência artificial, com narração e legendas em português.\n\n#Natal #FilmeDeNatal #HistóriaDeNatal #ContoDeNatal #Drama",
+      "channelId": "UC_qU2lwtB_T2yezZZpYLeHg",
+      "channelTitle": "VESKA",
+      "thumbnail": "https://i.ytimg.com/vi/3g148N3Jg2g/hqdefault.jpg",
+      "publishedAt": "2026-12-25T03:36:28Z",
+      "durationSeconds": 1840,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:00.634Z",
+      "lastSeenAt": "2026-12-25T04:31:00.634Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "7Z6APOkbAAw",
+      "url": "https://www.youtube.com/watch?v=7Z6APOkbAAw",
+      "title": "O Médico que Renasceu para Curar | Filme completo",
+      "description": "O Médico que Renasceu para Curar — filme completo, com Rafael, Marina e Victor.\n\nUma história emocionante sobre recomeço, fé e o dom de curar. Assista até o fim e compartilhe com quem precisa de esperança.\n\nEste conteúdo foi produzido com auxílio de inteligência artificial.\n\n#filmecompleto #historiaemocionante #fe #esperanca",
+      "channelId": "UCQLmFFii1qfZywQV4KaF53g",
+      "channelTitle": "kame hame",
+      "thumbnail": "https://i.ytimg.com/vi/7Z6APOkbAAw/hqdefault.jpg",
+      "publishedAt": "2026-12-24T15:00:08Z",
+      "durationSeconds": 3581,
+      "matchedKeywords": [
+        "filme completo inteligência artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:00.634Z",
+      "lastSeenAt": "2026-12-25T04:31:00.634Z",
+      "lastVerifiedAt": "2026-12-25T04:31:00.634Z",
       "unavailableAt": null
     }
   ]

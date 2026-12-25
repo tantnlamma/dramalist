@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:46:42.074Z",
+  "generatedAt": "2026-12-25T04:31:15.561Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -1425,7 +1425,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:55:06.655Z",
       "lastSeenAt": "2026-10-31T03:55:06.655Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -1653,7 +1653,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:13:10.646Z",
       "lastSeenAt": "2026-11-02T04:13:10.646Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -1729,7 +1729,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:12:06.800Z",
       "lastSeenAt": "2026-11-03T05:12:06.800Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -2053,7 +2053,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:29:30.054Z",
       "lastSeenAt": "2026-11-09T04:29:30.054Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -2205,7 +2205,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:51.367Z",
       "lastSeenAt": "2026-11-10T05:50:51.367Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -2452,7 +2452,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:58.937Z",
       "lastSeenAt": "2026-11-16T04:36:58.937Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -2642,7 +2642,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:56.755Z",
       "lastSeenAt": "2026-11-18T05:47:56.755Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -2757,7 +2757,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:50.673Z",
       "lastSeenAt": "2026-11-20T05:35:50.673Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -3024,7 +3024,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:48.152Z",
       "lastSeenAt": "2026-11-23T05:35:48.152Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -3290,7 +3290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:33:31.880Z",
       "lastSeenAt": "2026-11-27T06:33:31.880Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -3344,11 +3344,11 @@
       "matchedKeywords": [
         "film kecerdasan buatan full"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-28T06:08:25.276Z",
       "lastSeenAt": "2026-11-28T06:08:25.276Z",
-      "lastVerifiedAt": "2026-11-30T05:58:56.640Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": "2026-12-25T04:31:15.561Z"
     },
     {
       "videoId": "ax4MMxbob30",
@@ -3382,11 +3382,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-11-29T05:27:07.190Z",
       "lastSeenAt": "2026-11-29T05:27:07.190Z",
-      "lastVerifiedAt": "2026-11-29T05:27:07.190Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": "2026-12-25T04:31:15.561Z"
     },
     {
       "videoId": "FILCE7gnXdc",
@@ -3670,7 +3670,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -3708,7 +3708,7 @@
       "status": "available",
       "discoveredAt": "2026-12-02T19:57:26.643Z",
       "lastSeenAt": "2026-12-02T19:57:26.643Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -3860,7 +3860,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:52.598Z",
       "lastSeenAt": "2026-12-04T12:49:52.598Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4032,7 +4032,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4051,7 +4051,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:42:06.835Z",
       "lastSeenAt": "2026-12-08T09:42:06.835Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4203,7 +4203,7 @@
       "status": "available",
       "discoveredAt": "2026-12-10T12:49:56.322Z",
       "lastSeenAt": "2026-12-10T12:49:56.322Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4355,7 +4355,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:23.709Z",
       "lastSeenAt": "2026-12-12T13:34:23.709Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4412,7 +4412,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:31:15.096Z",
       "lastSeenAt": "2026-12-13T11:31:15.096Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4469,7 +4469,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4488,7 +4488,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:17:32.483Z",
       "lastSeenAt": "2026-12-14T12:17:32.483Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4526,7 +4526,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-21T03:51:13.027Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4545,7 +4545,7 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:46.140Z",
       "lastSeenAt": "2026-12-15T18:09:46.140Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4640,7 +4640,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:56:22.254Z",
       "lastSeenAt": "2026-12-16T10:56:22.254Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4678,7 +4678,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4697,7 +4697,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4754,7 +4754,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4792,7 +4792,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4868,7 +4868,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:33.639Z",
       "lastSeenAt": "2026-12-18T03:50:33.639Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -4982,7 +4982,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:35.479Z",
       "lastSeenAt": "2026-12-19T03:45:35.479Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5001,7 +5001,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:34.628Z",
       "lastSeenAt": "2026-12-20T03:31:34.628Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5134,7 +5134,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-22T05:26:00.322Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5153,7 +5153,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:51:13.027Z",
       "lastSeenAt": "2026-12-21T03:51:13.027Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5324,7 +5324,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5381,7 +5381,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:26:00.322Z",
       "lastSeenAt": "2026-12-22T05:26:00.322Z",
-      "lastVerifiedAt": "2026-12-23T04:41:19.360Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5419,7 +5419,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:41:19.360Z",
       "lastSeenAt": "2026-12-23T04:41:19.360Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5438,7 +5438,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:41:19.360Z",
       "lastSeenAt": "2026-12-23T04:41:19.360Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5509,12 +5509,13 @@
       "publishedAt": "2026-12-22T12:00:03Z",
       "durationSeconds": 3094,
       "matchedKeywords": [
+        "film drama AI lengkap",
         "film kecerdasan buatan full"
       ],
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:42.074Z",
       "lastSeenAt": "2026-12-24T04:46:42.074Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5530,11 +5531,11 @@
       "matchedKeywords": [
         "film drama AI lengkap"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-24T04:46:42.074Z",
       "lastSeenAt": "2026-12-24T04:46:42.074Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": "2026-12-25T04:31:15.561Z"
     },
     {
       "videoId": "Pf4-FbcXg08",
@@ -5552,7 +5553,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:42.074Z",
       "lastSeenAt": "2026-12-24T04:46:42.074Z",
-      "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     },
     {
@@ -5572,6 +5573,120 @@
       "discoveredAt": "2026-12-24T04:46:42.074Z",
       "lastSeenAt": "2026-12-24T04:46:42.074Z",
       "lastVerifiedAt": "2026-12-24T04:46:42.074Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vD4UhQX11hk",
+      "url": "https://www.youtube.com/watch?v=vD4UhQX11hk",
+      "title": "False Source: Beneath Europa's Ice | Full AI Sci-Fi Movie",
+      "description": "Europa, a moon of Jupiter. Pilot Ari goes down beneath the ice, to a research station called Ridge Four.\nA living reef glows outside the windows, and every day it gets a little closer to the station.\n\nThe visuals and audio in this video were generated with artificial intelligence.\n\nAll our films are free to watch. If you feel like adding some fuel for the next flight, the fuel hatch is open: https://www.patreon.com/MissionPandora",
+      "channelId": "UCNJXg4qt2kp53fzx-4xZOdQ",
+      "channelTitle": "Mission Pandora",
+      "thumbnail": "https://i.ytimg.com/vi/vD4UhQX11hk/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:42:05Z",
+      "durationSeconds": 2483,
+      "matchedKeywords": [
+        "film fiksi ilmiah AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:15.561Z",
+      "lastSeenAt": "2026-12-25T04:31:15.561Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "CLt-vtw9bYQ",
+      "url": "https://www.youtube.com/watch?v=CLt-vtw9bYQ",
+      "title": "2 Bachon Ki Ghareeb Maa Aur Karorpati Khandan | Emotional AI Drama Story | Heart Touching Story",
+      "description": "24/12/2026\nGhareeb Maa Ke 2 Bachon Ne Karorpati Khandan Ko Bacha Liya | Emotional AI Drama Story | Heart Touching Pakistani Story\n\nAyesha aik ghareeb bewa maa thi jo logon ke gharon mein kaam karke apne do bachon Jameel aur Sitara ki parwarish karti thi. Ghurbat ke bawajood usne kabhi insaniyat aur neki ka rasta nahi chora.\n\nJab karorpati Baba Ji aur Maa Ji ko unke apne beton ne jaidad ki khatir ghar se nikal diya, to Ayesha aur uske masoom bachon ne unka sahara ban kar insaniyat ki misaal qayam kar di.\n\nAakhir Ayesha ki neki ne uski zindagi kaise badal di? Jaanne ke liye ye dil ko chhoo lene wali kahani aakhir tak zaroor dekhen.\n\nیہ کہانی ہمیں سکھاتی ہے کہ دولت سے بڑا رشتہ محبت، انسانیت اور خلوص کا ہوتا ہے۔ اللہ پاک نیکی کرنے والوں کو بہترین اجر عطا فرماتا ہے۔\n\nWatch this heart-touching Pakistani AI drama story about a poor mother, her two innocent children, family betrayal, kindness, humanity and the reward of good deeds.\n\nLike, Share, Comment & Subscribe for more emotional AI drama stories.\n\nDisclaimer: This is a fictional AI-generated drama created for entertainment, moral education and social awareness.\n\n#EmotionalStory #AIDrama #GhareebMaa #HeartTouchingStory #UrduStory #aidrma #aistory #sadstory #viralvideo #viralstory #ghareebbache #yateembache #ghareebmaa #karorpati #viral\n\nSubscribe for heart-touching Urdu kahaniyan about love, family, sacrifice, betrayal, and hope.",
+      "channelId": "UCIFoxxmKeOeLsuhijx91MBg",
+      "channelTitle": "Sunehri Qissay",
+      "thumbnail": "https://i.ytimg.com/vi/CLt-vtw9bYQ/hqdefault.jpg",
+      "publishedAt": "2026-12-24T05:12:15Z",
+      "durationSeconds": 2001,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:15.561Z",
+      "lastSeenAt": "2026-12-25T04:31:15.561Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3cIAQTg9taM",
+      "url": "https://www.youtube.com/watch?v=3cIAQTg9taM",
+      "title": "[FULL] 💰 REBORN: FROM FAKE HEIR TO BILLIONAIRE TYCOON | FULL MOVIE 2027 👑🔥",
+      "description": "He was thrown out as a fake heir with nothing. Then he was reborn with every memory of his past life — and this time, he came back to take everything. Watch the full story of the fake heir who became a billionaire tycoon, episodes 1 to 66 in one video.\n\n\nEvan Cole spent ten years pretending to be rich in his previous life, using lottery winnings to maintain a fake wealthy lifestyle. But everything came crashing down when his roommate exposed his secrets, destroying his reputation and social life.\n\nReborn on the very day he wins a five-million-dollar lottery jackpot, Evan decides that this time he will never waste his money trying to impress fake friends or maintain a false identity.\n\nInstead, he uses his knowledge of the future to build a real business empire.\n\nFirst, he discovers a rare opportunity in the agarwood market, purchasing valuable wood at a low price and making an enormous profit.\n\nThen he uses his knowledge of rubber futures to build a fortune worth $150 million!\n\nBut Evan is only getting started. He purchases an entire commercial street near his university and begins transforming himself from an ordinary college student into a powerful billionaire tycoon.\n\nAt college, he keeps a low profile, befriends the simple and honest Noah, and surprises everyone at Taylor's luxurious dinner with his expensive phone, confidence, and sharp observations about food.\n\nThe people who once underestimated him are about to discover that Evan Cole is no ordinary student anymore!\n\n🎬 MOVIE DETAILS\n\n🎥 Movie Title: Reborn: From Fake Heir to Billionaire Tycoon\n📅 Promotional Year: 2027\n🌍 Language: English\n🏢 Original Platform: FlickReels\n📺 Total Episodes: 66\n🎭 Genre: Rebirth, Fantasy, Billionaire, Business, Drama, Underdog Rise\n🎞️ Format: Complete Story / All 66 Episodes\n👑 Main Character: Evan Cole\n💰 Lottery Jackpot: $5 Million\n🏆 Business Fortune: $150 Million\n\n🔥 MOVIE HIGHLIGHTS\n\n💰 Five-Million-Dollar Lottery Jackpot\n🔄 Second Chance at Life\n👑 From Fake Rich Guy to Real Billionaire\n🌳 Rare Agarwood Business Opportunity\n📈 $150 Million Rubber Futures Fortune\n🏢 Buys an Entire Commercial Street\n🎓 College Life and Business Strategy\n🔥 Luxury Lifestyle and Hidden Wealth\n\n🍿 If you enjoy rebirth stories, billionaire transformations, lottery winners, business success, luxury lifestyles, and powerful underdog journeys, this drama is for you!\n\n👍 LIKE | 💬 COMMENT | 🔔 SUBSCRIBE for more exciting English dramas, billionaire stories, fantasy movies, and complete episode collections.\n\n🔎 EXACT MOVIE SEARCH QUERIES\n\nReborn From Fake Heir to Billionaire Tycoon\nReborn From Fake Heir to Billionaire Tycoon Full Movie\nReborn From Fake Heir to Billionaire Tycoon Full Episodes\nReborn From Fake Heir to Billionaire Tycoon All Episodes\nReborn From Fake Heir to Billionaire Tycoon 66 Episodes\nReborn From Fake Heir to Billionaire Tycoon Complete Series\nReborn From Fake Heir to Billionaire Tycoon English\nReborn From Fake Heir to Billionaire Tycoon Full Story\nReborn From Fake Heir to Billionaire Tycoon Episode 1 to 66\nReborn From Fake Heir to Billionaire Tycoon Final Episode\nReborn From Fake Heir to Billionaire Tycoon 2027\n\n💰 REBIRTH & BILLIONAIRE SEARCH QUERIES\n\nReborn as a Billionaire Full Movie\nRebirth Billionaire Drama\nFake Heir Becomes a Billionaire\nFrom Poor to Billionaire Full Story\nLottery Winner Becomes Billionaire\nFive Million Dollar Lottery Winner\nBillionaire Rebirth Story\nSecond Chance Billionaire Life\nRich Man Reborn Full Episodes\nBillionaire Tycoon Transformation\nUnderdog Rise Billionaire Drama\nReborn with Future Knowledge\nBillionaire Revenge Story\nCollege Student Becomes Billionaire\n\n🔥 BUSINESS & WEALTH SEARCH QUERIES\n\nBillionaire Business Strategy Drama\nRichest College Student Story\nLuxury Lifestyle Billionaire Drama\nBusiness Genius Rebirth Story\nRubber Futures Makes Him Rich\nAgarwood Business Millionaire\nMillionaire Investment Story\nYoung Billionaire Full Drama\nHidden Rich Heir Story\nBillionaire Tycoon English Drama\n\n📺 ALL EPISODES SEARCH QUERIES\n\nReborn From Fake Heir to Billionaire Tycoon All 66 Episodes\nReborn From Fake Heir to Billionaire Tycoon Full Series English\nReborn From Fake Heir to Billionaire Tycoon Complete Episodes\nReborn From Fake Heir to Billionaire Tycoon Episode 1 to 66\nReborn From Fake Heir to Billionaire Tycoon Complete Story English\nReborn From Fake Heir to Billionaire Tycoon English Subtitles\nReborn From Fake Heir to Billionaire Tycoon Full Drama\n\n🤖 AI SHORT DRAMA SEARCHES\n\nAI Rebirth Drama\nAI Billionaire Movie\nAI Fantasy Drama English\nAI Billionaire Romance\nAI Short Drama Full Episodes\nAI Generated Fantasy Story\nTrending Rebirth Drama\nBillionaire AI Movie 2027\n\n#️⃣ HASHTAGS\n\n#RebornFromFakeHeirToBillionaireTycoon #Reborn #BillionaireTycoon #FakeHeir #BillionaireDrama #RebirthDrama #LotteryWinner #FiveMillionDollar #UnderdogRise #BusinessEmpire #MillionaireStory #BillionaireLifestyle #FantasyDrama #FullMovie #FullEpisodes #AllEpisodes #EnglishDrama #ShortDrama #FlickReels #TrendingDrama #2027Movies #",
+      "channelId": "UC3rPtR-vW1-cH9Xl6bHxtqQ",
+      "channelTitle": "Zodiac CLUB SHOW",
+      "thumbnail": "https://i.ytimg.com/vi/3cIAQTg9taM/hqdefault.jpg",
+      "publishedAt": "2026-12-23T10:47:35Z",
+      "durationSeconds": 5731,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:15.561Z",
+      "lastSeenAt": "2026-12-25T04:31:15.561Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "MM9pQF304gU",
+      "url": "https://www.youtube.com/watch?v=MM9pQF304gU",
+      "title": "Shareek E Hayaat | Pakistani Series | Ai Video | Ai Stories | Complete AI Drama | AI Drama",
+      "description": "Complete Ai Drama | Ai Video | Ai Drama | Ai Stories \nMaa baap ka saya sar par na ho to insaan apnon ke ghar mein bhi kitna bebas ho jata hai… yehi dastaan hai Muntaha ki! Jis ne doctor banne ka khwab dekha tha, magar apnon ki khudgharzi ne usay ek aise nikah mein bandh diya jahan woh apne sharik-e-hayaat ko dekh tak na saki.\n​Doosri janib Azlan Sikandar hai — ek mahal numa ghar ka wahid maalik, magar apni hi chhat talay qaid aur tanhai ka shikar. Bachpan ke ek khaufnak haadsay aur sleep paralysis ke dauron ne usay duniya se kaat diya, aur apnon ne usay \"pagal\" ka laqab de kar kamray tak mehdood kar diya. Sirf Bi Jaan hi woh wahid sahara hain jo Muntaha ko Azlan ki zindagi mein ek aakhri umeed bana kar layi hain.\n​Magar jis sachai se Muntaha abhi nawaqif hai, woh kya hai?\nKya Azlan ki takleef mehz ek bimari hai, ya is ke peechay apnon ki koi gehri sazish chhupi hai?\nAur kya Muntaha ki mohabbat aur hausla do adhooray logon ko mukammal kar payega?\n​Jazbaat, suspense, qurbani aur sachi mohabbat se bharpoor mukammal Urdu kahani \"Sharik-e-Hayaat\" dekhne ke liye hamaray saath juray rahiye — sirf AI Drama Channel par!\n​Is kahani ki khaas jhalkiyan:\n​Muntaha ke sabr, qurbani aur adhooray khwabon ka safar\n​Azlan Sikandar ke maazi ka zakhm aur kamray ki qaid ki asal haqeeqat\n​Khandani laalach aur chhupi hui sazishon ka dilchasp mor\n​Mohabbat, aitmaad aur nayi shuruaat ki ek dil ko chhoo lene wali kahani\nAI Drama par hum aapke liye laate hain dil ko choo lene wali Pakistani romantic, family, aur emotional kahaniyan. Mazeed mukammal dramas dekhne ke liye channel ko Subscribe zaroor karein!\n\nDisclaimer: Yeh kahani aur iske tamam kirdar khayali (fictional) hain, jinhein sirf entertainment ke maqsad se AI ki madad se banaya gaya hai.\n\n#AIDrama #PakistaniDrama #PakistaniSerial #AIStories  #PakistaniSeries #AiVideo #AiDramas  #PakistaniNatak  #CompleteAiDrama #SharikEHayaat\nai drama, ai video, pakistani serial, pakistani drama, ai stories, pakistani natak, ai drama story, ai dramas, ai pakistani drama, ai story, ai stories in urdu, pakistan drama, pakistani ai drama, pakistani dramas, drama ai, ai videos, ai natak, ai ki video, ai full video, ai ke drama, dramaAi, Shareek E Hayat, Pakistani Series, Ai Video, Ai, Drama Pakistani, Complete Ai Drama, Story Teling, Story Tale",
+      "channelId": "UC_w-AdWl7-gam8ihc9SKDVw",
+      "channelTitle": "DEAD_LOX",
+      "thumbnail": "https://i.ytimg.com/vi/MM9pQF304gU/hqdefault.jpg",
+      "publishedAt": "2026-12-23T10:00:33Z",
+      "durationSeconds": 2265,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:15.561Z",
+      "lastSeenAt": "2026-12-25T04:31:15.561Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "DtMCptOMMzc",
+      "url": "https://www.youtube.com/watch?v=DtMCptOMMzc",
+      "title": "Zanjeerein | محبت، نفرت اور انتقام کی ایک داستان | Full Movie Ai film",
+      "description": "ZANJEEREIN | Full Urdu Movie | Love, Revenge & Betrayal\n\nSome bonds are created by love, some by hatred, and some by secrets that can change an entire life.\n\nZanjeerein is an emotional and suspense-filled drama movie that explores the complicated world of love, revenge, family relationships, betrayal, sacrifice, and destiny.\n\nRabiya's painful journey, Sarbuland's mysterious personality, hidden secrets of the past, and complicated relationships come together in a story full of unexpected twists and emotional moments.\n\nAs the past begins to unfold, every character faces difficult choices, and every relationship is put to the test.\n\nWill Rabiya break free from the chains of her past? Will love overcome hatred? And will the hidden secrets finally come to light?\n\nWatch Zanjeerein Full Movie to discover the unforgettable journey of love, pain, and revenge.\n\n❤️ If you enjoy Urdu romantic dramas, emotional family stories, and suspenseful storytelling, watch this movie until the end.\n\n👍 Like, Share, and Subscribe for more original AI cinematic stories and Urdu dramas.\n\n💬 Don't forget to share your thoughts in the comments!\n\n#Zanjeerein #FullMovie #UrduDrama #UrduFullMovie #RomanticDrama #LoveAndRevenge #FamilyDrama #AIDrama #PakistaniStories",
+      "channelId": "UCg4DotbSaX2l9Cbt_omTgRQ",
+      "channelTitle": "Drama Queen AI",
+      "thumbnail": "https://i.ytimg.com/vi/DtMCptOMMzc/hqdefault.jpg",
+      "publishedAt": "2026-12-22T12:00:09Z",
+      "durationSeconds": 4643,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:15.561Z",
+      "lastSeenAt": "2026-12-25T04:31:15.561Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "XM7R4msLSmI",
+      "url": "https://www.youtube.com/watch?v=XM7R4msLSmI",
+      "title": "Ishqiyat | the Ceo and innnocent girl | telefilm pakiatani | dramix ai",
+      "description": "She left behind a mansion full of wealth just to find her freedom. After a bitter fight with her controlling father, a young heiress walks out of her home with nothing to her name. When her path crosses with a strict, guarded CEO, sparks fly—and not the good kind. They clash at every turn, unable to stand each other.\n\nYet, between heated arguments and unexpected moments, hate slowly melts into an undeniable, passionate love. Just when they finally find happiness, her father steps back into the picture as the ultimate villain, determined to tear them apart. Will his power and ego destroy their romance, or will they stand united against him and fight for their forever?\n\nWatch this emotional journey of rebellion, enemies-to-lovers romance, and unconditional love.\n#RomanticStory #CEORomance #EnemiesToLovers #EmotionalLoveStory #RichGirlPoorStart #ForbiddenLove #LoveStory #DramaSeries #AgainstAllOdds #TrueLove #RomanticDrama #HeartTouchingStory #FatherVsDaughter #CoupleGoals #Storytelling #MustWatch",
+      "channelId": "UCLM1o5L9V1OUHaNnFggtoOg",
+      "channelTitle": "dramix Ai",
+      "thumbnail": "https://i.ytimg.com/vi/XM7R4msLSmI/hqdefault.jpg",
+      "publishedAt": "2026-12-19T14:00:33Z",
+      "durationSeconds": 7577,
+      "matchedKeywords": [
+        "film drama AI lengkap"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:31:15.561Z",
+      "lastSeenAt": "2026-12-25T04:31:15.561Z",
+      "lastVerifiedAt": "2026-12-25T04:31:15.561Z",
       "unavailableAt": null
     }
   ]

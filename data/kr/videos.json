@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:46:10.293Z",
+  "generatedAt": "2026-12-25T04:30:43.346Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -35,7 +35,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -75,7 +75,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -174,7 +174,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:02.264Z",
       "lastSeenAt": "2026-10-15T10:29:02.264Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -726,7 +726,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -747,7 +747,7 @@
       "status": "available",
       "discoveredAt": "2026-10-17T02:51:12.918Z",
       "lastSeenAt": "2026-10-17T02:51:12.918Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1004,7 +1004,7 @@
       "status": "available",
       "discoveredAt": "2026-10-18T02:52:42.142Z",
       "lastSeenAt": "2026-10-18T02:52:42.142Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1025,7 +1025,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:38.001Z",
       "lastSeenAt": "2026-10-19T03:05:38.001Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1084,7 +1084,7 @@
       "status": "available",
       "discoveredAt": "2026-10-20T03:14:38.965Z",
       "lastSeenAt": "2026-10-20T03:14:38.965Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1105,7 +1105,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1183,7 +1183,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:37.755Z",
       "lastSeenAt": "2026-10-21T03:09:37.755Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1241,7 +1241,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1281,7 +1281,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:38.334Z",
       "lastSeenAt": "2026-10-23T03:13:38.334Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1360,7 +1360,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1381,7 +1381,7 @@
       "status": "available",
       "discoveredAt": "2026-10-24T03:07:49.651Z",
       "lastSeenAt": "2026-10-24T03:07:49.651Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -1526,7 +1526,7 @@
       "videoId": "AyRMj-I-AaA",
       "url": "https://www.youtube.com/watch?v=AyRMj-I-AaA",
       "title": "욕쟁이 국밥집 할매가 로판에 빙의했다 EP.4 | 개도 안 먹는 뼈 | AI 로판 드라마",
-      "description": "\"그 차림으로 기사님들께 개나 먹는 뼈다귀를 대접하신다면서요?\"\n국밥집 할매 손에 들어간 뼈는, 개 먹이로 끝나지 않는다.\n\n《욕쟁이 국밥집 할매가 로판에 빙의했다》\nEP.4 — 개도 안 먹는 뼈\n\n사경을 헤매던 엘리제가 자리를 털고 일어난 다음 날 아침, 의사가 진찰을 온다.\n\"그것만 먹으라는 게 선생님 당부라고 들었는데요.\"\n늘 묽은 죽 한 그릇뿐이던 밥상의 진실 앞에서, 계모 로잘린의 미소가 굳는다.\n\n주방을 손에 넣은 복자의 눈에 들어온 건, 살이 실하게 붙은 채 견사로 가는 등뼈 한 통.\n돌덩이 같은 빵으로 끼니를 때우던 경비대 기사들에게, 뽀얗게 고아 낸 국 한 그릇이 차려진다.\n\n\"낮엔 개나 먹는 뼈다귀라더니…… 이젠 개도 안 먹네요.\"\n\n엔딩 크레딧에는 1·2·3화를 함께해 주신 130분의 닉네임을 담았습니다.\n크레딧 뒤에는 쿠키 영상이 있어요. 끝까지 함께해 주세요!\n\n▶ 1편 「마지막 손님, 첫 번째 내 삶」: https://www.youtube.com/watch?v=aWHINh3YXqg\n▶ 2편 「내 밥은 내가 끓인다」: https://www.youtube.com/watch?v=ev1sL9ebM1k\n▶ 3편 「내가 안 쓰면 네 거냐?」: https://www.youtube.com/watch?v=qg7LflwidZM\n\n이 영상은 직접 기획한 이야기와 대본을 바탕으로, AI 이미지·영상·음성 도구를 활용해 제작한 창작 드라마입니다.\n\n#로판 #AI드라마 #욕쟁이국밥집할매가로판에빙의했다\n\n0:00 공평허지?\n0:21 먼저 이리로\n2:14 진찰\n9:53 입은 다물고\n10:36 육십 년 치\n11:56 쌀 구경만 한 물\n13:45 견사의 등뼈\n15:08 기사들의 늦은 점심\n18:25 기사 옷이니, 하녀 옷이니\n19:42 먹기 편하게\n22:13 남이 퍼 준 밥\n24:10 공짜는 오늘뿐이여\n26:43 개도 안 먹는 뼈\n28:08 없네\n28:43 엔딩 크레딧\n29:46 쿠키",
+      "description": "\"그 차림으로 기사님들께 개나 먹는 뼈다귀를 대접하신다면서요?\"\n국밥집 할매 손에 들어간 뼈는, 개 먹이로 끝나지 않는다.\n\n《욕쟁이 국밥집 할매가 로판에 빙의했다》\nEP.4 — 개도 안 먹는 뼈\n\n사경을 헤매던 엘리제가 자리를 털고 일어난 다음 날 아침, 의사가 진찰을 온다.\n\"그것만 먹으라는 게 선생님 당부라고 들었는데요.\"\n늘 묽은 죽 한 그릇뿐이던 밥상의 진실 앞에서, 계모 로잘린의 미소가 굳는다.\n\n주방을 손에 넣은 복자의 눈에 들어온 건, 살이 실하게 붙은 채 견사로 가는 등뼈 한 통.\n돌덩이 같은 빵으로 끼니를 때우던 경비대 기사들에게, 뽀얗게 고아 낸 국 한 그릇이 차려진다.\n\n\"낮엔 개나 먹는 뼈다귀라더니…… 이젠 개도 안 먹네요.\"\n\n엔딩 크레딧에는 1·2·3화를 함께해 주신 130분의 닉네임을 담았습니다.\n크레딧 뒤에는 쿠키 영상이 있어요. 끝까지 함께해 주세요!\n\n▶ 1·2편 리마스터 「내 밥은 내가 챙긴다」 https://www.youtube.com/watch?v=U_2ir-GnmIc\n▶ 3편 「내가 안 쓰면 네 거냐?」: https://www.youtube.com/watch?v=qg7LflwidZM\n\n이 영상은 직접 기획한 이야기와 대본을 바탕으로, AI 이미지·영상·음성 도구를 활용해 제작한 창작 드라마입니다.\n\n#로판 #AI드라마 #욕쟁이국밥집할매가로판에빙의했다\n\n0:00 공평허지?\n0:21 먼저 이리로\n2:14 진찰\n9:53 입은 다물고\n10:36 육십 년 치\n11:56 쌀 구경만 한 물\n13:45 견사의 등뼈\n15:08 기사들의 늦은 점심\n18:25 기사 옷이니, 하녀 옷이니\n19:42 먹기 편하게\n22:13 남이 퍼 준 밥\n24:10 공짜는 오늘뿐이여\n26:43 개도 안 먹는 뼈\n28:08 없네\n28:43 엔딩 크레딧\n29:46 쿠키",
       "channelId": "UCT-Pjcpg7bt--33Gd81_PWg",
       "channelTitle": "에밀리",
       "thumbnail": "https://i.ytimg.com/vi/AyRMj-I-AaA/hqdefault.jpg",
@@ -1943,7 +1943,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-12-23T04:40:41.327Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2016,11 +2016,11 @@
       "matchedKeywords": [
         "AI 드라마 영화"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-10-31T03:54:36.442Z",
       "lastSeenAt": "2026-10-31T03:54:36.442Z",
-      "lastVerifiedAt": "2026-10-31T03:54:36.442Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": "2026-12-25T04:30:43.346Z"
     },
     {
       "videoId": "TlIJfvIk3t4",
@@ -2250,7 +2250,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:41.401Z",
       "lastSeenAt": "2026-11-02T04:12:41.401Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2346,7 +2346,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:32.997Z",
       "lastSeenAt": "2026-11-03T05:11:32.997Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2394,7 +2394,7 @@
       "title": "[몰아보기] 계약 남편은 회장님 1화~5화 | 평사원이라던 남편이 회장님이었다 | 사이다 드라마 몰아보기",
       "description": "만난 지 세 시간 만에 계약 결혼한 고졸 계약직 서윤.\n평사원이라던 남편 도현의 정체는 태성그룹 회장님이었다.\n무시하던 전 남친, 돈만 아는 새엄마와 의붓동생, 그리고 모든 걸 꿰뚫어 본 시할머니.\n1화부터 5화까지 한 번에 몰아보세요.\n\n00:00 1화 평사원 남편의 정체\n08:03 2화 회사가 뒤집혔다\n16:06 3화 새엄마의 계산\n24:10 4화 시할머니의 한마디\n32:13 5화 친엄마의 유산\n\n※ 이 영상은 AI로 제작된 창작 드라마입니다. 등장인물과 내용은 실제와 관련이 없습니다.\n\n#사이다드라마 #AI드라마 #몰아보기 #계약결혼 #신분역전 #회장님 #시할머니 #말본\n\n[태그]\n사이다드라마, AI드라마, 몰아보기, 정주행, 계약결혼, 계약남편, 회장님, 신분역전, 재벌, 시할머니, 새엄마, 참교육, 숏드라마, 웹드라마, 로맨스드라마, 말본",
       "channelId": "UCDJe9HMaGN-k25RUtzlnbww",
-      "channelTitle": "사이다 드라마 말본",
+      "channelTitle": "미래의 드라마 말본",
       "thumbnail": "https://i.ytimg.com/vi/iuZCCe-8s4Y/hqdefault.jpg",
       "publishedAt": "2026-10-26T01:11:26Z",
       "durationSeconds": 2418,
@@ -2520,7 +2520,7 @@
       "status": "available",
       "discoveredAt": "2026-11-06T04:56:37.936Z",
       "lastSeenAt": "2026-11-06T04:56:37.936Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2560,7 +2560,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:58.544Z",
       "lastSeenAt": "2026-11-07T04:28:58.544Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2581,7 +2581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:35.612Z",
       "lastSeenAt": "2026-11-08T04:14:35.612Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2872,7 +2872,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:31.096Z",
       "lastSeenAt": "2026-11-11T04:32:31.096Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -2990,7 +2990,7 @@
       "status": "available",
       "discoveredAt": "2026-11-12T05:37:43.565Z",
       "lastSeenAt": "2026-11-12T05:37:43.565Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -3073,7 +3073,7 @@
       "videoId": "mvtan_X8xpY",
       "url": "https://www.youtube.com/watch?v=mvtan_X8xpY",
       "title": "욕쟁이 국밥집 할매가 로판에 빙의했다 EP.7 | 그럼 오늘로 하지 뭐 | AI 로판 드라마",
-      "description": "\"그럼 오늘로 하지 뭐. 미역도 이렇게 있는데, 우리끼리 축하하자.\"\n자기 생일이 언제인지도 모르는 마리. 할매는 그날 바닷가에서 생일상을 차리기로 한다.\n\n《욕쟁이 국밥집 할매가 로판에 빙의했다》\nEP.7 — 그럼 오늘로 하지 뭐\n\n의사의 권유로 바닷바람을 쐬러 나선 엘리제.\n평생 바다 구경 한 번 못 해 본 할매는 설렘에 밤잠을 설친다.\n\n물가에서 다시 만난 도감의 학자, 거름으로나 쓴다던 바다풀,\n그리고 조개 캐고, 미역 데치고, 바닷가에서 끓이는 생일 미역국 한 솥.\n\n그사이 저택에는 번쩍이는 마차를 탄 손님이 다녀가고……\n\n엔딩 크레딧에는 멤버십으로 함께해 주시는 21분과 6화 공개 뒤 댓글로 함께해 주신 188분, 모두 209분의 닉네임을 담았습니다.\n크레딧 뒤에는 쿠키 영상이 있어요. 끝까지 함께해 주세요!\n\n🎟 본편 밖의 이야기는 멤버십 [에밀리의 뒷이야기]에서 이어 가고 있어요. (채널의 '가입' 버튼)\n본편은 앞으로도 모든 분께 공개됩니다.\n\n▶ 1편 「마지막 손님, 첫 번째 내 삶」: https://www.youtube.com/watch?v=aWHINh3YXqg\n▶ 2편 「내 밥은 내가 끓인다」: https://www.youtube.com/watch?v=ev1sL9ebM1k\n▶ 3편 「내가 안 쓰면 네 거냐?」: https://www.youtube.com/watch?v=qg7LflwidZM\n▶ 4편 「개도 안 먹는 뼈」: https://www.youtube.com/watch?v=AyRMj-I-AaA\n▶ 5편 「술 이기는 국」: https://www.youtube.com/watch?v=IEb5ZSf_ouY\n▶ 6편 「국은 끓여 보고 써라」: https://www.youtube.com/watch?v=BgYtcZ1xxgI\n▶ 4.5편 「첫 쌀밥」(멤버십 특별편 미리보기): https://www.youtube.com/watch?v=xwRR0bNjPU8\n▶ 5.5편 「도라는 아무도 모르게」(멤버십 특별편): https://www.youtube.com/watch?v=xWIOO96nQBA\n▶ 6.5편 「오늘은 조금만 먹어야지」(멤버십 특별편): https://www.youtube.com/watch?v=t_LIkU6uw-A\n\n이 영상은 직접 기획한 이야기와 대본을 바탕으로, AI 이미지·영상·음성 도구를 활용해 제작한 창작 드라마입니다.\n\n#로판 #AI드라마 #욕쟁이국밥집할매가로판에빙의했다\n\n0:00 바닷바람\n2:43 내일은 바다\n4:15 평생 못 해 본 거\n7:17 잠깐 쉬어 갑시다\n8:34 이름이 있는 바다풀\n10:32 테레사의 눈썰미\n12:22 손님\n12:56 그럼 오늘로 하지 뭐\n14:32 없는 게 없는 짐\n16:17 해감하는 동안\n19:13 솥을 걸다\n20:44 다 같이 생일상\n23:15 해 지기 전에\n26:26 오면 저한테 전해 주세요\n27:13 다음 달이면 스물\n28:06 엇갈린 마차\n28:22 오늘의 표시\n29:25 같은 행낭\n31:22 하이라이트와 엔딩 크레딧\n33:10 쿠키 · 재료는 다 적었는데",
+      "description": "\"그럼 오늘로 하지 뭐. 미역도 이렇게 있는데, 우리끼리 축하하자.\"\n자기 생일이 언제인지도 모르는 마리. 할매는 그날 바닷가에서 생일상을 차리기로 한다.\n\n《욕쟁이 국밥집 할매가 로판에 빙의했다》\nEP.7 — 그럼 오늘로 하지 뭐\n\n의사의 권유로 바닷바람을 쐬러 나선 엘리제.\n평생 바다 구경 한 번 못 해 본 할매는 설렘에 밤잠을 설친다.\n\n물가에서 다시 만난 도감의 학자, 거름으로나 쓴다던 바다풀,\n그리고 조개 캐고, 미역 데치고, 바닷가에서 끓이는 생일 미역국 한 솥.\n\n그사이 저택에는 번쩍이는 마차를 탄 손님이 다녀가고……\n\n엔딩 크레딧에는 멤버십으로 함께해 주시는 21분과 6화 공개 뒤 댓글로 함께해 주신 188분, 모두 209분의 닉네임을 담았습니다.\n크레딧 뒤에는 쿠키 영상이 있어요. 끝까지 함께해 주세요!\n\n🎟 본편 밖의 이야기는 멤버십 [에밀리의 뒷이야기]에서 이어 가고 있어요. (채널의 '가입' 버튼)\n본편은 앞으로도 모든 분께 공개됩니다.\n\n▶ 1·2편 리마스터 「내 밥은 내가 챙긴다」 https://www.youtube.com/watch?v=U_2ir-GnmIc\n▶ 3편 「내가 안 쓰면 네 거냐?」: https://www.youtube.com/watch?v=qg7LflwidZM\n▶ 4편 「개도 안 먹는 뼈」: https://www.youtube.com/watch?v=AyRMj-I-AaA\n▶ 5편 「술 이기는 국」: https://www.youtube.com/watch?v=IEb5ZSf_ouY\n▶ 6편 「국은 끓여 보고 써라」: https://www.youtube.com/watch?v=BgYtcZ1xxgI\n▶ 4.5편 「첫 쌀밥」(멤버십 특별편 미리보기): https://www.youtube.com/watch?v=xwRR0bNjPU8\n▶ 5.5편 「도라는 아무도 모르게」(멤버십 특별편): https://www.youtube.com/watch?v=xWIOO96nQBA\n▶ 6.5편 「오늘은 조금만 먹어야지」(멤버십 특별편): https://www.youtube.com/watch?v=t_LIkU6uw-A\n\n이 영상은 직접 기획한 이야기와 대본을 바탕으로, AI 이미지·영상·음성 도구를 활용해 제작한 창작 드라마입니다.\n\n#로판 #AI드라마 #욕쟁이국밥집할매가로판에빙의했다\n\n0:00 바닷바람\n2:43 내일은 바다\n4:15 평생 못 해 본 거\n7:17 잠깐 쉬어 갑시다\n8:34 이름이 있는 바다풀\n10:32 테레사의 눈썰미\n12:22 손님\n12:56 그럼 오늘로 하지 뭐\n14:32 없는 게 없는 짐\n16:17 해감하는 동안\n19:13 솥을 걸다\n20:44 다 같이 생일상\n23:15 해 지기 전에\n26:26 오면 저한테 전해 주세요\n27:13 다음 달이면 스물\n28:06 엇갈린 마차\n28:22 오늘의 표시\n29:25 같은 행낭\n31:22 하이라이트와 엔딩 크레딧\n33:10 쿠키 · 재료는 다 적었는데",
       "channelId": "UCT-Pjcpg7bt--33Gd81_PWg",
       "channelTitle": "에밀리",
       "thumbnail": "https://i.ytimg.com/vi/mvtan_X8xpY/hqdefault.jpg",
@@ -3259,7 +3259,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:25.965Z",
       "lastSeenAt": "2026-11-16T04:36:25.965Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -3361,7 +3361,7 @@
       "videoId": "BgYtcZ1xxgI",
       "url": "https://www.youtube.com/watch?v=BgYtcZ1xxgI",
       "title": "욕쟁이 국밥집 할매가 로판에 빙의했다 EP.6 | 국은 끓여 보고 써라 | AI 로판 드라마",
-      "description": "\"책상머리에 앉아서 맛없다고 쓸 게 아니라, 국은 끓여 보고 써야죠.\"\n왕국 식재 도감의 조리법에 국밥집 할매가 퇴짜를 놓았다. 그 책을 엮은 사람이 바로 앞에 서 있는 줄도 모르고.\n\n《욕쟁이 국밥집 할매가 로판에 빙의했다》\nEP.6 — 국은 끓여 보고 써라\n\n장날 아침, 엘리제는 마리·브루노와 함께 콩을 받으러 읍내로 나선다.\n상단 앞 벤치에서는 누군가 아침부터 목을 빼고 기다리고 있었고……\n\n장터 담벼락 아래, 작은 호박 세 개를 펼쳐 놓은 남매.\n배고픈 아이들을 그냥 지나칠 할매가 아니다.\n상단의 부엌을 빌려 끓인 소고기 만두수제비국 한 솥, 그리고 하얀 쌀밥.\n\n엔딩 크레딧에는 1~5화와 4.5화·5.5화를 함께해 주신 220분의 닉네임을 담았습니다.\n크레딧 뒤에는 쿠키 영상이 있어요. 끝까지 함께해 주세요!\n\n🎟 본편 밖의 이야기는 멤버십 [에밀리의 뒷이야기]에서 이어 가고 있어요. (채널의 '가입' 버튼)\n본편은 앞으로도 모든 분께 공개됩니다.\n\n▶ 1편 「마지막 손님, 첫 번째 내 삶」: https://www.youtube.com/watch?v=aWHINh3YXqg\n▶ 2편 「내 밥은 내가 끓인다」: https://www.youtube.com/watch?v=ev1sL9ebM1k\n▶ 3편 「내가 안 쓰면 네 거냐?」: https://www.youtube.com/watch?v=qg7LflwidZM\n▶ 4편 「개도 안 먹는 뼈」: https://www.youtube.com/watch?v=AyRMj-I-AaA\n▶ 5편 「술 이기는 국」: https://www.youtube.com/watch?v=IEb5ZSf_ouY\n▶ 4.5편 「첫 쌀밥」(멤버십 특별편 미리보기): https://www.youtube.com/watch?v=xwRR0bNjPU8\n▶ 5.5편 「도라는 아무도 모르게」(멤버십 특별편): https://www.youtube.com/watch?v=xWIOO96nQBA\n\n이 영상은 직접 기획한 이야기와 대본을 바탕으로, AI 이미지·영상·음성 도구를 활용해 제작한 창작 드라마입니다.\n\n#로판 #AI드라마 #욕쟁이국밥집할매가로판에빙의했다\n\n0:00 국은 끓여 보고 써야죠\n0:10 장날 아침\n2:37 콩과 동화 한 닢\n6:41 장 구경과 꼬치\n8:08 도감의 주인\n13:37 작은 호박 세 개\n16:44 한 그릇을 위한 장보기\n17:47 부엌 좀 빌릴 수 있을까\n18:55 흰쌀과 반죽\n20:45 손은 다 다른 법\n22:29 오늘은 쌀밥도\n24:33 밥도 먹고 공부도 하고\n25:24 맡기는 돈과 할 수 있는 일\n26:58 얼굴에 밀가루\n27:21 도련님의 확인\n28:03 저택에 돌아온 세 개\n29:02 하이라이트와 엔딩 크레딧\n30:45 쿠키 · 그날 못 해 준 쌀밥",
+      "description": "\"책상머리에 앉아서 맛없다고 쓸 게 아니라, 국은 끓여 보고 써야죠.\"\n왕국 식재 도감의 조리법에 국밥집 할매가 퇴짜를 놓았다. 그 책을 엮은 사람이 바로 앞에 서 있는 줄도 모르고.\n\n《욕쟁이 국밥집 할매가 로판에 빙의했다》\nEP.6 — 국은 끓여 보고 써라\n\n장날 아침, 엘리제는 마리·브루노와 함께 콩을 받으러 읍내로 나선다.\n상단 앞 벤치에서는 누군가 아침부터 목을 빼고 기다리고 있었고……\n\n장터 담벼락 아래, 작은 호박 세 개를 펼쳐 놓은 남매.\n배고픈 아이들을 그냥 지나칠 할매가 아니다.\n상단의 부엌을 빌려 끓인 소고기 만두수제비국 한 솥, 그리고 하얀 쌀밥.\n\n엔딩 크레딧에는 1~5화와 4.5화·5.5화를 함께해 주신 220분의 닉네임을 담았습니다.\n크레딧 뒤에는 쿠키 영상이 있어요. 끝까지 함께해 주세요!\n\n🎟 본편 밖의 이야기는 멤버십 [에밀리의 뒷이야기]에서 이어 가고 있어요. (채널의 '가입' 버튼)\n본편은 앞으로도 모든 분께 공개됩니다.\n\n▶ 1·2편 리마스터 「내 밥은 내가 챙긴다」 https://www.youtube.com/watch?v=U_2ir-GnmIc\n▶ 3편 「내가 안 쓰면 네 거냐?」: https://www.youtube.com/watch?v=qg7LflwidZM\n▶ 4편 「개도 안 먹는 뼈」: https://www.youtube.com/watch?v=AyRMj-I-AaA\n▶ 5편 「술 이기는 국」: https://www.youtube.com/watch?v=IEb5ZSf_ouY\n▶ 4.5편 「첫 쌀밥」(멤버십 특별편 미리보기): https://www.youtube.com/watch?v=xwRR0bNjPU8\n▶ 5.5편 「도라는 아무도 모르게」(멤버십 특별편): https://www.youtube.com/watch?v=xWIOO96nQBA\n\n이 영상은 직접 기획한 이야기와 대본을 바탕으로, AI 이미지·영상·음성 도구를 활용해 제작한 창작 드라마입니다.\n\n#로판 #AI드라마 #욕쟁이국밥집할매가로판에빙의했다\n\n0:00 국은 끓여 보고 써야죠\n0:10 장날 아침\n2:37 콩과 동화 한 닢\n6:41 장 구경과 꼬치\n8:08 도감의 주인\n13:37 작은 호박 세 개\n16:44 한 그릇을 위한 장보기\n17:47 부엌 좀 빌릴 수 있을까\n18:55 흰쌀과 반죽\n20:45 손은 다 다른 법\n22:29 오늘은 쌀밥도\n24:33 밥도 먹고 공부도 하고\n25:24 맡기는 돈과 할 수 있는 일\n26:58 얼굴에 밀가루\n27:21 도련님의 확인\n28:03 저택에 돌아온 세 개\n29:02 하이라이트와 엔딩 크레딧\n30:45 쿠키 · 그날 못 해 준 쌀밥",
       "channelId": "UCT-Pjcpg7bt--33Gd81_PWg",
       "channelTitle": "에밀리",
       "thumbnail": "https://i.ytimg.com/vi/BgYtcZ1xxgI/hqdefault.jpg",
@@ -3621,7 +3621,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -3699,7 +3699,7 @@
       "status": "available",
       "discoveredAt": "2026-11-20T05:35:19.544Z",
       "lastSeenAt": "2026-11-20T05:35:19.544Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -3765,7 +3765,7 @@
       "title": "[몰아보기] 재벌 모녀가 무시한 가정부, 그 집의 진짜 주인이었다 1화~4화 | 사이다 드라마 | AI드라마",
       "description": "성북동 태성그룹 회장 저택에 새 가정부 한순임이 들어온다.\n맨손으로 변기를 닦게 하고, 생일 파티에서 얼굴에 케이크를 들이밀고, 다이아 반지 도둑으로 몰고, 이십 년 일한 직원들까지 내쫓는 재벌 모녀.\n아무 말 없이 참던 가정부는 사실 회장이 저택과 지분 전부를 남긴 사람, 이 집의 진짜 주인이었다.\n\n00:00 제1화 새 가정부\n08:08 제2화 딸의 생일 파티\n16:17 제3화 명품 반지\n24:26 제4화 해고된 사람들\n\n▶ 5화 「유언장의 소문」에서 계속됩니다.\n\n※ 이 영상은 AI로 제작된 픽션입니다. 등장인물과 회사는 실제와 관련이 없습니다.\n\n#사이다드라마 #AI드라마 #몰아보기 #재벌모녀 #가정부 #갑질응징 #참교육 #사이다드라마MSP말본\n\n[태그]\n사이다드라마, AI드라마, 몰아보기, 재벌모녀가무시한가정부, 가정부, 갑질, 참교육, 재벌, 상속, 사이다드라마MSP말본",
       "channelId": "UCp5z75IkCG1g1JT3XibRs-w",
-      "channelTitle": "사이다 드라마 MSP 말본 ",
+      "channelTitle": "눈 드라마 말본 ",
       "thumbnail": "https://i.ytimg.com/vi/buIcwkZkwyk/hqdefault.jpg",
       "publishedAt": "2026-11-07T04:48:04Z",
       "durationSeconds": 1955,
@@ -4236,7 +4236,7 @@
       "status": "available",
       "discoveredAt": "2026-11-25T06:50:40.743Z",
       "lastSeenAt": "2026-11-25T06:50:40.743Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -4390,7 +4390,7 @@
       "status": "available",
       "discoveredAt": "2026-11-28T06:07:52.693Z",
       "lastSeenAt": "2026-11-28T06:07:52.693Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -4944,7 +4944,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -4965,7 +4965,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -4986,7 +4986,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5045,7 +5045,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5104,7 +5104,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:35.192Z",
       "lastSeenAt": "2026-12-06T05:39:35.192Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5258,7 +5258,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:02.394Z",
       "lastSeenAt": "2026-12-07T06:00:02.394Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5665,7 +5665,7 @@
       "videoId": "ToOx26JCfzo",
       "url": "https://www.youtube.com/watch?v=ToOx26JCfzo",
       "title": "[1~4화 합본] 로맨스코미디 ㅣ내 쌩얼은 1급비밀ㅣAI드라마ㅣ드라마몰아보기",
-      "description": "구독, 좋아요, 댓글 마니마니 부탁드려요😍💕💕\n\n회사에선 완벽한 '풀메' 윤채이,\n퇴근 후엔 쌩얼로 편의점을 누비는 평범한 20대.\n그리고 얼굴 없이 목소리로만 뷰티 영상을 올리는 비밀 유튜버 '채밍'.\n\n그런데 하필…\n쌩얼로 마주친 남자가 우리 회사 새 본부장님?!\n\n들킬 듯 말 듯, 설렐 듯 말 듯.\n본부장님은 정말 아무것도 모르는 걸까요?\n\n👉 5화도 곧 공개됩니다!\n🔔 구독과 알림 설정하시면 새 회차를 가장 먼저 볼 수 있어요.\n\n\n\n\n※ 이 영상은 AI로 제작된 창작 드라마이며, 등장인물·회사·브랜드는 모두 허구입니다.\n\n#내쌩얼은1급비밀 #몰아보기 #정주행 #AI드라마 #웹드라마 #로맨틱코미디 #오피스로맨스 #메이크업",
+      "description": "📌내돈내산 채이가 사용하는 제품 정보📌\n진정크림 👉 https://link.coupang.com/a/jLdGngIZem\n토너패드 👉 https://link.coupang.com/a/jLc2A5sVLo\n쿠션 👉 https://link.coupang.com/a/jLeagzMtau\n섀도우팔레트 👉 https://link.coupang.com/a/jLdiRpezN6\n마스카라 👉 https://link.coupang.com/a/jLdqGvod8m\n블러셔 👉 https://link.coupang.com/a/jLduw4Xsei\n틴트 👉 https://link.coupang.com/a/jLdCXdgtjM\n\n\"이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\"\n\n회사에선 완벽한 '풀메' 윤채이,\n퇴근 후엔 쌩얼로 편의점을 누비는 평범한 20대.\n그리고 얼굴 없이 목소리로만 뷰티 영상을 올리는 비밀 유튜버 '채밍'.\n\n그런데 하필…\n쌩얼로 마주친 남자가 우리 회사 새 본부장님?!\n\n들킬 듯 말 듯, 설렐 듯 말 듯.\n본부장님은 정말 아무것도 모르는 걸까요?\n\n👉 5화도 곧 공개됩니다!\n🔔 구독과 알림 설정하시면 새 회차를 가장 먼저 볼 수 있어요.\n\n\n\n\n※ 이 영상은 AI로 제작된 창작 드라마이며, 등장인물·회사·브랜드는 모두 허구입니다.\n\n#내쌩얼은1급비밀 #몰아보기 #정주행 #AI드라마 #웹드라마 #로맨틱코미디 #오피스로맨스 #메이크업",
       "channelId": "UCHLvGLYv26mWJ8Wn33ReVpQ",
       "channelTitle": "AI로코장인",
       "thumbnail": "https://i.ytimg.com/vi/ToOx26JCfzo/hqdefault.jpg",
@@ -5697,7 +5697,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:38.422Z",
       "lastSeenAt": "2026-12-11T13:31:38.422Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5812,7 +5812,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:52.404Z",
       "lastSeenAt": "2026-12-12T13:33:52.404Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5833,7 +5833,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:52.404Z",
       "lastSeenAt": "2026-12-12T13:33:52.404Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -5985,7 +5985,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:37.401Z",
       "lastSeenAt": "2026-12-13T11:30:37.401Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6137,7 +6137,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:59.929Z",
       "lastSeenAt": "2026-12-14T12:16:59.929Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6273,14 +6273,14 @@
       "status": "available",
       "discoveredAt": "2026-12-15T18:09:11.335Z",
       "lastSeenAt": "2026-12-15T18:09:11.335Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
       "videoId": "Rj3wwb-SGWI",
       "url": "https://www.youtube.com/watch?v=Rj3wwb-SGWI",
       "title": "[1~5화 합본]로맨스코미디ㅣ내쌩얼은1급비밀ㅣAI드라마ㅣ드라마몰아보기",
-      "description": "구독, 좋아요, 댓글 마니마니 부탁드려요😍💕💕\n\n📌 내 쌩얼은 1급비밀 1~5화 몰아보기\n\n회사에선 완벽한 '풀메' 윤채이,\n퇴근 후엔 쌩얼로 편의점을 누비는 평범한 20대.\n그리고 얼굴 없이 목소리로만 뷰티 영상을 올리는 비밀 유튜버 '채밍'.\n\n그런데 하필…\n쌩얼로 마주친 남자가 우리 회사 새 본부장님?!\n\n들킬 듯 말 듯, 설렐 듯 말 듯.\n본부장님은 정말 아무것도 모르는 걸까요?\n\n👉 6화도 곧 공개됩니다!\n🔔 구독과 알림 설정하시면 새 회차를 가장 먼저 볼 수 있어요.\n\n\n\n\n※ 이 영상은 AI로 제작된 창작 드라마이며, 등장인물·회사·브랜드는 모두 허구입니다.\n\n#내쌩얼은1급비밀 #몰아보기 #정주행 #AI드라마 #웹드라마 #로맨틱코미디 #오피스로맨스 #메이크업",
+      "description": "📌내돈내산 채이가 사용하는 제품 정보📌\n진정크림 👉 https://link.coupang.com/a/jLdGngIZem\n토너패드 👉 https://link.coupang.com/a/jLc2A5sVLo\n쿠션 👉 https://link.coupang.com/a/jLeagzMtau\n섀도우팔레트 👉 https://link.coupang.com/a/jLdiRpezN6\n마스카라 👉 https://link.coupang.com/a/jLdqGvod8m\n블러셔 👉 https://link.coupang.com/a/jLduw4Xsei\n틴트 👉 https://link.coupang.com/a/jLdCXdgtjM\n\n\"이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\"\n\n\n📌 내 쌩얼은 1급비밀 1~5화 몰아보기\n\n회사에선 완벽한 '풀메' 윤채이,\n퇴근 후엔 쌩얼로 편의점을 누비는 평범한 20대.\n그리고 얼굴 없이 목소리로만 뷰티 영상을 올리는 비밀 유튜버 '채밍'.\n\n그런데 하필…\n쌩얼로 마주친 남자가 우리 회사 새 본부장님?!\n\n들킬 듯 말 듯, 설렐 듯 말 듯.\n본부장님은 정말 아무것도 모르는 걸까요?\n\n👉 6화도 곧 공개됩니다!\n🔔 구독과 알림 설정하시면 새 회차를 가장 먼저 볼 수 있어요.\n\n\n\n\n※ 이 영상은 AI로 제작된 창작 드라마이며, 등장인물·회사·브랜드는 모두 허구입니다.\n\n#내쌩얼은1급비밀 #몰아보기 #정주행 #AI드라마 #웹드라마 #로맨틱코미디 #오피스로맨스 #메이크업",
       "channelId": "UCHLvGLYv26mWJ8Wn33ReVpQ",
       "channelTitle": "AI로코장인",
       "thumbnail": "https://i.ytimg.com/vi/Rj3wwb-SGWI/hqdefault.jpg",
@@ -6351,7 +6351,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:49.312Z",
       "lastSeenAt": "2026-12-16T10:55:49.312Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6384,12 +6384,13 @@
       "publishedAt": "2026-12-11T15:25:02Z",
       "durationSeconds": 5347,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:49.312Z",
       "lastSeenAt": "2026-12-16T10:55:49.312Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6465,7 +6466,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:58.404Z",
       "lastSeenAt": "2026-12-18T03:49:58.404Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6541,7 +6542,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6560,7 +6561,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6579,7 +6580,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6674,7 +6675,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6693,7 +6694,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6769,7 +6770,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:01.328Z",
       "lastSeenAt": "2026-12-19T03:45:01.328Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6884,7 +6885,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6903,7 +6904,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6924,7 +6925,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6943,7 +6944,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -6981,7 +6982,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7000,7 +7001,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7019,7 +7020,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:59.607Z",
       "lastSeenAt": "2026-12-20T03:30:59.607Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7114,7 +7115,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:38.013Z",
       "lastSeenAt": "2026-12-21T03:50:38.013Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7145,7 +7146,7 @@
       "channelTitle": "판타지아 시네마",
       "thumbnail": "https://i.ytimg.com/vi/uniF8Buwmfc/hqdefault.jpg",
       "publishedAt": "2026-12-06T09:30:31Z",
-      "durationSeconds": 5460,
+      "durationSeconds": 5344,
       "matchedKeywords": [
         "AI 드라마 영화"
       ],
@@ -7172,7 +7173,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7193,7 +7194,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7207,12 +7208,14 @@
       "publishedAt": "2026-12-18T08:45:23Z",
       "durationSeconds": 4849,
       "matchedKeywords": [
-        "AI 영화 풀버전"
+        "AI 드라마 영화",
+        "AI 영화 풀버전",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7231,7 +7234,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7250,7 +7253,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7269,7 +7272,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7307,7 +7310,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-23T04:40:41.327Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7326,7 +7329,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7345,7 +7348,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7383,7 +7386,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:25.900Z",
       "lastSeenAt": "2026-12-22T05:25:25.900Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7459,7 +7462,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:41.327Z",
       "lastSeenAt": "2026-12-23T04:40:41.327Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7497,7 +7500,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:41.327Z",
       "lastSeenAt": "2026-12-23T04:40:41.327Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7516,7 +7519,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:41.327Z",
       "lastSeenAt": "2026-12-23T04:40:41.327Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7530,12 +7533,14 @@
       "publishedAt": "2026-12-20T02:00:37Z",
       "durationSeconds": 2225,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:41.327Z",
       "lastSeenAt": "2026-12-23T04:40:41.327Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7587,12 +7592,14 @@
       "publishedAt": "2026-12-24T01:30:00Z",
       "durationSeconds": 3165,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:10.293Z",
       "lastSeenAt": "2026-12-24T04:46:10.293Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7606,12 +7613,14 @@
       "publishedAt": "2026-12-23T20:45:02Z",
       "durationSeconds": 5086,
       "matchedKeywords": [
-        "AI 드라마 영화"
+        "AI 드라마 영화",
+        "AI 영화 풀버전",
+        "인공지능 영화 풀버전"
       ],
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:10.293Z",
       "lastSeenAt": "2026-12-24T04:46:10.293Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7668,7 +7677,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:10.293Z",
       "lastSeenAt": "2026-12-24T04:46:10.293Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     },
     {
@@ -7687,7 +7696,159 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:10.293Z",
       "lastSeenAt": "2026-12-24T04:46:10.293Z",
-      "lastVerifiedAt": "2026-12-24T04:46:10.293Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "f5jJhaQqKH8",
+      "url": "https://www.youtube.com/watch?v=f5jJhaQqKH8",
+      "title": "한국 드라마 천하진검 시즌2 3~4부 몰아보기 | AI 영화·AI드라마·드라마 몰아보기",
+      "description": "⚔️ 천하진검 시즌2 3~4부 몰아보기 | AI 무협 드라마 · ai드라마 · ai 드라마\n붉은 눈 열병이 번진 마을에 약방 노인이 찾아갑니다. 흑호방이 들이닥친 밤, 하진과 동료들 앞에 녹색 불꽃을 두른 마인 조장이 나타납니다.\n강무의 옷깃에서 3년 전 편지가 발견됩니다. 사라진 마을 사람들을 찾아 백운령을 넘은 하진은 붉은 눈의 무리가 달려들자 뜻밖의 명령을 내립니다. “베지 마!”\n\n📌 구간 안내\n00:00 시즌2 3부 시작\n03:00 쓰러진 단희와 하진이 숨긴 상처\n05:17 그림자가 노리는 장부\n08:24 약초꾼이 전한 붉은 눈 열병\n10:27 백초회에 나온 마지막 설령초\n18:47 역병 마을에 들어선 약방 노인\n24:32 등불을 들고 찾아온 의원들\n27:06 흑호방이 마당에 들이닥치다\n30:12 흑호방 뒤에 나타난 마인들\n33:46 녹색 불꽃을 두른 마인 조장\n41:58 남궁청이 알아본 얼굴\n44:41 수레를 노린 습격\n47:00 맹으로 돌아온 일행\n50:32 장부고에 남은 삼 년 전 기록\n51:44 묘역으로 향하는 남궁청과 하진\n56:23 시즌2 4부 · 남궁청이 아버지에게 던진 질문\n58:31 강무의 빈소를 지키는 하진\n59:39 눈 덮인 지붕 위의 습격자\n01:01:39 목검과 진검의 대련\n01:04:27 약방에서 드러난 독의 흔적\n01:05:43 옷깃 속에 숨겨진 편지\n01:06:59 삼 년 전 강무의 마지막 보고\n01:09:35 남궁청에게 남긴 당부\n01:13:15 하룻밤 사이 사라진 마을 사람들\n01:15:59 짚신 한 짝과 아내의 부탁\n01:17:27 무림맹에 사흘의 책임을 묻다\n01:20:15 아영이 건넨 해독제 여섯 병\n01:21:03 매화나무 아래의 다짐\n01:23:31 협곡으로 떠나는 일행\n01:24:15 백운령을 덮친 눈사태\n01:27:11 협곡에 나타난 붉은 눈의 무리\n01:28:02 하진의 명령, 베지 마!\n01:31:01 달라진 약과 도현의 팔문금설\n01:33:07 약초꾼에게 건넨 해독제\n01:35:03 아영과 동수의 수레\n01:36:31 동굴에서 나온 사내\n01:38:27 짚신 한 짝의 주인\n01:39:47 곰방대 냄새가 가리키는 세 사람\n01:40:43 동수를 찾아온 낯선 사내\n01:42:07 연두색 댕기에 담긴 마음\n01:44:29 동수의 선택\n01:46:11 세 갈래 동굴 앞에서\n01:46:43 샘으로 향한 아영\n\n창작 무협소설을 영상으로 풀어낸 오리지널 무협 드라마 《천하진검》.\n강호에 감춰진 비밀과 검술 액션, 운명에 맞서는 하진과 동료들의 성장을 담았습니다.\nAI 기술을 활용해 제작한 창작 작품입니다.\n\n📺 Studio Glow\nhttps://www.youtube.com/channel/UCaLfqgAemI8opLl805SBmyA\n\n구독과 좋아요는 후속편 제작에 큰 힘이 됩니다.\n가장 기억에 남은 장면과 궁금한 이야기를 댓글로 남겨 주세요.\n\n#천하진검 #AI영화 #AI드라마 #판타지드라마 #무협영화 #무협드라마 #시즌1 #KDrama\n\n관련 검색 키워드\n시즌1: 천하진검 시즌1, 천하진검 시즌1 1~15화, 시즌1 전편 몰아보기, 하진, 아영, 남궁청, 흑옥, 무풍검왕, 출생의 비밀, 사제의 인연, 무림맹, 환약의 비밀, 무협 성장물 \n\n핵심 장르: 무협, 무협물, 무림, 무협판타지, 사극판타지, 동양판타지, 강호, 쾌검, 검술액션, 무협액션\n인접 콘텐츠(만화·애니·소설): 무협만화, 무협웹툰, 웹툰추천, 무협애니, 무협애니메이션, 무협소설, 무협웹소설, 중국무협, 홍콩무협영화, 쿵푸영화, 사극액션영화, 먼치킨무협, 정통무협, 신무협, 회귀물, 환생물, 빙의물\n흥행작 연계 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 열혈강호, 화산귀환, 마도조사, 전지적독자시점, 나혼자만레벨업, 일렉시드\n플랫폼명 — 다른 작품·플랫폼 관련 검색어(본편의 원작·제휴를 뜻하지 않습니다): 네이버웹툰, 카카오페이지, 리디, 문피아, 조아라, 노벨피아\nAI 제작 관련: AI영화, AI무협, AI애니메이션, 인공지능영화, AI숏폼영화, AI시네마틱, 생성형AI영화, AI단편영화, AI장편영화\n영문 키워드: Wuxia, Wuxia film, Wuxia fantasy, Murim, Murim manhwa, Korean martial fantasy, AI generated film, Cinematic AI film, Kung fu fantasy, Sword fighting fantasy, AI short film\n롱테일(검색 문장형): 무협 웹툰 추천, 무협 소설 추천, 무협 영화 추천, AI로 만든 영화, 실사 무협, 한국 무협 영화, 무협 영화 2026, 유튜브 무협 영화, 볼만한 무협 영화, 요즘 무협 웹툰\n조합 키워드: AI 무협 영화, AI 장편 무협판타지 영화, 실사풍 무협 영화, 실사 AI 무협, 한국형 무협 판타지, 웹소설 원작 무협 영화, 창작 무협 스토리, 무협 성장물 영화, 무협 복수극 영화, 숨은 고수 무협, 사제 관계 무협, 내공 각성 영화, 무림 고수 액션 영화, 정통 무협 영화 추천, 무협 웹툰 좋아하면 추천, 무협 소설 좋아하면 추천, 무협 애니 좋아하면 추천\n조합 키워드(영문): AI Wuxia film, AI Murim series, Cinematic Wuxia short film, Korean Wuxia AI film\n몰아보기·드라마 관련: 천하진검 몰아보기, 천하진검 시즌1 1~15화, 무협 몰아보기, 무협 영화 몰아보기, AI 영화 몰아보기, AI드라마 몰아보기, 판타지드라마 몰아보기, 150분 무협 영화, 무협 연속 감상, 한국형 무협 드라마, 무협 판타지드라마, 실사풍 AI 영화, AI 드라마, 판타지 드라마\n\n#KDrama #KoreanDrama #AIKDrama #WuxiaDrama\n\nKDrama 관련 검색 키워드\nKDrama, Korean Drama, Korean Fantasy Drama, AI KDrama, Wuxia Drama, Korean Wuxia, Martial Arts Drama, Korean historical fantasy, Korean martial arts series\n\n【中文搜索关键词｜繁體中文】\n《天下真剑》是一部韩国原创 AI 武侠系列，以中式武侠风格呈现江湖、武林、武林盟、剑客、剑术对决、门派纷争、人物成长与武侠爱情。适合喜欢武侠电影、武侠片、古装武侠、古装武侠电影、武侠剧、古装武侠剧、武侠电视剧、古装武侠电视剧、武侠短剧、古装武侠短剧、武侠动作片、古装动作片、经典武侠电影、经典武侠剧、武侠电影推荐、古装武侠电影推荐、江湖武侠、动作武侠、玄幻武侠、武侠玄幻剧、东方玄幻、武侠成长、AI武侠、AI武侠电影、AI武侠剧、AI古装剧、AI短片电影、AIGC武侠、原创武侠短片、中式武侠AI短片电影、韩国武侠剧与韩国奇幻剧的观众。\n\n《天下真劍》是一部韓國原創 AI 武俠系列，以中式武俠風格呈現江湖、武林、劍客、劍術對決、門派紛爭與人物成長。適合喜愛武俠電影、古裝武俠、古裝武俠電影、武俠劇、古裝武俠劇、武俠電視劇、武俠短劇、武俠動作片、古裝動作片、經典武俠電影、江湖武俠、東方玄幻、武俠愛情、AI武俠電影與原創武俠故事的觀眾。\n\n#武侠 #武侠电影 #古装武侠剧 #AI武侠\n《天下真剑》第一季第1～15集全集，适合搜索武侠剧合集、古装武侠合集、武侠连续剧、古装武侠连续剧与武侠电视剧全集的观众。\n\n추가 핵심 키워드\n사극 드라마, 웹드라마, 유튜브 영화, AI 드라마 추천\n\n시즌1 관련 영상 https://youtu.be/_Zrn5xqVmGs\n\nAI 영상, ai영상, 무협 드라마 몰아보기, 한국 드라마\n\nAI 드라마 풀버전 · ai드라마 몰아보기 · ai 드라마 몰아보기\n#ai드라마풀버전 #ai드라마몰아보기",
+      "channelId": "UCaLfqgAemI8opLl805SBmyA",
+      "channelTitle": "Studio Glow",
+      "thumbnail": "https://i.ytimg.com/vi/f5jJhaQqKH8/hqdefault.jpg",
+      "publishedAt": "2026-12-25T01:30:19Z",
+      "durationSeconds": 6492,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "lki48SFv1M0",
+      "url": "https://www.youtube.com/watch?v=lki48SFv1M0",
+      "title": "[AI 로판] 전편 몰아보기 (The Cursed Bride – Full Story)",
+      "description": "세 명의 혼인 상대가 잇달아 죽음을 맞이한 여인, 아델라 브리엔.\n사람들은 그녀를 ‘죽음의 신부’라 부르며 두려워한다.\n어느 날, 국왕의 혼인 명령으로 하르덴 가문의 둘째 아들 레오니드가 그녀의 네 번째 신랑 후보가 된다.\n어떻게든 결혼을 피하려는 여자와 불길한 소문에도 조금도 물러서지 않는 남자.\n\n끝없는 신경전 끝에 두 사람은 결국 결혼한다.\n\n서로의 숨겨진 진심을 발견하며 조금씩 가까워지는 두 사람. 그러나 7년 전 전쟁에서 죽은 줄 알았던 아델라의 첫사랑이 살아 돌아오면서 그들의 관계는 새로운 위기를 맞이한다.\n\n왕명으로 시작된 사랑 없는 결혼.\n엇갈리는 마음과 자존심, 질투와 오해, 그리고 첫사랑의 귀환.\n\n과연 네 번째 신랑은 그녀의 마지막 사랑이 될 수 있을까?\n\n때로는 유쾌하고, 때로는 애틋하며, 때로는 가슴 설레는 두 사람의 로맨스.\n\n〈저주를 넘어〉의 첫 만남부터 마지막 이야기까지, 전편을 한 편의 영화처럼 만나보세요.\n\n#저주받은신부 #로맨스판타지 #전편몰아보기 #선결혼후연애 #정략결혼 #시대물로맨스 #AI영화 #AI드라마 #TheCursedBride #RomanceFantasy #FullStory",
+      "channelId": "UCxOcx_uXIaOKXBeXVN1FnZQ",
+      "channelTitle": "필름서랍 | The Film Drawer",
+      "thumbnail": "https://i.ytimg.com/vi/lki48SFv1M0/hqdefault.jpg",
+      "publishedAt": "2026-12-23T08:30:38Z",
+      "durationSeconds": 5086,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3bGONPkt3Pw",
+      "url": "https://www.youtube.com/watch?v=3bGONPkt3Pw",
+      "title": "장화홍련: 철산의 원혼 | 풀무비 | 4K 조선 미스터리 공포 영화 (완결)",
+      "description": "장화홍련: 철산의 원혼 — 완결판 | 4K 조선 미스터리 공포\n\n철산에 부임한 사또 셋이 원혼을 보고 죽었다. 네 번째 사또는 칼을 내려놓았다.\n\n“무엇이 억울하오.”\n\n해가 지면 관아 사람들은 서둘러 짐을 쌉니다. 밤에는 동헌에 머물지 말라는 늙은 사령의 간청에, 무관 출신 새 사또 정동호는 고을에 있는 초를 다 가져오라 이릅니다.\n\n자정이 되자 문이 저절로 열립니다. 마루에 물발자국을 남기며 들어선 두 여인은 배 좌수의 딸 장화와 홍련. 젖은 머리칼 사이로 얼굴을 드러낸 장화가 사또에게 청합니다. 제 이불 속에서 나왔다는 그 물건을 한 번만 다시 봐 달라고요.\n\n어머니의 장례를 치른 뒤, 장화는 홍련의 머리에 하늘색 댕기를 매어 주며 동생을 혼자 두지 않겠다고 약속했습니다. 그러던 어느 눈 내리는 밤, 외가에 다녀오겠다던 언니가 돌아오지 않습니다. 파랑새를 따라 산길을 오른 홍련이 연못가에서 발견한 건 바위 위에 가지런히 놓인 분홍 꽃신 한 켤레였습니다.\n\n“언니… 여기 있었구나.”\n\n날이 밝자 정동호는 배 좌수 일가를 관아로 불러들입니다. 이미 끝난 송사라며 이방이 황급히 장부를 움켜쥡니다.\n\n장화를 죄인으로 만든 그날의 증거에는 무엇이 숨겨져 있었을까.\n두 자매는 왜 죽어서도 연못을 떠날 수 없었을까.\n\n---\n\n🎬 이 영화의 볼거리\n\n🕯️ 수백 개의 촛불이 켜진 동헌에 찾아온 두 원혼\n🎀 어머니가 남긴 흰 옥 노리개와 자매의 약속\n🐦 홍련을 버드나무 아래로 이끄는 파랑새\n🌕 달빛 어린 연못 위에 손을 잡고 선 장화와 홍련\n📜 조선의 고전소설 「장화홍련전」을 새롭게 풀어낸 미스터리\n\n---\n\n🎞️ 작품 정보\n장르  조선 사극 / 미스터리 / 설화 공포\n상영 시간  1시간 11분 42초\n언어  한국어\n자막  11개 언어 (⚙️ 설정 → 자막)\n한국어 · English · 日本語 · 简体中文 · 繁體中文 · Español · Português · ไทย · Tiếng Việt · Bahasa Indonesia · Français\n한국어와 영어는 영상 하단에도 함께 표시됩니다.\n화질  4K\n엔딩 크레딧 뒤에 쿠키 영상이 있습니다.\n\n⏱️ 챕터\n0:00 프롤로그 — 세 번째 부사\n5:36 새 부사 정동호\n12:34 원혼의 호소\n20:50 어머니가 남긴 집\n29:35 이불 속의 증거\n39:20 파랑새와 분홍 꽃신\n48:43 다시 열린 송사\n59:48 한풀이\n1:11:07 엔딩 크레딧과 쿠키 영상 — 몇 해 뒤\n\n---\n\n❤️ 설화시네마가 드리는 말\n\n“춥지.”\n\n연못가에서 언니의 꽃신을 끌어안은 홍련이 건넨 말입니다. 어릴 적 들었던 무서운 이야기 속에서, 언니가 혼자 얼마나 추웠을지 먼저 걱정하는 동생의 마음을 담고 싶었습니다.\n\n여러분이라면 그날 밤, 동헌에 찾아온 두 자매에게 어떤 말을 가장 먼저 건네셨을까요? 댓글로 들려주세요.\n장화와 홍련의 이야기가 마음에 남았다면 구독으로 다음 설화를 기다려 주세요.\n\n— 설화시네마\n\n---\n\nA FILM BY 설화시네마 · SEOLHWA CINEMA\n설화시네마 오리지널 영화 · AI를 활용해 제작했습니다.\n고전소설 「장화홍련전」을 바탕으로 인물과 사건을 새롭게 각색했습니다.\n\n#장화홍련 #장화홍련전 #한국설화 #공포영화 #설화시네마",
+      "channelId": "UCosQwErfy9FuRDKrbtBEWFA",
+      "channelTitle": "설화시네마",
+      "thumbnail": "https://i.ytimg.com/vi/3bGONPkt3Pw/hqdefault.jpg",
+      "publishedAt": "2026-12-22T18:47:43Z",
+      "durationSeconds": 4303,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "0P8nXy3fBTw",
+      "url": "https://www.youtube.com/watch?v=0P8nXy3fBTw",
+      "title": "[1~6화 합본]로맨스코미디ㅣ내쌩얼은1급비밀ㅣAI드라마ㅣ드라마몰아보기",
+      "description": "📌내돈내산 채이가 사용하는 제품 정보📌\n진정크림 👉 https://link.coupang.com/a/jLdGngIZem\n토너패드 👉 https://link.coupang.com/a/jLc2A5sVLo\n쿠션 👉 https://link.coupang.com/a/jLeagzMtau\n섀도우팔레트 👉 https://link.coupang.com/a/jLdiRpezN6\n마스카라 👉 https://link.coupang.com/a/jLdqGvod8m\n블러셔 👉 https://link.coupang.com/a/jLduw4Xsei\n틴트 👉 https://link.coupang.com/a/jLdCXdgtjM\n\n\"이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\"\n\n\n\n📌 내 쌩얼은 1급비밀 1~6화 몰아보기\n\n회사에선 완벽한 '풀메' 윤채이,\n퇴근 후엔 쌩얼로 편의점을 누비는 평범한 20대.\n그리고 얼굴 없이 목소리로만 뷰티 영상을 올리는 비밀 유튜버 '채밍'.\n\n그런데 하필…\n쌩얼로 마주친 남자가 우리 회사 새 본부장님?!\n메기남 이사님까지 합류하는데...\n\n삼각관계를 향해 달려가는 설렘가득한 이야기!!!\n\n\n👉 7화도 곧 공개됩니다!\n🔔 구독과 알림 설정하시면 새 회차를 가장 먼저 볼 수 있어요.\n\n\n\n\n※ 이 영상은 AI로 제작된 창작 드라마입니다.\n\n#내쌩얼은1급비밀 #몰아보기 #정주행 #AI드라마 #웹드라마 #로맨틱코미디 #오피스로맨스 #메이크업",
+      "channelId": "UCHLvGLYv26mWJ8Wn33ReVpQ",
+      "channelTitle": "AI로코장인",
+      "thumbnail": "https://i.ytimg.com/vi/0P8nXy3fBTw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T08:30:26Z",
+      "durationSeconds": 2992,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ANR5WFaKdrM",
+      "url": "https://www.youtube.com/watch?v=ANR5WFaKdrM",
+      "title": "[이름 없는 형사, 1~4화 연속] 재벌 25년 악행, 참교육이 시작되었다.",
+      "description": "빚 삼백이 삼천이 된 포장마차, 근로자 셋의 죽음이 지워진 공사장,\n그리고 25년 전 장부째 사라진 회사 하나.\n그 모든 길 끝에 같은 이름이 있었다. 재벌 '명진'.\n\n반전 미스터리 액션 AI 드라마 「이름 없는 형사」 1~4화 몰아보기\n8부작 시리즈 전반부 | 한 번에 이어 보기\n\n▶ 줄거리\n경찰관도 아니고 이름도 남지 않는 디지털증거분석관 정채온.\n전 유도 국가대표 상비군인 그녀는 폭로 해커 조직 '백(白)'을 쫓아 신분을 지우고 잠입한다.\n조직의 첫 임무는 명진데이터센터, 사망 사고 세 건이 숨겨진 서버까지 주어진 시간은 단 4분.\n폭로가 터지자 재벌의 사내들이 시장까지 그녀를 쫓아오고,\n그녀가 복원한 것은 25년 전 파산한 한성금융의 지워진 장부였다.\n그리고 회장이 보낸 절대 고수 차무진. 지금까지와는 차원이 다른 상대다.\n\n▶ 챕터 (회차별)\n0:00 1화 「잠입」 빗속 골목, 우산 하나로\n10:32 2화 「그림자 속으로」 서버실 잠입, 출구가 막혔다\n22:27 3화 「25년 전의 빚」 시장 국밥집, 사진을 든 사내들\n32:35 4화 「서온아」 공사장 언덕, 빚을 받으러 온 사내들\n\n▶ 등장인물\n정채온 | 디지털증거분석관, 전 유도 국가대표 상비군\n황도윤 | 한성경찰청 광역수사대 팀장\n서준 | 해커 조직 '백(白)'의 리더\n여울 | 조직의 해커\n강 실장 | 명진그룹 회장 비서실장\n차무진 | 명진그룹 회장의 그림자\n\n5화 「아버지의 이름」에서 이어집니다.\n다음 화가 궁금하다면 구독과 알림 설정을 해 주세요.\n\n────────────\n· 이 작품은 AI 영상 생성 도구로 제작한 창작 드라마입니다.\n· 등장하는 인물, 단체, 기관, 지명은 모두 가상이며 실제와 관계없습니다.\n\n#이름없는형사 #몰아보기 #참교육 #AI드라마 #반전 #미스터리 #형사",
+      "channelId": "UCDqgKj8BxjciTHiwcntBhwA",
+      "channelTitle": "제이플릭스 | JFLIX",
+      "thumbnail": "https://i.ytimg.com/vi/ANR5WFaKdrM/hqdefault.jpg",
+      "publishedAt": "2026-12-21T05:00:31Z",
+      "durationSeconds": 2530,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "oc0sB3xHU9o",
+      "url": "https://www.youtube.com/watch?v=oc0sB3xHU9o",
+      "title": "【S1🔥】전국 야수 계약 시대, 청년은 F급 폐급으로 취급받았으나 신급 야수 공간을 각성! 하급 영수가 신수로 변해 최강 조련사로 거듭난다.",
+      "description": "✨ 风华剧场_ShortTV에 오신 것을 환영합니다! 🔥\n남성 시청자를 위한 통쾌한 실사형 숏드라마! 최고의 남성향 드라마를 이곳에서 만나보세요!\n\n⚡ 회귀와 복수, 도시의 전쟁신, 신의(神醫)의 귀환, 재벌 역전극, 무도 대결, 보물 감정과 투시 능력까지! 다양한 인기 남성향 장르를 모두 준비했습니다!\n\n😎 답답하고 질질 끄는 전개는 NO! 빠른 전개, 쉴 틈 없는 반전, 짜릿하고 통쾌한 승리까지! 시원한 재미가 끊임없이 이어집니다!\n\n🎬 고품질 AI 실사형 숏드라마를 전문적으로 선보입니다. 주인공이 거침없이 성장하고 모든 적을 압도하며 정상에 오르는 짜릿한 순간을 생생하게 즐겨보세요!\n\n❤️ 재미있게 보셨다면 구독과 좋아요 부탁드립니다! 风华剧场_ShortTV와 함께 매일 새로운 드라마를 만나보세요!\n\n🍀 여러분의 앞날에 행운과 성공이 가득하길 바랍니다! 风华剧场_ShortTV에서 매일 더 짜릿하고 새로운 이야기가 펼쳐집니다!\n\n✨ Welcome to 风华剧场_ShortTV! 🔥\nYour home for thrilling live-action-style dramas packed with action, excitement, and epic comebacks!\n\n⚡ Rebirth and revenge, urban warriors, miracle doctors, billionaire comebacks, martial arts battles, treasure appraisal, special vision powers, and more! All your favorite male-led drama genres are here!\n\n😎 No slow plots or frustrating setbacks! Fast-paced storytelling, nonstop action, shocking twists, and satisfying victories deliver excitement at every turn!\n\n🎬 We specialize in premium AI-generated live-action short dramas. Watch our heroes rise to power, crush every obstacle, defeat their rivals, and dominate their worlds!\n\n❤️ Enjoying our dramas? Subscribe and follow us! 风华剧场_ShortTV brings you fresh, exciting stories every day!\n\n🍀 May good fortune and success always be with you! Stay tuned to 风华剧场_ShortTV for more thrilling dramas and nonstop entertainment!\n#남성단편극 #AI실사드라마 #환생역습 #도시신왕 #시작부터최강\n#Male Short Drama #AI Live Drama #Rebirth Revenge #Urban God #Peak Start #MC Rampage",
+      "channelId": "UCwOnCfAMQBR3uFVf_akfpkQ",
+      "channelTitle": "风华剧场_ShortTV",
+      "thumbnail": "https://i.ytimg.com/vi/oc0sB3xHU9o/hqdefault.jpg",
+      "publishedAt": "2026-12-21T04:04:50Z",
+      "durationSeconds": 16139,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "I1LavmEJHnY",
+      "url": "https://www.youtube.com/watch?v=I1LavmEJHnY",
+      "title": "전직 경호원 출신 대리기사를 잘못 건드린 악당들의 최후 | 대리기사 홍씨 1~4화 몰아보기",
+      "description": "**평범한 대리기사인 줄 알았다.\n하지만 그들은 사람을 잘못 건드렸다.**\n\n15년 전 경호 작전 실패의 누명을 쓴 전직 요인 경호원 홍재혁.\n모든 것을 잃고 조용히 대리기사로 살아가던 그에게 매일 밤 새로운 사건이 찾아온다..\n\n돈과 권력으로 사람을 무시하는 재벌 3세.\n트렁크에 사람을 가둔 보이스피싱 조직.\n카메라 뒤에 본모습을 숨긴 80만 사랑꾼.\n대리기사를 상습 폭행하는 전직 격투기 선수.\n\n그들이 건드린 남자는 평범한 대리기사가 아니었다.\n\n🔥 대리기사 홍씨 1~4화 몰아보기\n▶ 1화 — 재벌 3세의 최후: https://youtu.be/7UrSZyzajFU\n▶ 2화 — 보이스피싱 조직 실장의 최후: https://youtu.be/MnmCwBx1suU\n▶ 3화 — 80만 사랑꾼의 최후: https://youtu.be/O5vw7m-SHSc\n▶ 4화 — 전직 격투기 선수의 최후: https://youtu.be/czwYPck0jpk\n▶ 1~4화 몰아보기:  https://youtu.be/I1LavmEJHnY\n\n\n그리고 15년 전의 악연, 흑운 시큐리티 서도겸..\n\n끝난 줄 알았던 싸움.\n진짜 싸움은 이제부터 시작된다.\n\n여러분은 몇 화가 가장 통쾌하셨나요?\n댓글로 남겨주세요!\n\n구독과 좋아요는 시네몽 AI의 다음 작품 제작에 큰 힘이 됩니다.\n\n※ 본 영상은 AI를 활용하여 제작한 창작 드라마입니다. 등장인물, 장소, 단체 및 사건은 실제와 무관하며 폭력을 조장할 의도가 없습니다.\n\n#대리기사홍씨 #몰아보기 #시네몽AI #참교육드라마 #사이다드라마 #AI드라마 #액션드라마 #반전드라마",
+      "channelId": "UCgNApeHOPzUYhW_fvy1sR1Q",
+      "channelTitle": "시네몽 AI",
+      "thumbnail": "https://i.ytimg.com/vi/I1LavmEJHnY/hqdefault.jpg",
+      "publishedAt": "2026-12-19T09:00:05Z",
+      "durationSeconds": 1898,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "Tc57teqTmKs",
+      "url": "https://www.youtube.com/watch?v=Tc57teqTmKs",
+      "title": "삼중세계 1장-ep4. 가자!  . Let's go!",
+      "description": "서울 상공을 장악한 외계 함선에 맞서 대한민국 군은 모든 화력을 동원해 반격에 나서지만, 거대한 방어막 앞에 속수무책으로 무너진다. 설상가상으로 수많은 캡슐에서 외계 병력들이 쏟아져 나오며 서울은 거대한 전쟁터로 변한다.\n\n한편, 두려움에 망설이던 한도윤은 위험에 처한 누나를 구하기 위해 슈트를 착용하고 전장에 뛰어든다. 외계 비행체와의 공중전부터 도심을 가로지르는 지상전까지, 치열한 사투 끝에 누나를 구해 낸 도윤은 마침내 자신에게 주어진 힘을 어디에 써야 할지 깨닫게 되는데…\n\n\nAs an alien mothership dominates the skies over Seoul, the South Korean military unleashes its full firepower, only to find its attacks powerless against an enormous energy shield. To make matters worse, countless pods descend upon the city, unleashing waves of alien troops and turning Seoul into a massive battlefield.\n\nMeanwhile, Han Doyun overcomes his fear, dons his mysterious suit, and enters the battle to save his sister. From fierce aerial combat against alien spacecraft to intense ground battles through the streets of Seoul, Doyun finally rescues his sister and begins to understand what his extraordinary powers are truly meant for…\n-----------------------------------\nCapcut의 영상생성 기능이 사용되었고\n해당영상은 시댄스2.5로 생성\n모든 편집은 \nCapcut을 사용하여 편집,제작 완료되었습니다.\n\n#AI영상 #생성형ai #capcut\n#WuxiaDrama #threeworlds #kdrama\n\n#ai드라마 #슈트 #외계인 #침공",
+      "channelId": "UCZ9-nsmJQzxcwawMeU0nfRA",
+      "channelTitle": "삼중세계",
+      "thumbnail": "https://i.ytimg.com/vi/Tc57teqTmKs/hqdefault.jpg",
+      "publishedAt": "2026-12-18T07:00:31Z",
+      "durationSeconds": 1835,
+      "matchedKeywords": [
+        "AI 드라마 영화"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:43.346Z",
+      "lastSeenAt": "2026-12-25T04:30:43.346Z",
+      "lastVerifiedAt": "2026-12-25T04:30:43.346Z",
       "unavailableAt": null
     }
   ]

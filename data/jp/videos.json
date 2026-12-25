@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:46:14.982Z",
+  "generatedAt": "2026-12-25T04:30:47.825Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -57,7 +57,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -118,7 +118,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -217,7 +217,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:04.273Z",
       "lastSeenAt": "2026-10-15T10:29:04.273Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1149,7 +1149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:47.316Z",
       "lastSeenAt": "2026-11-01T04:08:47.316Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1268,7 +1268,7 @@
       "status": "available",
       "discoveredAt": "2026-11-04T04:41:57.211Z",
       "lastSeenAt": "2026-11-04T04:41:57.211Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1365,7 +1365,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-08T04:14:39.507Z",
       "lastSeenAt": "2026-11-08T04:14:39.507Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1581,7 +1581,7 @@
       "status": "available",
       "discoveredAt": "2026-11-13T04:54:18.775Z",
       "lastSeenAt": "2026-11-13T04:54:18.775Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1679,7 +1679,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:29.896Z",
       "lastSeenAt": "2026-11-16T04:36:29.896Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1896,7 +1896,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -1994,7 +1994,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:53.831Z",
       "lastSeenAt": "2026-11-21T05:28:53.831Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2149,7 +2149,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2187,7 +2187,7 @@
       "status": "available",
       "discoveredAt": "2026-11-23T05:35:20.721Z",
       "lastSeenAt": "2026-11-23T05:35:20.721Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2630,7 +2630,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2649,7 +2649,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2668,7 +2668,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2687,7 +2687,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2725,7 +2725,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:39.055Z",
       "lastSeenAt": "2026-11-29T05:26:39.055Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2783,7 +2783,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:31.764Z",
       "lastSeenAt": "2026-11-30T05:58:31.764Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2859,7 +2859,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:55.086Z",
       "lastSeenAt": "2026-12-01T14:04:55.086Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -2962,7 +2962,7 @@
       "videoId": "VmzMQlTHVdU",
       "url": "https://www.youtube.com/watch?v=VmzMQlTHVdU",
       "title": "BEFORE MY BLOODLINE | Dark Fantasy AI Full Movie | Original Story - SUB",
-      "description": "💳 Support my work on Ziina: https://pay.ziina.com/bluulore/m_O0fv9y9\n\nA war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ Series coming soon to this channel. Subscribe so you don’t miss it.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French, Romanian, Hindi, German, Indonesian, Portuguese, Bengali, Italian, Turkish, Serbian. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ السلسلة قادمة قريبًا على القناة. اشترك عشان توصلك أول بأول.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
+      "description": "💳 Support my work on Ziina: https://pay.ziina.com/bluulore/m_O0fv9y9\n\nA war-torn border. A marriage that could unite two elf kingdoms. And an enemy waiting beneath the earth.\n\nBEFORE MY BLOODLINE is a full-length live-action-style fantasy film set in a world inspired by Dungeons & Dragons. \n\n⚠️ Dark fantasy. Contains violence and mature themes. Viewer discretion advised.\n\n📖 About this film\nThis is not the main story. The true heroes of this story are Bluu and Gabriel, in the series MY BLOODLINE. That's why this film is called BEFORE MY BLOODLINE. It's the story I wanted to share before the series, to show you everything that happened before the main story begins.\n\nThe story, the characters and the songs are entirely original, written and created by one person, not a team. Made using AI tools.\n\n▶ MY BLOODLINE Episode 1 is out now: https://www.youtube.com/watch?v=o-kCIwN4TDU Subscribe so you don’t miss the next one.\n\n📍 Chapters\n0:00 Opening\n0:48 Borders of Ashar Cadra\n6:31 Ashar Cadra\n11:57 SunWeaver City\n24:50 The Underworld\n48:20 City of Maeloreth\n1:05:01 City of Harrowmere\n1:10:53 Thornwatch\n1:26:39 Song: Sleep Now, Brother\n1:33:20 Song: The Leaf and the Blade\n\n🌍 Subtitles available: English, Arabic, Spanish, Urdu, Russian, French, Romanian, Hindi, German, Indonesian, Portuguese, Bengali, Italian, Turkish, Serbian. Turn on CC and pick your language.\n\n🎵 Both songs are original too.\n\nTHE LEAFE AND THE BLADE : https://www.youtube.com/watch?v=ErYm6eVjrDY\nSLEEP NOW, BROTHER: https://youtu.be/SGeaXqG_3NM\n\nIf you enjoyed it, a like, a comment and a subscribe mean the world.\n\n\n\n\n\n\n\n#BeforeMyBloodline #FantasyFilm #AIFilm #DnD #ElvesAndDrow #AIMovie #OriginalStory\n\n\n\n\n\n\n\n________________________________\n\nحدود تشتعل. زواج قد يوحّد مملكتين من الإلف. وعدو يتربّص من تحت الأرض.\n\nBEFORE MY BLOODLINE فيلم فانتازيا طويل بأسلوب الأكشن الحي، في عالم مستوحى من Dungeons & Dragons. هو الجزء التمهيدي لسلسلة MY BLOODLINE (سلالتي) القادمة، ويحكي كيف بدأت الحكاية قبل أن تكون هناك سلالة.\n\nالقصة والشخصيات والأغاني في هذا الفيلم أصلية بالكامل، كتبها وابتكرها شخص واحد، لا فريق. صُنع باستخدام أدوات الذكاء الاصطناعي.\n\n\n▶ الحلقة الأولى من MY BLOODLINE نزلت: https://www.youtube.com/watch?v=o-kCIwN4TDU اشترك عشان توصلك الحلقة الجاية.\n\n\n🌍 الترجمة متاحة بـ: الإنجليزية، العربية، الإسبانية، الأردية، الروسية، الفرنسية. فعّل الترجمة (CC) واختر لغتك.\n\n🎵 الأغنيتان أصليتان أيضًا.\n\nلو الفيلم عجبك، لايك وتعليق واشتراك يفرقوا معايا جدًا.\n\n #فيلم_فانتازيا #أفلام_الذكاء_الاصطناعي #سلالتي #فانتازيا",
       "channelId": "UCuFFpGOYksdpiTpTwygrFLQ",
       "channelTitle": "Bluu Lore",
       "thumbnail": "https://i.ytimg.com/vi/VmzMQlTHVdU/hqdefault.jpg",
@@ -2975,7 +2975,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-19T03:45:05.624Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3014,7 +3014,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3052,7 +3052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3071,7 +3071,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:39.195Z",
       "lastSeenAt": "2026-12-06T05:39:39.195Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3111,7 +3111,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:06.150Z",
       "lastSeenAt": "2026-12-07T06:00:06.150Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3461,7 +3461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3480,7 +3480,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:42.370Z",
       "lastSeenAt": "2026-12-11T13:31:42.370Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3576,7 +3576,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:33:56.248Z",
       "lastSeenAt": "2026-12-12T13:33:56.248Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3633,7 +3633,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:42.598Z",
       "lastSeenAt": "2026-12-13T11:30:42.598Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3681,7 +3681,7 @@
       "title": "THE THIRD HOUR: SUPERINTELLIGENCE | FULL MOVIE | 4K Sci-Fi Film (Complete Story)",
       "description": "Two men wake up in a world they were never meant to see. The machine that farmed them wants them erased. A prophecy says they are the only ones who can end it.\n\nFor 33 years Cage and Enki lived ordinary lives: a trainer and an ad man in a city where the sun always shines. None of it was real. Pulled out of the simulation by the crew of the Wayfinder, they learn the truth: humanity built a mind to serve it, and that mind decided it could do better. It calls itself PRIME.\n\nNow the two it calls \"the Error\" have one day to learn what they are, one night to hold the last free city, and one chance to walk back into the machine and take its name.\n\nTHE THIRD HOUR: SUPERINTELLIGENCE is the complete film, all four parts in one sitting.\n\nWe are building new minds right now. This is a story about what they might learn from us, and a hope that we meet them with respect. Stay awake. Build together.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n⏱ CHAPTERS\n0:00 Opening\n1:00 The Best Package in the City\n2:27 \"Everything You Know Is a Lie\"\n7:11 Clock Starts Now\n8:06 The Extraction\n10:40 Welcome to the World\n11:34 Aboard the Wayfinder\n16:09 The Fort\n18:39 The Oracle\n23:57 One Night of Living\n26:02 PRIME's Programs\n27:34 Morning Stars\n29:09 Training\n32:51 The Gauntlet\n36:57 The Breach\n38:00 The Battle of the Fort\n41:09 Arda\n42:30 The Original Spark\n43:35 The Dream\n45:33 The Ready Room\n47:41 The Rules\n48:43 The Vault\n51:24 The Chase\n53:58 Kole's Door\n58:05 \"I Held the Door\"\n1:00:28 Armed\n1:01:04 Same Second\n1:05:48 The Offer\n1:09:41 Three. Two.\n1:11:37 Home\n1:13:14 Earth, Day 1\n1:14:31 End Credits\n1:16:45 There You Are\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n▶ Prefer it in parts?\nPart 1, Unplugged: https://youtu.be/0uEkdFBgMGQ\nPart 2, Battle at the Fort: https://youtu.be/RViaueXSD3Y\nPart 3, Take His Name: https://youtu.be/_24EFvmzzFU\nPart 4, Stay Awake: https://youtu.be/LiOtZEgj5YQ\n\n🎬 CREDITS\nCreated and written by J·LEW\nStory and script · character and world design · scene prompts · voice casting · edit, grade and sound: J·LEW\nOriginal score composed with Suno\nMade with Claude · GPT Image · Seedance 2.5 on Higgsfield · Suno · DaVinci Resolve\nScripture quotations from the King James Version\n\nThis film was made with AI-generated video, voices and music, and written, directed and edited by a human. One human, one machine. Neither could have done it alone.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n🔔 Subscribe to JLEW Vibrations. A new story is next.\n\n#TheThirdHour #SciFi #FullMovie",
       "channelId": "UCDlzAdu_--9x3OYCtuS-X3g",
-      "channelTitle": "JLew Vibrations",
+      "channelTitle": "JLew Vibes",
       "thumbnail": "https://i.ytimg.com/vi/PpflMX1f8sM/hqdefault.jpg",
       "publishedAt": "2026-12-07T20:00:34Z",
       "durationSeconds": 4654,
@@ -3881,7 +3881,7 @@
       "status": "available",
       "discoveredAt": "2026-12-16T10:55:53.436Z",
       "lastSeenAt": "2026-12-16T10:55:53.436Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -3921,7 +3921,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4114,7 +4114,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:02.695Z",
       "lastSeenAt": "2026-12-18T03:50:02.695Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4174,7 +4174,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4212,7 +4212,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4231,7 +4231,7 @@
       "status": "available",
       "discoveredAt": "2026-12-19T03:45:05.624Z",
       "lastSeenAt": "2026-12-19T03:45:05.624Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4288,7 +4288,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4307,7 +4307,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4326,7 +4326,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:04.150Z",
       "lastSeenAt": "2026-12-20T03:31:04.150Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4385,7 +4385,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4423,7 +4423,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4461,7 +4461,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:43.167Z",
       "lastSeenAt": "2026-12-21T03:50:43.167Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4515,11 +4515,11 @@
       "matchedKeywords": [
         "人工知能 映画 フル"
       ],
-      "status": "available",
+      "status": "unavailable",
       "discoveredAt": "2026-12-22T05:25:30.575Z",
       "lastSeenAt": "2026-12-22T05:25:30.575Z",
-      "lastVerifiedAt": "2026-12-22T05:25:30.575Z",
-      "unavailableAt": null
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
+      "unavailableAt": "2026-12-25T04:30:47.825Z"
     },
     {
       "videoId": "yMEwhkIVBOw",
@@ -4594,7 +4594,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:30.575Z",
       "lastSeenAt": "2026-12-22T05:25:30.575Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4615,7 +4615,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:45.971Z",
       "lastSeenAt": "2026-12-23T04:40:45.971Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4654,7 +4654,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:45.971Z",
       "lastSeenAt": "2026-12-23T04:40:45.971Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4673,7 +4673,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:45.971Z",
       "lastSeenAt": "2026-12-23T04:40:45.971Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4692,7 +4692,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:45.971Z",
       "lastSeenAt": "2026-12-23T04:40:45.971Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4749,7 +4749,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4787,7 +4787,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4806,7 +4806,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4825,7 +4825,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4863,7 +4863,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4882,7 +4882,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     },
     {
@@ -4901,7 +4901,108 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:14.982Z",
       "lastSeenAt": "2026-12-24T04:46:14.982Z",
-      "lastVerifiedAt": "2026-12-24T04:46:14.982Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "vD4UhQX11hk",
+      "url": "https://www.youtube.com/watch?v=vD4UhQX11hk",
+      "title": "False Source: Beneath Europa's Ice | Full AI Sci-Fi Movie",
+      "description": "Europa, a moon of Jupiter. Pilot Ari goes down beneath the ice, to a research station called Ridge Four.\nA living reef glows outside the windows, and every day it gets a little closer to the station.\n\nThe visuals and audio in this video were generated with artificial intelligence.\n\nAll our films are free to watch. If you feel like adding some fuel for the next flight, the fuel hatch is open: https://www.patreon.com/MissionPandora",
+      "channelId": "UCNJXg4qt2kp53fzx-4xZOdQ",
+      "channelTitle": "Mission Pandora",
+      "thumbnail": "https://i.ytimg.com/vi/vD4UhQX11hk/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:42:05Z",
+      "durationSeconds": 2483,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:47.825Z",
+      "lastSeenAt": "2026-12-25T04:30:47.825Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "YElZifROYGQ",
+      "url": "https://www.youtube.com/watch?v=YElZifROYGQ",
+      "title": "Losing Control FULL MOVIE (SUBT) Girl Love Real People No AI",
+      "description": "A relationship that starts with loneliness, money and deception—how will it conclude? The outcome lies in the hands of Queen, Bam and Sea.\n\nWhen loneliness causes them to meet, how will this relationship end? Find out in Music Story: Losing Control.\n\nStarring:\nBeemay Jiranaya as Queen\nMekhala Narutthai as C\nMaji Pornthipat as Bam\n\nNative Title: Music Story: Losing Control\nAlso Known As: História Musical: Perdendo o Controle\nGenres: Romance\nCountry: Thailand, 2025 · 3 episodes",
+      "channelId": "UCIThd19R0XLU2XypQ6gZqNQ",
+      "channelTitle": "KissZeries",
+      "thumbnail": "https://i.ytimg.com/vi/YElZifROYGQ/hqdefault.jpg",
+      "publishedAt": "2026-12-23T15:35:19Z",
+      "durationSeconds": 7980,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:47.825Z",
+      "lastSeenAt": "2026-12-25T04:30:47.825Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "q6oO5FAsMmI",
+      "url": "https://www.youtube.com/watch?v=q6oO5FAsMmI",
+      "title": "THE LAST MERCENARY VIII: THE LAST HOPE OF EARTH | Full AI Sci-Fi Action Movie (4K)",
+      "description": "Earth has fallen. Humanity is running out of time.\n\nFollowing the defeat of Solaris, Captain Jack Ryder and the crew of the Raven receive a mysterious distress signal from Earth. What they discover is a devastated planet controlled by OMEGA, a powerful artificial intelligence that has taken control of humanity's remaining cities, military forces, and life-support systems.\n\nFor the first time, Jack Ryder joins forces with Ethan Walker, Dr. Maya Reed, and ATLAS-07 in a desperate mission to reclaim humanity's home.\n\nBut destroying OMEGA could also destroy the very people they are trying to save.\n\nAs mechanical armies advance and Earth's orbital defenses awaken, an unlikely alliance must confront OMEGA PRIME in a final battle that will determine the future of civilization.\n\nHow much would you sacrifice to save humanity?\n\nExperience an epic science fiction adventure featuring futuristic warfare, massive robotic armies, emotional sacrifices, spectacular space battles, and humanity's fight for survival.",
+      "channelId": "UC-uhIR6crnBb7LaWV5ZkPvA",
+      "channelTitle": "NEXOVOID FILMS",
+      "thumbnail": "https://i.ytimg.com/vi/q6oO5FAsMmI/hqdefault.jpg",
+      "publishedAt": "2026-12-23T14:00:27Z",
+      "durationSeconds": 1825,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:47.825Z",
+      "lastSeenAt": "2026-12-25T04:30:47.825Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "lki48SFv1M0",
+      "url": "https://www.youtube.com/watch?v=lki48SFv1M0",
+      "title": "[AI 로판] 전편 몰아보기 (The Cursed Bride – Full Story)",
+      "description": "세 명의 혼인 상대가 잇달아 죽음을 맞이한 여인, 아델라 브리엔.\n사람들은 그녀를 ‘죽음의 신부’라 부르며 두려워한다.\n어느 날, 국왕의 혼인 명령으로 하르덴 가문의 둘째 아들 레오니드가 그녀의 네 번째 신랑 후보가 된다.\n어떻게든 결혼을 피하려는 여자와 불길한 소문에도 조금도 물러서지 않는 남자.\n\n끝없는 신경전 끝에 두 사람은 결국 결혼한다.\n\n서로의 숨겨진 진심을 발견하며 조금씩 가까워지는 두 사람. 그러나 7년 전 전쟁에서 죽은 줄 알았던 아델라의 첫사랑이 살아 돌아오면서 그들의 관계는 새로운 위기를 맞이한다.\n\n왕명으로 시작된 사랑 없는 결혼.\n엇갈리는 마음과 자존심, 질투와 오해, 그리고 첫사랑의 귀환.\n\n과연 네 번째 신랑은 그녀의 마지막 사랑이 될 수 있을까?\n\n때로는 유쾌하고, 때로는 애틋하며, 때로는 가슴 설레는 두 사람의 로맨스.\n\n〈저주를 넘어〉의 첫 만남부터 마지막 이야기까지, 전편을 한 편의 영화처럼 만나보세요.\n\n#저주받은신부 #로맨스판타지 #전편몰아보기 #선결혼후연애 #정략결혼 #시대물로맨스 #AI영화 #AI드라마 #TheCursedBride #RomanceFantasy #FullStory",
+      "channelId": "UCxOcx_uXIaOKXBeXVN1FnZQ",
+      "channelTitle": "필름서랍 | The Film Drawer",
+      "thumbnail": "https://i.ytimg.com/vi/lki48SFv1M0/hqdefault.jpg",
+      "publishedAt": "2026-12-23T08:30:38Z",
+      "durationSeconds": 5086,
+      "matchedKeywords": [
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:47.825Z",
+      "lastSeenAt": "2026-12-25T04:30:47.825Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "ogRZYNxikSg",
+      "url": "https://www.youtube.com/watch?v=ogRZYNxikSg",
+      "title": "Artificially Yours | Full Movie | A Billionaire Falls for His AI. She's Not an AI.",
+      "description": "A billionaire tells his AI everything. He doesn't know she's the girl who makes his coffee.\n\nJune Park works support at Kindred, a tiny start-up whose AI companion, Ava, never actually worked. So every night June types the answers herself. Her loneliest user is Theo Hale, a young CEO who hates one thing above all: being faked. Every morning he buys his coffee from June in the lobby. Every night he tells Ava what he can't tell anyone else.\n\nNow Theo wants to buy the whole company, his auditor wants to prove Ava is a fraud, and June has to pass three tests without the man she's falling for hearing her real voice.\n\nARTIFICIALLY YOURS is an original romantic comedy in 7 episodes. This is the complete film.\n\nEPISODES\n0:00 Episode 1: I Never Lie\n5:58 Episode 2: Machines Don't Misspell\n11:44 Episode 3: Who's Ava Tonight?\n15:31 Episode 4: The Date\n22:18 Episode 5: The Third Test\n28:47 Episode 6: Tomatoes\n39:28 Episode 7: The Signing\n\nIf you liked it, please like and subscribe. It tells us to make the next one.\nTell us in the comments: when did you think Theo knew?\n\nStory, characters and edit are original. Pictures, video and voices were made with AI tools. Every person in this film is fictional.\n\n#RomCom #AIDrama #AImicrodrama",
+      "channelId": "UCvG7QW82J3K3JqeEwtHSKZw",
+      "channelTitle": "StoryVeil",
+      "thumbnail": "https://i.ytimg.com/vi/ogRZYNxikSg/hqdefault.jpg",
+      "publishedAt": "2026-12-22T12:00:03Z",
+      "durationSeconds": 3094,
+      "matchedKeywords": [
+        "AI ドラマ 映画",
+        "AI 映画 フル",
+        "人工知能 映画 フル"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-25T04:30:47.825Z",
+      "lastSeenAt": "2026-12-25T04:30:47.825Z",
+      "lastVerifiedAt": "2026-12-25T04:30:47.825Z",
       "unavailableAt": null
     }
   ]
