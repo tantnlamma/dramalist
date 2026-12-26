@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:30:29.965Z",
+  "generatedAt": "2026-12-26T04:28:39.248Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -557,7 +557,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:28:56.017Z",
       "lastSeenAt": "2026-10-15T10:28:56.017Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -1295,11 +1295,11 @@
         "artificial intelligence full movie",
         "artificial intelligence short drama full movie"
       ],
-      "status": "unavailable",
+      "status": "available",
       "discoveredAt": "2026-10-17T02:51:02.451Z",
-      "lastSeenAt": "2026-10-17T02:51:02.451Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
-      "unavailableAt": "2026-12-19T03:44:47.779Z"
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
     },
     {
       "videoId": "Ml-2jNJq5A0",
@@ -2085,7 +2085,7 @@
       "status": "available",
       "discoveredAt": "2026-10-22T03:07:53.300Z",
       "lastSeenAt": "2026-10-22T03:07:53.300Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -2199,7 +2199,7 @@
       "status": "available",
       "discoveredAt": "2026-10-23T03:13:26.840Z",
       "lastSeenAt": "2026-10-23T03:13:26.840Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3157,7 +3157,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3233,7 +3233,7 @@
       "status": "available",
       "discoveredAt": "2026-10-31T03:54:24.298Z",
       "lastSeenAt": "2026-10-31T03:54:24.298Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3349,7 +3349,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3388,7 +3388,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:30.891Z",
       "lastSeenAt": "2026-11-01T04:08:30.891Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3618,7 +3618,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3678,7 +3678,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -3735,7 +3735,7 @@
       "status": "available",
       "discoveredAt": "2026-11-02T04:12:28.245Z",
       "lastSeenAt": "2026-11-02T04:12:28.245Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4099,7 +4099,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:28:47.821Z",
       "lastSeenAt": "2026-11-07T04:28:47.821Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4232,7 +4232,7 @@
       "status": "available",
       "discoveredAt": "2026-11-09T04:28:44.971Z",
       "lastSeenAt": "2026-11-09T04:28:44.971Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4329,7 +4329,7 @@
       "status": "available",
       "discoveredAt": "2026-11-10T05:50:06.754Z",
       "lastSeenAt": "2026-11-10T05:50:06.754Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4405,7 +4405,7 @@
       "status": "available",
       "discoveredAt": "2026-11-11T04:32:18.550Z",
       "lastSeenAt": "2026-11-11T04:32:18.550Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4539,7 +4539,7 @@
       "status": "available",
       "discoveredAt": "2026-11-14T04:47:58.739Z",
       "lastSeenAt": "2026-11-14T04:47:58.739Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4579,7 +4579,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4656,7 +4656,7 @@
       "status": "available",
       "discoveredAt": "2026-11-15T04:39:26.233Z",
       "lastSeenAt": "2026-11-15T04:39:26.233Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -4754,7 +4754,7 @@
       "status": "available",
       "discoveredAt": "2026-11-16T04:36:14.086Z",
       "lastSeenAt": "2026-11-16T04:36:14.086Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5058,7 +5058,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5116,7 +5116,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:12.740Z",
       "lastSeenAt": "2026-11-19T05:46:12.740Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5231,7 +5231,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5290,7 +5290,7 @@
       "status": "available",
       "discoveredAt": "2026-11-21T05:28:39.111Z",
       "lastSeenAt": "2026-11-21T05:28:39.111Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5330,7 +5330,7 @@
       "status": "available",
       "discoveredAt": "2026-11-22T04:54:09.624Z",
       "lastSeenAt": "2026-11-22T04:54:09.624Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5710,7 +5710,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5786,7 +5786,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5805,7 +5805,7 @@
       "status": "available",
       "discoveredAt": "2026-11-27T06:32:52.626Z",
       "lastSeenAt": "2026-11-27T06:32:52.626Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -5977,7 +5977,7 @@
       "status": "available",
       "discoveredAt": "2026-11-30T05:58:16.284Z",
       "lastSeenAt": "2026-11-30T05:58:16.284Z",
-      "lastVerifiedAt": "2026-12-24T04:45:56.166Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6034,7 +6034,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6055,7 +6055,7 @@
       "status": "available",
       "discoveredAt": "2026-12-01T14:04:34.992Z",
       "lastSeenAt": "2026-12-01T14:04:34.992Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6191,7 +6191,7 @@
       "status": "available",
       "discoveredAt": "2026-12-03T23:34:40.498Z",
       "lastSeenAt": "2026-12-03T23:34:40.498Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6230,7 +6230,7 @@
       "status": "available",
       "discoveredAt": "2026-12-04T12:49:06.299Z",
       "lastSeenAt": "2026-12-04T12:49:06.299Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6516,7 +6516,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:23.631Z",
       "lastSeenAt": "2026-12-11T13:31:23.631Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6668,7 +6668,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:24.134Z",
       "lastSeenAt": "2026-12-13T11:30:24.134Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6727,7 +6727,7 @@
       "status": "available",
       "discoveredAt": "2026-12-14T12:16:45.929Z",
       "lastSeenAt": "2026-12-14T12:16:45.929Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6879,7 +6879,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:43.911Z",
       "lastSeenAt": "2026-12-18T03:49:43.911Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6898,7 +6898,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:49:43.911Z",
       "lastSeenAt": "2026-12-18T03:49:43.911Z",
-      "lastVerifiedAt": "2026-12-19T03:44:47.779Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6955,7 +6955,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:30:43.670Z",
       "lastSeenAt": "2026-12-20T03:30:43.670Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -6993,7 +6993,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:22.978Z",
       "lastSeenAt": "2026-12-21T03:50:22.978Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7012,7 +7012,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:22.978Z",
       "lastSeenAt": "2026-12-21T03:50:22.978Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7050,7 +7050,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7070,7 +7070,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7109,7 +7109,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7128,7 +7128,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7147,7 +7147,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:12.409Z",
       "lastSeenAt": "2026-12-22T05:25:12.409Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7166,7 +7166,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:27.679Z",
       "lastSeenAt": "2026-12-23T04:40:27.679Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7185,7 +7185,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:27.679Z",
       "lastSeenAt": "2026-12-23T04:40:27.679Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7204,7 +7204,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7224,7 +7224,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7243,7 +7243,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7263,7 +7263,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7283,7 +7283,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:45:56.166Z",
       "lastSeenAt": "2026-12-24T04:45:56.166Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7340,7 +7340,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7378,7 +7378,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7397,7 +7397,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7416,7 +7416,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7435,7 +7435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7454,7 +7454,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7473,7 +7473,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7492,7 +7492,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     },
     {
@@ -7511,7 +7511,121 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:29.965Z",
       "lastSeenAt": "2026-12-25T04:30:29.965Z",
-      "lastVerifiedAt": "2026-12-25T04:30:29.965Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "I_0Qs_nCKe8",
+      "url": "https://www.youtube.com/watch?v=I_0Qs_nCKe8",
+      "title": "Avengers Doomsday Full Movie | Epic Final Battle Scene | Marvel Studios | Doctor Doom 🔥",
+      "description": "Avengers Doomsday Epic Fight Scene 🔥 | Marvel Superheroes Action\n\nAI Generated | Fan Made Concept | Not Official\n\n⚠️ DISCLAIMER: This video has been created using AI (Artificial Intelligence) and is intended solely for entertainment purposes.\n\nThis is not an original scene from any official Marvel movie or leaked footage. The characters and scenes are fictional fan-made concepts.\n\nAll rights belong to their respective original owners.\n\n#Doomsday #Avengers #DoctorDoom #AvengersDoomsday #Marvel #MarvelStudios #MCU #Avengers5 #EpicFight #FullMovie #Sentry #SecretWars",
+      "channelId": "UC98LG9gUplrIYsG6pRrrdpw",
+      "channelTitle": "ClipNova",
+      "thumbnail": "https://i.ytimg.com/vi/I_0Qs_nCKe8/hqdefault.jpg",
+      "publishedAt": "2026-12-26T03:25:07Z",
+      "durationSeconds": 9882,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:28:39.248Z",
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "gKk2mSkszak",
+      "url": "https://www.youtube.com/watch?v=gKk2mSkszak",
+      "title": "The Bible as an Anime | Full Movie (3.5 Hours)",
+      "description": "Experience the timele Bible through a stunniny .noui ae adaptation. A journey of faith, miracles, sacrifice, and redemption brought to life through Japanese animation and artificial intelligence.\n\nDuration: 3\n\nHours 30 Minutes\n\nLanguage: Japanese\n\nCreated with Claude & Higgsfield Anime\n\nStudio\n#TheBible #BibleAnime #JesusChrist #AnimeMovie #ChristianAnime #AlAnime #FullMovie",
+      "channelId": "UCwUorMxS14263vl4IAfdzfg",
+      "channelTitle": "Crazy Cars",
+      "thumbnail": "https://i.ytimg.com/vi/gKk2mSkszak/hqdefault.jpg",
+      "publishedAt": "2026-12-26T02:43:25Z",
+      "durationSeconds": 5993,
+      "matchedKeywords": [
+        "artificial intelligence full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:28:39.248Z",
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "iTj_mdTxNvg",
+      "url": "https://www.youtube.com/watch?v=iTj_mdTxNvg",
+      "title": "Full Remastered Fantasy Film | C.O.A.S. - New Horizons",
+      "description": "A new chapter begins beyond the familiar mountains. ❤️🏔️\n\nYou can also explore the world of Chronicles of Ashes and Stone on YouArt Originals:\nhttps://youart.ai/originals/chronicles-of-ashes-and-stone-2-season\n\n\nThe complete second season of Chronicles of Ashes and Stone is now available as one remastered, full-length cinematic fantasy film.\n\nThis time, our journey takes us beyond the familiar borders of the dwarven kingdom and into the new horizons of a vast and mysterious fantasy world. Uncharted lands, ancient kingdoms, unfamiliar cultures, forgotten legends, and unexpected encounters await our heroes.\n\nAs the dwarves venture farther from home, they discover that the world is far greater and more complicated than they ever imagined. New alliances, dangerous intrigues, ancient mysteries, and hidden powers begin to shape their destiny. And not every discovery brings the answers they were hoping for.\n\nFrom majestic mountain landscapes and monumental dwarven fortresses to distant desert kingdoms and mysterious civilizations, Season 2 expands the world of Chronicles of Ashes and Stone, opening the door to entirely new adventures.\n\nThis remastered edition brings the entire second season together into one immersive cinematic experience, allowing you to follow the story from beginning to end.\n\nYou can also explore the world of Chronicles of Ashes and Stone on YouArt Originals:\nhttps://youart.ai/originals/chronicles-of-ashes-and-stone-2-season\n\nTo everyone who has been following this story, sharing theories, and discovering this world alongside me — thank you for being part of this journey.\n\nGet comfortable, enjoy the adventure, and welcome to New Horizons. ❤️🏔️\n\nChronicles of Ashes and Stone is an original cinematic dark fantasy saga by Fading Realities, combining epic fantasy adventure, dwarven mythology, medieval fantasy, ancient civilizations, mythical creatures, mysterious kingdoms, political intrigue, immersive worldbuilding, emotional storytelling, and breathtaking cinematic landscapes.\n\nCreated for fans of high fantasy, dark fantasy, dwarven legends, medieval fantasy worlds, epic adventures, and immersive fantasy movies.\n\n❤️WATCH THE CHRONICLES🏔️\n\n⚔️ Full 1 Season:\n\nhttps://www.youtube.com/watch?v=UYLwAqNN-wM\n\nCreated with the support of Dreamina AI.\n @Dreaminaofficial\n\n#DreaminaCPP \n#dreaminaai   #dreamina #dreaminacreators \n\n#ChroniclesOfAshesAndStone #FadingRealities #DarkFantasy #EpicFantasy #FantasyFilm #FantasyMovie #HighFantasy #Dwarves #MedievalFantasy #CinematicFantasy #FantasyAdventure #FantasyWorld #Worldbuilding #FantasyStorytelling #NewHorizons",
+      "channelId": "UCjY8MW1qZVtvKjrmuX-Buow",
+      "channelTitle": "Fading Realities",
+      "thumbnail": "https://i.ytimg.com/vi/iTj_mdTxNvg/hqdefault.jpg",
+      "publishedAt": "2026-12-12T18:00:02Z",
+      "durationSeconds": 12601,
+      "matchedKeywords": [
+        "AI future movie full film"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:28:39.248Z",
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "MlpvAmLu3yk",
+      "url": "https://www.youtube.com/watch?v=MlpvAmLu3yk",
+      "title": "Stepmother Sent Her To A Billionaire Who Sent 6 Brides Home—Until His Grandma Chose Her Full Movie",
+      "description": "Her stepmother sent her to the billionaire who had already sent six brides home in shame. Then his grandmother took one sip of her tea and said: \"This one stays.\"\n\nClaire Bennett runs her late mother's little tea room in Providence and is used to being the one nobody notices. When her stepmother pushes her into Whitmore House in Newport as bride number seven, cold billionaire Graham Whitmore treats her as one more girl who was bought. But Claire refuses his money, pours tea for the grandmother everyone else ignores, and signs every page with a tiny teapot after her name. What Claire does not know is the deal her stepmother made behind her back, and the wedding day is already set for Saturday at four.\n\nChapters:\n0:00 Bride Number Seven\n8:52 His Cold Terms\n16:03 Serving At Her Own Party\n24:18 Her Little Signature\n33:05 The Price Of A Bride\n41:32 Grandma's Fragile Heart\n49:38 The Padlock At Noon\n56:49 The File With Her Name\n1:03:10 Saturday At Four O'Clock\n1:11:34 One Last Cup\n\nSubscribe for more full movies, and tell us in the comments where you are watching from!\n\nThis is a work of fiction. All characters are AI-generated.\n#fullmovie  #familydrama  #billionaireromance",
+      "channelId": "UC_RiYVVYR91qmVLJuqHF1kw",
+      "channelTitle": "The Ledger Hidden",
+      "thumbnail": "https://i.ytimg.com/vi/MlpvAmLu3yk/hqdefault.jpg",
+      "publishedAt": "2026-11-25T15:34:34Z",
+      "durationSeconds": 4701,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:28:39.248Z",
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "FILCE7gnXdc",
+      "url": "https://www.youtube.com/watch?v=FILCE7gnXdc",
+      "title": "Laadli Bahu  || Pakistani Drama || Pakistani Serial || Complete Drama || Ai || AI Drama",
+      "description": "Ladli Bahu | Complete Urdu Family Drama | AI Drama\n\nWelcome to AI Drama! Watch the complete emotional and heartwarming Pakistani family drama \"Ladli Bahu\" — a story of love, patience, family support, and unexpected twists.\n\n📖 Story Synopsis:\nHaya steps into her new home as a loving and patient bride, winning the hearts of her in-laws, Javaid and Firdous, who treat her like their own daughter. However, her husband Aon struggles with misunderstandings, age-gap insecurities, and harsh words that push their relationship to the brink. Just when Aon realizes his mistake and begs for forgiveness, Haya surprises everyone with a bold set of conditions before giving their marriage a second chance. Will love triumph over pride, or will Haya's conditions change everything forever?\n\n✨ Key Highlights:\n• A touching tale of a supportive mother-in-law and father-in-law standing by their daughter-in-law\n• Emotional drama, romance, family values, and a memorable twist\n• Full-length complete story in Urdu\n\n🔔 Subscribe to AI Drama for more original, heart-touching Urdu family dramas and complete telefilms!\n👍 Like, 💬 Comment your favorite moment, and 📤 Share with your family and friends!\n\n#AIDrama #PakistaniDrama #UrduTelefilm #pakistanidramas #pakistanidrama2026 #pakistanidramastory #Ai #aivideo #pakistaniserial #NewAiDrama #aistorytelling #AiFilm #AiDramas #hindidrama #RomanticUrduDrama #RomanticPakistaniSerial #Romantic",
+      "channelId": "UC4zJ8UStTtAL4H3p5sM7vBw",
+      "channelTitle": "AI Drama",
+      "thumbnail": "https://i.ytimg.com/vi/FILCE7gnXdc/hqdefault.jpg",
+      "publishedAt": "2026-11-27T13:30:29Z",
+      "durationSeconds": 2228,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:28:39.248Z",
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "4dDSqLvqor0",
+      "url": "https://www.youtube.com/watch?v=4dDSqLvqor0",
+      "title": "The Billionaires wife for 90 days | AI Nollywood Movie | African Movie 2026",
+      "description": "**THE BILLIONAIRE'S WIFE FOR 90 DAYS | Latest Nigerian Nollywood Movie | African Romantic Drama**\n\nWhat happens when a billionaire falls in love with a woman who refuses to be controlled by his money? ❤️\n\nKalu Obasi is a wealthy Nigerian businessman who has everything money can buy. But when he meets Ebiere, a beautiful, hardworking woman with dreams of building her own future, his life takes an unexpected turn.\n\nTheir love story begins with a marriage arrangement that comes with one unusual condition: **90 DAYS.**\n\nEbiere agrees to become Kalu's wife, but she has her own rules. She wants honesty, respect, independence and the freedom to make her own decisions.\n\nAs family expectations, hidden truths and the pressure of living in a billionaire's world begin to threaten their marriage, Kalu must face a difficult question: Is providing everything the same as truly loving someone?\n\nWhen Ebiere finally walks away from his luxurious mansion, Kalu discovers that money cannot buy the one thing he desperately wants — her trust.\n\nWill their love survive the 90 days, or will the woman he loves become the one person he cannot win back?\n\nWatch this emotional Nigerian love story filled with romance, family drama, unexpected twists, heartbreak and a powerful lesson about love and respect.\n\n❤️ **ENJOYING THE MOVIE?**\n- Like this video.\n- Subscribe to our channel for more original AI-generated Nollywood and African movies.\n- Turn on notifications so you never miss a new movie.\n- Share this movie with someone who loves powerful African stories.\n- Tell us in the comments: **Was Ebiere right to walk away from Kalu?**\n\n🎬 **MOVIE:** The Billionaire's Wife for 90 Days  \n🎭 **GENRE:** Romance | Family Drama | African Love Story | Emotional Drama  \n🌍 **SETTING:** Lagos, Nigeria  \n🎥 **PRODUCTION:** AI-Generated Nollywood Movie\n\nAll characters and events in this film are fictional. This is an original AI-generated cinematic production created for entertainment.\n\n#TheBillionairesWifeFor90Days #NollywoodMovies #NigerianMovies #AfricanMovies #LatestNollywoodMovies #NigerianRomance #AfricanLoveStories #BillionaireRomance #NollywoodDrama #AI Movies",
+      "channelId": "UCCIPuhBbKS0lRji9duMAcug",
+      "channelTitle": "FameCine",
+      "thumbnail": "https://i.ytimg.com/vi/4dDSqLvqor0/hqdefault.jpg",
+      "publishedAt": "2026-11-07T16:00:09Z",
+      "durationSeconds": 2443,
+      "matchedKeywords": [
+        "artificial intelligence short drama full movie"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:28:39.248Z",
+      "lastSeenAt": "2026-12-26T04:28:39.248Z",
+      "lastVerifiedAt": "2026-12-26T04:28:39.248Z",
       "unavailableAt": null
     }
   ]

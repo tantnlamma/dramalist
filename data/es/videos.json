@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:30:56.472Z",
+  "generatedAt": "2026-12-26T04:29:07.517Z",
   "criteria": {
     "minDurationSeconds": 1800,
     "lookbackHours": 2160,
@@ -92,7 +92,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -132,7 +132,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -151,7 +151,7 @@
       "status": "available",
       "discoveredAt": "2026-10-15T10:29:08.952Z",
       "lastSeenAt": "2026-10-15T10:29:08.952Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -494,7 +494,7 @@
       "status": "available",
       "discoveredAt": "2026-10-19T03:05:49.625Z",
       "lastSeenAt": "2026-10-19T03:05:49.625Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -630,7 +630,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -649,7 +649,7 @@
       "status": "available",
       "discoveredAt": "2026-10-21T03:09:49.257Z",
       "lastSeenAt": "2026-10-21T03:09:49.257Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -801,7 +801,7 @@
       "status": "available",
       "discoveredAt": "2026-10-27T03:33:58.202Z",
       "lastSeenAt": "2026-10-27T03:33:58.202Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -821,7 +821,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -859,7 +859,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -899,7 +899,7 @@
       "status": "available",
       "discoveredAt": "2026-10-28T03:50:24.573Z",
       "lastSeenAt": "2026-10-28T03:50:24.573Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -939,7 +939,7 @@
       "status": "available",
       "discoveredAt": "2026-10-29T04:13:06.322Z",
       "lastSeenAt": "2026-10-29T04:13:06.322Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "available",
       "discoveredAt": "2026-11-01T04:08:57.284Z",
       "lastSeenAt": "2026-11-01T04:08:57.284Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1092,7 +1092,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1111,7 +1111,7 @@
       "status": "available",
       "discoveredAt": "2026-11-03T05:11:46.423Z",
       "lastSeenAt": "2026-11-03T05:11:46.423Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1227,7 +1227,7 @@
       "status": "available",
       "discoveredAt": "2026-11-07T04:29:09.514Z",
       "lastSeenAt": "2026-11-07T04:29:09.514Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "available",
       "discoveredAt": "2026-11-18T05:47:38.723Z",
       "lastSeenAt": "2026-11-18T05:47:38.723Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "available",
       "discoveredAt": "2026-11-19T05:46:36.852Z",
       "lastSeenAt": "2026-11-19T05:46:36.852Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1544,7 +1544,7 @@
       "title": "Pagó su cuenta sin saber que era millonario | La prueba de amor | Pulso Series",
       "description": "Él fingió que no podía pagar. Una mesera cubrió su cuenta sin saber que era millonario.\n\nLA PRUEBA DE AMOR — Película completa en español de Pulso Series.\n\nGabriel lleva años poniendo a prueba a las mujeres con una tarjeta que no funciona. Pero cuando su cita se ríe de él y lo graba, Elena decide ayudar con el dinero que tenía reservado para los medicamentos de su madre.\n\nEse gesto le cuesta su trabajo y acerca sus vidas. Entre secretos, orgullo y una verdad difícil de perdonar, los dos tendrán que descubrir si el amor puede empezar donde terminan las pruebas.\n\nUna historia de dignidad, engaños y segundas oportunidades. ¿Tú habrías pagado la cuenta de un desconocido?\n\nSuscríbete a Pulso Series para ver más historias:\nhttps://www.youtube.com/@pulsoseries?sub_confirmation=1\n\nMOMENTOS DE LA PELÍCULA\n00:00 La cuenta rechazada\n00:55 El precio de ayudar\n05:06 Un gesto en secreto\n07:23 Las reglas de una familia\n09:09 Un nuevo comienzo en la fonda\n14:32 Lo que todavía no se han dicho\n16:21 La verdad delante de todos\n20:28 Un regreso incómodo\n24:43 Una oferta imposible\n25:46 La noche de la gala\n28:21 Cuando todo se complica\n31:47 Los números que faltaban\n34:25 La hora de responder\n37:43 Una nueva oportunidad\n\nFicción dramatizada creada con herramientas de inteligencia artificial.\n\n#LaPruebaDeAmor #PulsoSeries #PelículaCompleta #DramaRomántico #HistoriasDeAmor",
       "channelId": "UCqU3NF3CfC7NaufZFN_AAwQ",
-      "channelTitle": "Pulso Series y Películas",
+      "channelTitle": "Pulso Series, Novelas y Películas",
       "thumbnail": "https://i.ytimg.com/vi/Er51iHTihew/hqdefault.jpg",
       "publishedAt": "2026-11-23T00:42:42Z",
       "durationSeconds": 2397,
@@ -1784,7 +1784,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -1804,7 +1804,7 @@
       "status": "available",
       "discoveredAt": "2026-11-29T05:26:47.892Z",
       "lastSeenAt": "2026-11-29T05:26:47.892Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2052,7 +2052,7 @@
       "status": "available",
       "discoveredAt": "2026-12-06T05:39:47.986Z",
       "lastSeenAt": "2026-12-06T05:39:47.986Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2072,7 +2072,7 @@
       "status": "available",
       "discoveredAt": "2026-12-07T06:00:14.589Z",
       "lastSeenAt": "2026-12-07T06:00:14.589Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2186,7 +2186,7 @@
       "status": "available",
       "discoveredAt": "2026-12-08T09:41:48.456Z",
       "lastSeenAt": "2026-12-08T09:41:48.456Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2282,7 +2282,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2301,7 +2301,7 @@
       "status": "available",
       "discoveredAt": "2026-12-11T13:31:50.638Z",
       "lastSeenAt": "2026-12-11T13:31:50.638Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2396,7 +2396,7 @@
       "status": "available",
       "discoveredAt": "2026-12-12T13:34:03.980Z",
       "lastSeenAt": "2026-12-12T13:34:03.980Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2415,7 +2415,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2435,7 +2435,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2474,7 +2474,7 @@
       "status": "available",
       "discoveredAt": "2026-12-13T11:30:54.679Z",
       "lastSeenAt": "2026-12-13T11:30:54.679Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2685,7 +2685,7 @@
       "status": "available",
       "discoveredAt": "2026-12-18T03:50:11.972Z",
       "lastSeenAt": "2026-12-18T03:50:11.972Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2914,7 +2914,7 @@
       "status": "available",
       "discoveredAt": "2026-12-20T03:31:13.517Z",
       "lastSeenAt": "2026-12-20T03:31:13.517Z",
-      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2952,7 +2952,7 @@
       "status": "available",
       "discoveredAt": "2026-12-21T03:50:52.561Z",
       "lastSeenAt": "2026-12-21T03:50:52.561Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -2991,7 +2991,7 @@
       "status": "available",
       "discoveredAt": "2026-12-22T05:25:39.244Z",
       "lastSeenAt": "2026-12-22T05:25:39.244Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -3029,7 +3029,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:56.028Z",
       "lastSeenAt": "2026-12-23T04:40:56.028Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -3048,7 +3048,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:56.028Z",
       "lastSeenAt": "2026-12-23T04:40:56.028Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -3067,7 +3067,7 @@
       "status": "available",
       "discoveredAt": "2026-12-23T04:40:56.028Z",
       "lastSeenAt": "2026-12-23T04:40:56.028Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -3086,7 +3086,7 @@
       "status": "available",
       "discoveredAt": "2026-12-24T04:46:22.796Z",
       "lastSeenAt": "2026-12-24T04:46:22.796Z",
-      "lastVerifiedAt": "2026-12-24T04:46:22.796Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -3105,7 +3105,7 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:56.472Z",
       "lastSeenAt": "2026-12-25T04:30:56.472Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     },
     {
@@ -3124,7 +3124,83 @@
       "status": "available",
       "discoveredAt": "2026-12-25T04:30:56.472Z",
       "lastSeenAt": "2026-12-25T04:30:56.472Z",
-      "lastVerifiedAt": "2026-12-25T04:30:56.472Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "8viFwwcsJp8",
+      "url": "https://www.youtube.com/watch?v=8viFwwcsJp8",
+      "title": "EL PLANETA IMPOSIBLE | Una astronauta atrapada en un mundo desconocido | Película completa ",
+      "description": "EL PLANETA IMPOSIBLE | Una astronauta atrapada en un mundo desconocido | Película completa en español\n\nOtros títulos atractivos\n\n* EL PLANETA IMPOSIBLE | Viajó al espacio y encontró un amor entre dos mundos\n* ELENA Y CAEL | Un amor más allá de las estrellas | Película completa\n* Atrapada en un planeta que no debería existir | Ciencia ficción en español\n\n📝 Descripción\n\nUna anomalía espacial cambia para siempre el destino de Elena Vargas, una astronauta que termina en un misterioso planeta cuya existencia desafía todo lo que conoce.\n\nAllí conoce a Cael, un guerrero de una civilización ancestral que esconde grandes secretos. Juntos deberán enfrentarse a criaturas desconocidas, una poderosa soberana y una batalla que decidirá el futuro de todo un pueblo.\n\nPero su mayor desafío será descubrir dónde pertenece realmente su corazón.\n\n🚀 Una aventura de ciencia ficción, fantasía, acción y amor más allá de las estrellas.\n\nPelícula original creada con ayuda de inteligencia artificial.\n\n❤️ Suscríbete y cuéntanos en los comentarios: ¿habrías tomado la misma decisión que Elena?\n\n#ElPlanetaImposible #CienciaFicción #PelículaCompleta #ElenaYCael #CineIA",
+      "channelId": "UCZL8zq5X3cwPdiutDPboLTg",
+      "channelTitle": "La heredera del imperio",
+      "thumbnail": "https://i.ytimg.com/vi/8viFwwcsJp8/hqdefault.jpg",
+      "publishedAt": "2026-12-25T14:00:02Z",
+      "durationSeconds": 2121,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:29:07.517Z",
+      "lastSeenAt": "2026-12-26T04:29:07.517Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "3Ks2Vb-auQA",
+      "url": "https://www.youtube.com/watch?v=3Ks2Vb-auQA",
+      "title": "Noble Obesa Fue Vendida por Su Padre a Un Apache Peligroso… Pero Él la Amó Como Nadie | Pelicula",
+      "description": "La escondían detrás de un biombo para que nadie viera quién tocaba el piano.\n\nSonora, México, 1868. Leonor de Alarcón es hija de un marqués, y también su mayor vergüenza. Cuando el biombo cae en pleno baile y todos descubren a la verdadera pianista, su padre decide castigarla: la entrega a un apache delante de todo el presidio.\n\nÉl espera verla llorar. Pero Kuruk no le da órdenes ni cadenas. Le ofrece agua y le hace una pregunta que nadie le había hecho jamás:\n\n«¿A dónde quieres ir?»\n\nEn un valle escondido entre cañones, Leonor descubrirá una abuela que oye más de lo que dice, una cabra con mucho carácter y a un hombre que la mira como nadie la había mirado. Y también un secreto que su madre dejó a su nombre… y que el marqués haría cualquier cosa por quitarle.\n\n¿Qué le dijo Kuruk al oído a su padre aquel día en la plaza? Quédate hasta el final para saberlo.\n\n🌹 Una novela completa de amor, dignidad y segundas oportunidades.\n\n💬 Cuéntanos en los comentarios: ¿desde qué país nos ves? ¿Tú habrías perdonado a un padre así?\n\n🔔 Suscríbete a La Novela de las Nueve y activa la campanita. Aquí siempre hay una historia esperándote.\n\nEsta es una historia de ficción creada con ayuda de inteligencia artificial. Los personajes y los hechos son inventados.\n\n#NovelaCompleta #LaNovelaDeLasNueve #HistoriaDeAmor #Telenovela #NovelaDeÉpoca #AmorVerdadero #PelículaCompleta",
+      "channelId": "UCXkJJk5Sw9Zuq3lrrpmlwKg",
+      "channelTitle": "La Novela de las Nueve",
+      "thumbnail": "https://i.ytimg.com/vi/3Ks2Vb-auQA/hqdefault.jpg",
+      "publishedAt": "2026-12-21T19:17:31Z",
+      "durationSeconds": 2508,
+      "matchedKeywords": [
+        "película completa inteligencia artificial"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:29:07.517Z",
+      "lastSeenAt": "2026-12-26T04:29:07.517Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "D8MNhsKSL2Q",
+      "url": "https://www.youtube.com/watch?v=D8MNhsKSL2Q",
+      "title": "The Wolf Robot Comes Home - Green Lightning Full Action Movie 4K",
+      "description": "#aivideo #seedance2  #fullmovie \nThe Wolf Robot Comes Home - Green Lightning Full Action Movie 4K\n-------------------------------------\nThe AI ​​tool I use:\nCreated with Topview Drama Studio: https://www.topview.ai/?via=hieu-nguyen",
+      "channelId": "UCrK-sTAO_hRfxkq7TDCTbjg",
+      "channelTitle": "Hieu AI MEDIA",
+      "thumbnail": "https://i.ytimg.com/vi/D8MNhsKSL2Q/hqdefault.jpg",
+      "publishedAt": "2026-12-25T11:28:18Z",
+      "durationSeconds": 3604,
+      "matchedKeywords": [
+        "película robot completa en español"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:29:07.517Z",
+      "lastSeenAt": "2026-12-26T04:29:07.517Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
+      "unavailableAt": null
+    },
+    {
+      "videoId": "tqsSZcPubwU",
+      "url": "https://www.youtube.com/watch?v=tqsSZcPubwU",
+      "title": "ELÍAS Y ELISEO – LA PELÍCULA (2027) | El Profeta de los Milagros | Película Bíblica Completa 4K",
+      "description": "Un hombre araba el campo con doce yuntas de bueyes cuando un manto cayó sobre sus hombros. Ese día dejó todo. Lo que vino después nadie lo había visto en Israel.\n\nELÍAS Y ELISEO – LA PELÍCULA cuenta la vida completa del profeta Eliseo: desde el llamado junto al arado hasta el último milagro, el que ocurrió cuando él ya no estaba.\n\nVerás el carro de fuego que separó a Elías de su discípulo y el manto que quedó en el suelo. El aceite que no dejó de correr en la casa de una viuda. El hijo de la sunamita devuelto a los brazos de su madre. A Naamán, el general que bajó siete veces al Jordán. El hierro de un hacha flotando sobre el agua. Y a un siervo aterrado en Dotán, hasta que se le abrieron los ojos y vio el monte lleno de caballos y carros de fuego.\n\nEliseo pidió una doble porción del espíritu de Elías. Esta es la historia de lo que Dios hizo con esa petición.\n\n📖 Basada en 1 Reyes 19 y 2 Reyes 2–13 (Reina-Valera 1960).\n\n🎞️ EN ESTA PELÍCULA\n• El llamado de Eliseo\n• El carro de fuego\n• El manto y el Jordán\n• Los osos\n• Los tres reyes\n• El aceite de la viuda\n• La sunamita\n• La olla y los panes\n• Naamán\n• El hacha que flota\n• Dotán, el ejército invisible\n• La muerte de Eliseo\n\n🎬 Sobre esta película\nEscrita, dirigida y editada por EB Studios. Las imágenes y las voces fueron creadas con inteligencia artificial. Algunos diálogos están dramatizados para contar la historia; el relato sigue el texto bíblico.\n\nSi esta película te bendijo, compártela con alguien que hoy necesite ver que Dios sigue obrando. Suscríbete para ver las próximas películas bíblicas de EB Studios.\n\nA Dios sea toda la gloria.\n© EB Studios. Producción original. Todos los derechos reservados. Queda prohibido volver a subir, copiar o distribuir esta película, completa o por partes, sin autorización escrita de EB Studios.\n\n#Elías #Eliseo #PelículaBíblica #EBStudios",
+      "channelId": "UC_uGrntKBkZL9XofUGTUS5g",
+      "channelTitle": "EB Estudios",
+      "thumbnail": "https://i.ytimg.com/vi/tqsSZcPubwU/hqdefault.jpg",
+      "publishedAt": "2026-12-19T19:15:07Z",
+      "durationSeconds": 6708,
+      "matchedKeywords": [
+        "drama IA película completa"
+      ],
+      "status": "available",
+      "discoveredAt": "2026-12-26T04:29:07.517Z",
+      "lastSeenAt": "2026-12-26T04:29:07.517Z",
+      "lastVerifiedAt": "2026-12-26T04:29:07.517Z",
       "unavailableAt": null
     }
   ]
